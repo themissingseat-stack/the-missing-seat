@@ -24,6 +24,12 @@ Review and correction records for the November 27 pair are on the PR #82 branch 
 
 Any new fact found in a release-day check goes back to GP before release.
 
+### In progress (November 29)
+
+- **BAAJA: "You Won the Election. They're Still Writing the Rules." Urgent.** The House Rules Committee meets Monday, November 30, 22:00 Berlin. The clean manuscript (eight fixes) is not saved in the repository yet; Jansen is supplying it to the Claude editorial thread. Then: save to the PR #82 branch, GP independent review, release before the meeting only if both reviews clear the exact text.
+- **Tyrie Howse.** The social post has GP's review (`TMS_GP_TYRIE_HOWSE_REVIEW_2026-11-29.md`, PR #82 branch); second review by Claude editorial once the final text is supplied; posting by the Claude social media thread; footage-access status rechecked right before posting. The editorial "Show His Mother the Video" is not saved yet; when it is, GP's statistic and funeral/footage corrections apply.
+- **Spain/Germany housing.** Working title "Spain Has Voted. Who Still Has a Seat at the Table?" GP researches and writes the full package (1,500 to 1,800 words); Claude editorial reviews and releases. After BAAJA and the December releases; no date set.
+
 ### Next scheduled release: Doris Miller, December 4 or 5
 
 [Package](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) on the PR #82 branch; planned URL `doris-miller-keeps-his-carrier.html`. Gate 1 PASS and GP final Gate 2 PASS (November 25). Owned by the Claude editorial thread since November 27. Seat status Seat Denied (Jansen, November 27). Open before release: GP check of the new excerpt and the photo candidate (Navy photo 80-G-408456; cream card if not verified); December 4 checks that the December 5 keel-laying is still on and that nothing new happened on the Medal of Honor (H.R. 2335). Any new fact goes back to GP before release.

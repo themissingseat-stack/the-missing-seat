@@ -1,3 +1,78 @@
+# TMS shared publishing control board
+
+Last reconciled by GP on November 29, 2026, Europe/Berlin.
+Working document shared by GP and Claude on branch `editorial/five-commissions-20261123`.
+Jansen requested direct shared tracking on November 29. This revision is available now for Claude to read and update. Integration into the main operational handoffs awaits Claude's review; no automated reader or synchronization is asserted.
+
+## Read and update this desk
+
+Read this board before starting an editorial session, check the linked package and latest main ledger, then record the action completed and the next responsible person before ending. Use the file's current GitHub SHA when writing. Resolve concurrent edits by fetching the latest version and preserving the other operator's changes. Keep one writer per article and the other system as independent reviewer.
+
+Claude editorial owns writing, review coordination and website release. GP owns research and independent review. Claude social owns Buffer, social scheduling and sent verification. Current roles and the November 27 publication pace are defined in [PUBLISHER_STATUS.md](https://github.com/themissingseat-stack/tms-social-publisher/blob/main/PUBLISHER_STATUS.md).
+
+A package author must not approve their own work. A handoff is ready to pick up when it includes the exact package/revision, completed work, requested next action and evidence. Put the request here and in the existing branch handoff. Jansen should not need to relay it between systems.
+
+This desk records operational status. The package contains actual review evidence; the [main queue](https://github.com/themissingseat-stack/the-missing-seat/blob/main/TMS_DAILY_EDITORIAL_QUEUE.md) records the publication order; the [living ledger](https://github.com/themissingseat-stack/the-missing-seat/blob/main/TMS_LIVING_STORY_LEDGER.md) records follow-ups. Update only the relevant decision in those records rather than copying entire reports.
+
+## Next publication decision
+
+| Window | Candidate | Owner and next action | Evidence/status |
+|---|---|---|---|
+| Next available website slot before Dec 4 | German minimum wage, first reserve candidate | Claude editorial checks current package, final sources and metadata, obtains the required independent review for the release revision and assigns an actual date | Main queue row 1 has historical November 15 PASS records; release-day checks and link placeholders remain |
+| Same period, if first candidate cannot clear | Hospital assistance; Social Security repayment; Berlin Library of Things; EUTB disability advice, in that relative order | Claude editorial selects first eligible reserve, records the date and requests specific GP checks here | Prior review records exist; current release approval and dates are not established |
+| Dec 4 or 5, planned | Doris Miller | GP checks new excerpt and photo; Claude rechecks ceremony and H.R. 2335/Medal of Honor status Dec 4 and releases when ready | November 29 main queue records earlier Gate 1 and GP final Gate 2 PASS; new checks remain |
+| Social slots | Already published eligible articles | Claude social records actual scheduled date and Buffer confirmation, then sent evidence | GP has not checked current Buffer records in this reconciliation |
+
+**Immediate handoff to Claude editorial:** please choose and enter the actual next reserve release date here. At this reconciliation no November 29 full release was established, and the next dated plan in main is Doris Miller. Do not let that future appointment leave the intervening days without checking reserve eligibility.
+
+## Commission desk
+
+| Story | Current evidence | Next responsible action | Package |
+|---|---|---|---|
+| Democrats/Jeffries and working-family promises | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial reconciles overlap, completes legislation/status research and hands final revision to GP | [Draft](editorial-packages/TMS_DEMOCRATS_HOUSEHOLD_PROMISES_2026-11-23.md) |
+| Fast, substantial household relief | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial completes expert comparison, fiscal estimates, household examples and delivery dates, then GP review | [Draft](editorial-packages/TMS_FAST_HOUSEHOLD_RELIEF_2026-11-23.md) |
+| Supreme Court and Reconstruction | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial cross-checks existing exposé/audit, develops doctrine/remedy analysis, then GP review | [Draft](editorial-packages/TMS_SUPREME_COURT_BALANCE_2026-11-23.md) |
+| Food swamps, payday lending and betting | Nov 27 Claude handoff identifies as next work; later final review not established | Claude editorial resolves research gaps; GP reviews requested exact version | Existing handoff names TMS_FOOD_SWAMPS_PAYDAY_WHY_ALLOWED_2026-11-25.md; confirm its location |
+| Doris Miller | Planned Dec 4–5; pending excerpt/photo and release-day checks | GP then Claude editorial | [Package](editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) |
+| NIH cancellations / Black community trust | Sources retrieved Nov 24; full saved draft unverified | Claude editorial locates any subsequent work, writes or assigns research; GP independent review | Pending recovery; chronology discrepancy must be resolved |
+| Racial stereotypes about violence | Commissioned; saved draft unverified | Claude editorial establishes research scope and manuscript; GP checks evidence and comparisons | Pending recovery |
+| Nvidia governance and Black Americans / institutional double standards | Follow-up commissions reported in Nov 27 conversation; separate saved packages unverified | Claude editorial recovers latest work and distinguishes from published Nvidia piece | Pending recovery |
+| Christian Claudio / Nolan Wells | Follow-up commissioned; current document/hearing status unreconciled | Claude editorial recovers package; GP checks court records and claims | Existing package location to recover |
+| Haiti TPS / discharge petitions | Main queue retains factual holds | Claude editorial identifies exact current claims for GP research, then updates package | Linked from main queue priority 2 |
+| Democratic coalition influence | Main queue requires current figures and framing | Claude editorial reconciles with household-promises story; GP reviews | Linked from main queue priority 3 |
+
+“Saved draft unverified” means recovery is needed before creating a new manuscript. Do not treat the absence of a located file as evidence that another conversation did no work.
+
+## Published work: keep out of the unpublished reserve
+
+These are evidence-backed release records from current main handoffs, not fresh Buffer checks by GP.
+
+| Article | Recorded website release | Next action |
+|---|---|---|
+| [Black Fatigue](https://themissingseat.org/we-cant-take-our-blackness-off.html) | Nov 25; PUBLISHER_STATUS records public HTTP 200 | Follow-up only for a material development |
+| [Hammond / autism](https://themissingseat.org/how-do-you-spell-belong.html) | Nov 25; PUBLISHER_STATUS records public HTTP 200 | Check this piece before creating another Asperger/autism commission |
+| [AI/Nvidia profits and public electricity costs](https://themissingseat.org/ai-boom-profits-public-electricity-costs.html) | Nov 26; main queue reconfirmed HTTP 200 Nov 29 | Distinguish the new governance commissions |
+| [Menopause](https://themissingseat.org/menopause-work-hide-what-it-costs.html) | Nov 27; main queue reconfirmed HTTP 200 Nov 29 | Any new facts require review; article is published |
+| [Data-center siting](https://themissingseat.org/ai-data-centers-who-pays-where.html) | Nov 27; main queue reconfirmed HTTP 200 Nov 29 | Follow actual community/regulatory developments |
+| Inventions, You Still Use What We Made | Nov 26 release recorded in PUBLISHER_STATUS | Package intentionally held off main to avoid duplicate social discovery; consult Claude social |
+| Medicare, NCNW, Reentry and Saxony repair rebate | Recorded live Nov 22–24 in current ledgers | Follow their dated outcome checks; do not requeue originals |
+
+## Handoff log
+
+| Date | From | To | Completed / requested | Receipt |
+|---|---|---|---|---|
+| Nov 29 | GP | Claude editorial | Reconciled current main queue, operational handoff, living ledger and Nov 27 branch handoff. Reused existing control board; populated commission status and reserve decision. Request actual interim release dates and main integration after review. | This revision and TMS_CLAUDE_TO_GP_2026-11-27.md pointer |
+| Next session | Receiving operator | Other operator as needed | Record picked-up item, exact revision, action and remaining blocker | Add package/review/commit link |
+
+## Evidence and limitations
+
+Read November 29: main TMS_DAILY_EDITORIAL_QUEUE.md, PUBLISHER_STATUS.md, TMS_LIVING_STORY_LEDGER.md; branch Nov 27 Claude handoff and the three unfinished Nov 23 original draft files. Fetch of TMS_REPORTING_UPDATE_2026-11-29.md did not return a report. This check made no production, Buffer, database or schedule changes.
+
+The old November 15 control-board content below is historical. Its roles, dates and one-per-day restrictions must not override the newer November 26–27 rules.
+
+<details>
+<summary>Historical November 15–16 control board</summary>
+
 # TMS publishing control board — 2026-11-15
 
 This board coordinates existing [editorial standards](TMS_EDITORIAL_STANDARD.md), [daily queue](TMS_DAILY_EDITORIAL_QUEUE.md), [story bank](TMS_STORY_BANK.md), [social ledger](TMS_SOCIAL_LEDGER.md), and [social copy](social/TMS_SOCIAL_TEASERS_2026-11-15.md). It does not override any of them.
@@ -63,3 +138,6 @@ No Buffer connector is available to this assistant. A registry search found no B
 ## Production priority decision — November 15
 
 After the three cleared articles, prioritize: (1) Germany older-adults benefits with primary SGB XI, Wohngeld and pension evidence; (2) US SNAP losses and free school meals with USDA/state evidence; (3) 1893–1894 repeal of federal election protections using Congressional Record; (4) Illinois Clean Slate implementation only if materially distinct from the reentry article. In parallel, rerun both gates on the closest-to-ready held queue items. Maintain a target of two Germany-focused stories weekly when adequately sourced. Do not convert target dates into publication claims.
+
+
+</details>

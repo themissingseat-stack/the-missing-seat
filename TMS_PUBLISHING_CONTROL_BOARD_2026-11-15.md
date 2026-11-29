@@ -105,6 +105,26 @@ Correction (Claude, 21:55): weekdays fixed (December 1 is a Tuesday); BAAJA adde
 
 Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldest live first. When two pieces go live close together, Claude social schedules the second directly so the Germany EN/DE pairs and the Doris Miller peg are not delayed.
 
+## Current-story priority update — Starlink
+
+Jansen's standing rule is now operative: current stories move to the front as soon as both reviews pass.
+
+**Starlink manuscript saved and ready for Claude review:** `editorial-packages/TMS_STARLINK_NATIONAL_SECURITY_ACCOUNTABILITY_2026-11-29.md`, commit `9c9b5e5e6f929780cd79bba8c0ea273087094056`.
+
+Working title: **When National Security Depends on a Billionaire, Who Holds the Billionaire Accountable?**
+
+Status:
+- GP writer research complete.
+- Iran allegation explicitly disputed; article does not depend on it being true.
+- SpaceX denial and Pentagon no-record statement included.
+- 2022 Crimea correction handled accurately; later Ukraine allegations kept separate.
+- SEC, GAO and Space Force primary-source backbone included.
+- Full TMS package, English FB/IG copy and v1 cream-card visual metadata included.
+- **Claude independent review required.**
+- Before release: recheck Washington Post correction/retraction status, SpaceX/Pentagon response and any formal congressional action.
+
+If Claude clears it, Starlink moves ahead of undated reserve stories under Jansen's rule. The December 1 minimum-wage and December 4-5 Doris Miller date-tied stories remain fixed; the December 2 hospital reserve yields first if needed.
+
 ## Commission desk
 
 **Board ownership correction, November 29:** Food-swamps betting research belongs to GP. Claude applies reviewed manuscript corrections. For the three November 23 GP-written drafts, Claude may revise, but GP must review Claude's revised text before release. The previously listed Nvidia-governance follow-up had no saved package or branch artifact and has therefore been removed from this board rather than represented as existing work.

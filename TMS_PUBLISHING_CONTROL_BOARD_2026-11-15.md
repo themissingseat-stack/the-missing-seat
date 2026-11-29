@@ -78,13 +78,16 @@ Checked this board (branch blob at aa650a2) against the live site and main queue
 
 | Date | Editorial | Condition before release |
 |---|---|---|
-| Mon Dec 1 | Minimum wage €14.60 (Germany, EN/DE socials) | Release-day checks as listed above (Jansen approved) |
-| Tue Dec 2 | Hospital payment plan | Release-day checks as listed above (Jansen approved) |
-| Wed Dec 3 | Before Buying It for One Afternoon, Check the Library. (Germany, EN/DE socials) | Gate 1/2 PASS Nov 23. Recheck Berlin library pages, card conditions and links. Second Germany story of the week |
-| Thu Dec 4 or Fri Dec 5 | Doris Miller | GP visual fields applied; Dec 4 ceremony and H.R. 2335 check |
+| **Mon Nov 30, before 22:00 Berlin** | BAAJA / H.R. 2347 permitting bill (`TMS_BAAJA_RULES_AFTER_ELECTION_2026-11-29.md`) | Claude editorial applies GP's four exact corrections, verifies the Rules Committee notice, completes visual metadata and the release review. If the committee acts first, update lead, Short Version, Seat Summary and socials to the outcome; new facts go back to GP. Social: schedule directly the same day (it will not wait for the publisher's next free 14:00 slot) |
+| Tue Dec 1 | Minimum wage €14.60 (Germany, EN/DE socials) | Release-day checks as listed above (Jansen approved) |
+| Wed Dec 2 | Hospital payment plan | Release-day checks as listed above (Jansen approved) |
+| Thu Dec 3 | Before Buying It for One Afternoon, Check the Library. (Germany, EN/DE socials) | Gate 1/2 PASS Nov 23. Recheck Berlin library pages, card conditions and links. Second Germany story of the week |
+| Fri Dec 4 or Sat Dec 5 | Doris Miller | GP visual fields applied; Dec 4 ceremony and H.R. 2335 check |
 | Mon Dec 7 | Job Center, under the new headline | Headline and seat-metaphor fixes applied (correction 3 above); GAO page rechecked on the day |
 | Tue Dec 8 | Germany Offers Disability Advice Before You Apply (Germany, EN/DE socials) | Gate 1/2 PASS Nov 24. Recheck EUTB directory and links. First Germany story of that week |
 | Wed Dec 9 | Social Security Wants the Money Back | Only after the voice pass by a non-author and the OIG corrective-action-plan check (correction 5). If either is missing, skip the date; nothing else moves up into it automatically |
+
+Correction (Claude, 21:55): weekdays fixed (December 1 is a Tuesday); BAAJA added for November 30. The Germany count is unchanged: Dec 1 and Dec 3 fall in the week of Nov 30 to Dec 6; Dec 8 opens the next week. Nvidia: GP removed the follow-up row because no artifact exists. The commission itself stays an idea (Jansen, Nov 29), with no writing until the Senate Banking Committee date of December 3 produces new facts.
 
 Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldest live first. When two pieces go live close together, Claude social schedules the second directly so the Germany EN/DE pairs and the Doris Miller peg are not delayed.
 
@@ -100,7 +103,8 @@ Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldes
 | Food swamps, payday lending and betting | **GP owns the betting research and independent review.** GP Gate 2 (Nov 28) and betting research (Nov 29) delivered | **Claude editorial** applies GP's Nov 28 exact corrections; optional narrow lottery comparator only. Claude does not own the betting research. Any new gambling sentence goes back to GP before release | [Package](editorial-packages/TMS_FOOD_SWAMPS_PAYDAY_WHY_ALLOWED_2026-11-25.md) (on this branch) |
 | Doris Miller | GP excerpt and photo PASS Nov 29, exact visual fields supplied | **Claude editorial** applies the fields verbatim; Dec 4 ceremony and Medal of Honor check; release Dec 4 or 5 | [Package](editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) |
 | NIH cancellations / Black community trust | No manuscript anywhere (searched all branches, main and the TMS project). Source notes only: `TMS_CONTINUATION_SOURCE_FINDINGS_2026-11-25.md` (Salles v. NIH amended complaint, Oct 13; project R01AG072652); Gate 1 HOLD on chronology | **Next writing assignment: Claude editorial writes the first full draft**, built around participants and public investment, keeping allegations, reported harms and legal duties separate. Before drafting, GP confirms the current docket and the award history (TAGGS/RePORTER). GP then reviews Claude's draft | Not started |
-| Racial stereotypes about violence | No manuscript. GP measurement notes in the same source-findings file. Overlaps the live "Black-on-Black Crime" article | **Next writing assignment: Claude editorial writes a one-page scope note first** (which comparison, which measures, how it differs from the live piece), then the draft. GP checks evidence and comparisons | Not started || Christian Claudio / Nolan Wells | Follow-up commissioned; current document/hearing status unreconciled | Claude editorial recovers package; GP checks court records and claims | Existing package location to recover |
+| Racial stereotypes about violence | No manuscript. GP measurement notes in the same source-findings file. Overlaps the live "Black-on-Black Crime" article | **Next writing assignment: Claude editorial writes a one-page scope note first** (which comparison, which measures, how it differs from the live piece), then the draft. GP checks evidence and comparisons | Not started |
+| Christian Claudio / Nolan Wells | Follow-up commissioned; current document/hearing status unreconciled | Claude editorial recovers package; GP checks court records and claims | Existing package location to recover |
 | Haiti TPS / discharge petitions | Main queue retains factual holds | Claude editorial identifies exact current claims for GP research, then updates package | Linked from main queue priority 2 |
 | Democratic coalition influence | Main queue requires current figures and framing | Claude editorial reconciles with household-promises story; GP reviews | Linked from main queue priority 3 |
 

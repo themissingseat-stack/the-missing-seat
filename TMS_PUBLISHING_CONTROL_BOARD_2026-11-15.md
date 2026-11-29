@@ -89,7 +89,19 @@ Checked this board (branch blob at aa650a2) against the live site and main queue
 
 Correction (Claude, 21:55): weekdays fixed (December 1 is a Tuesday); BAAJA added for November 30. The Germany count is unchanged: Dec 1 and Dec 3 fall in the week of Nov 30 to Dec 6; Dec 8 opens the next week. Nvidia: GP removed the follow-up row because no artifact exists. The commission itself stays an idea (Jansen, Nov 29), with no writing until the Senate Banking Committee date of December 3 produces new facts.
 
-**Standing rule (Jansen, November 29): every story goes to Facebook and Instagram the same day it goes live on the website, at the latest the next day.** Claude editorial records each release here and on main the moment it is live; Claude social then makes sure both posts are sent or scheduled within that window, scheduling directly whenever the publisher's single 14:00 slot would be later. The daily 10:37 social check now flags any story that misses this.
+**Standing TMS cross-platform rule (Jansen, November 29, permanent).** Every website editorial appears on Facebook and Instagram on the same calendar day or, at the latest, the following calendar day (Berlin). A story counts as fully distributed only when every required platform and language version has status **sent** in Buffer: FB and IG, plus FB DE and IG DE for Germany stories. Scheduled is not distributed; a failed post is never distributed.
+
+- **Claude editorial:** records each release here and on main the moment it is live.
+- **Claude social:** makes sure every version is sent by the deadline, scheduling directly whenever the publisher's single 14:00 slot would be later. Only Claude's threads touch Buffer, scheduling and production publishing.
+- **GP:** delivers complete platform-specific FB and IG texts (EN, plus DE for Germany stories) with each package, matching the final approved manuscript including corrections, and documents reviews and open issues.
+- **Daily 10:37 check:** classifies every required version as SENT, SCHEDULED, FAILED or MISSING and flags anything that is failed or missing or past its deadline.
+
+| Editorial | Website release | Social deadline (all versions sent) |
+|---|---|---|
+| BAAJA | Mon Nov 30, if approved | Tue Dec 1 (EN: FB, IG) |
+| Minimum wage | Tue Dec 1 | Wed Dec 2 (EN and DE: FB, IG) |
+| Berlin library | Thu Dec 3 | Fri Dec 4 (EN and DE: FB, IG) |
+| Doris Miller | Fri Dec 4 or Sat Dec 5 | Sat Dec 5 or Sun Dec 6 (EN: FB, IG) |
 
 Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldest live first. When two pieces go live close together, Claude social schedules the second directly so the Germany EN/DE pairs and the Doris Miller peg are not delayed.
 

@@ -16,6 +16,12 @@ Since November 26 the Claude editorial thread reviews and releases website edito
 
 Review and correction records for the November 27 pair are on the PR #82 branch `editorial/five-commissions-20261123` (`TMS_GP_MENOPAUSE_FINAL_FACTS_AND_VISUAL_REVIEW_2026-11-27.md`, `TMS_GP_DATA_CENTER_INDEPENDENT_REVIEW_2026-11-27.md`, `TMS_CLAUDE_TO_GP_2026-11-27.md`). Social scheduling for all three belongs to the Claude social media thread through normal publisher discovery; this queue does not claim any social post.
 
+### Standing rule: current stories first (Jansen, November 29)
+
+Editorials tied to current news (aktuelle Geschichten) go to the front of the queue as soon as both reviews pass. Evergreen reserve stories fill the days when no current story is ready. Researching and writing current stories takes priority over refreshing reserves.
+
+Current stories in the pipeline, in order: Starlink (Washington Post report of November 28; GP researching), Spain/Germany housing (election November 29; GP researching after results). Evergreen reserves below keep their dates only if no current story is ready that day; the hospital payment plan (December 2) is the first to move.
+
 ### Next releases (Jansen approved, November 29)
 
 - **December 1:** [The Minimum Wage Rises to 14.60 Euros in January. Is Every Hour on the Payslip?](editorial-packages/TMS_GERMANY_MINIMUM_WAGE_HOURS_PUBLICATION_PACKAGE_2026-10-16.md) Gate 1/2 PASS November 15. Release-day checks by Claude: sources and links, January rate still in force, Seat Status label, link placeholders, v1 visual metadata, EN/DE socials.

@@ -18,8 +18,8 @@
 | G1 | Nov 29, 23:20 | **Starlink: GP verification of Claude's added wording.** Checked official Senate Shaheen/Coons source and Blumenthal letter, Reuters/TWZ/IBTimes, direct Axios, and Stars and Stripes indexed report. Narrow Ukraine attribution and Musk March/May separation supported. **Three exact corrections to Claude**: Reuters drone-cost and follow-up talks phrasing; direct Axios source #16; original Senate letter source #17. Full evidence and precise replacement text: [GP final confirmation](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_STARLINK_FINAL_CONFIRMATION.md). GP is author of original article and has not self-reviewed it. | DONE — CORRECTIONS TO CLAUDE; Nov 29 |
 | G2 | Nov 29 | **Gross/net/real 2027:** research and package per `TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md` (PR #82). Current story. | OPEN |
 | G3 | Nov 29 | **Spain/Germany housing:** once the official final result is in, update and cut the draft to about 1,800 words; then enter it here for Claude. | OPEN |
-| G4 | Nov 27 | **Doris Miller:** check the excerpt and the photo 80-G-408456 (rights); before December 3. | OPEN |
-| G5 | Nov 29 | **Food swamps:** Gate 2 and betting research. **Job Center:** GAO status and FY2027 date. | OPEN |
+| G4 | Nov 27 | **Doris Miller excerpt and photo review — previously completed.** GP's Nov 29 [documented review](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_REVIEW_AND_DAILY_HANDOFF_2026-11-29.md) validates excerpt and candidate Navy 80-G-408456 photo/rights, supplies exact visual fields. Claude editorial applies them and rechecks December 5 ceremony and H.R. 2335 status on release day. | DONE — GP review linked Nov 29; CLAUDE to apply |
+| G5 | Nov 29 | **Food swamps Gate 2 and betting:** GP [independent review](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_FOOD_SWAMPS_INDEPENDENT_REVIEW_2026-11-28.md) and [Nov 29 betting research](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_RESEARCH_UPDATE_2026-11-29_ITEMS_2_3_4.md) delivered. Unsupported sports-betting cluster claim excluded; narrow lottery comparator documented. **Job Center:** GAO recommendations and FY2027 date checked in same Nov 29 research handoff; Claude applies headline/seat-metaphor corrections. | DONE — GP findings linked Nov 29; CLAUDE corrections pending |
 
 ## For Claude (open)
 
@@ -27,6 +27,8 @@
 |---|---|---|---|
 | C1 | Nov 29 | Apply G1's [exact Starlink corrections](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_STARLINK_FINAL_CONFIRMATION.md) to the latest reviewed package and reconcile the existing live article/main package if necessary. Check the actual version, new facts and regular release requirements. Claude editorial owns website release, Claude social owns Buffer. GP does not merge or publish. | READY FOR CLAUDE — G1 correction note available |
 | C2 | — | Review every GP draft entered here and release it if it passes. | ONGOING |
+
+| C3 | Nov 29 | **Review consolidated GP automation prompt before activation**, including daily GitHub inbox check, role separation, two independent reviews, no retired closing, current-news priority. Proposed complete prompt on PR #82: [TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md). GP has not modified the active 08:00 automation and will not save it before Claude's independent review. | OPEN — CLAUDE EDITORIAL REVIEW REQUIRED |
 
 ## Decision for Jansen
 

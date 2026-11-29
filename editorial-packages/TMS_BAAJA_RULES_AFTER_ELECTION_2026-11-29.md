@@ -1,5 +1,31 @@
 # You Won the Election. They're Still Writing the Rules.
 
+## Publication metadata
+
+- Slug: you-won-the-election-theyre-still-writing-the-rules
+- Canonical URL: https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html
+- Published: November 29, 2026
+- Author: Jansen Bowden / The Missing Seat
+- Country: US
+- Language: English
+- Seat status: Seat At Risk
+- Excerpt: The outgoing Senate passed a major energy and permitting bill 16 days after voters gave Democrats both chambers. The House Rules Committee takes it up Monday.
+- Status: RELEASED November 29, 2026
+
+## Prospective visual metadata
+
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline You Won the Election. They're Still Writing the Rules.
+- preferred_source_link: https://rules.house.gov/bill/119/hr-2347
+- photo_fallback_reason: The manuscript named a cleared U.S. Capitol photo from the rights log, but Claude found no rights-log entry or item-level record for it in either TMS repository on November 29, 2026. Per GP's review, no new license claim is created; cream card used.
+
 ## The Short Version
 
 **What happened:** Sixteen days after voters handed Democrats both chambers of Congress, the outgoing Senate passed a major energy and permitting bill, 62–33. The House Rules Committee takes it up Monday. If it becomes law, the new majority inherits it, and changing it would likely mean overriding a veto.
@@ -22,7 +48,7 @@ Forty-seven Republicans voted yes. Two, Josh Hawley and Mike Rounds, voted no. F
 
 Fourteen Democrats and one independent also voted yes: Chris Coons, John Fetterman, Ruben Gallego, Martin Heinrich, John Hickenlooper, Angus King, Amy Klobuchar, Gary Peters, Jack Reed, Jacky Rosen, Brian Schatz, Chuck Schumer, Elissa Slotkin, Mark Warner and Sheldon Whitehouse. Thirty Democrats voted no.
 
-Some of those Democrats didn't just vote for the bill. They wrote it. It was introduced by Sens. Shelley Moore Capito (R-W.Va.), Mike Lee (R-Utah), Sheldon Whitehouse (D-R.I.) and others. Heinrich calls it his own bill.
+Some of those Democrats didn't just vote for the bill. They wrote it. Sens. Shelley Moore Capito (R-W.Va.), Mike Lee (R-Utah), Sheldon Whitehouse (D-R.I.) and Martin Heinrich (D-N.M.) introduced BAAJA together on September 30.
 
 On election night, Schumer said: "Americans voted for change, and now Democrats must deliver." Supporters say this bill delivers. Voters deserve to hear how.
 
@@ -38,7 +64,7 @@ Those are the supporters' figures, so someone should measure whether the savings
 
 The National Congress of American Indians urged Congress to halt the bill, saying it would weaken tribal sovereignty and protections for sacred sites.
 
-House Democratic leader Hakeem Jeffries has said the bill "falls short in several areas," specifically naming environmental and tribal protections.
+A spokesperson for House Democratic leader Hakeem Jeffries said the bill "falls short in several areas," specifically citing the way it handles NEPA reform and its failure to adequately protect tribal sovereignty.
 
 The amendments filed for Monday's committee meeting show where the fight is. They would address permit protections under Sec. 1401, National Historic Preservation Act protections, the CEQ Chair's waiver authority under Sec. 1106, and related provisions.
 
@@ -56,7 +82,7 @@ The election result stands. But the rules the new majority inherits may already 
 
 ### The test
 
-A bipartisan vote isn't a betrayal, and it isn't proof that a law serves everyone equally. Every senator who voted yes, Republican or Democrat, owes voters the same answer: what was gained, what was given up, and why it couldn't wait five weeks for the Congress voters just elected.
+A bipartisan vote isn't a betrayal, and it isn't proof that a law serves everyone equally. Every senator who voted yes, Republican or Democrat, owes voters the same answer: what was gained, what was given up, and why it couldn't wait until the Congress voters just elected took office.
 
 ## Pull Up A Chair
 
@@ -66,7 +92,7 @@ A bipartisan vote isn't a betrayal, and it isn't proof that a law serves everyon
 
 ## Seat Summary
 
-Sixteen days after voters gave Democrats both chambers, the outgoing Senate passed a major energy permitting bill with 47 Republican and 15 Democratic and independent votes. Supporters promise lower bills; critics, including tribal nations and House Democratic leader Hakeem Jeffries, warn of weaker protections. The missing seat is the voters' right to know what was traded before the new Congress arrives.
+Sixteen days after voters gave Democrats both chambers, the outgoing Senate passed a major energy permitting bill with 47 Republican and 15 Democratic and independent votes. Supporters promise lower bills; critics, including tribal nations and a spokesperson for House Democratic leader Hakeem Jeffries, warn of weaker protections. The missing seat is the voters' right to know what was traded before the new Congress arrives.
 
 ## Receipts
 
@@ -80,13 +106,17 @@ Sixteen days after voters gave Democrats both chambers, the outgoing Senate pass
 8. Al Jazeera, Nov. 10 (Trump support). https://www.aljazeera.com/news/2026/11/10/us-senate-advances-major-bill-boosting-energy-infrastructure
 9. News Tribune, Nov. 4 (election result; Schumer quote). https://www.newstribune.com/news/2026/nov/04/democrats-seize-congress-in-sweeping-midterm-repudiation-of-trump/
 
+## Sources
+
+- Preferred visual source link (same as receipt 2): https://rules.house.gov/bill/119/hr-2347
+
 ## Facebook: English
 
 You won the election. They're still writing the rules.
 
 On Nov. 3, voters gave Democrats both chambers of Congress. Sixteen days later, the outgoing Senate passed a major energy and permitting bill, 62–33: 47 Republicans, 14 Democrats and one independent voted yes.
 
-Supporters promise lower electricity bills and make data centers pay more for the grid. Tribal nations and House Democratic leader Hakeem Jeffries warn it weakens environmental and tribal protections.
+Supporters promise lower electricity bills and make data centers pay more for the grid. Tribal nations and a spokesperson for House Democratic leader Hakeem Jeffries warn it weakens environmental and tribal protections.
 
 The House Rules Committee takes it up Monday. If it becomes law before January, undoing it would likely take a veto override.
 
@@ -104,12 +134,23 @@ Lower bills, or weaker protections? Maybe both.
 
 The House takes it up Monday. Ask your representative what was traded.
 
----
+## Notes for reviewers (author, November 29)
 
-**Points for the reviewers:**
+Points for the reviewers:
 - The Rules Committee meets tomorrow, so this goes stale fast. Publish before 4 p.m. ET Monday, or rewrite the lead around the outcome.
 - The House roll call isn't available yet. If the House votes on Dec. 1, the piece needs the House vote added before it runs.
 - Jayapal stays out until her statement is confirmed from a primary source.
 - The savings figures are Heinrich's own; they stay attributed to him.
 - No tribal-impact claims beyond what NCAI says.
 - Visual: the cleared U.S. Capitol photo from the rights log (Architect of the Capitol, public domain).
+
+## Review and release record, November 29 (Claude editorial thread)
+
+- Author: Claude (separate chat). Gate 1 and Gate 2: GP independent review, PASS with four exact corrections (`TMS_GP_BAAJA_INDEPENDENT_REVIEW_2026-11-29.md`, reviewed commit 20d4cc6; manuscript identical at release).
+- Applied verbatim: corrections 1 (Jeffries spokesperson), 2 (four introducers, September 30) and 4 (no "five weeks").
+- Correction 3 (amendments paragraph) was conditional: GP asked to hold it unless Claude had the actual House amendment documents. On November 29 the House Rules Committee page for H.R. 2347 lists five submitted amendments: Roy (permit reevaluation), Williams (strike Title III of Division B, NHPA Section 106), Huffman/Pallone/Larsen (two on Section 1401) and Randall (Section 1106 CEQ Chair waiver). The original paragraph matches them and stays, sourced to receipt 2.
+- Claude consistency edit (not a new fact): the Seat Summary and Facebook copy now attribute the Jeffries criticism to his spokesperson, matching GP correction 1.
+- Optional veto wording: kept as written; GP accepted it as a clearly labeled inference.
+- Freshness check November 29, 22:10 Berlin: Rules Committee meeting still Monday, November 30, 4:00 p.m. ET; no committee action or House vote. Any Rules or House action before social posting requires an update.
+- Visual: cream card (see photo_fallback_reason).
+- Format fix: the author's reviewer notes sat inside the Instagram section and would have been posted; they now have their own heading. Instagram text unchanged.

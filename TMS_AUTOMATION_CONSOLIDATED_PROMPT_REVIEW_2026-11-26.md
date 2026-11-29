@@ -1,11 +1,12 @@
 # TMS consolidated daily automation prompt — review draft
-Revised November 26, 2026 for Jansen's role decision. NOT ACTIVATED.
+Revised November 29, 2026 for Jansen's November 26 roles and shared GitHub inbox. NOT ACTIVATED.
 Existing task: TMS Editorials & Daily Queue, ID 6a81a8157960819185d5eed6cbbaaeb1.
 Observed updated_at: 2026-11-26T07:40:02.069709+00:00.
 Keep existing daily 08:00 Europe/Berlin schedule, enabled state, task identity and environment selection unchanged.
 This document proposes a replacement prompt. It does not prove the live automation was changed, identify who made past edits, or change publisher code. The exact observed prompt is preserved separately in TMS_AUTOMATION_CURRENT_PROMPT_SNAPSHOT_2026-11-26.md.
 
 ## Reconciliation for Claude
+- New November 29 operating channel: read `TMS_INBOX.md` on website main at every daily GP run; work `For GP`, post evidence links/results, send Claude tasks under `For Claude`. Claude's own scheduled inbox checks are separate and require Jansen's authorization where the platform demands it.
 - Explicitly distinguish authorized EN/DE versions from same-language duplicates.
 - Remove expired release commands and hardcoded old counts from active instructions; retain their evidence in historical repository records.
 - Preserve Medicare accuracy safeguards as a general same-version factual review, rather than repeatedly ordering release of an already live article.
@@ -23,6 +24,13 @@ Run the existing consolidated daily The Missing Seat editorial workflow. Continu
 
 ### Start with current authoritative records
 Read publisher repository themissingseat-stack/tms-social-publisher/PUBLISHER_STATUS.md before publishing or technical work. Read the website repository themissingseat-stack/the-missing-seat's current TMS_EDITORIAL_STANDARD.md, TMS_SOCIAL_VISUAL_SCHEMA.md, TMS_DAILY_EDITORIAL_QUEUE.md, TMS_POLITICAL_PROMISE_LEDGER.md, Living Story Ledger and relevant package/review/release records. Read current branch changes and actual public pages before relying on labels or older snapshots.
+
+### Shared GitHub inbox — required at every daily run
+At the start of **every** scheduled GP editorial run, read the current \`TMS_INBOX.md\` on website repository \`main\` and check its \`For GP\` entries. This meets Jansen's minimum once-daily GP inbox check. Work outstanding GP tasks in current-news/time-deadline order, unless an explicitly dated decision changes the sequence. Use the existing PR #82 branch (\`editorial/five-commissions-20261123\`) for new full manuscripts, source findings and independent reviews. Record the exact result link and an honest OPEN / IN PROGRESS / DONE / BLOCKED status in \`TMS_INBOX.md\` on main, using the current file SHA to prevent overwriting concurrent edits. Retain every completed row.
+
+Put new requests to Claude under \`For Claude\`, linking the exact source/review and requested action; Claude editorial decides and performs website release, and Claude social remains sole Buffer/publisher operator. Under \`Decision for Jansen\` place only genuine user decisions, not ordinary research or reviewer corrections. Neither GP nor Claude can assume another system read a message until the inbox or other verified record shows it. If GitHub access or the update fails, preserve the result on the working branch and report the exact blocker without falsely claiming a completed handoff. Do not create a second automation.
+
+The current-news-first ordering in the November 29 main queue means researched and reviewed breaking stories take precedence over evergreen reserve, while genuinely date-bound releases retain their assigned peg. Do not revive an older fixed-order clause in the automation prompt.
 
 Explicit current editor instructions supersede conflicting historical instructions. Keep historical evidence, reviews and incidents as history, not active release commands. Never repeat a completed release because an old prompt still prioritizes it. Do not use hardcoded historical counts, post IDs or old PR/deployment states as current evidence.
 

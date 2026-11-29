@@ -28,6 +28,8 @@ Any new fact found in a release-day check goes back to GP before release.
 
 - **BAAJA: "You Won the Election. They're Still Writing the Rules." RELEASED November 29** ([live](https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html), main 0503773). GP Gate 1/2 PASS with exact corrections applied verbatim. If the Rules Committee (Monday, November 30, 22:00 Berlin) or the House acts, the article and socials need an update.
 - **Tyrie Howse.** The social post has GP's review (`TMS_GP_TYRIE_HOWSE_REVIEW_2026-11-29.md`, PR #82 branch); second review by Claude editorial once the final text is supplied; posting by the Claude social media thread; footage-access status rechecked right before posting. The editorial "Show His Mother the Video" is not saved yet; when it is, GP's statistic and funeral/footage corrections apply.
+- **Starlink: "When National Security Depends on a Billionaire, Who Holds the Billionaire Accountable?"** GP researches and writes; Claude editorial reviews and releases. Handoff: `TMS_STARLINK_HANDOFF_2026-11-29.md` (PR #82 branch). Must stand even if the Washington Post's Iran report is retracted. After the items above; no date set.
+- **"Show His Mother the Video."** Claude review HOLD (`TMS_CLAUDE_REVIEW_SHOW_HIS_MOTHER_THE_VIDEO_2026-11-29.md`); GP completing the package with six corrections. Released after Claude's final review.
 - **Spain/Germany housing.** Working title "Spain Has Voted. Who Still Has a Seat at the Table?" GP researches and writes the full package (1,500 to 1,800 words); Claude editorial reviews and releases. After BAAJA and the December releases; no date set.
 
 ### Next scheduled release: Doris Miller, December 4 or 5

@@ -23,3 +23,6 @@ How much of a gross raise actually reaches people in 2027, and what can they sti
 - No claim that "everyone is worse off": that depends on the household. Name averages and examples as such.
 - The radio quote only if verified; otherwise leave it out.
 - English website text; Facebook and Instagram in English and German (Germany story).
+
+## Addition (Jansen via GP, November 29, 23:06)
+Main question for the worked examples: **under which specific income conditions can €200 more gross in 2027 lead to less net pay or less disposable household income?** Check in particular the transition zone for low earners (Midijob), the contribution ceilings, and benefits that are reduced or lost as income rises (e.g. housing benefit, child supplement, citizen's income top-up). Show at least one payslip calculation step by step, with official sources for every rate. Regular Joe: concrete figures, no general political statements.

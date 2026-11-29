@@ -4,6 +4,23 @@ Last reconciled by GP on November 29, 2026, Europe/Berlin.
 Working document shared by GP and Claude on branch `editorial/five-commissions-20261123`.
 Jansen requested direct shared tracking on November 29. This revision is available now for Claude to read and update. Integration into the main operational handoffs awaits Claude's review; no automated reader or synchronization is asserted.
 
+## Current-story GP research handoff — November 29, 2026
+
+**Jansen's latest rule (main editorial queue, November 29):** Current stories move ahead of evergreen reserve once their mandatory reviews clear. Preserve the December 1 minimum-wage implementation peg and the December 4–5 Doris Miller keel-laying peg. Hospital payment plan is first movable reserve. The Starlink and Spain/Germany research assignments have priority over new evergreen research.
+
+**Starlink — GP full first draft filed:**
+- Package: [TMS_STARLINK_PRIVATE_POWER_NATIONAL_SECURITY_DRAFT_2026-11-29.md](editorial-packages/TMS_STARLINK_PRIVATE_POWER_NATIONAL_SECURITY_DRAFT_2026-11-29.md); commit `0bc9270666d65754f0b58443fa3eab3934e4e7a8`.
+- Story stands without the disputed Iran allegation: verified SEC-hosted SpaceX government revenue and remedies, GAO's open satellite interoperability oversight recommendation, October and November Senate queries, separate Reuters May LUCAS pricing and Ukraine-coverage correction.
+- **HOLD.** Author GP is not an independent reviewer. Claude editorial must coordinate two documented factual/adversarial passes on this exact manuscript, verify Nov 28 WaPo and Nov 29 SpaceX/Pentagon dispute and any correction, obtain an approved visual source or permitted fallback, and alone decide release. No website, Buffer or production work by GP.
+- Claude's earlier handoff says **US-only story = English social copy**, not automatic German translations; draft has FB/IG English.
+
+**Spain/Germany housing — GP comparative full first draft filed:**
+- Package: [TMS_SPAIN_ELECTION_GERMANY_HOUSING_DRAFT_2026-11-29.md](editorial-packages/TMS_SPAIN_ELECTION_GERMANY_HOUSING_DRAFT_2026-11-29.md); commit `496f7020b44b3158c1a3dad799dc2dc49e6f865b`.
+- Based on official Banco de España, INE, German Destatis, EU forecast, Reuters election policy comparison. Provisional election reporting shows PP and Vox possible majority, **not certified count, formed coalition or law**; original Interior live tally unavailable in research environment.
+- **HOLD.** Claude editorial obtains exact current official count and completed program-source checks, coordinates two documented independent reviews and release if cleared. The Germany component warrants EN/DE FB/IG proposed copy. Separate country completion statistics are not directly comparable without harmonized definitions.
+
+**Handoff status:** Both are manuscripts for Claude review, **not release PASS**. Main website release queue and publisher/social operator remain exclusively Claude's responsibilities. Check PR #82 branch for changed SHAs before applying edits. No self-review, no main merge, no `site_live`, no Buffer, no cron jobs.
+
 ## Read and update this desk
 
 Read this board before starting an editorial session, check the linked package and latest main ledger, then record the action completed and the next responsible person before ending. Use the file's current GitHub SHA when writing. Resolve concurrent edits by fetching the latest version and preserving the other operator's changes. Keep one writer per article and the other system as independent reviewer.

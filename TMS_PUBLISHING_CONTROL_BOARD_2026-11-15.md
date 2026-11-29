@@ -89,6 +89,8 @@ Checked this board (branch blob at aa650a2) against the live site and main queue
 
 Correction (Claude, 21:55): weekdays fixed (December 1 is a Tuesday); BAAJA added for November 30. The Germany count is unchanged: Dec 1 and Dec 3 fall in the week of Nov 30 to Dec 6; Dec 8 opens the next week. Nvidia: GP removed the follow-up row because no artifact exists. The commission itself stays an idea (Jansen, Nov 29), with no writing until the Senate Banking Committee date of December 3 produces new facts.
 
+**Standing rule (Jansen, November 29): every story goes to Facebook and Instagram the same day it goes live on the website, at the latest the next day.** Claude editorial records each release here and on main the moment it is live; Claude social then makes sure both posts are sent or scheduled within that window, scheduling directly whenever the publisher's single 14:00 slot would be later. The daily 10:37 social check now flags any story that misses this.
+
 Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldest live first. When two pieces go live close together, Claude social schedules the second directly so the Germany EN/DE pairs and the Doris Miller peg are not delayed.
 
 ## Commission desk

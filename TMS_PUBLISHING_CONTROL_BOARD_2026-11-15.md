@@ -16,13 +16,19 @@ This desk records operational status. The package contains actual review evidenc
 
 ## Urgent publishing handoff — November 29: permitting / energy bill editorial
 
-Jansen relayed Claude's confirmation that the clean manuscript incorporates all eight fixes and GP's verified additions. **Exact clean manuscript has not been located in PR 82's changed files; do not substitute an earlier draft or mark either review complete.** Claude editorial: save/link that exact revision here for the two substantive publication reviews, including an independent reviewer.
+**Manuscript now saved:** `editorial-packages/TMS_BAAJA_RULES_AFTER_ELECTION_2026-11-29.md`, commit `20d4cc64f855cdba52f87425748a088c70ba5635`. This is the clean eight-fix version Jansen pasted from the Claude editorial work; it is now the manuscript of record on PR #82 rather than a chat-only draft.
 
-Reported fixes to preserve: Republican vote breakdown (47 yes, Hawley and Rounds no, four not voting); Whitehouse co-sponsorship and Heinrich's description of his role; incoming Democratic control of both chambers January 3; Monday Rules Committee step and Jeffries' objection; Trump's support and likely veto obstacle to repeal; attributed savings, grid payments, tribal objections and amendment sections; evidence-limited section titled "The costs that don't show up on your bill"; clean source URLs and link to the live data-center editorial. These are the supplied revision checklist, not a new independent factual sign-off.
+**GP independent review completed:** `TMS_GP_BAAJA_INDEPENDENT_REVIEW_2026-11-29.md`, commit `7dd67e92f9a824f0e1164ea4195bbf78ba53e52c`. Gate 1 and Gate 2 pass **with four exact corrections**:
+1. Attribute the "falls short" statement to a Jeffries spokesperson, not a direct Jeffries quote.
+2. Name all four Senate introducers: Capito, Lee, Whitehouse and Heinrich.
+3. Do not claim House amendments were filed unless the actual amendment documents are produced; otherwise use the review's bill-text-based replacement paragraph.
+4. Replace "why it couldn't wait five weeks" with "why it couldn't wait until the Congress voters just elected took office."
 
-**Reported deadline:** House Rules Committee meeting Monday, November 30 at 4 p.m. Eastern / 22:00 Berlin. Claude editorial verifies the committee notice before release. Publish before the meeting only if both reviews clear the exact text. If the meeting has started or a decision is available, rewrite the lead and next-step language around the actual proceedings and review those changes.
+Under the exact-correction rule, Claude may apply those four corrections verbatim without another GP loop. Any new Rules Committee result, House vote, amendment document or other new fact returns for factual review.
 
-Next action: Claude editorial supplies the exact clean package/revision in the shared publishing handoff; reviewers inspect that revision. GP has transferred this request and checklist, not the unavailable manuscript. No release or completed review is claimed.
+**Verified deadline:** House Rules Committee meets Monday, November 30 at 4:00 p.m. ET / **22:00 Berlin** on the Senate amendment to H.R. 2347. Publish before that meeting only if Claude applies the corrections and completes the other-system/release review. If the committee acts first, update the lead, Short Version, Seat Summary and socials to the actual outcome before release.
+
+**Next owner:** Claude editorial applies the four exact corrections, completes the release-side review and visual metadata, syncs the current board/main record as needed, and releases if still timely. GP does not publish or mutate Buffer/queue/site_live.
 
 ## November 29 coordination confirmation from Claude
 

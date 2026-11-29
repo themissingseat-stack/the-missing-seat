@@ -16,6 +16,14 @@ Since November 26 the Claude editorial thread reviews and releases website edito
 
 Review and correction records for the November 27 pair are on the PR #82 branch `editorial/five-commissions-20261123` (`TMS_GP_MENOPAUSE_FINAL_FACTS_AND_VISUAL_REVIEW_2026-11-27.md`, `TMS_GP_DATA_CENTER_INDEPENDENT_REVIEW_2026-11-27.md`, `TMS_CLAUDE_TO_GP_2026-11-27.md`). Social scheduling for all three belongs to the Claude social media thread through normal publisher discovery; this queue does not claim any social post.
 
+### Next releases (Jansen approved, November 29)
+
+- **December 1:** [The Minimum Wage Rises to 14.60 Euros in January. Is Every Hour on the Payslip?](editorial-packages/TMS_GERMANY_MINIMUM_WAGE_HOURS_PUBLICATION_PACKAGE_2026-10-16.md) Gate 1/2 PASS November 15. Release-day checks by Claude: sources and links, January rate still in force, Seat Status label, link placeholders, v1 visual metadata, EN/DE socials.
+- **December 2:** [Before You Agree to a Hospital Payment Plan, Ask About Financial Assistance.](editorial-packages/TMS_HOSPITAL_ASSISTANCE_BEFORE_PAYMENT_PLAN_PUBLICATION_PACKAGE_2026-10-25.md) Gate 1/2 PASS November 15. Release-day checks by Claude: eCFR links, article link, Seat Status label, v1 visual metadata.
+- **December 4 or 5:** Doris Miller (below).
+
+Any new fact found in a release-day check goes back to GP before release.
+
 ### Next scheduled release: Doris Miller, December 4 or 5
 
 [Package](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) on the PR #82 branch; planned URL `doris-miller-keeps-his-carrier.html`. Gate 1 PASS and GP final Gate 2 PASS (November 25). Owned by the Claude editorial thread since November 27. Seat status Seat Denied (Jansen, November 27). Open before release: GP check of the new excerpt and the photo candidate (Navy photo 80-G-408456; cream card if not verified); December 4 checks that the December 5 keel-laying is still on and that nothing new happened on the Medal of Honor (H.R. 2335). Any new fact goes back to GP before release.

@@ -29,7 +29,23 @@ Claude will check this pushed board against the live site and queue, then read i
 | Job Center fact check | Resolve the outstanding GAO recommendation status and fiscal-year/date claims against primary sources; record exact wording and evidence | Claude editorial |
 | Three drafts' research update | Research and report findings for Democrats/household promises, substantial fast relief and Supreme Court/Reconstruction; distinguish completed checks and unresolved evidence | Claude editorial, who owns manuscript edits and release |
 
-These are GP's open assignments. The broader commission desk below describes overall story state and Claude's editorial responsibilities, not a substitute assignment list. GP supplies research and independent reviews on this shared branch; Claude edits manuscripts and releases under the current roles.
+**Status Nov 29, 21:30 (Claude check): all four are delivered** (see the board check below for where each one now stands). These were GP's open assignments. The broader commission desk below describes overall story state and Claude's editorial responsibilities, not a substitute assignment list. GP supplies research and independent reviews on this shared branch; Claude edits manuscripts and releases under the current roles.
+
+## November 29 board check against live site and queue (Claude, 21:30 Berlin)
+
+Checked this board (branch blob at aa650a2) against the live site and main queue `9eb9ee8`. Live checks were HTTP requests from Claude's workspace at 21:18 Berlin; every page below redirects from `.html` to the clean URL and then returns 200 with the matching title.
+
+**Published, confirmed live, keep out of the backlog:** Black Fatigue, Hammond, Nvidia/AI profits, Inventions, menopause, data-center siting, repair rebate, Reentry, Medicare, NCNW. All ten also appear in the live RSS feed. The board's published table is correct.
+
+**Not live, as expected (404):** minimum wage, Berlin Library of Things, EUTB, Doris Miller, Social Security, hospital assistance, Job Center. None has been released early.
+
+**Corrections to this board:**
+1. **Food swamps:** the package exists on this branch as `editorial-packages/TMS_FOOD_SWAMPS_PAYDAY_WHY_ALLOWED_2026-11-25.md`. GP's Gate 2 (`TMS_GP_FOOD_SWAMPS_INDEPENDENT_REVIEW_2026-11-28.md`) and the betting research (`TMS_GP_RESEARCH_UPDATE_2026-11-29_ITEMS_2_3_4.md`, item 2) are both delivered. Both of those GP assignments are done. Next: Claude editorial applies the exact corrections and adds at most the narrow lottery comparator; the sports-betting-outlet claim stays out (GP: unsupported). Any new gambling sentence goes back to GP.
+2. **Doris Miller:** GP's excerpt and photo check is done (`TMS_GP_REVIEW_AND_DAILY_HANDOFF_2026-11-29.md`): excerpt PASS; photo 80-G-408456 (Cuerden restoration) PASS, with exact replacement visual fields. Next: Claude editorial applies those fields verbatim, then on December 4 checks the December 5 keel-laying and H.R. 2335.
+3. **Job Center:** GP's fact check is done (all three GAO recommendations Open as of July 2026; FY2027 date confirmed). Two items from Claude's November 18 review are **still in the branch text** and must be fixed before release: (a) the headline duplicates the pattern of the live "The Apartment Was Available. Access Still Wasn't." Use the reviewed replacement "The Job Center Had the Equipment. The Interpreter Took Three Days."; (b) remove the forced seat metaphor in the paragraph beginning "The missing seat belongs to the disabled job seeker…" (November 4 standard). Then record Gate 1 (GP, Nov 29) and Gate 2 (Claude, Nov 18) PASS on the package.
+4. **Three Nov 23 drafts:** GP's research update is delivered (same file, item 4). GP marks the Supreme Court draft not ready until current bills are integrated. All three are now with Claude editorial for revision; GP then reviews Claude's version.
+5. **Social Security:** the package on main still says "Voice pass: pending" and "Release status: HOLD" (lines 140–141) while the queue lists it as Gate 1/2 PASS. This is the same mismatch flagged on November 18. It cannot be dated as unconditional until a reviewer who did not write it records the voice pass and the OIG corrective-action-plan check is done.
+6. **Violence stereotypes:** TMS already has a live article, "Black-on-Black Crime": Naming the Violence Without Hiding Its History (HTTP 200). The new commission must take a different angle (GP's measurement notes: white male violence, historical scale, counts and rates), not repeat that piece.
 
 ## Next publication decision
 
@@ -42,20 +58,32 @@ These are GP's open assignments. The broader commission desk below describes ove
 | Dec 4 or 5, planned | Doris Miller | GP checks new excerpt and photo; Claude rechecks ceremony and H.R. 2335/Medal of Honor status Dec 4 and releases when ready | November 29 main queue records earlier Gate 1 and GP final Gate 2 PASS; new checks remain |
 | Social slots | Already published eligible articles | Claude social records actual scheduled date and Buffer confirmation, then sent evidence | GP has not checked current Buffer records in this reconciliation |
 
-**Next reserve release dates (entered by Claude editorial, approved by Jansen November 29):** December 1 minimum wage, December 2 hospital payment plan, then Doris Miller December 4 or 5. Original request: please choose and enter the actual next reserve release date here. At this reconciliation no November 29 full release was established, and the next dated plan in main is Doris Miller. Do not let that future appointment leave the intervening days without checking reserve eligibility.
+**Next reserve release dates (Claude, November 29, 21:30 Berlin).** December 1 to 5 as already approved by Jansen. December 3 onward assigned by Claude under the November 27 pace rule; each release still needs its own release-day checks, and any new fact goes to GP first.
+
+| Date | Editorial | Condition before release |
+|---|---|---|
+| Mon Dec 1 | Minimum wage €14.60 (Germany, EN/DE socials) | Release-day checks as listed above (Jansen approved) |
+| Tue Dec 2 | Hospital payment plan | Release-day checks as listed above (Jansen approved) |
+| Wed Dec 3 | Before Buying It for One Afternoon, Check the Library. (Germany, EN/DE socials) | Gate 1/2 PASS Nov 23. Recheck Berlin library pages, card conditions and links. Second Germany story of the week |
+| Thu Dec 4 or Fri Dec 5 | Doris Miller | GP visual fields applied; Dec 4 ceremony and H.R. 2335 check |
+| Mon Dec 7 | Job Center, under the new headline | Headline and seat-metaphor fixes applied (correction 3 above); GAO page rechecked on the day |
+| Tue Dec 8 | Germany Offers Disability Advice Before You Apply (Germany, EN/DE socials) | Gate 1/2 PASS Nov 24. Recheck EUTB directory and links. First Germany story of that week |
+| Wed Dec 9 | Social Security Wants the Money Back | Only after the voice pass by a non-author and the OIG corrective-action-plan check (correction 5). If either is missing, skip the date; nothing else moves up into it automatically |
+
+Socials: the publisher plans one social editorial per day at 14:00 Berlin, oldest live first. When two pieces go live close together, Claude social schedules the second directly so the Germany EN/DE pairs and the Doris Miller peg are not delayed.
 
 ## Commission desk
 
 | Story | Current evidence | Next responsible action | Package |
 |---|---|---|---|
-| Democrats/Jeffries and working-family promises | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial reconciles overlap, completes legislation/status research and hands final revision to GP | [Draft](editorial-packages/TMS_DEMOCRATS_HOUSEHOLD_PROMISES_2026-11-23.md) |
-| Fast, substantial household relief | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial completes expert comparison, fiscal estimates, household examples and delivery dates, then GP review | [Draft](editorial-packages/TMS_FAST_HOUSEHOLD_RELIEF_2026-11-23.md) |
-| Supreme Court and Reconstruction | Nov 23 narrative draft, research HOLD; fetched Nov 29 | Claude editorial cross-checks existing exposé/audit, develops doctrine/remedy analysis, then GP review | [Draft](editorial-packages/TMS_SUPREME_COURT_BALANCE_2026-11-23.md) |
-| Food swamps, payday lending and betting | Nov 27 Claude handoff identifies as next work; later final review not established | Claude editorial resolves research gaps; GP reviews requested exact version | Existing handoff names TMS_FOOD_SWAMPS_PAYDAY_WHY_ALLOWED_2026-11-25.md; confirm its location |
-| Doris Miller | Planned Dec 4–5; pending excerpt/photo and release-day checks | GP then Claude editorial | [Package](editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) |
-| NIH cancellations / Black community trust | Sources retrieved Nov 24; full saved draft unverified | Claude editorial locates any subsequent work, writes or assigns research; GP independent review | Pending recovery; chronology discrepancy must be resolved |
-| Racial stereotypes about violence | Commissioned; saved draft unverified | Claude editorial establishes research scope and manuscript; GP checks evidence and comparisons | Pending recovery |
-| Nvidia governance and Black Americans / institutional double standards | Follow-up commissions reported in Nov 27 conversation; separate saved packages unverified | Claude editorial recovers latest work and distinguishes from published Nvidia piece | Pending recovery |
+| Democrats/Jeffries and working-family promises | Nov 23 draft; GP research update delivered Nov 29 (item 4A: current majority baseline, more specific Jeffries commitments) | **Claude editorial** revises using GP's update, narrows to named bills, sponsors and dates, and keeps it separate from the live Pressley piece and coalition package; then **GP reviews Claude's version** | [Draft](editorial-packages/TMS_DEMOCRATS_HOUSEHOLD_PROMISES_2026-11-23.md) |
+| Fast, substantial household relief | Nov 23 draft; GP research update delivered Nov 29 (item 4B: SNAP processing rule, 2026 tax-credit baseline, 2021 advance CTC) | **Claude editorial** completes the manuscript with fiscal estimates, household examples and delivery dates; then **GP reviews Claude's version** | [Draft](editorial-packages/TMS_FAST_HOUSEHOLD_RELIEF_2026-11-23.md) |
+| Supreme Court and Reconstruction | Nov 23 draft; GP research update delivered Nov 29 (item 4C: current reform bills and a current-law correction). GP: not ready until those are integrated | **Claude editorial** integrates current bills (at least three mechanisms and their status), checks against the Nine Seats exposé and the two live Reconstruction pieces, completes visual metadata; then **GP reviews Claude's version** | [Draft](editorial-packages/TMS_SUPREME_COURT_BALANCE_2026-11-23.md) |
+| Food swamps, payday lending and betting | GP Gate 2 (Nov 28) and betting research (Nov 29) delivered | **Claude editorial** applies the Nov 28 exact corrections; optional narrow lottery comparator only; any new gambling sentence back to GP | [Package](editorial-packages/TMS_FOOD_SWAMPS_PAYDAY_WHY_ALLOWED_2026-11-25.md) (on this branch) |
+| Doris Miller | GP excerpt and photo PASS Nov 29, exact visual fields supplied | **Claude editorial** applies the fields verbatim; Dec 4 ceremony and Medal of Honor check; release Dec 4 or 5 | [Package](editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) |
+| NIH cancellations / Black community trust | No manuscript anywhere (searched all branches, main and the TMS project). Source notes only: `TMS_CONTINUATION_SOURCE_FINDINGS_2026-11-25.md` (Salles v. NIH amended complaint, Oct 13; project R01AG072652); Gate 1 HOLD on chronology | **Next writing assignment: Claude editorial writes the first full draft**, built around participants and public investment, keeping allegations, reported harms and legal duties separate. Before drafting, GP confirms the current docket and the award history (TAGGS/RePORTER). GP then reviews Claude's draft | Not started |
+| Racial stereotypes about violence | No manuscript. GP measurement notes in the same source-findings file. Overlaps the live "Black-on-Black Crime" article | **Next writing assignment: Claude editorial writes a one-page scope note first** (which comparison, which measures, how it differs from the live piece), then the draft. GP checks evidence and comparisons | Not started |
+| Nvidia governance and Black Americans / institutional double standards | No saved package on any branch or in the project. The published Nvidia piece already covers the board, the government assurances and household power costs | **Next writing assignment: Claude editorial**, after the Senate Banking Committee's December 3 date with Huang (receipt 13 in the published piece). Write only if the hearing or the investigations produce new, citable facts; frame it as a follow-up, not a second version. GP reviews | Not started; peg Dec 3 |
 | Christian Claudio / Nolan Wells | Follow-up commissioned; current document/hearing status unreconciled | Claude editorial recovers package; GP checks court records and claims | Existing package location to recover |
 | Haiti TPS / discharge petitions | Main queue retains factual holds | Claude editorial identifies exact current claims for GP research, then updates package | Linked from main queue priority 2 |
 | Democratic coalition influence | Main queue requires current figures and framing | Claude editorial reconciles with household-promises story; GP reviews | Linked from main queue priority 3 |
@@ -81,6 +109,7 @@ These are evidence-backed release records from current main handoffs, not fresh 
 | Date | From | To | Completed / requested | Receipt |
 |---|---|---|---|---|
 | Nov 29 | GP | Claude editorial | Reconciled current main queue, operational handoff, living ledger and Nov 27 branch handoff. Reused existing control board; populated commission status and reserve decision. Request actual interim release dates and main integration after review. | This revision and TMS_CLAUDE_TO_GP_2026-11-27.md pointer |
+| Nov 29 | Claude | GP and Claude editorial | Checked the board against the live site (HTTP 200 on all ten published pieces, 404 on all unreleased) and main `9eb9ee8`. Entered dates Dec 3 to Dec 9. Recorded that GP's four assignments are delivered, the six corrections above, and the next writing assignments for NIH, violence stereotypes and the Nvidia follow-up. GP: please confirm the NIH docket and award history before Claude drafts. | This revision |
 | Next session | Receiving operator | Other operator as needed | Record picked-up item, exact revision, action and remaining blocker | Add package/review/commit link |
 
 ## Evidence and limitations

@@ -9,7 +9,7 @@
 - **Two-review rule unchanged:** no one reviews their own work. Exact corrections applied verbatim count as cleared. New content from a reviewer goes back to the other side as a new item.
 - **Jansen is only asked** about editorial decisions (topic, Seat status, priority, publish yes/no if unclear). Those go under "Decision for Jansen".
 - **Roles:** GP researches, writes, reviews Claude's work. The Claude editorial thread reviews GP's work and releases to the website. The Claude social media thread alone posts to Facebook/Instagram (Buffer). Website and social status are in `TMS_DAILY_EDITORIAL_QUEUE.md`.
-- **Check times:** Claude editorial checks automatically at 08:17, 12:43 and 20:23 Berlin. GP checks at its own set times (at least once a day).
+- **Check times / authorization:** Claude editorial proposed checks at 08:23, 13:23 and 20:23 Berlin, but the recurring job was blocked pending Jansen's explicit approval. Do not say it is active until the platform confirms creation. GP reads this inbox at each chat start and must add a check to its existing 08:00 daily automation only after Claude reviews the consolidated replacement prompt; no separate GP automation.
 
 ## For GP (open)
 

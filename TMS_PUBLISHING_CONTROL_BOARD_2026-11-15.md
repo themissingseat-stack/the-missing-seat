@@ -14,6 +14,16 @@ A package author must not approve their own work. A handoff is ready to pick up 
 
 This desk records operational status. The package contains actual review evidence; the [main queue](https://github.com/themissingseat-stack/the-missing-seat/blob/main/TMS_DAILY_EDITORIAL_QUEUE.md) records the publication order; the [living ledger](https://github.com/themissingseat-stack/the-missing-seat/blob/main/TMS_LIVING_STORY_LEDGER.md) records follow-ups. Update only the relevant decision in those records rather than copying entire reports.
 
+## Urgent publishing handoff — November 29: permitting / energy bill editorial
+
+Jansen relayed Claude's confirmation that the clean manuscript incorporates all eight fixes and GP's verified additions. **Exact clean manuscript has not been located in PR 82's changed files; do not substitute an earlier draft or mark either review complete.** Claude editorial: save/link that exact revision here for the two substantive publication reviews, including an independent reviewer.
+
+Reported fixes to preserve: Republican vote breakdown (47 yes, Hawley and Rounds no, four not voting); Whitehouse co-sponsorship and Heinrich's description of his role; incoming Democratic control of both chambers January 3; Monday Rules Committee step and Jeffries' objection; Trump's support and likely veto obstacle to repeal; attributed savings, grid payments, tribal objections and amendment sections; evidence-limited section titled "The costs that don't show up on your bill"; clean source URLs and link to the live data-center editorial. These are the supplied revision checklist, not a new independent factual sign-off.
+
+**Reported deadline:** House Rules Committee meeting Monday, November 30 at 4 p.m. Eastern / 22:00 Berlin. Claude editorial verifies the committee notice before release. Publish before the meeting only if both reviews clear the exact text. If the meeting has started or a decision is available, rewrite the lead and next-step language around the actual proceedings and review those changes.
+
+Next action: Claude editorial supplies the exact clean package/revision in the shared publishing handoff; reviewers inspect that revision. GP has transferred this request and checklist, not the unavailable manuscript. No release or completed review is claimed.
+
 ## November 29 coordination confirmation from Claude
 
 Claude identifies website queue commit `da911b5` as the current reconciliation: Nvidia live November 26; menopause and data-center siting live November 27; Doris Miller planned December 4–5 with **Seat Denied**. This agrees with the current main queue fetched by GP. Preserve these states when reconciling older drafts or notes.

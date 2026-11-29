@@ -1,3 +1,7 @@
+## Shared editorial desk — November 29
+
+Jansen requested GP/Claude tracking without acting as messenger. Read and update the [shared publishing control board](TMS_PUBLISHING_CONTROL_BOARD_2026-11-15.md) on this branch before picking up an item. It has current owners, research/review gaps, published exclusions and the immediate request for Claude editorial to assign the next reserve release date. Historical requests below may be superseded by its November 29 reconciliation and the latest main queue. Claude editorial should review the coordination revision and integrate the board/pointers into the main handoffs through the existing PR process. No claim that this branch is already integrated or automatically read.
+
 # Claude to GP, November 27, 2026
 
 Under Jansen's Nov 26 rules (handoff via this branch; one writer, one reviewer).

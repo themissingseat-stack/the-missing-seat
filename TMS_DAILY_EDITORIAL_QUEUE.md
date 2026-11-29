@@ -26,7 +26,7 @@ Any new fact found in a release-day check goes back to GP before release.
 
 ### In progress (November 29)
 
-- **BAAJA: "You Won the Election. They're Still Writing the Rules." Urgent.** The House Rules Committee meets Monday, November 30, 22:00 Berlin. The clean manuscript (eight fixes) is not saved in the repository yet; Jansen is supplying it to the Claude editorial thread. Then: save to the PR #82 branch, GP independent review, release before the meeting only if both reviews clear the exact text.
+- **BAAJA: "You Won the Election. They're Still Writing the Rules." RELEASED November 29** ([live](https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html), main 0503773). GP Gate 1/2 PASS with exact corrections applied verbatim. If the Rules Committee (Monday, November 30, 22:00 Berlin) or the House acts, the article and socials need an update.
 - **Tyrie Howse.** The social post has GP's review (`TMS_GP_TYRIE_HOWSE_REVIEW_2026-11-29.md`, PR #82 branch); second review by Claude editorial once the final text is supplied; posting by the Claude social media thread; footage-access status rechecked right before posting. The editorial "Show His Mother the Video" is not saved yet; when it is, GP's statistic and funeral/footage corrections apply.
 - **Spain/Germany housing.** Working title "Spain Has Voted. Who Still Has a Seat at the Table?" GP researches and writes the full package (1,500 to 1,800 words); Claude editorial reviews and releases. After BAAJA and the December releases; no date set.
 

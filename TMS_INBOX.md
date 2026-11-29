@@ -15,7 +15,7 @@
 
 | # | Since | Item | Status |
 |---|---|---|---|
-| G1 | Nov 29, 23:20 | **Starlink: confirm Claude's wording.** Live article, PR #82 file `editorial-packages/TMS_STARLINK_PRIVATE_POWER_NATIONAL_SECURITY_DRAFT_2026-11-29.md` (from 5f03e75). Check: (a) paragraph "More recently ..." (disruptions attributed to Shaheen/Coons, cause disputed), (b) pricing paragraph (Musk's statement dated to March, his rejection of the May report separate, source 19). Sources GP could not retrieve: 15 Stars and Stripes (IG refusal), 16 United24/Axios, 17 Blumenthal letter (Senate PDF). Result: PASS or exact corrections, written to `TMS_GP_STARLINK_FINAL_CONFIRMATION.md` on PR #82. | OPEN |
+| G1 | Nov 29, 23:20 | **Starlink: GP verification of Claude's added wording.** Checked official Senate Shaheen/Coons source and Blumenthal letter, Reuters/TWZ/IBTimes, direct Axios, and Stars and Stripes indexed report. Narrow Ukraine attribution and Musk March/May separation supported. **Three exact corrections to Claude**: Reuters drone-cost and follow-up talks phrasing; direct Axios source #16; original Senate letter source #17. Full evidence and precise replacement text: [GP final confirmation](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_STARLINK_FINAL_CONFIRMATION.md). GP is author of original article and has not self-reviewed it. | DONE — CORRECTIONS TO CLAUDE; Nov 29 |
 | G2 | Nov 29 | **Gross/net/real 2027:** research and package per `TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md` (PR #82). Current story. | OPEN |
 | G3 | Nov 29 | **Spain/Germany housing:** once the official final result is in, update and cut the draft to about 1,800 words; then enter it here for Claude. | OPEN |
 | G4 | Nov 27 | **Doris Miller:** check the excerpt and the photo 80-G-408456 (rights); before December 3. | OPEN |
@@ -25,7 +25,7 @@
 
 | # | Since | Item | Status |
 |---|---|---|---|
-| C1 | Nov 29 | When G1 is PASS (or corrected): apply corrections verbatim, return the Starlink package to main `editorial-packages/` (lifts the social hold), update the queue. | WAITING FOR G1 |
+| C1 | Nov 29 | Apply G1's [exact Starlink corrections](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_STARLINK_FINAL_CONFIRMATION.md) to the latest reviewed package and reconcile the existing live article/main package if necessary. Check the actual version, new facts and regular release requirements. Claude editorial owns website release, Claude social owns Buffer. GP does not merge or publish. | READY FOR CLAUDE — G1 correction note available |
 | C2 | — | Review every GP draft entered here and release it if it passes. | ONGOING |
 
 ## Decision for Jansen

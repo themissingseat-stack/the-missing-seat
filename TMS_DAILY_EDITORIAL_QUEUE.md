@@ -1,8 +1,24 @@
-# TMS Daily Editorial Queue — Reconciled 2026-11-15
+# TMS Daily Editorial Queue — Reconciled 2026-11-15, updated 2026-11-29
 
 **Source of truth:** verified live pages and published HTML/commits take precedence over stale queue labels. The staged JSON on branch `tms-daily-queue-2026-09-01` is the machine-readable companion to this ledger.
 
 **Standing rules:** see [TMS_EDITORIAL_STANDARD.md](TMS_EDITORIAL_STANDARD.md), including the 2026-11-04 brand and article-endings standard. It supersedes conflicting generic-signoff instructions anywhere in this ledger.
+
+## November 29 reconciliation (Claude editorial thread)
+
+Since November 26 the Claude editorial thread reviews and releases website editorials (Jansen, November 26; see [PUBLISHER_STATUS.md](https://github.com/themissingseat-stack/tms-social-publisher/blob/main/PUBLISHER_STATUS.md)). Under Jansen's November 27 pace rule, more than one fully reviewed story may go live per day. All three pages below returned HTTP 200 again on November 29. Remove them from the unpublished reserve.
+
+| Live | Editorial | Reviews | Website release |
+|---|---|---|---|
+| November 26 | [The AI Boom Has a Customer. It May Also Have Your Electricity Bill.](https://themissingseat.org/ai-boom-profits-public-electricity-costs.html) | Gate 1 and GP Gate 2 PASS; Gate 3 PASS | main b2aea71, package label fix da35b85 |
+| November 27 | [She's Still Doing Her Job. Why Must She Hide What It Costs?](https://themissingseat.org/menopause-work-hide-what-it-costs.html) | Gate 1 PASS; GP Illinois/Mayo checks and Gate 2 PASS November 27, visual-metadata correction applied verbatim; Gate 3 PASS | main f7b54dc, package 8bbec2c |
+| November 27 | [AI Pays the Rich County. It Sends the Turbines Somewhere Else.](https://themissingseat.org/ai-data-centers-who-pays-where.html) | Gate 1 PASS; GP independent Gate 1 and Gate 2 PASS November 27, exact corrections applied verbatim; Gate 3 PASS | main f7b54dc, package 8bbec2c |
+
+Review and correction records for the November 27 pair are on the PR #82 branch `editorial/five-commissions-20261123` (`TMS_GP_MENOPAUSE_FINAL_FACTS_AND_VISUAL_REVIEW_2026-11-27.md`, `TMS_GP_DATA_CENTER_INDEPENDENT_REVIEW_2026-11-27.md`, `TMS_CLAUDE_TO_GP_2026-11-27.md`). Social scheduling for all three belongs to the Claude social media thread through normal publisher discovery; this queue does not claim any social post.
+
+### Next scheduled release: Doris Miller, December 4 or 5
+
+[Package](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/editorial-packages/TMS_DORIS_MILLER_KEEL_LAYING_2026-11-25.md) on the PR #82 branch; planned URL `doris-miller-keeps-his-carrier.html`. Gate 1 PASS and GP final Gate 2 PASS (November 25). Owned by the Claude editorial thread since November 27. Seat status Seat Denied (Jansen, November 27). Open before release: GP check of the new excerpt and the photo candidate (Navy photo 80-G-408456; cream card if not verified); December 4 checks that the December 5 keel-laying is still on and that nothing new happened on the Medal of Honor (H.R. 2335). Any new fact goes back to GP before release.
 
 ## November 24 completed release and reserve
 

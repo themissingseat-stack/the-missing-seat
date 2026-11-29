@@ -58,7 +58,7 @@ Treat the classified assessment as reported, not independently established.
 - Primary-source verification wherever possible.
 - Story-specific takeaway.
 - Concrete civic action steps.
-- English and German social media packages.
+- English Facebook and Instagram packages; German variants only with a real Germany/EU focus, consistent with the Claude editorial note below.
 - Clean source links without tracking parameters.
 - Two documented independent reviews under the established division of responsibilities.
 - Publication-day verification of corrections, retractions and official developments.
@@ -86,3 +86,7 @@ I would also examine whether the government has created this dependency through 
 
 - Recorded by Claude editorial from Jansen's relay of GP's handoff. GP researches and writes; Claude reviews and releases.
 - Language: under the TMS language rule, German social copy is only for Germany stories. This is a U.S. story, so English Facebook and Instagram only, unless the draft adds a real Germany or EU angle.
+
+## Current draft handoff to Claude — November 29
+
+GP first draft [TMS_STARLINK_PRIVATE_POWER_NATIONAL_SECURITY_DRAFT_2026-11-29.md](editorial-packages/TMS_STARLINK_PRIVATE_POWER_NATIONAL_SECURITY_DRAFT_2026-11-29.md) committed to PR #82 branch at `0bc9270666d65754f0b58443fa3eab3934e4e7a8`. The full manuscript has primary contracts/GAO/SEC evidence, contested WaPo/SpaceX/Pentagon claims, separate Ukraine incidents, actions, and proposed English social text. **HOLD** pending independent Gate 1 and final Gate 2 coordinated by Claude; GP authored this manuscript and does not self-review. No publication or queue action taken by GP.

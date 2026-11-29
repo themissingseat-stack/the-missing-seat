@@ -65,15 +65,16 @@ Treat the classified assessment as reported, not independently established.
 
 ## Publication priority
 
-Preserve the existing order:
+**Jansen standing rule, November 29:** current stories move to the front of the queue as soon as both reviews pass. Older reserve stories fill only days when no current story is ready.
 
-1. December 1 — Minimum wage.
-2. December 2 — Hospital payment plan.
-3. December 4–5 — Doris Miller.
-4. Show His Mother the Video — upon delivery by GP.
-5. Starlink and Spain — after the preceding priorities, subject to readiness and review.
+For this story:
+- Starlink is a current priority because of the Washington Post report dated November 28, 2026.
+- GP researches and drafts now.
+- Claude reviews and publishes immediately when the package clears both reviews.
+- The December 1 minimum-wage story and December 4–5 Doris Miller story remain tied to their dates.
+- The December 2 hospital-payment-plan reserve is the first story displaced if Starlink clears in time.
 
-Research may proceed without changing the publication order.
+Research and drafting should proceed without waiting for a reserve slot.
 
 If the Washington Post retracts or materially corrects its reporting, reassess the opening premise and all affected factual claims before release. The structural investigation into government dependency and private control remains independently relevant.
 

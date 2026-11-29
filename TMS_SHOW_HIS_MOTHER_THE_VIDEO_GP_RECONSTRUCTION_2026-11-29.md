@@ -6,13 +6,15 @@
 - Prepared by: GP / Codex, expanding the GP reconstruction after Claude's November 29 independent review
 - Revision: SHOW_HIS_MOTHER_THE_VIDEO-2026-11-29-B
 - Draft date: November 29, 2026
-- Status: SIX REQUESTED CORRECTIONS APPLIED / COMPLETE PACKAGE COMMITTED FOR CLAUDE FINAL REVIEW / NOT RELEASED
+- Status: RELEASED November 29, 2026
 - Slug: show-his-mother-the-video
 - Excerpt: Tyrie Howse's family and state investigators give conflicting accounts of the shooting that killed him. His mother deserves access to the evidence and an explanation of any delay.
 - Territory: United States, Georgia
 - Seat affected: Families seeking evidence and accountability after a fatal police shooting
 - Seat status: Seat Denied
-- Publication date: unassigned
+- Published: November 29, 2026
+- Canonical URL: https://themissingseat.org/show-his-mother-the-video.html
+- Country: US
 - Prospective canonical URL: https://themissingseat.org/show-his-mother-the-video.html
 - Canonical status: prospective, not live-verified; Claude must verify at release
 - Distribution: this full editorial's FB/IG copy is distinct from social/TMS_TYRIE_HOWSE_INSTAGRAM_2026-11-29.md. Claude social must coordinate the two deliveries; do not automatically repost the separate standalone Instagram text.
@@ -47,11 +49,11 @@ As of Tyrie's funeral on Saturday, November 28, his mother and attorneys still h
 
 The Georgia Bureau of Investigation says an officer approached Tyrie and a 17-year-old, then ordered the older teenager to take his hands out of his pockets. According to the GBI, that teenager passed Tyrie a handgun. Tyrie ran, the officer pursued him and ordered him to drop the gun, and the officer shot him after he did not comply. Investigators say a gun was recovered at the scene. Those are the agency's preliminary findings, not a court's determination. [1]
 
-The family's attorneys, Ben Crump, Harry Daniels and Gerald Griggs, dispute that account. They say witnesses describe him as unarmed and that he was shot in the back of the head while running away. [2, 3, 4] Reporting of what attorneys say is not an independent finding about the wound or the sequence of events. It makes the recording and the medical evidence more important.
+The family's attorneys, Ben Crump, Harry Daniels and Gerald Griggs, dispute that account. They say witnesses describe him as unarmed and that he was shot in the back of the head while running away. [2, 3, 4] That conflict makes the recording and the medical evidence more important.
 
 ### What the family is still waiting for
 
-In a November 19 statement reported locally, the Henry County District Attorney's Office said it had not received the GBI's investigative file and did not have the body-camera footage. That was its position on that date; it should not be silently treated as a permanent description of what the office possesses. [5]
+In a November 19 statement reported locally, the Henry County District Attorney's Office said it had not received the GBI's investigative file and did not have the body-camera footage. [5]
 
 At the funeral, Griggs said the attorneys planned to meet with the district attorney and hoped to have the recording shown to Tyrie's mother. He described 60 to 90 days as a typical period for the GBI to turn footage over to prosecutors. That is an attorney's account of usual practice, not a statutory waiting period or a promised date in this case. [3] TheGrio reported on November 28 that no official autopsy had been released and that the GBI had given no confirmed release timeline for the autopsy or the body-camera footage. [6]
 
@@ -69,13 +71,13 @@ The authorities should identify who is deciding, explain the specific basis for 
 
 From 2015 through 2024, Black Americans were fatally shot by police at more than twice the per-capita rate of white Americans, according to The Washington Post's database. [10] That population-level disparity does not prove racial discrimination in this shooting or establish what happened in an otherwise comparable encounter. It does explain why Black families' questions about unequal policing cannot simply be dismissed.
 
-We have seen officers exercise patience, negotiate and de-escalate with armed suspects. Black men, women and children deserve that professional commitment to preserving life. That is the standard TMS is demanding, not a claim that an unnamed white suspect faced the same circumstances as Tyrie.
+We have seen officers exercise patience, negotiate and de-escalate with armed suspects. Black men, women and children deserve that professional commitment to preserving life.
 
 Running away, by itself, is not a legal justification for deadly force. In Tennessee v. Garner, the Supreme Court rejected killing a fleeing suspect simply to stop escape and required a sufficiently serious threat, with necessity and a warning where feasible. [11] That principle does not decide this case: the GBI says Tyrie had a gun, his family's attorneys dispute it, and the evidence must establish the circumstances when the officer fired.
 
 An honor roll student deserves those protections. So does a teenager with poor grades, someone with a criminal record, or someone frightened enough to make a bad decision. A person's worth cannot depend on how easily a grieving family can persuade the public to care.
 
-The investigation must establish what threat existed, what the officer knew, and whether the physical evidence supports the accounts offered. Lawmakers should also make family access a defined process, with a named decision-maker, a written explanation for delay and a route to challenge it. Those are proposals for a better system, not protections this article claims already exist.
+The investigation must establish what threat existed, what the officer knew, and whether the physical evidence supports the accounts offered. Lawmakers should also make family access a defined process, with a named decision-maker, a written explanation for delay and a route to challenge it.
 
 Tyrie's mother deserves more than an account she cannot test and a delay nobody will put a date on. Explain what is being withheld and why, and arrange lawful access for her and her attorneys. Show his mother the video.
 
@@ -111,6 +113,10 @@ Tyrie Howse's mother and attorneys reached his funeral without having seen the b
 9. Georgia Department of Law and partner agencies, Georgia Law Enforcement and the Open Records Act, third edition, 2014, printed pp.5–7: discretionary exemption and pending investigations. Historical official guidance checked alongside current statutory text; not presented as a 2026 publication. https://law.georgia.gov/document/publication/law-enforcement-officers-guide-open-records/download
 10. Washington Post, Fatal Force database, 2015–2024 scope; fatal shootings, not every form of police-caused death. https://www.washingtonpost.com/investigations/2020/01/22/every-fatal-police-shooting-since-2015/
 11. Tennessee v. Garner, 471 U.S. 1 (1985), Supreme Court opinion, especially pp.11–12; legal principle, not a decision on Howse. https://supreme.justia.com/cases/federal/us/471/1/
+
+## Sources
+
+- Preferred visual source link (same as receipt 1): https://gbi.georgia.gov/press-releases/2026-11-04/gbi-investigates-officer-involved-shooting-henry-county
 
 ## Facebook: English
 
@@ -163,3 +169,9 @@ Visual search: source pages identified Tyrie photographs credited to family/GoFu
 Literal source-copy measurements before publisher transformations: Facebook 855 characters; Instagram 801 characters including newlines and prospective URL. Plain punctuation; no hashtags, slogans, Markdown wrappers or manual bio-link line. Prospective URL is not a verified live link. Claude social performs the final payload check.
 
 Review status: earlier Claude review HOLD is the genuine independent record on the incomplete reconstruction. All six requested corrections are now applied, but the newly completed package needs Claude's final review. GP has not reviewed its own authored package as an independent Gate 1 or Gate 2 PASS. Website/Buffer/queue/site_live/cron/production merges untouched.
+
+## Claude independent review, November 29, 22:30 Berlin
+
+Gate 1: PASS. Checked against primary sources: the GBI's November 4 release matches the account in the article (hands in pockets, handgun passed, flight, order to drop, shot, gun recovered, case file to the Henry County DA). O.C.G.A. § 50-18-72(a) reads "Public disclosure shall not be required," and (a)(4) excludes records held by an agency that is the subject of the investigation; the legal section states this correctly. Footage status rechecked: as of the November 28 funeral, neither Henry County police nor the DA had released the footage or let the family view it (FOX 5 Atlanta); no autopsy or timeline released. Crump, Daniels and Griggs confirmed (WRDW, WSB-TV). Garner is characterized correctly and bounded.
+Gate 2: PASS. All six corrections present. Regular Joe edits by the reviewer (deletions only, meaning unchanged): four sentences of reviewer-style hedging removed or shortened (wound paragraph, DA statement, comparator paragraph, closing proposals).
+Release metadata added (Published, Canonical URL, Country, Sources line). Social note: this article's Facebook/Instagram copy is separate from the standalone Instagram post in `social/TMS_TYRIE_HOWSE_INSTAGRAM_2026-11-29.md`; the social media thread decides whether both run.

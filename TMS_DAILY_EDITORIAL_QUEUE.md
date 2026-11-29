@@ -1,3 +1,7 @@
+## Shared editorial desk — November 29
+
+Jansen requested GP/Claude tracking without acting as messenger. Read and update the [shared publishing control board](TMS_PUBLISHING_CONTROL_BOARD_2026-11-15.md) on this branch before picking up an item. It has current owners, research/review gaps, published exclusions and the immediate request for Claude editorial to assign the next reserve release date. Historical requests below may be superseded by its November 29 reconciliation and the latest main queue. Claude editorial should review the coordination revision and integrate the board/pointers into the main handoffs through the existing PR process. No claim that this branch is already integrated or automatically read.
+
 # TMS Daily Editorial Queue — Reconciled 2026-11-15
 
 **Source of truth:** verified live pages and published HTML/commits take precedence over stale queue labels. The staged JSON on branch `tms-daily-queue-2026-09-01` is the machine-readable companion to this ledger.

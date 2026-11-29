@@ -20,7 +20,7 @@ Review and correction records for the November 27 pair are on the PR #82 branch 
 
 Editorials tied to current news (aktuelle Geschichten) go to the front of the queue as soon as both reviews pass. Evergreen reserve stories fill the days when no current story is ready. Researching and writing current stories takes priority over refreshing reserves.
 
-Current stories in the pipeline, in order: Starlink (Washington Post report of November 28; GP researching), Gross, net, real: what is left of a raise in 2027 (Germany; handoff `TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md` on the PR #82 branch; GP researching), Spain/Germany housing (election November 29; GP researching after results). Evergreen reserves below keep their dates only if no current story is ready that day; the hospital payment plan (December 2) is the first to move.
+Current stories in the pipeline, in order: Gross, net, real: what is left of a raise in 2027 (Germany; handoff `TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md` on the PR #82 branch; GP researching), Spain/Germany housing (election November 29; GP researching after results). Evergreen reserves below keep their dates only if no current story is ready that day; the hospital payment plan (December 2) is the first to move.
 
 ### Next releases (Jansen approved, November 29)
 
@@ -34,7 +34,7 @@ Any new fact found in a release-day check goes back to GP before release.
 
 - **BAAJA: "You Won the Election. They're Still Writing the Rules." RELEASED November 29** ([live](https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html), main 0503773). GP Gate 1/2 PASS with exact corrections applied verbatim. If the Rules Committee (Monday, November 30, 22:00 Berlin) or the House acts, the article and socials need an update.
 - **Tyrie Howse.** The social post has GP's review (`TMS_GP_TYRIE_HOWSE_REVIEW_2026-11-29.md`, PR #82 branch); second review by Claude editorial once the final text is supplied; posting by the Claude social media thread; footage-access status rechecked right before posting. The editorial "Show His Mother the Video" is not saved yet; when it is, GP's statistic and funeral/footage corrections apply.
-- **Starlink: "When National Security Depends on a Billionaire, Who Holds the Billionaire Accountable?"** GP researches and writes; Claude editorial reviews and releases. Handoff: `TMS_STARLINK_HANDOFF_2026-11-29.md` (PR #82 branch). Must stand even if the Washington Post's Iran report is retracted. After the items above; no date set.
+- **Starlink: "When National Security Depends on a Billionaire, Who Holds the Billionaire Accountable?" RELEASED November 29** ([live](https://themissingseat.org/when-national-security-depends-on-a-billionaire.html), main 03e5003). GP author; Claude Gate 1/2 PASS with sourced corrections. Recheck for a Washington Post correction or retraction and SpaceX's November 30 reply to the senators before posting.
 - **"Show His Mother the Video." RELEASED November 29** ([live](https://themissingseat.org/show-his-mother-the-video.html), main af7609a). GP author; Claude Gate 1/2 PASS. The standalone Tyrie Howse Instagram post (`social/TMS_TYRIE_HOWSE_INSTAGRAM_2026-11-29.md`, PR #82 branch) is separate; the social media thread decides whether both run.
 - **Spain/Germany housing.** Working title "Spain Has Voted. Who Still Has a Seat at the Table?" GP researches and writes the full package (1,500 to 1,800 words); Claude editorial reviews and releases. After BAAJA and the December releases; no date set.
 

@@ -20,7 +20,7 @@ Review and correction records for the November 27 pair are on the PR #82 branch 
 
 Editorials tied to current news (aktuelle Geschichten) go to the front of the queue as soon as both reviews pass. Evergreen reserve stories fill the days when no current story is ready. Researching and writing current stories takes priority over refreshing reserves.
 
-Current stories in the pipeline, in order: Starlink (Washington Post report of November 28; GP researching), Spain/Germany housing (election November 29; GP researching after results). Evergreen reserves below keep their dates only if no current story is ready that day; the hospital payment plan (December 2) is the first to move.
+Current stories in the pipeline, in order: Starlink (Washington Post report of November 28; GP researching), Gross, net, real: what is left of a raise in 2027 (Germany; handoff `TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md` on the PR #82 branch; GP researching), Spain/Germany housing (election November 29; GP researching after results). Evergreen reserves below keep their dates only if no current story is ready that day; the hospital payment plan (December 2) is the first to move.
 
 ### Next releases (Jansen approved, November 29)
 

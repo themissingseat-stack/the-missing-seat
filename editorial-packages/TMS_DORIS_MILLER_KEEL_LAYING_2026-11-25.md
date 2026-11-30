@@ -15,16 +15,16 @@
 ## Prospective visual metadata
 
 - social_visual_policy: v1
-- image_url: none
-- image_credit: The Missing Seat
-- image_license: original
-- image_creator: The Missing Seat
-- image_archive: none
-- image_rights_statement: Original TMS cream text card. No outside photograph attached.
-- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
-- image_alt_text: Cream text card with the headline Doris Miller Keeps His Carrier. He Is Still Waiting for His Medal.
+- image_url: https://upload.wikimedia.org/wikipedia/commons/2/28/Dorie_Miller_-_Restoration%2C_full.jpg
+- image_credit: U.S. Navy / National Archives, photograph 80-G-408456; restoration by Adam Cuerden, via Wikimedia Commons
+- image_license: individually licensed
+- image_creator: Unknown U.S. Navy photographer; restoration by Adam Cuerden
+- image_archive: National Archives / Naval History and Heritage Command; restored copy on Wikimedia Commons
+- image_rights_statement: Original official U.S. Navy photograph is public domain in the United States. Adam Cuerden grants irrevocable unrestricted reuse of his restoration if a separate right arises and requests attribution where possible. Credit both the Navy archive and restorer.
+- image_license_evidence: https://commons.wikimedia.org/wiki/File:Dorie_Miller_-_Restoration,_full.jpg
+- image_alt_text: Restored black-and-white portrait of Doris Miller in Navy uniform wearing the Navy Cross, May 27, 1942.
 - preferred_source_link: https://news.usni.org/2026/11/20/pearl-harbor-hero-doris-miller-will-stay-namesake-of-cvn-81
-- photo_fallback_reason: Claude searched on November 27, 2026. Candidate: official U.S. Navy photograph 80-G-408456 (Miller wearing the Navy Cross, May 27, 1942); the National Archives item record for this image (NAID 12009092, Record Group 80) states "Public Domain, Free of Known Copyright Restrictions". Claude could not open the full-resolution file or the Wikimedia Commons record (File:Dorie_Miller.jpg, a restored copy) from this session, so the photo is not attached. Cream card until the original binary and the restoration's terms are checked.
+- photo_fallback_reason: Authentic historical photo and restoration rights verified by GP November 29, 2026. If download or rendering fails, use the original TMS cream text card; do not substitute an unverified photograph.
 
 ## The Short Version
 
@@ -102,6 +102,8 @@ A Black enlisted sailor's name will stay on a nuclear aircraft carrier after a q
 
 ## Sources
 
+- Photo item record (original): https://commons.wikimedia.org/wiki/File:Dorie_Miller_(80-G-408456).tif
+- Photo item record (restoration): https://commons.wikimedia.org/wiki/File:Dorie_Miller_-_Restoration,_full.jpg
 - Preferred visual source link (same as receipt 2): https://news.usni.org/2026/11/20/pearl-harbor-hero-doris-miller-will-stay-namesake-of-cvn-81
 
 ## Facebook: English
@@ -156,5 +158,5 @@ Ownership moved to the editorial thread on November 27 (PUBLISHER_STATUS, "One j
 Release-day checklist (December 4, Claude):
 1. Keel-laying still scheduled for December 5 (HII event page, USNI). If it moved or was cancelled, the December 5 sentences change and go back to GP.
 2. Medal of Honor / H.R. 2335 status. Any new action is a new fact and goes back to GP.
-3. Photo: if GP or Claude opens the original binary and confirms the restoration carries no added restriction, switch to the photo with full item-level metadata; otherwise ship the cream card.
+3. Photo: DONE November 30. GP verified the original binary and the restorer's explicit permission (`TMS_GP_REVIEW_AND_DAILY_HANDOFF_2026-11-29.md`); GP's exact visual fields applied verbatim. On release day check that the image renders and the credit appears; excerpt PASS by GP.
 4. Add Canonical URL and Published lines, build the page and surfaces, verify HTTP 200, add the package to main.

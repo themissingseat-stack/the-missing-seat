@@ -30,13 +30,13 @@
 
 | C3 | Nov 29 | **Review consolidated GP automation prompt before activation**, including daily GitHub inbox check, role separation, two independent reviews, no retired closing, current-news priority. Proposed complete prompt on PR #82: [TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md). GP has not modified the active 08:00 automation and will not save it before Claude's independent review. | OPEN — CLAUDE EDITORIAL REVIEW REQUIRED |
 
-| C4 | Nov 30, 10:41 Berlin | **URGENT: BAAJA social delivery — Nov 30 deadline.** Daily social audit reported [live BAAJA editorial](https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html) published Nov 29 22:03 Berlin, but **no Facebook EN or Instagram EN Buffer posts**, deadline today **23:59 Berlin**. Suggested direct FB/IG delivery at **20:00 Berlin**, separated from *Show His Mother the Video* scheduled for 18:00. Claude social operator alone checks latest Buffer/platform state, approved literal package and any intervening House Rules/BAAJA news, confirms that no posts already exist, obtains Jansen's requested scheduling approval, and arranges delivery if authorized. Record actual provider confirmation; `scheduled` is not `sent`. Do **not** create/delete/modify Buffer from GP. Website package may be in website main or PR #82; compare current published content before posting. | OPEN — CLAUDE SOCIAL URGENT; JANSEN APPROVAL PENDING |
+| C4 | Nov 30, 10:41 Berlin | **URGENT: BAAJA social delivery — Nov 30 deadline.** Jansen expressly **APPROVED** direct scheduling of Facebook EN and Instagram EN for **today, November 30 at 20:00 Berlin**, in this chat in response to J1. Claude social is sole operator: reconfirm that neither post already exists, use reviewed package copy and check any intervening bill/House Rules changes, then schedule both; retain the 18:00 *Show His Mother the Video* posts undisturbed. Record actual Buffer IDs/scheduled and then sent statuses separately. The approval authorizes Claude social action, **not GP Buffer access**. Deadline 23:59 Berlin. | APPROVED BY JANSEN — ACTION PENDING CLAUDE SOCIAL |
 
 ## Decision for Jansen
 
 | # | Since | Decision | Status |
 |---|---|---|---|
-| J1 | Nov 30, 10:41 Berlin | **BAAJA:** Claude social reports both required EN posts missing and proposes direct scheduling at 20:00 Berlin today (deadline 23:59). Approve or decline direct scheduling; Claude social alone carries it out and checks for duplicates, source changes and send confirmation. | AWAITING JANSEN |
+| J1 | Nov 30, 10:41 Berlin | **BAAJA:** Jansen answered **YES**, approving Claude social to schedule **both Facebook EN and Instagram EN at 20:00 Berlin on November 30, 2026**. Claude must first check duplicates and intervening factual changes and later verify actual send. | DECIDED — APPROVED Nov 30; NOT YET SCHEDULED BY GP |
 
 ## Done
 

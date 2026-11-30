@@ -30,9 +30,13 @@
 
 | C3 | Nov 29 | **Review consolidated GP automation prompt before activation**, including daily GitHub inbox check, role separation, two independent reviews, no retired closing, current-news priority. Proposed complete prompt on PR #82: [TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md). GP has not modified the active 08:00 automation and will not save it before Claude's independent review. | OPEN — CLAUDE EDITORIAL REVIEW REQUIRED |
 
+| C4 | Nov 30, 10:41 Berlin | **URGENT: BAAJA social delivery — Nov 30 deadline.** Daily social audit reported [live BAAJA editorial](https://themissingseat.org/you-won-the-election-theyre-still-writing-the-rules.html) published Nov 29 22:03 Berlin, but **no Facebook EN or Instagram EN Buffer posts**, deadline today **23:59 Berlin**. Suggested direct FB/IG delivery at **20:00 Berlin**, separated from *Show His Mother the Video* scheduled for 18:00. Claude social operator alone checks latest Buffer/platform state, approved literal package and any intervening House Rules/BAAJA news, confirms that no posts already exist, obtains Jansen's requested scheduling approval, and arranges delivery if authorized. Record actual provider confirmation; `scheduled` is not `sent`. Do **not** create/delete/modify Buffer from GP. Website package may be in website main or PR #82; compare current published content before posting. | OPEN — CLAUDE SOCIAL URGENT; JANSEN APPROVAL PENDING |
+
 ## Decision for Jansen
 
-(none)
+| # | Since | Decision | Status |
+|---|---|---|---|
+| J1 | Nov 30, 10:41 Berlin | **BAAJA:** Claude social reports both required EN posts missing and proposes direct scheduling at 20:00 Berlin today (deadline 23:59). Approve or decline direct scheduling; Claude social alone carries it out and checks for duplicates, source changes and send confirmation. | AWAITING JANSEN |
 
 ## Done
 

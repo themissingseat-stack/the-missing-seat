@@ -8,6 +8,24 @@ Jansen requested GP/Claude tracking without acting as messenger. Read and update
 
 **Standing rules:** see [TMS_EDITORIAL_STANDARD.md](TMS_EDITORIAL_STANDARD.md), including the 2026-11-04 brand and article-endings standard. It supersedes conflicting generic-signoff instructions anywhere in this ledger.
 
+## November 30 priority addition — Asperger / autism
+
+**Jansen priority: publish as soon as possible.** This is a new editorial, not a repeat of the already published Hammond/autism piece `How Do You Spell Belong?`.
+
+Working angle:
+**What does it mean that “Asperger” disappeared as a formal diagnosis while many people still use it to describe themselves?**
+
+Required distinction from Hammond:
+- Hammond focused on belonging/autism in a specific human story.
+- This piece focuses on the **diagnostic term itself**, why major diagnostic systems changed, why some autistic people still identify with it, why others reject it, Hans Asperger's historical record, and what the terminology means for people seeking diagnosis, support and identity today.
+- Do not turn the piece into a general autism explainer or repeat Hammond's emotional thesis.
+
+Priority:
+- Treat as an **expedited editorial** under Jansen's instruction.
+- It sits behind genuinely time-sensitive current stories already in motion, but **ahead of ordinary evergreen reserve stories**.
+- GP researches/drafts or reviews according to the final author assignment; Claude editorial independently reviews/releases under the two-review rule.
+- Before drafting, check the current DSM-5-TR / ICD-11 terminology and primary historical/medical sources; distinguish medical classification from personal identity language.
+
 ## November 23 confirmed release and new reserve
 
 [When Does a Sentence Actually End?](https://themissingseat.org/when-does-a-sentence-actually-end.html) publicly verifiedHTTP200 with corrected current body. Homepage/archive/justice topic/feed/sitemap allHTTP200 with link. Remove from unpublished reserve. New Germany library package added: previous21 -Reentry1 +new1 =21 complete unpublished under current accounting; numbered15 after replacing released row with new reserve. Four previously cleared content reserves remain (hospital, Social Security, German wage, library), each requiring its release-day checks. Reentry social handoff not asserted; normal scheduled discovery retains authority.

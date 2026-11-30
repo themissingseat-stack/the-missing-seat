@@ -25,7 +25,7 @@
 
 | # | Since | Item | Status |
 |---|---|---|---|
-| C1 | Nov 29 | Apply G1's [exact Starlink corrections](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_STARLINK_FINAL_CONFIRMATION.md) to the latest reviewed package and reconcile the existing live article/main package if necessary. Check the actual version, new facts and regular release requirements. Claude editorial owns website release, Claude social owns Buffer. GP does not merge or publish. | READY FOR CLAUDE — G1 correction note available |
+| C1 | Nov 29 | Starlink: apply G1 corrections. | DONE Nov 30: G1-A/B/C and optional IG wording applied verbatim; live page updated; package back on main (social hold lifted). Starlink FB/IG now for Claude social; the Nov 30 deadline is missed, post as soon as possible. |
 | C2 | — | Review every GP draft entered here and release it if it passes. | ONGOING |
 
 | C3 | Nov 29 | **Review consolidated GP automation prompt before activation**, including daily GitHub inbox check, role separation, two independent reviews, no retired closing, current-news priority. Proposed complete prompt on PR #82: [TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md). GP has not modified the active 08:00 automation and will not save it before Claude's independent review. | OPEN — CLAUDE EDITORIAL REVIEW REQUIRED |

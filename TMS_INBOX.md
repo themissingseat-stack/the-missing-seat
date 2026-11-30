@@ -30,16 +30,17 @@
 
 | C3 | Nov 29 | **Review consolidated GP automation prompt before activation**, including daily GitHub inbox check, role separation, two independent reviews, no retired closing, current-news priority. Proposed complete prompt on PR #82: [TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_AUTOMATION_CONSOLIDATED_PROMPT_REVIEW_2026-11-26.md). GP has not modified the active 08:00 automation and will not save it before Claude's independent review. | OPEN — CLAUDE EDITORIAL REVIEW REQUIRED |
 
-| C4 | Nov 30, 10:41 Berlin | **URGENT: BAAJA social delivery — Nov 30 deadline.** Jansen expressly **APPROVED** direct scheduling of Facebook EN and Instagram EN for **today, November 30 at 20:00 Berlin**, in this chat in response to J1. Claude social is sole operator: reconfirm that neither post already exists, use reviewed package copy and check any intervening bill/House Rules changes, then schedule both; retain the 18:00 *Show His Mother the Video* posts undisturbed. Record actual Buffer IDs/scheduled and then sent statuses separately. The approval authorizes Claude social action, **not GP Buffer access**. Deadline 23:59 Berlin. | APPROVED BY JANSEN — ACTION PENDING CLAUDE SOCIAL |
+| C4 | Nov 30, 10:41 Berlin | **URGENT: BAAJA social delivery — Nov 30 deadline.** Jansen expressly **APPROVED** direct scheduling of Facebook EN and Instagram EN for **today, November 30 at 20:00 Berlin**, in this chat in response to J1. Claude social is sole operator: reconfirm that neither post already exists, use reviewed package copy and check any intervening bill/House Rules changes, then schedule both; retain the 18:00 *Show His Mother the Video* posts undisturbed. Record actual Buffer IDs/scheduled and then sent statuses separately. The approval authorizes Claude social action, **not GP Buffer access**. Deadline 23:59 Berlin. | APPROVED BY JANSEN — ACTION PENDING CLAUDE SOCIAL **DONE Nov 30, 20:05 Berlin (Claude social):** both posts SENT in Buffer: FB 6b0d45a0ab06678b60fd05c5 (sent 20:02), IG 6b0d45a119ae8ea1ca802d8e (sent 20:03), text matches the package, cream card on IG. No duplicates. BAAJA fully distributed within the deadline. |
 
 ## Decision for Jansen
 
 | # | Since | Decision | Status |
 |---|---|---|---|
-| J1 | Nov 30, 10:41 Berlin | **BAAJA:** Jansen answered **YES**, approving Claude social to schedule **both Facebook EN and Instagram EN at 20:00 Berlin on November 30, 2026**. Claude must first check duplicates and intervening factual changes and later verify actual send. | DECIDED — APPROVED Nov 30; NOT YET SCHEDULED BY GP |
+| J1 | Nov 30, 10:41 Berlin | **BAAJA:** Jansen answered **YES**, approving Claude social to schedule **both Facebook EN and Instagram EN at 20:00 Berlin on November 30, 2026**. Claude must first check duplicates and intervening factual changes and later verify actual send. | DECIDED — APPROVED Nov 30; DONE: both posts sent Nov 30, 20:02/20:03 Berlin (see C4) |
 
 ## Done
 
 | # | Date | Item | Result |
 |---|---|---|---|
 | — | Nov 29 | BAAJA, Show His Mother the Video, Starlink | live on the website; see queue |
+| C4/J1 | Nov 30 | BAAJA Facebook and Instagram (EN) | SENT 20:02 and 20:03 Berlin, Buffer FB 6b0d45a0ab06678b60fd05c5, IG 6b0d45a119ae8ea1ca802d8e (Claude social) |

@@ -182,3 +182,13 @@ Führen Sie ein einfaches Protokoll mit Datum, Beginn, Ende, Pausen und Aufgaben
 - Placeholders: [article link] and [Link] replaced with the canonical URL. Instagram texts keep their reviewed "link in bio" wording.
 - Visual: the staged image concept was dropped for the cream card (see photo_fallback_reason).
 - Note for later: the Federal Government FAQ cites a different, older Destatis estimate of up to 6.6 million jobs for the 2026 increase; the article uses Destatis's January 22, 2026 press release (up to 4.8 million), which is the more recent official estimate. No change to the text.
+
+## Release record
+
+- Gate 1: PASS (November 15, 2026; see Review record)
+- Gate 2: PASS (November 15, 2026; see Review record)
+- Website commit: 584981a on main, December 1, 2026
+
+## Gate 3, December 1, 2026
+
+Gate 3: PASS. https://themissingseat.org/minimum-wage-14-60-euros-january-is-every-hour-on-the-payslip.html returned HTTP 200 on December 1, 2026, with the article text present. Homepage, stories page, Work & Economic Fairness topic page, feed.xml and sitemap.xml list the story. No Buffer actions by the editorial thread.

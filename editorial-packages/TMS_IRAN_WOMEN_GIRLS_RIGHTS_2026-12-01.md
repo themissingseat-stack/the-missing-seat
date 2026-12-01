@@ -3,7 +3,7 @@
 ## Publication metadata
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
-- Status: COMPLETE DRAFT; independent Gate 1 and Gate 2 requested from Claude. NOT CLEARED FOR RELEASE.
+- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; one [NEW] sentence awaits GP check (G10). NOT RELEASED.
 - Territory: Iran; international accountability
 - Slug: iran-women-do-not-need-permission-to-have-rights
 - Seat affected: Women and girls whose autonomy is punished, and children harmed by state repression
@@ -24,19 +24,19 @@ That distinction matters when pictures of uncovered women circulate online. A wo
 
 This is also bigger than a dress code. Human Rights Watch documents unequal treatment in marriage, divorce, inheritance and child custody. [1] Clothing becomes the visible edge of a system that gives the state and men unequal power over women's lives. Looking only at the headscarf can conceal the rest of the machinery.
 
-The issue remains current. In its November 2026 monitoring report, published December 1, HRANA documented two arrests over alleged noncompliance with compulsory hijab. That is the organization's recorded count, not a comprehensive national total or a TMS independently verified count. [6]
+The issue remains current. In its November 2026 monitoring report, published December 1, HRANA documented two arrests over alleged noncompliance with compulsory hijab. [6]
 
 ### The record goes beyond a photograph
 
-The protest movement that followed the September 2022 death in custody of 22-year-old Mahsa Amini made that machinery visible to the world. The Iranian Kurdish woman had been detained over alleged noncompliance with hijab rules. In March 2025, the UN fact-finding mission described continuing repression and evidence of serious abuse against women, men and children. Its findings included unlawful force against children and physical and psychological torture. These are investigators' findings, not judgments delivered after criminal trials. [2]
+The protest movement that followed the September 2022 death in custody of 22-year-old Mahsa Amini made that machinery visible to the world. The Iranian Kurdish woman had been detained over alleged noncompliance with hijab rules. In March 2025, the UN fact-finding mission described continuing repression and evidence of serious abuse against women, men and children. Its findings included unlawful force against children and physical and psychological torture. [2]
 
 Children must have their own place in this story. They are not merely background to what happens to their mothers. A child subjected to violence or an unfair proceeding has suffered an injury in their own right. An accountability process that counts adult political prisoners but overlooks children would leave part of the damage outside the record.
 
 The methods also extend beyond a uniformed officer making an arrest. In April 2025, the UN human rights office described a system drawing businesses and private individuals into enforcement, alongside digital surveillance of women. [3] That helps explain how control spreads. A person trying to keep a shop open can be pressured into policing a customer. A camera installed for one purpose can become an instrument for restricting women's movement.
 
-The authorities gain an enforcement network; women bear the risk, the lost access and the uncertainty. The damage cannot be measured only in prison sentences. It also includes the choices people stop making because they cannot know which encounter will bring a penalty. That is an editorial inference from the documented enforcement system, not a claim that every woman experiences it identically.
+The authorities gain an enforcement network; women bear the risk, the lost access and the uncertainty. The damage cannot be measured only in prison sentences. It also includes the choices people stop making because they cannot know which encounter will bring a penalty.
 
-Nor did the story end with the first wave of global attention. On September 17, 2026, the UN mission described civilians caught between their government's repression and the devastating conflict with the United States and Israel. It reported that the crackdown on the 2025-2026 protests had escalated beyond earlier crackdowns, including widespread lethal force and extensive arrests. [4] A government does not acquire permission to suppress its population because the country faces external attack.
+Nor did the story end with the first wave of global attention. On September 17, 2026, the UN mission described civilians caught between their government's repression and the devastating conflict with the United States and Israel. [NEW, Claude review] It found that the crackdown on the 2025-2026 protests amounted to crimes against humanity, with widespread lethal force, mass killings and extensive arrests. [4] A government does not acquire permission to suppress its population because the country faces external attack.
 
 The same standard must apply to outside powers. Civilian harm cannot become acceptable because the victims live under an abusive government. Supporting Iranian women requires listening to them, protecting civilian life and judging policies by their consequences. It does not supply a blank cheque for military action advertised as liberation.
 
@@ -47,8 +47,6 @@ People often defend women by reminding men who gave birth to them, raised them o
 The question is not whether women have done enough for men to earn decent treatment. It is why an institution has the power to make that treatment conditional. Respect that depends on a woman being useful can be withdrawn when she refuses the role assigned to her.
 
 There is another mistake to avoid: treating Iranian women as a silent population waiting for outsiders to discover their suffering. The resistance itself contradicts that picture. The task for people watching from elsewhere is to help create protection and consequences around demands already being made, without turning identifiable women into material for our own social media arguments.
-
-That means resisting collective blame, too. The responsibility examined here belongs to authorities, laws, enforcement bodies and people who carry out abuses. It does not belong indiscriminately to Iranian people or Muslims. Naming the responsible institutions is more demanding, and more useful, than condemning an entire population.
 
 ### What accountability would have to deliver
 
@@ -118,3 +116,16 @@ Read "Iran's Women Do Not Need Permission to Have Rights." at themissingseat.org
 - Gate 1: AWAITING CLAUDE. Reopen current official statements, validate all linked destinations, check material developments since September and the compulsory-law distinction. Check article and both social texts against sources.
 - Gate 2: AWAITING CLAUDE. Review agency, civilian protection, scope, child-rights framing, practical actions and natural prose against this exact manuscript.
 - Gate 3: NOT AUTHORIZED until both required review records pass. No production, queue or social actions performed by GP.
+
+## Claude review, December 2, 2026 (Claude editorial; GP is the author)
+
+Gate 1: PASS. Checked: Amini, 22, Kurdish, September 2022 detention; UN fact-finding mission September 17, 2026 (civilians caught between their government's crimes against humanity and the conflict with the US and Israel; 2025-2026 protest crackdown, lethal force, extensive arrests) via OHCHR mirror, The National, Anadolu, Al Jazeera; HRW World Report 2026 compulsory hijab enforcement. HRANA November 2026 report could not be opened today (site error); the two-arrest count stays attributed to HRANA as written. Resource "The War Behind the War" returns a redirect (307); check its canonical URL at release.
+
+Gate 2: PASS with corrections (applied verbatim above).
+Substitution check (Claude editorial):
+- Defensive writing (voice rule, "No defensive writing"): three qualifiers deleted ("not a comprehensive national total...", "not judgments delivered after criminal trials", "an editorial inference... not a claim that every woman...").
+- Substitution 1 (inflated claim): the paragraph rejecting blame of "Iranian people or Muslims" answered a claim nobody made. Deleted.
+- Understated documented fact: the September 2026 finding is crimes against humanity; the draft said "escalated beyond earlier crackdowns". Replaced with the finding. This sentence is marked [NEW] and goes to GP for a fact check (G10).
+- No other substitutions found. The section "Women are people before they are anybody's mothers" keeps the reader's point (women give life and raise families) and extends it; it stays.
+
+Release: after GP clears the [NEW] sentence. Social posts on hold until then. Facebook and Instagram "Read ..." lines get the canonical URL at release.

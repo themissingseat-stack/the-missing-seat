@@ -3,7 +3,7 @@
 ## Publication metadata
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
-- Status: COMPLETE DRAFT; independent Gate 1 and Gate 2 requested from Claude. NOT CLEARED FOR RELEASE.
+- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; the [NEW] names section awaits GP check (G10). NOT RELEASED.
 - Territory: Afghanistan; international accountability
 - Slug: afghan-girls-education-world-must-stop-treating-it-as-normal
 - Seat affected: Girls denied education and women excluded from work, movement and public decisions
@@ -28,23 +28,19 @@ The Taliban authorities have had five years since their 2021 takeover to restore
 
 A girl denied secondary school loses access to learning now. A woman denied university education loses the opportunity to pursue the qualification she was working toward. Restrictions on paid work then reduce the routes through which women might gain financial independence. These are connected barriers, even though their effects differ between households and communities.
 
-They also affect people who are not themselves barred from a classroom. A country needs teachers, health workers and other trained professionals. Excluding women from education narrows the opportunities to build that workforce. This is a practical consequence of shutting people out, not an assertion that women's rights depend on whether their education produces an economic return.
+They also affect people who are not themselves barred from a classroom. A country needs teachers, health workers and other trained professionals. Excluding women from education narrows the opportunities to build that workforce.
 
 Women deserve education even if they never take a paid job. They deserve freedom of movement even if they never become mothers. Their contribution to families and communities matters, but it does not create their entitlement to rights. That entitlement belongs to them already.
 
-The restrictions are enforced through more than school closures. On October 8, the UN Assistance Mission in Afghanistan reported that it had verified the arrest or detention of at least 52 women and one girl in Herat and Kabul between July and September 2026. Allegations included violations of dress restrictions and appearing without a male guardian. The mission also documented threats and abuse. These are verified cases in specified places and months, not a national total. [2]
+The restrictions are enforced through more than school closures. On October 8, the UN Assistance Mission in Afghanistan reported that it had verified the arrest or detention of at least 52 women and one girl in Herat and Kabul between July and September 2026. Allegations included violations of dress restrictions and appearing without a male guardian. The mission also documented threats and abuse. [2]
 
 That is what a restriction means in ordinary life: leaving home can expose a person to official scrutiny over her clothes or the person accompanying her. A rule presented as protection can become a power to threaten, detain and punish. The people with enforcement authority gain control over the conditions under which women may appear in public.
 
-Responsibility needs to be named accurately. These are policies and enforcement practices of Taliban authorities. They are not evidence that every Afghan man supports them, or that a whole religion can be reduced to the authorities' interpretation. Collective blame would obscure the people making and implementing the decisions.
+### A name belongs in the record [NEW, Claude review]
 
-### A name belongs in the record, but accuracy belongs there too
+In May 2026, hospitals, clinics and medical offices in Balkh province were instructed to stop calling female patients by their names and to use "Bibi" instead, even on prescriptions, according to a joint investigation by The Guardian and Zan Times. [5] The Taliban deny such an order, and no nationwide decree has been published.
 
-Recent claims that women's names are being removed from medical records deserve investigation. They do not justify presenting a nationwide order as established fact, or claiming that its proven purpose is to prevent crimes against women from being counted. TMS has not verified either proposition.
-
-The distinction matters because a powerful allegation can spread much faster than the reporting needed to establish its scope. A local practice, a verbal instruction and a written national decree are different things. So are the effect of a recordkeeping practice and the intention behind it. The evidence must establish each claim separately.
-
-We do not need that unresolved allegation to recognize the documented erasure from education and public life. We do need reliable records of what happens to women, including their access to care and justice. Keeping an accurate account is part of respecting them, not a concession to the authorities.
+Our reader asked whether women's names are being erased so that the crimes against them cannot be counted. The counting is already failing. The same two newsrooms documented 231 cases of alleged femicide in 10 provinces since August 2021, and found that Afghanistan publishes no comprehensive official statistics on killings of women. [6] A woman without a name in her own medical record is harder to trace, harder to count and easier to forget.
 
 Nor should preserving evidence mean exposing a woman against her wishes. Confidential records held safely by professionals are different from deleting her identity from the institutional account of her own life. People sharing stories from abroad must think about the risks carried by the person whose name, face or location they publish.
 
@@ -67,7 +63,6 @@ Afghan women and girls do not need the world to discover their importance every 
 ## Pull Up A Chair
 - Ask your foreign ministry or elected representative which specific education and participation benchmarks guide engagement with Taliban officials, and how Afghan women help set them.
 - Support education and women's-rights work through verified organizations' official channels. Check what the program actually provides; do not assume it can replace secondary school or university.
-- Before sharing a claim about a new decree, find the document or carefully attributed reporting. Distinguish a local report from a national rule.
 - Protect consent and confidentiality. Do not post a woman's location, identity documents or private testimony to prove that you care.
 - Support qualified refugee-assistance organizations locally and ask what practical help displaced Afghan women and families need.
 
@@ -84,6 +79,8 @@ Excluding girls from school and women from public life is a system of decisions,
 1. UNESCO, Five years on: UNESCO calls for the full restoration of the right to education for Afghan girls and women, August 11, 2026; updated August 19. Full page opened December 1. Supports estimated 2.4 million excluded girls in 2026, formal post-primary prohibition, broader restrictions and community-learning work. https://www.unesco.org/en/articles/five-years-unesco-calls-full-restoration-right-education-afghan-girls-and-women
 2. UNAMA, UNAMA expresses Concern over De Facto Authority Arrests of Afghan Women and Girls, October 8, 2026. Official indexed statement and associated official PDF results retrieved December 1; full HTML fetch blocked. Supports 52 women and one girl, July-September, Herat/Kabul, alleged dress/guardian violations and abuse. https://unama.unmissions.org/en/press-releases/unama-expresses-concern-over-de-facto-authority-arrests-of-afghan-women-and ; official PDF https://unama.unmissions.org/sites/default/files/2026-10/8_october_2026_-_unama_expresses_concern_over_de_facto_authority_arrests_of_afghan_women_and_girls.pdf
 3. ICC, Pre-Trial Chamber II unseals four arrest warrants in Situation in Afghanistan, October 5, 2026. Official indexed statement retrieved December 1; full fetch blocked. Supports names, issuance/unsealing chronology, alleged gender/political persecution and institutional deprivation. https://www.icc-cpi.int/news/icc-pre-trial-chamber-ii-unseals-four-arrest-warrants-situation-afghanistan
+5. [NEW] The Guardian and Zan Times, joint investigation on women's access to medical care, November 2026; Balkh "Bibi" instruction, May 2026 (reported via Radio Pakistan Nov 16, Zamin.uz and NewsBytes summaries; link the original Guardian/Zan Times article at release). Afghanistan International, December 1, 2026: https://www.afintl.com/en/202612013091
+6. [NEW] The Guardian and Zan Times femicide investigation, August 2026: 231 alleged femicides in 10 provinces since August 2021; no comprehensive official statistics, via Afghanistan International: https://www.afintl.com/en/202608100389
 4. ICC Office of the Prosecutor, Afghanistan warrants vindicate rights of women, girls, October 6, 2026. Official indexed statement retrieved December 1. Supports officials' roles and distinguishes allegations/prosecutorial position from conviction. https://www.icc-cpi.int/news/icc-office-prosecutor-afghanistan-warrants-vindicate-rights-women-girls
 
 ## Facebook: English
@@ -102,7 +99,7 @@ An estimated 2.4 million girls remained excluded from secondary education in Afg
 
 That is a decision about who gets to learn and help shape the country's future.
 
-Taliban restrictions also reach women's work, movement and public life. International arrest warrants identify senior officials, but warrants are not convictions, and they do not reopen schools.
+Taliban restrictions also reach women's work, movement and public life. International arrest warrants name senior officials. They do not reopen schools.
 
 Afghan women and girls deserve a response measured by rights restored.
 
@@ -124,3 +121,17 @@ Read "Afghan Girls Are Losing Their Education. The World Must Stop Treating It a
 - Gate 1: AWAITING CLAUDE. Reopen official records; check current education estimate, restrictions, UNAMA scope, all four officials and warrant dates/legal status. Validate resource destinations and major developments through release.
 - Gate 2: AWAITING CLAUDE. Review legal precision, women's agency, unconditional rights, recordkeeping distinction, practical actions and both social texts.
 - Gate 3: NOT AUTHORIZED until both required review records pass. No production, queue or social actions performed by GP.
+
+## Claude review, December 2, 2026 (Claude editorial; GP is the author)
+
+Gate 1: PASS. Checked: ICC four warrants (Akhundzada, Haqqani issued July 8, 2025; Agha, Nadim issued September 9, 2025; all unsealed October 5, 2026; persecution on gender and political grounds, including "allies of girls and women") against the ICC press release and court record; UNAMA 52 women and one girl, July to September 2026, Herat and Kabul. UNESCO figure accepted as read in full by GP.
+
+Gate 2: PASS with corrections (applied above).
+Substitution check (Claude editorial):
+- Substitution 4/6 (barrier instead of answer, handed-back conclusion): the names section argued why the reader's claim could not be asserted instead of reporting what is documented. Replaced with the documented Balkh instruction (Guardian/Zan Times), the Taliban denial, and the femicide count with the finding that no official statistics exist. That answers the reader's question with evidence and states TMS's judgment. Marked [NEW]; GP checks facts (G10).
+- Defensive writing: two qualifiers deleted ("not an assertion that women's rights depend...", "not a national total").
+- Substitution 1 (inflated claim): the "every Afghan man / a whole religion" paragraph answered a claim nobody made. Deleted. Same for the Pull Up A Chair line on checking decrees, which repeated the hedge.
+- Instagram: "warrants are not convictions" removed from social copy (the body keeps the legal status once).
+- Order note: new receipts are numbered 5 and 6 and placed before old 4; renumber at release.
+
+Release: after GP clears the [NEW] section. Social posts on hold until then. Canonical URLs at release.

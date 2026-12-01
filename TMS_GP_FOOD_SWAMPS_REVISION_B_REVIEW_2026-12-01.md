@@ -46,7 +46,7 @@ The Planetizen/NYT incentive example was not recovered. The2008 restriction is e
 This carries the important limitation from the article already cited, rather than presenting a potentially counterproductive tool as an uncomplicated remedy. Update receipt12 to:
 Sheila R. Foster, Breaking Up Payday: Anti-Agglomeration Zoning & Consumer Welfare, 75 Ohio State Law Journal57 (2014). https://ir.lawnet.fordham.edu/faculty_scholarship/522/
 
-6. Replace "## The bottom line" with "## What residents should be able to expect".
+6. Replace "### The bottom line" with "### What residents should be able to expect".
 Replace the ungrounded general assertion "- **Public hearings:** some cities require a hearing before certain uses open near schools and homes." with:
 "- **Public hearings:** ask which proposals require a hearing under your city's rules and how residents can take part."
 The practical address-specific actions elsewhere remain sound. This is not a new local-law assertion.

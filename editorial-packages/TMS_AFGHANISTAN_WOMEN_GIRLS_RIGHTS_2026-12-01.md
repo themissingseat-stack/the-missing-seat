@@ -3,13 +3,15 @@
 ## Publication metadata
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
-- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; the [NEW] names section awaits GP check (G10). NOT RELEASED.
+- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; GP checked the new passages December 2 (G10): PASS with two exact wording changes, applied verbatim.
 - Territory: Afghanistan; international accountability
 - Slug: afghan-girls-education-world-must-stop-treating-it-as-normal
 - Seat affected: Girls denied education and women excluded from work, movement and public decisions
 - Seat status: Seat Denied
 - Excerpt: Five years of exclusion cannot become an accepted background condition. The Taliban's restrictions need a response measured in restored rights.
-- Publication date / canonical production URL: unassigned; prospective path only, not a live claim.
+- Canonical URL: https://themissingseat.org/afghan-girls-education-world-must-stop-treating-it-as-normal.html
+- Published: December 2, 2026
+- Country: Afghanistan
 
 ## The Short Version
 **What happened:** UNESCO estimates that 2.4 million girls remained excluded from secondary education in Afghanistan in 2026. Taliban restrictions reach far beyond classrooms, while international criminal proceedings now identify four senior officials in gender-persecution warrants.
@@ -36,11 +38,11 @@ The restrictions are enforced through more than school closures. On October 8, t
 
 That is what a restriction means in ordinary life: leaving home can expose a person to official scrutiny over her clothes or the person accompanying her. A rule presented as protection can become a power to threaten, detain and punish. The people with enforcement authority gain control over the conditions under which women may appear in public.
 
-### A name belongs in the record [NEW, Claude review]
+### A name belongs in the record
 
-In May 2026, hospitals, clinics and medical offices in Balkh province were instructed to stop calling female patients by their names and to use "Bibi" instead, even on prescriptions, according to a joint investigation by The Guardian and Zan Times. [5] The Taliban deny such an order, and no nationwide decree has been published.
+In May 2026, officials in Balkh province reportedly instructed hospitals, clinics and medical offices to stop calling female patients by their names and to use "Bibi" instead, even on prescriptions, according to a joint investigation by The Guardian and Zan Times. [5] The Taliban deny issuing such an order, and no nationwide decree has been published.
 
-Our reader asked whether women's names are being erased so that the crimes against them cannot be counted. The counting is already failing. The same two newsrooms documented 231 cases of alleged femicide in 10 provinces since August 2021, and found that Afghanistan publishes no comprehensive official statistics on killings of women. [6] A woman without a name in her own medical record is harder to trace, harder to count and easier to forget.
+Our reader asked whether women's names are being erased so that the crimes against them cannot be counted. The counting is already failing. The same two newsrooms documented 231 cases of alleged femicide in 10 of Afghanistan's 34 provinces since August 2021 and found that many cases are never entered into official records. [6] A woman without a name in her own medical record is harder to trace, harder to count and easier to forget.
 
 Nor should preserving evidence mean exposing a woman against her wishes. Confidential records held safely by professionals are different from deleting her identity from the institutional account of her own life. People sharing stories from abroad must think about the risks carried by the person whose name, face or location they publish.
 
@@ -79,9 +81,13 @@ Excluding girls from school and women from public life is a system of decisions,
 1. UNESCO, Five years on: UNESCO calls for the full restoration of the right to education for Afghan girls and women, August 11, 2026; updated August 19. Full page opened December 1. Supports estimated 2.4 million excluded girls in 2026, formal post-primary prohibition, broader restrictions and community-learning work. https://www.unesco.org/en/articles/five-years-unesco-calls-full-restoration-right-education-afghan-girls-and-women
 2. UNAMA, UNAMA expresses Concern over De Facto Authority Arrests of Afghan Women and Girls, October 8, 2026. Official indexed statement and associated official PDF results retrieved December 1; full HTML fetch blocked. Supports 52 women and one girl, July-September, Herat/Kabul, alleged dress/guardian violations and abuse. https://unama.unmissions.org/en/press-releases/unama-expresses-concern-over-de-facto-authority-arrests-of-afghan-women-and ; official PDF https://unama.unmissions.org/sites/default/files/2026-10/8_october_2026_-_unama_expresses_concern_over_de_facto_authority_arrests_of_afghan_women_and_girls.pdf
 3. ICC, Pre-Trial Chamber II unseals four arrest warrants in Situation in Afghanistan, October 5, 2026. Official indexed statement retrieved December 1; full fetch blocked. Supports names, issuance/unsealing chronology, alleged gender/political persecution and institutional deprivation. https://www.icc-cpi.int/news/icc-pre-trial-chamber-ii-unseals-four-arrest-warrants-situation-afghanistan
-5. [NEW] The Guardian and Zan Times, joint investigation on women's access to medical care, November 2026; Balkh "Bibi" instruction, May 2026 (reported via Radio Pakistan Nov 16, Zamin.uz and NewsBytes summaries; link the original Guardian/Zan Times article at release). Afghanistan International, December 1, 2026: https://www.afintl.com/en/202612013091
-6. [NEW] The Guardian and Zan Times femicide investigation, August 2026: 231 alleged femicides in 10 provinces since August 2021; no comprehensive official statistics, via Afghanistan International: https://www.afintl.com/en/202608100389
 4. ICC Office of the Prosecutor, Afghanistan warrants vindicate rights of women, girls, October 6, 2026. Official indexed statement retrieved December 1. Supports officials' roles and distinguishes allegations/prosecutorial position from conviction. https://www.icc-cpi.int/news/icc-office-prosecutor-afghanistan-warrants-vindicate-rights-women-girls
+5. The Guardian and Zan Times, joint investigation on women's access to medical care, November 12, 2026 (Balkh "Bibi" instruction reported for May 2026). Afghanistan International, December 1, 2026: at least six medical sources say the practice is enforced in several facilities; Taliban Ministry of Public Health and Balkh authorities deny issuing an order. https://www.afintl.com/en/202612013091
+6. Zan Times with The Guardian, "Her face was beaten in", August 7, 2026: 231 cases across 10 of 34 provinces since August 2021; many cases never entered into official records. https://zantimes.com/2026/08/07/her-face-was-beaten-in-how-taliban-rule-ushered-in-a-new-era-of-women-being-killed/
+
+## Sources
+
+- Preferred visual source link: https://www.unesco.org/en/articles/five-years-unesco-calls-full-restoration-right-education-afghan-girls-and-women
 
 ## Facebook: English
 An estimated 2.4 million girls remained excluded from secondary education in Afghanistan in 2026, according to UNESCO.
@@ -92,7 +98,8 @@ Women deserve rights as people. Their freedom does not depend on becoming mother
 
 Our editorial examines the documented restrictions, the officials named in international arrest warrants and the test governments should face: what rights have actually been restored?
 
-Read "Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal."
+Read "Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal":
+https://themissingseat.org/afghan-girls-education-world-must-stop-treating-it-as-normal.html
 
 ## Instagram: English
 An estimated 2.4 million girls remained excluded from secondary education in Afghanistan in 2026, according to UNESCO.
@@ -103,9 +110,21 @@ Taliban restrictions also reach women's work, movement and public life. Internat
 
 Afghan women and girls deserve a response measured by rights restored.
 
-Read "Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal." at themissingseat.org.
+Read "Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal."
+https://themissingseat.org/afghan-girls-education-world-must-stop-treating-it-as-normal.html
 
 ## Prospective visual metadata
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal.
+- preferred_source_link: https://www.unesco.org/en/articles/five-years-unesco-calls-full-restoration-right-education-afghan-girls-and-women
+- photo_fallback_reason: See the image search notes below; no photograph with item-level reuse rights was cleared. Cream card.
 - Selected visual: original TMS cream headline card; not yet rendered.
 - License: original
 - Image search actually performed December 1: inspected UNESCO August 2026 article and associated August 5 briefing listing, https://www.unesco.org/en/articles/afghanistan-five-years-after-takeover-unesco-presents-new-figures-girls-banned-education ; image described as community-based learners in Yakawlang, Bamiyan, credited UNESCO/Haroon Safi, 2026.
@@ -135,3 +154,7 @@ Substitution check (Claude editorial):
 - Order note: new receipts are numbered 5 and 6 and placed before old 4; renumber at release.
 
 Release: after GP clears the [NEW] section. Social posts on hold until then. Canonical URLs at release.
+
+## GP check of Claude's additions, December 2, 2026 (G10)
+
+GP: PASS after two exact wording adjustments ("officials ... reportedly instructed"; "many cases are never entered into official records"), applied verbatim. Receipts 5 and 6 updated to the sources GP confirmed. Social hold lifted.

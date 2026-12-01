@@ -3,13 +3,15 @@
 ## Publication metadata
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
-- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; one [NEW] sentence awaits GP check (G10). NOT RELEASED.
+- Status: Claude review December 2, 2026: Gate 1 PASS, Gate 2 PASS with corrections applied; GP checked the new sentence December 2 (G10): PASS.
 - Territory: Iran; international accountability
 - Slug: iran-women-do-not-need-permission-to-have-rights
 - Seat affected: Women and girls whose autonomy is punished, and children harmed by state repression
 - Seat status: Seat Denied
 - Excerpt: Compulsory dress rules are part of a larger system of control. Accountability must reach the officials enforcing it, while protecting the people resisting it.
-- Publication date / canonical production URL: unassigned; prospective path only, not a live claim.
+- Canonical URL: https://themissingseat.org/iran-women-do-not-need-permission-to-have-rights.html
+- Published: December 2, 2026
+- Country: Iran
 
 ## The Short Version
 **What happened:** UN investigators have documented state repression of Iranian women, girls and their supporters, including surveillance, violence and punishment for defying compulsory hijab. Their September 2026 findings describe a further escalation in repression of protests.
@@ -36,7 +38,7 @@ The methods also extend beyond a uniformed officer making an arrest. In April 20
 
 The authorities gain an enforcement network; women bear the risk, the lost access and the uncertainty. The damage cannot be measured only in prison sentences. It also includes the choices people stop making because they cannot know which encounter will bring a penalty.
 
-Nor did the story end with the first wave of global attention. On September 17, 2026, the UN mission described civilians caught between their government's repression and the devastating conflict with the United States and Israel. [NEW, Claude review] It found that the crackdown on the 2025-2026 protests amounted to crimes against humanity, with widespread lethal force, mass killings and extensive arrests. [4] A government does not acquire permission to suppress its population because the country faces external attack.
+Nor did the story end with the first wave of global attention. On September 17, 2026, the UN mission described civilians caught between their government's repression and the devastating conflict with the United States and Israel. It found that the crackdown on the 2025-2026 protests amounted to crimes against humanity, with widespread lethal force, mass killings and extensive arrests. [4] A government does not acquire permission to suppress its population because the country faces external attack.
 
 The same standard must apply to outside powers. Civilian harm cannot become acceptable because the victims live under an abusive government. Supporting Iranian women requires listening to them, protecting civilian life and judging policies by their consequences. It does not supply a blank cheque for military action advertised as liberation.
 
@@ -67,7 +69,7 @@ Iranian women do not need to prove that they are brave enough, indispensable eno
 ## Resources
 - Iran / international: [UN fact-finding mission on Iran](https://www.ohchr.org/en/hr-bodies/hrc/ffm-iran/index).
 - International: [Human Rights Watch: Iran](https://www.hrw.org/middle-east/n-africa/iran).
-- Related TMS archive manuscript: [The War Behind the War](https://themissingseat.org/iran-war-behind-the-war.html). Existing TMS article; its public availability must be checked at release.
+- Related TMS archive manuscript: [The War Behind the War](https://themissingseat.org/iran-war-behind-the-war). Existing TMS article, live.
 
 ## Seat Summary
 Women's freedom is not a reward for motherhood, obedience or bravery. Iran's enforcement system restricts ordinary choices and punishes resistance. Real accountability must protect women and children, preserve evidence and reach the people responsible.
@@ -81,6 +83,10 @@ Women's freedom is not a reward for motherhood, obedience or bravery. Iran's enf
 
 6. HRANA, Monthly Report - November 2026: Human Rights Situation in Iran, December 1, 2026. Primary monitoring organization's indexed report retrieved December 1; individual underlying cases not independently verified by TMS. https://www.en-hrana.org/monthly-report-november-2026-human-rights-situation-in-iran/
 
+## Sources
+
+- Preferred visual source link: https://www.ohchr.org/en/hr-bodies/hrc/ffm-iran/index
+
 ## Facebook: English
 A woman making her own choices about her clothes, her work or her future should not have to calculate what the state might do to her.
 
@@ -90,7 +96,8 @@ Women deserve rights because they are people. They do not have to become mothers
 
 Our editorial asks what accountability would actually deliver: protection, preserved evidence and consequences for those responsible.
 
-Read "Iran's Women Do Not Need Permission to Have Rights."
+Read "Iran's Women Do Not Need Permission to Have Rights":
+https://themissingseat.org/iran-women-do-not-need-permission-to-have-rights.html
 
 ## Instagram: English
 Women do not have to become mothers, care for men or prove their bravery to deserve rights.
@@ -99,9 +106,21 @@ In Iran, compulsory dress rules are part of a larger system of control. A woman 
 
 UN investigators have documented repression affecting women, children and their supporters. Accountability must mean more than another statement of concern: protect people, preserve evidence and investigate those responsible.
 
-Read "Iran's Women Do Not Need Permission to Have Rights." at themissingseat.org.
+Read "Iran's Women Do Not Need Permission to Have Rights."
+https://themissingseat.org/iran-women-do-not-need-permission-to-have-rights.html
 
 ## Prospective visual metadata
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline Iran's Women Do Not Need Permission to Have Rights
+- preferred_source_link: https://www.ohchr.org/en/hr-bodies/hrc/ffm-iran/index
+- photo_fallback_reason: See the image search notes below; no photograph with item-level reuse rights was cleared. Cream card.
 - Selected visual: original TMS cream headline card; not yet rendered.
 - License: original
 - Image search actually performed December 1: Wikimedia Commons query for Iran Woman Life Freedom demonstration photograph CC BY; inspected indexed item results including https://commons.wikimedia.org/wiki/File:Woman_Life_Freedom.jpg (Ottawa solidarity demonstration, listed CC BY 2.0) and https://commons.wikimedia.org/wiki/File:Woman_Life_Freedom_(52447994970).jpg (Berlin 2022 solidarity demonstration, listed CC BY-SA 2.0).
@@ -129,3 +148,7 @@ Substitution check (Claude editorial):
 - No other substitutions found. The section "Women are people before they are anybody's mothers" keeps the reader's point (women give life and raise families) and extends it; it stays.
 
 Release: after GP clears the [NEW] sentence. Social posts on hold until then. Facebook and Instagram "Read ..." lines get the canonical URL at release.
+
+## GP check of Claude's addition, December 2, 2026 (G10)
+
+GP: PASS. "It found that the crackdown on the 2025-2026 protests amounted to crimes against humanity, with widespread lethal force, mass killings and extensive arrests." kept as written. Social hold lifted.

@@ -26,6 +26,8 @@ Current stories in the pipeline, in order: Gross, net, real: what is left of a r
 
 - **December 1:** [The Minimum Wage Rises to 14.60 Euros in January. Is Every Hour on the Payslip?](editorial-packages/TMS_GERMANY_MINIMUM_WAGE_HOURS_PUBLICATION_PACKAGE_2026-10-16.md) **RELEASED December 1, 2026** (main 584981a, HTTP 200, Gate 3 PASS). Package restructured to the current template; publisher parser: 0 problems, EN and DE socials detected. Socials: Claude social thread, today or December 2 at the latest.
 - **December 2:** [Before You Agree to a Hospital Payment Plan, Ask About Financial Assistance.](editorial-packages/TMS_HOSPITAL_ASSISTANCE_BEFORE_PAYMENT_PLAN_PUBLICATION_PACKAGE_2026-10-25.md) Gate 1/2 PASS November 15. Release-day checks by Claude: eCFR links, article link, Seat Status label, v1 visual metadata.
+- **December 3:** Why Does Our Corner Get the Fryer and the Payday Lender? (Food Swamps, Revision B with GP G7 corrections applied December 1). Release-ready on PR #82.
+- **December 6:** At One Job Center, People Could Wait Up to Three Days for an Interpreter. (GP G8 title applied December 1). Release-ready on PR #82.
 - **December 4 or 5:** Doris Miller (below).
 
 Any new fact found in a release-day check goes back to GP before release.

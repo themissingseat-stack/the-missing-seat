@@ -4,7 +4,7 @@
 
 - Author: Jansen Bowden / The Missing Seat
 - Draft: Claude, November 25, 2026; Revision B by Claude, November 30, 2026, applying GP's November 28 review
-- Status: REVISION B / GP REVIEW OF NEW AND CHANGED PASSAGES NEEDED / NOT RELEASED
+- Status: REVISION B, GP G7 corrections applied verbatim December 1, 2026 / CLEARED FOR RELEASE / NOT RELEASED
 - Country: US
 - Slug: food-swamps-payday-lenders-why-allowed
 - Seat affected: Residents of low-income and Black neighborhoods whose blocks offer few affordable choices for groceries and everyday financial services
@@ -22,12 +22,12 @@
 - image_rights_statement: Original TMS cream text card. No outside photograph attached.
 - image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
 - image_alt_text: Cream text card with the headline Why Does Our Corner Get the Fryer and the Payday Lender?
-- preferred_source_link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5708005/
-- photo_fallback_reason: A street photo of a real neighborhood would single out identifiable businesses and residents and imply a judgment the studies do not make about any one block. No photo with item-level rights that avoids this was identified; Claude did not run a full photo search. Cream card.
+- preferred_source_link: https://www.mdpi.com/1660-4601/14/11/1366
+- photo_fallback_reason: GP inspected the original UConn 2019 article's Getty Images photograph and New America's 2017 article's Shutterstock photograph on December 1, 2026. Neither page established a TMS reuse license. No documentary photograph of the studied locations with item-level TMS reuse rights was identified in this limited source-photo search. Use the original cream card. Do not copy either commercial image.
 
 ## The Short Version
 
-**What happened:** Researchers have found that neighborhoods where fast food and junk-food outlets far outnumber healthier options, so-called food swamps, predict adult obesity rates better than neighborhoods without a grocery store. Separate studies find check cashers and payday lenders more common in non-white and Black neighborhoods, and banks and credit unions less common.
+**What happened:** A 2017 county-level study found that food-swamp measures predicted adult obesity rates better than food-desert measures. The result is an association across places, not a finding about any one person's diet or weight. Separate studies find check cashers and payday lenders more common in non-white and Black neighborhoods, and banks and credit unions less common.
 
 **Who it affects:** Households that have fewer affordable choices for groceries and everyday financial services close to home, and children who see more fast-food advertising.
 
@@ -41,7 +41,7 @@ Taste alone cannot explain which businesses get financed, approved and advertise
 
 ### It's the swamp, not only the desert
 
-For years, the problem was described as a "food desert," an area with poor access to a grocery store. Researchers at the University of Connecticut's Rudd Center looked at something else. In a 2017 national study, the share of fast-food and junk-food outlets relative to healthier options, which they call a "food swamp," predicted county adult obesity rates better than food-desert measures did. [1] That is a statistical association across places. It does not tell us what any one person eats, and it does not prove the neighborhood caused anyone's weight. The lead researcher's point was that fast food and corner stores are not the problem in themselves; the problem is when they become most of what a neighborhood can rely on. [2]
+For years, the problem was described as a "food desert," an area with poor access to a grocery store. Researchers at the University of Connecticut's Rudd Center looked at something else. In a 2017 national study, the share of fast-food and junk-food outlets relative to healthier options, which they call a "food swamp," predicted county adult obesity rates better than food-desert measures did. [1] That is a statistical association across places. It does not tell us what any one person eats, and it does not prove the neighborhood caused anyone's weight.
 
 That matters for how we talk about the businesses on the corner. A locally owned restaurant, a franchise or a corner store can provide wages, ownership and needed services. Selling fried food does not make a business extractive, and a sit-down restaurant is not automatically healthier or more locally owned.
 
@@ -51,7 +51,7 @@ In 2019, fast-food companies spent $5 billion on advertising, according to the R
 
 ### The money businesses follow a map too
 
-Check cashers and payday lenders charge far more than banks, which some call a "ghetto tax." The first national study of where these businesses are located, using data on all of them in 2015, found substantial differences between white and non-white neighborhoods, largest in the most segregated metropolitan areas. [6] A separate study of 19 large U.S. cities found that a payday lender or check casher was more often closer than a bank in low-poverty minority neighborhoods than in high-poverty white ones. [14] And in ZIP codes where at least half of households are Black, bank and credit union density was nearly 20 percent lower than across all U.S. ZIP codes, New America reported in 2017. [7]
+A national study using 2015 data on alternative financial services found substantial differences in their presence between white and non-white neighborhoods, with the largest disparities in the most segregated metropolitan areas. [6] A separate study of 19 large U.S. cities found that a payday lender or check casher was more often closer than a bank in low-poverty minority neighborhoods than in high-poverty white ones. [14] And in ZIP codes where at least half of households are Black, bank and credit union density was nearly 20 percent lower than across all U.S. ZIP codes, New America reported in 2017. [7]
 
 Food access and access to affordable financial services are separate questions. The cited studies examine different places, periods and units of analysis. They do not establish that the same neighborhoods always face both patterns, or measure how much money stays with local owners, workers and suppliers.
 
@@ -63,15 +63,15 @@ Start with the rule for the specific address. Ask the planning office which uses
 
 ### What has been tried
 
-In 2008, Los Angeles restricted new stand-alone fast-food restaurants in parts of South Los Angeles. [11] Research by RAND had found that South LA had fewer fast-food chain restaurants per person than wealthier West LA, and fewer restaurants of any type than the county overall. [9] A 2015 evaluation found no significant change in the share of new chain fast-food outlets attributable to the restriction during the period studied, while overweight and obesity rose faster in South LA than elsewhere. [8] That evaluation does not show that every restriction fails, or that this one caused weight gain. It does show that saying no to one kind of business did not, by itself, change what residents could buy.
+In 2008, Los Angeles restricted new stand-alone fast-food restaurants in parts of South Los Angeles. [8] Research by RAND had found that South LA had fewer fast-food chain restaurants per person than wealthier West LA, and fewer restaurants of any type than the county overall. [9] A 2015 evaluation found no significant change in the share of new chain fast-food outlets attributable to the restriction during the period studied, while overweight and obesity rose faster in South LA than elsewhere. [8] That evaluation does not show that every restriction fails, or that this one caused weight gain. It does show that saying no to one kind of business did not, by itself, change what residents could buy.
 
 Cities have proposed or adopted other tools. These are options to ask about, not proven fixes:
-- **Recruiting what is missing:** incentives, land deals and financing to attract grocers, credit unions and local businesses. Los Angeles paired its restriction with incentives for grocery stores and table-service restaurants. [11]
-- **Limiting clusters:** some cities limit how close payday lenders can be to one another. [12]
-- **Public hearings:** some cities require a hearing before certain uses open near schools and homes.
+- **Recruiting what is missing:** ask about incentives, land deals and financing to attract grocers, credit unions and local businesses. These are policy options, not results established by the studies above.
+- **Limiting clusters:** local governments have used zoning to limit concentrations of payday lenders. Legal scholar Sheila Foster cautioned in 2014 that reducing nearby outlets may not protect borrowers and can reduce competition without creating affordable alternatives. [12]
+- **Public hearings:** ask which proposals require a hearing under your city's rules and how residents can take part.
 - **Advertising:** the Rudd Center has called on fast-food companies to end disproportionate marketing of unhealthy food to Black and Hispanic youth. [13]
 
-### The bottom line
+### What residents should be able to expect
 
 Nobody is saying people can't buy a burger. Residents deserve useful choices, fairly priced services and a say in public decisions about their neighborhood. The test is what a policy changes for the people who live and work there.
 
@@ -85,7 +85,7 @@ Nobody is saying people can't buy a burger. Residents deserve useful choices, fa
 ## Resources: United States
 
 - [UConn Rudd Center for Food Policy and Health](https://uconnruddcenter.org/)
-- [Food swamps study (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5708005/)
+- [Food swamps study (2017)](https://www.mdpi.com/1660-4601/14/11/1366)
 - [New America: Mapping Financial Opportunity (2017)](https://www.newamerica.org/family-centered-social-policy/press-releases/mapping-financial-opportunity-project-shows-poor-and-black-communities-have-fewer-financial-service-providers/)
 - [National Credit Union Administration: find a credit union](https://mapping.ncua.gov/)
 
@@ -95,33 +95,35 @@ Research links neighborhoods crowded with fast food to higher obesity rates acro
 
 ## Receipts
 
-1. Cooksey-Stowers, Schwartz and Brownell, "Food Swamps Predict Obesity Rates Better Than Food Deserts in the United States," *Int. J. Environ. Res. Public Health* 14:1366, 2017. https://pmc.ncbi.nlm.nih.gov/articles/PMC5708005/
-2. Duke Social Equity, quoting Kristen Cooksey Stowers. https://socialequity.duke.edu/?p=9139
+1. Cooksey-Stowers, Schwartz and Brownell, "Food Swamps Predict Obesity Rates Better Than Food Deserts in the United States," *Int. J. Environ. Res. Public Health* 14:1366, 2017. https://www.mdpi.com/1660-4601/14/11/1366
+2. (removed December 1; the Duke page could not be retrieved and the paraphrase was deleted)
 3. UConn Today, June 17, 2021, on the Rudd Center's Fast Food FACTS 2021 (2019 data). https://today.uconn.edu/?p=174116
 4. UConn Rudd Center, January 2019 report on targeted food advertising (2017 data). https://today.uconn.edu/?p=145184
 5. (removed in Revision B; the 1 percent figure was not re-verified)
-6. Jacob William Faber, "Segregation and the Cost of Money: Race, Poverty, and the Prevalence of Alternative Financial Institutions," *Social Forces* 98(2), 2019, 817-846. https://muse.jhu.edu/article/748278/pdf
+6. Jacob William Faber, "Segregation and the Cost of Money: Race, Poverty, and the Prevalence of Alternative Financial Institutions," *Social Forces* 98(2), 2019, 817-846. https://muse.jhu.edu/article/748278/pdf (readable author copy: https://ipums.org/sites/www.ipums.org/files/faber.pdf)
 7. New America, Mapping Financial Opportunity, February 23, 2017. https://www.newamerica.org/family-centered-social-policy/press-releases/mapping-financial-opportunity-project-shows-poor-and-black-communities-have-fewer-financial-service-providers/
 8. Sturm and Hattori, Diet and Obesity in Los Angeles County 2007-2012: Is there a measurable effect of the 2008 Fast-Food Ban?, Social Science & Medicine 133 (2015), 205-211. https://pmc.ncbi.nlm.nih.gov/articles/PMC4410074/
 9. RAND, October 6, 2009. https://www.rand.org/news/press/2009/10/06.html
 10. (removed in Revision B; secondary source)
-11. Planetizen, citing The New York Times, August 2008. https://planetizen.com/node/34561
-12. Sheila R. Foster, "Breaking Up Payday: Anti-agglomeration Zoning and Consumer Welfare," Ohio State Law Journal. https://kb.osu.edu/server/api/core/bitstreams/b67de92d-b772-50f6-b64f-63e39d88f711/content
+11. (removed December 1; the incentive example was not recovered)
+12. Sheila R. Foster, Breaking Up Payday: Anti-Agglomeration Zoning & Consumer Welfare, 75 Ohio State Law Journal 57 (2014). https://ir.lawnet.fordham.edu/faculty_scholarship/522/
 13. APHA, August 20, 2021, on Fast Food FACTS 2021 recommendations. https://www.apha.org/publications/public-health-newswire/public-health-newswire/articles/2021/08/20/fast-food
-14. Small, Akhavan, Torres and Wang, "Banks, alternative institutions and the spatial-temporal ecology of racial inequality in US cities," *Nature Human Behaviour* 5, 2021, 1622-1628. https://pubmed.ncbi.nlm.nih.gov/34226709/
+14. Small, Akhavan, Torres and Wang, "Banks, alternative institutions and the spatial-temporal ecology of racial inequality in US cities," *Nature Human Behaviour* 5, 2021, 1622-1628. https://www.nature.com/articles/s41562-021-01153-1
 15. Howard Center for Investigative Journalism, "Mega Billions: The great lottery wealth transfer," 2022. https://cnsmaryland.org/2022/07/01/state-lotteries-transfer-wealth/
 
 ## Sources
 
-- Preferred visual source link (same as receipt 1): https://pmc.ncbi.nlm.nih.gov/articles/PMC5708005/
+- Preferred visual source link (same as receipt 1): https://www.mdpi.com/1660-4601/14/11/1366
 
 ## Facebook: English
 
 Why does one neighborhood get a grocery store and a credit union, and another get fast food and a payday lender?
 
-Research found that places where fast-food and junk-food outlets far outnumber healthier options predict adult obesity rates better than places without a grocery store. In 2019, Black youth saw 75 percent more fast-food TV ads than white youth. And studies find check cashers and payday lenders more common, and banks less common, in Black and non-white neighborhoods.
+A 2017 county-level study found that food-swamp measures predicted adult obesity rates better than food-desert measures. That is an association across places, not a diagnosis of any resident. In 2019, Black youth saw 75 percent more fast-food TV ads than white youth.
 
-What opens on your block depends on lenders, companies and city rules. Start with your planning office: ask what is allowed at a specific address, whether there is a hearing, and what the city does to attract grocers and credit unions.
+Separate studies found racial differences in access to banks, check cashers and payday lenders. They do not prove every neighborhood faces the same mix.
+
+Ask your planning office what is allowed at a specific address, whether a hearing is required, and what the city does to attract grocers and affordable financial services.
 
 https://themissingseat.org/food-swamps-payday-lenders-why-allowed.html
 
@@ -129,9 +131,11 @@ https://themissingseat.org/food-swamps-payday-lenders-why-allowed.html
 
 Why does our corner get the fryer and the payday lender?
 
-Places crowded with fast food predict obesity rates better than places without a grocery store. In 2019, Black youth saw 75 percent more fast-food TV ads than white youth. Studies find payday lenders more common, and banks less common, in Black neighborhoods.
+A 2017 study linked food-swamp measures to county obesity rates. It did not establish what caused any individual's weight. In 2019, Black youth saw 75 percent more fast-food TV ads than white youth.
 
-Ask your planning office what can open on your block, and what the city does to attract grocers and credit unions.
+Separate studies found racial differences in access to banks and alternative financial services.
+
+Ask your planning office what can open on your block, whether there is a hearing, and what the city does to expand affordable choices.
 
 https://themissingseat.org/food-swamps-payday-lenders-why-allowed.html
 
@@ -147,3 +151,7 @@ Applied verbatim from GP's November 28 review (`TMS_GP_FOOD_SWAMPS_INDEPENDENT_R
 - "What has been tried": RAND and the 2015 evaluation restated per GP's findings 2 and 3; the old receipt 10 (Governing) removed; tools labeled as options, not proven fixes.
 - Short Version, Seat Summary (other sentences), Pull Up A Chair ("Compare before you borrow"), NCUA resource, excerpt, visual metadata, and new literal Facebook/Instagram copy.
 - The "why it's allowed / in most places nothing stops it" claim is removed, not sourced.
+
+## G7 corrections applied (Claude, December 1, 2026)
+
+All nine exact corrections and both literal social strings from `TMS_GP_FOOD_SWAMPS_REVISION_B_REVIEW_2026-12-01.md` (reviewed blob ee126bed) applied verbatim: Short Version first sentence; Duke paraphrase and receipt 2 deleted; financial-services opening; Recruiting bullet, LA citation [11]→[8], receipt 11 removed; Limiting clusters bullet and receipt 12; heading "What residents should be able to expect" and Public hearings bullet; Facebook and Instagram replaced; photo_fallback_reason; MDPI link for receipt 1, preferred_source_link, Sources and Resource; receipt 14 Nature link; Faber alternative copy on receipt 6. No other wording changed. Under the review rule this package is cleared; no new GP loop.

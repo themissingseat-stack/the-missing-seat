@@ -5,8 +5,8 @@
 - Author: Jansen
 - Originally drafted: October 25, 2026
 - Refreshed by author: November 15, 2026
-- Status: Gate 1 and Gate 2 PASS November 15, 2026 (fifth independent pass); unpublished; release-day checks pending (article link, eCFR browser links, Seat Status label, live-site check).
-- Slug: `before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance`
+- Status: Gate 1 and Gate 2 PASS November 15, 2026 (fifth independent pass); release-day checks done December 2, 2026 (Claude editorial); release moved to December 3 because two current stories took December 2. NOT RELEASED.
+- Slug: before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance
 - Filename: `before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance.html`
 - Territory: People & Opportunity; Solutions & Participation; Power & Accountability
 - Topic: Health & Care; Patient Rights; Economic Fairness
@@ -15,7 +15,21 @@
 - Seat Status: Seat At Risk
 - Theme: Tax-exempt hospital obligations, usable information and assistance before repayment decisions
 - Excerpt: A payment plan divides a bill. Financial assistance may reduce it. Before agreeing how to pay, ask which decision the hospital has actually made, and note the federal timing rules that apply to covered nonprofit hospitals.
-- Image concept: Clearly labeled illustration of a kitchen table with a blank hospital-bill envelope and a financial-assistance folder. No real medical information, invented patient photograph, hospital logo, readable fake debt amount or implied documentary scene. Alt text must describe the final asset accurately. Image remains a concept.
+- Seat Status note: Seat At Risk is an approved value.
+
+## Prospective visual metadata
+
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline Before You Agree to a Hospital Payment Plan, Ask About Financial Assistance.
+- preferred_source_link: https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4
+- photo_fallback_reason: The earlier image concept was a staged illustration; a real patient or hospital photo would expose identifiable people or imply a documentary scene. Cream card.
 
 ## The Short Version
 
@@ -27,7 +41,7 @@ What you can do: Before agreeing to a payment plan, ask for the hospital's finan
 
 Based on: IRS section 501(r) guidance reviewed by the IRS in July 2026, the federal regulations as published on eCFR through November 12, 2026, the Consumer Financial Protection Bureau's guidance last reviewed October 28, 2026, Stanford Health Care's current public policy, and a May 11, 2026 KFF Health News and Minnesota Star Tribune investigation.
 
-## Full editorial
+## Website editorial
 
 The envelope arrives after the treatment, when a person is trying to get back to work, recover at home or help someone else recover. The amount is more than the household can comfortably pay, and a monthly payment may look like the only practical answer.
 
@@ -35,15 +49,15 @@ Sometimes a payment plan is the right tool. But dividing a bill into installment
 
 ### Assistance is a condition of a federal tax status
 
-Federal rules for hospitals recognized under section 501(c)(3) include a written financial assistance policy. The IRS explains that section 501(r) applies facility by facility, and that failing to meet its requirements can put a hospital organization's exemption at risk. This is not a claim that every hospital is a nonprofit or that every patient receives the same discount. To find out whether your hospital is covered, ask its billing office whether the hospital facility is a 501(c)(3) tax-exempt organization. Hospitals that are not 501(c)(3) organizations, such as for-profit hospitals, are outside these rules, though state law or their own policies may offer help. In this article, a covered hospital means one that must follow these rules. [1]
+Federal rules for hospitals recognized under section 501(c)(3) include a written financial assistance policy. The IRS explains that section 501(r) applies facility by facility, and that failing to meet its requirements can put a hospital organization's exemption at risk. To find out whether your hospital is covered, ask its billing office whether the hospital facility is a 501(c)(3) tax-exempt organization. Hospitals that are not 501(c)(3) organizations, such as for-profit hospitals, are outside these rules, though state law or their own policies may offer help. In this article, a covered hospital means one that must follow these rules. [1]
 
-The policy has to say who is eligible and whether help means free or discounted care, how charges are calculated and how to apply. It must also list any providers other than the hospital that deliver emergency or medically necessary care in the facility, and say which of them the policy covers. [2] That list matters because one hospital stay can produce several bills. Stanford Health Care's policy is one example: it states that services from a physician who is not on its covered-provider list are not covered by the policy. [9] An approval from the hospital therefore should not be assumed to erase every separately billed professional charge, and a bill from an uncovered provider is not proof that the hospital's decision meant nothing.
+The policy has to say who is eligible and whether help means free or discounted care, how charges are calculated and how to apply. It must also list any providers other than the hospital that deliver emergency or medically necessary care in the facility, and say which of them the policy covers. [2] That list matters because one hospital stay can produce several bills. Stanford Health Care's policy is one example: it states that services from a physician who is not on its covered-provider list are not covered by the policy. [9] An approval from the hospital therefore should not be assumed to erase every separately billed professional charge.
 
 The public has a stake because these are conditions of a federal tax status. Under the regulation, a hospital has established its policy only if an authorized body of the hospital facility adopted it and the facility implemented it, and implementing means consistently carrying it out. [3]
 
 ### Having insurance does not settle the question
 
-Some people assume assistance is only for the uninsured. Stanford's public page describes help for uninsured patients and for insured patients with high medical costs. For insured patients it requires family income at or below 400 percent of the federal poverty guidelines (for a household of four, Stanford's table shows $132,000) plus annual out-of-pocket costs at Stanford above a set share of income, which the policy defines as 10 percent. The policy document shows a March 2025 approval date. [4][9] Those are one California system's terms, not a national standard or a promise that any applicant will qualify.
+Some people assume assistance is only for the uninsured. Stanford's public page describes help for uninsured patients and for insured patients with high medical costs. For insured patients it requires family income at or below 400 percent of the federal poverty guidelines (for a household of four, Stanford's table shows $132,000) plus annual out-of-pocket costs at Stanford above a set share of income, which the policy defines as 10 percent. The policy document shows a March 2025 approval date. [4][9] Those are one California system's terms.
 
 Eligibility rules differ sharply elsewhere. A KFF Health News and Minnesota Star Tribune investigation published May 11, 2026 found that some Minnesota hospitals give free care to households earning up to $47,000 a year while others cap it near $15,000, and that many require detailed documents such as bank statements, retirement accounts and mortgage papers. The reporters wrote that similar variation exists nationwide, citing KFF Health News's earlier reporting and other researchers. [7] That is regional reporting, not a measurement of every state or of Stanford. It does explain why a patient should read the actual criteria at their own hospital instead of assuming the answer from an income level or an insurance card.
 
@@ -59,11 +73,11 @@ Two clocks matter, and both start with the first billing statement you receive a
 
 An application also stops the clock on collections. If a covered hospital receives your application during the application period, it must not start, or take further action on, extraordinary collection actions until it has decided whether you are eligible or, if your application is incomplete, until you fail to answer its request for the missing items within a reasonable time. That is the main reason to apply early. [10] These are federal minimums for covered facilities, and a hospital's own policy or state law may offer more. Applying does not freeze every ordinary bill or collection letter, and a court deadline keeps running independently. If legal papers arrive, do not wait for the hospital's decision.
 
-A fair objection is that hospitals need revenue, verification takes staff time and not everyone who asks will qualify. Hospital officials quoted in the Minnesota investigation said it is unfair to expect them to solve an affordability problem when many facilities are financially strained, and the Minnesota Hospital Association said no amount of charity care from hospitals will ever fully meet the need. [7] In our view, clear instructions also serve the hospital: they can cut incomplete applications and keep a request for help separate from a dispute over whether a service was billed correctly.
+Hospital officials in the Minnesota investigation said many facilities are financially strained and charity care alone cannot meet the need. [7] Clear instructions serve the hospital too: they cut incomplete applications and keep a request for help separate from a billing dispute.
 
 ### Who holds the power
 
-Patients who qualify benefit when the amount they owe reflects the policy. Hospital boards and billing departments hold the authority to make that happen within the rules. Patients and caregivers carry the work of applying and responding, often during recovery. Our view, as a recommendation rather than a finding, is that hospitals should put the assistance route beside payment instructions, explain a denial against the actual criteria, and publish privacy-protected counts of applications, decisions and relief applied.
+Patients who qualify benefit when the amount they owe reflects the policy. Hospital boards and billing departments hold the authority to make that happen within the rules. Patients and caregivers carry the work of applying and responding, often during recovery. Hospitals should put the assistance route beside payment instructions, explain a denial against the actual criteria, and publish privacy-protected counts of applications, decisions and relief applied.
 
 ## Pull Up A Chair
 
@@ -80,7 +94,7 @@ If the answer is a payment plan, ask whether assistance eligibility has been ass
 - IRS overview of section 501(r) requirements for 501(c)(3) hospitals: https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r
 - IRS on billing and collections, including the 120-day and 240-day periods: https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6
 - CFPB guidance on medical bills you cannot pay: https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-a-medical-bill-en-2125/
-- Your own state attorney general, health department or insurance department may offer additional charity care protections or complaint routes. Rules differ by state; this article does not survey them.
+- Your own state attorney general, health department or insurance department may offer additional charity care protections or complaint routes. Rules differ by state.
 
 ## Seat Summary
 
@@ -124,7 +138,11 @@ Before you commit a strained budget to a monthly payment, get the hospital's wri
 
 Checked November 15, 2026. Every receipt was opened or read that day, except the original KFF Health News page (read through a Connecticut Public republication); the body counted as editorial plus Pull Up A Chair is about 1,400 words (editorial alone is shorter); the two eCFR sections were read through the eCFR API because the website URL was blocked by a bot-check from this environment, so the browser link destinations remain to be confirmed by the independent reviewer. The IRS pages show July 2026 review dates, the eCFR data was current through November 12, 2026 and the CFPB page shows an October 28, 2026 review date. This is an evergreen service and accountability piece, not a new law. The opening describes a common situation without an interview or invented quotation. Requirements apply to covered 501(c)(3) hospital facilities only. No universal income threshold, universal coverage of professional bills, automatic debt cancellation, guaranteed eligibility, measured approval rate or hospital misconduct is claimed. Stanford's terms are one example; the Minnesota findings are regional reporting. We have not measured Stanford's approval rate or interviewed its applicants, and a published policy shows an available route, not that every applicant gets help. This article does not accuse any named hospital of hiding assistance or identify an amount wrongly collected. A Health Affairs national study on not-for-profit hospital financial assistance (2026) appeared in search results but could not be opened, so it is not used. The CFPB page now discusses credit reporting; this article does not rely on that discussion.
 
-## Facebook version
+## Sources
+
+- Preferred visual source link (receipt 2): https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4
+
+## Facebook: English
 
 A monthly hospital payment may help a budget. It does not tell you whether financial assistance should reduce the bill first.
 
@@ -136,7 +154,7 @@ Federal rules also set minimum waiting periods before a covered hospital can sue
 
 Before you agree to a plan, ask the hospital for its written answer on assistance. [article link]
 
-## Instagram version
+## Instagram: English
 
 A hospital payment plan and financial assistance answer different questions.
 
@@ -167,3 +185,12 @@ Gate 1 (evidence): PASS, November 15, 2026, after three review passes whose fixe
 Gate 2 (hostile reader and Regular Joe): PASS, November 15, 2026. Editorial plus Pull Up A Chair about 1,430 words; no dashes; Instagram about 925 characters. Voice: kept plain, no slogan endings.
 
 Gate 3: not started. Not live, not committed, not verified.
+
+## Release-day check, December 2, 2026 (Claude editorial)
+
+- Links: all eight source URLs return HTTP 200 on December 2, including both eCFR browser links (the November 15 open item). eCFR versioner shows no amendment to 26 CFR 1.501(r)-4 since 2016; 501(r) rules unchanged. No late news changes a factual statement.
+- Seat Status: Seat At Risk, approved value.
+- Duplicate check: no live page on hospital financial assistance (repository HTML checked December 2).
+- Visual: staged illustration concept dropped; v1 cream card.
+- Substitution check (voice rule, December 1), Claude editorial: no substitution of the author's argument found. Six defensive passages removed or tightened (no new facts): "This is not a claim that every hospital is a nonprofit..."; "a bill from an uncovered provider is not proof..."; "not a national standard or a promise..."; the opposing-view paragraph cut from three sentences to one plus the hospital-benefit line; "as a recommendation rather than a finding"; "this article does not survey them." These are reviewer corrections without new facts; no new review loop.
+- Still on release day: add Canonical URL and Published, replace [article link] in Facebook and Instagram, Gate 3.

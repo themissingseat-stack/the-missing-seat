@@ -200,3 +200,13 @@ Gate 3: not started. Not live, not committed, not verified.
 - Visual: staged illustration concept dropped; v1 cream card.
 - Substitution check (voice rule, December 1), Claude editorial: no substitution of the author's argument found. Six defensive passages removed or tightened (no new facts): "This is not a claim that every hospital is a nonprofit..."; "a bill from an uncovered provider is not proof..."; "not a national standard or a promise..."; the opposing-view paragraph cut from three sentences to one plus the hospital-benefit line; "as a recommendation rather than a finding"; "this article does not survey them." These are reviewer corrections without new facts; no new review loop.
 - Still on release day: add Canonical URL and Published, replace [article link] in Facebook and Instagram, Gate 3.
+
+## Release record
+
+- Gate 1: PASS (November 15, 2026; see Review records)
+- Gate 2: PASS (November 15, 2026; substitution check by Claude editorial December 2)
+- Website commit: 3c8384d on main, December 3, 2026
+
+## Gate 3, December 3, 2026
+
+Gate 3: PASS. https://themissingseat.org/before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance.html returned HTTP 200 on December 3, 2026, with the article text present. Homepage, stories page, Work & Economic Fairness topic page, feed.xml and sitemap.xml list the story. No Buffer actions by the editorial thread.

@@ -5,8 +5,10 @@
 - Author: Jansen
 - Originally drafted: October 25, 2026
 - Refreshed by author: November 15, 2026
-- Status: Gate 1 and Gate 2 PASS November 15, 2026 (fifth independent pass); release-day checks done December 2, 2026 (Claude editorial); release moved to December 3 because two current stories took December 2. NOT RELEASED.
+- Status: Gate 1 and Gate 2 PASS November 15, 2026 (fifth independent pass); release-day checks done December 2, 2026 (Claude editorial); released December 3, 2026.
 - Slug: before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance
+- Canonical URL: https://themissingseat.org/before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance.html
+- Published: December 3, 2026
 - Filename: `before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance.html`
 - Territory: People & Opportunity; Solutions & Participation; Power & Accountability
 - Topic: Health & Care; Patient Rights; Economic Fairness
@@ -152,7 +154,9 @@ Having insurance does not necessarily rule you out, and a 2026 Minnesota investi
 
 Federal rules also set minimum waiting periods before a covered hospital can sue, garnish wages or report a bill to credit agencies. Find the date of your first bill after discharge and count 240 days for the application window. Once a covered hospital has your application, it must pause those collection actions while it decides, but court deadlines still run.
 
-Before you agree to a plan, ask the hospital for its written answer on assistance. [article link]
+Before you agree to a plan, ask the hospital for its written answer on assistance.
+
+https://themissingseat.org/before-you-agree-to-a-hospital-payment-plan-ask-about-financial-assistance.html
 
 ## Instagram: English
 
@@ -166,7 +170,9 @@ Insurance does not automatically rule you out of assistance, and a 2026 Minnesot
 
 Note the date of your first bill after discharge. The application window runs at least 240 days from it, and a covered hospital must pause extraordinary collection actions, such as lawsuits or wage garnishment, once it has your application. Court deadlines keep running.
 
-Before agreeing to repayment terms, ask whether assistance has been assessed and what balance would remain if you are approved. Keep records. [article link]
+Before agreeing to repayment terms, ask whether assistance has been assessed and what balance would remain if you are approved. Keep records.
+
+Link in bio.
 
 ## Short social copy
 

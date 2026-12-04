@@ -4,29 +4,46 @@
 
 **Standing rules:** see [TMS_EDITORIAL_STANDARD.md](TMS_EDITORIAL_STANDARD.md), including the 2026-11-04 brand and article-endings standard. It supersedes conflicting generic-signoff instructions anywhere in this ledger.
 
-## UNFINISHED ONLY (single list; replaces any separate GP list) — updated December 4, 2026, 22:30 Berlin
+## UNFINISHED ONLY (single master list, editorial thread) — updated December 4, 2026, 23:00 Berlin
 
-Rule: when an item is done, delete it from this section and record it below. One list, kept by the editorial thread; GP and Claude social add items here, not in a second list.
+Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
-### Editorial thread (Claude)
-1. **Job Center** ("At One Job Center, People Could Wait Up to Three Days for an Interpreter.") — release December 6 (reminder set; package ready on PR #82).
-2. **Asperger piece** (PR #82, 90efb51) — Claude review, then release.
+### 1. Active commissions (current or date-bound; go first)
+- **Job Center** — release December 6 (Claude editorial; ready on PR #82).
+- **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
+- **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
+- **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
+- **Spain** — GP, after official results; cut to about 1,800 words.
+- **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
 
-### GP
-3. **Child-abuse series Part 5** — GP drafts (the Texas cases, RAINN, German law, the store illustration move here from Part 4).
-4. **Child-abuse series Parts 1 to 3** — not yet on PR #82; the writing thread hands them over, GP applies its two open fixes (the survivor line in Editorial One; label the figures in Editorial Three as federal sentencing data), then Claude editorial releases. Part 4 is live (December 4).
-5. **Learned Permission** (film piece) and **Black Judges** — in "Drafts v2"; GP owes the Gate 1 items. Note for the duplicate check: "The Robe Doesn't Erase What the Judge Knows" is already live.
-6. **Nolan Wells** — GP recovers the package, updates court and hearing status, then review.
-7. **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.
-8. **Gross/net/real** — GP: complete calculations.
-9. **Spain** — GP: after official results; cut to about 1,800 words.
-10. **Race-media knowledge series** (four briefs, PR #82 research folder, December 3) — briefs only; writing not started.
+### 2. Unfinished drafts (written, not cleared)
+- **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair; release together. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
+- **Black judges: three texts** — "You See Black Judges on TV. Who Decides Your Case?" (Six New Topics), the Drafts v2 piece, and the live "The Robe Doesn't Erase What the Judge Knows." Overlap check across all three before anything moves; at most one new piece.
+- **We're Allowed to Talk About This** (violence, "Black-on-Black", Chicago; Six New Topics) — this is GP's "Neighborhoods" and "racial stereotypes about violence" item; no separate draft. Check against the live "Black-on-Black Crime: Naming the Violence Without Hiding Its History."
+- **They Did Fight** (Six New Topics) — unreviewed.
+- **Free Agents** (Six New Topics) — unreviewed.
+- **Asperger piece** (PR #82, 90efb51) — Claude review, then release.
+- **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.
+- **NIH cancellations / Black communities' trust** — working title "They Asked Black Communities to Trust the Research. Then They Cut It Off."; records to recover (continuation inventory).
+- **Democrats/household promises and fast household relief** (two PR #82 drafts, November 23) — evidence refresh; check overlap with the live "The Blue Wave Won Congress. Now Show America What That Victory Is Worth." (GP's "Majority" item, to confirm).
+- **Supreme Court accountability** (PR #82 draft; Library original read November 25) — refresh against the live Reconstruction pieces.
+- **Coalition voices** (main: editorial-packages/TMS_2026_COALITION_VOICES_INFLUENCE_ACCOUNTABILITY_PRIORITY_2026-11-16.md) — refresh before release; do not duplicate.
 
-### Claude social (posts not yet marked as sent in TMS_INBOX)
-11. Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Social thread: mark each as sent in TMS_INBOX; this line shrinks as you do.
+### 3. Reserve (cleared, held for gaps)
+- GP to name the three reserve pieces here with their package paths; the editorial thread could not identify them from the repository. Until then the permanent cleared-reserve fallback applies as written in the queue rules.
+
+### 4. Ideas (no draft yet)
+- **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
+- **Racial stigma in America and Europe vs. experiences in Africa** — Jansen's starting hypothesis (continuation inventory); idea only.
+
+### Social posts not yet marked as sent (Claude social)
+- Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Mark each as sent in TMS_INBOX.
+
+### To confirm with GP
+- "Nvidia" on GP's list: the AI profits/public costs piece (November 26) and Law and Order (December 4, Huang and the H200 deal) are live. GP to say whether anything else is meant.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30).
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26).
 
 ## November 29 reconciliation (Claude editorial thread)
 

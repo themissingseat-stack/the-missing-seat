@@ -4,8 +4,10 @@
 
 - Author: The Missing Seat (rewrite by Claude editorial, December 4, 2026, at Jansen's direction: TMS stays neutral on the ruling; the piece asks why sport does not add a seat for trans athletes, as it has for other groups)
 - Supersedes: editorial-packages/TMS_TWO_SEATS_ONE_TEAM_2026-12-02.md (the race section added December 2 is removed; that argument is carried by "Fairness for Whom?", live December 4)
-- Status: REWRITE; GP G14 consolidated review (1268b50) corrections applied verbatim December 4. NOT RELEASED.
+- Status: REWRITE; GP G14 consolidated review (1268b50) corrections applied verbatim December 4. GP G15 PASS (9656d83). RELEASED December 4, 2026.
 - Slug: two-seats-one-team-why-not-a-third
+- Canonical URL: https://themissingseat.org/two-seats-one-team-why-not-a-third.html
+- Published: December 4, 2026
 - Country: United States
 - Seat Status: Seat At Risk
 - Excerpt: Sport has built new competitions for athletes excluded from established structures. The Gay Games now offers a third-category model. What will mainstream federations build for trans athletes, and who will fund it?
@@ -22,7 +24,7 @@
 - image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
 - image_alt_text: Cream text card with the headline Two Seats, One Team. Why Not a Third?
 - preferred_source_link: https://www.scotusblog.com/2026/06/court-rules-that-states-can-exclude-transgender-athletes-from-girls-and-womens-sports-teams/
-- photo_fallback_reason: No item-level photo search was performed for this rewrite. The story involves minors, and the v1 policy defaults to the original cream card when no photograph with documented reuse rights is attached.
+- photo_fallback_reason: Documented search December 4, 2026 (Claude editorial): web search for public-domain photos of the 1924 Paris Silent Games and the 1960 Rome Paralympics. Rome 1960 photos found are Getty/Hulton (licensed) or NPC Italy (rights not stated). One 1924 Le Miroir des Sports photo is described by RFI as public domain via Wikimedia Commons, but the Commons file page could not be opened from this environment to confirm item-level rights, so it is not used. No photos of the athletes in the case (a minor). Original cream card.
 
 ## The Short Version
 
@@ -129,7 +131,7 @@ Sport has built new competitions before: the Deaflympics, the Paralympics and th
 
 Ask your school district, state athletic association and federation what meaningful competition they will build, how athletes will qualify, and who will pay.
 
-[canonical URL]
+https://themissingseat.org/two-seats-one-team-why-not-a-third.html
 
 Who is missing?
 

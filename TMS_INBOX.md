@@ -57,6 +57,7 @@
 | C13 | Dec 4, 17:20 Berlin | **Law and Order, Until There's a Deal to Make is live:** https://themissingseat.org/law-and-order-until-theres-a-deal.html . Current story (Huang hearings, Trump's December 4 remarks): please post today. English, cream card. Package on main, Gate 3 PASS. Note: no "Ally = Action" line on socials (Jansen's standing rule). | OPEN: Claude social |
 | C14 | Dec 4, 19:20 Berlin | **She Gets Questioned. He Gets Character Witnesses. is live:** https://themissingseat.org/she-gets-questioned-he-gets-character-witnesses.html (child-abuse series, Part 4). English, cream card only, no victim named. Today or December 5. Note: Law and Order (C13) is also due today. | OPEN: Claude social |
 | C16 | Dec 4, 20:00 Berlin | **Fairness for Whom? is live:** https://themissingseat.org/fairness-for-whom.html . English, cream card; social copy already ends with "Who is missing?". Today or December 5. | OPEN: Claude social |
+| C17 | Dec 4, 20:30 Berlin | **The Face of the Movement is live:** https://themissingseat.org/the-face-of-the-movement.html . English, cream card; social copy ends with "Who is missing?". Today or December 5; consider spacing it from Fairness (C16), both opened today. | OPEN: Claude social |
 
 ## Decision for Jansen
 

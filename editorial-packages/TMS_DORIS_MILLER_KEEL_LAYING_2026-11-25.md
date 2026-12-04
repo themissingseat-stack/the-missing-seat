@@ -8,6 +8,8 @@
 - Release timing: December 4 or 5, 2026, around the keel-laying. Before release, check that the ceremony happened or is still on schedule.
 - Location: United States
 - Slug: doris-miller-keeps-his-carrier
+- Canonical URL: https://themissingseat.org/doris-miller-keeps-his-carrier.html
+- Published: December 4, 2026
 - Seat affected: Black service members whose heroism was recognized late, and the public record of who gets honored
 - Seat status: Seat Denied
 - Excerpt: The Navy kept Doris Miller's name on its newest carrier after reported talk of renaming it. The Medal of Honor his supporters have sought since 2001 is still waiting on Congress and the president.

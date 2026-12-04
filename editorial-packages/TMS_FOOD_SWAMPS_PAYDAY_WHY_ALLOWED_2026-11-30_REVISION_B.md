@@ -4,12 +4,14 @@
 
 - Author: Jansen Bowden / The Missing Seat
 - Draft: Claude, November 25, 2026; Revision B by Claude, November 30, 2026, applying GP's November 28 review
-- Status: REVISION B, GP G7 corrections applied verbatim December 1, 2026 / CLEARED FOR RELEASE / NOT RELEASED
+- Status: REVISION B, GP G7 corrections applied verbatim December 1, 2026 / CLEARED FOR RELEASE; GP G11 voice review deletions applied December 4
 - Country: US
 - Slug: food-swamps-payday-lenders-why-allowed
 - Seat affected: Residents of low-income and Black neighborhoods whose blocks offer few affordable choices for groceries and everyday financial services
 - Seat status: Seat At Risk
-- Excerpt: Research links neighborhoods crowded with fast food to higher obesity rates, and finds check cashers and payday lenders more common in Black neighborhoods. Who decides what opens on your block?
+- Excerpt: A county-level study links food-swamp measures to adult obesity rates, and a national study found alternative financial services unevenly present between white and non-white neighborhoods. Who decides what opens on your block?
+- Canonical URL: https://themissingseat.org/food-swamps-payday-lenders-why-allowed.html
+- Published: December 4, 2026
 
 ## Prospective visual metadata
 
@@ -43,8 +45,6 @@ Taste alone cannot explain which businesses get financed, approved and advertise
 
 For years, the problem was described as a "food desert," an area with poor access to a grocery store. Researchers at the University of Connecticut's Rudd Center looked at something else. In a 2017 national study, the share of fast-food and junk-food outlets relative to healthier options, which they call a "food swamp," predicted county adult obesity rates better than food-desert measures did. [1] That is a statistical association across places. It does not tell us what any one person eats, and it does not prove the neighborhood caused anyone's weight.
 
-That matters for how we talk about the businesses on the corner. A locally owned restaurant, a franchise or a corner store can provide wages, ownership and needed services. Selling fried food does not make a business extractive, and a sit-down restaurant is not automatically healthier or more locally owned.
-
 ### The ads reach some kids more than others
 
 In 2019, fast-food companies spent $5 billion on advertising, according to the Rudd Center's Fast Food FACTS report, published in 2021. The same report found that Black youth saw 75 percent more fast-food TV ads than white youth that year. [3] Those are TV exposure figures from 2019, not a measure of all advertising today. In 2017, unhealthy products made up 86 percent of food advertising spending on Black-targeted TV programming, the Rudd Center reported in 2019. [4]
@@ -73,7 +73,7 @@ Cities have proposed or adopted other tools. These are options to ask about, not
 
 ### What residents should be able to expect
 
-Nobody is saying people can't buy a burger. Residents deserve useful choices, fairly priced services and a say in public decisions about their neighborhood. The test is what a policy changes for the people who live and work there.
+Residents deserve useful choices, fairly priced services and a say in public decisions about their neighborhood. The test is what a policy changes for the people who live and work there.
 
 ## Pull Up A Chair
 
@@ -155,3 +155,8 @@ Applied verbatim from GP's November 28 review (`TMS_GP_FOOD_SWAMPS_INDEPENDENT_R
 ## G7 corrections applied (Claude, December 1, 2026)
 
 All nine exact corrections and both literal social strings from `TMS_GP_FOOD_SWAMPS_REVISION_B_REVIEW_2026-12-01.md` (reviewed blob ee126bed) applied verbatim: Short Version first sentence; Duke paraphrase and receipt 2 deleted; financial-services opening; Recruiting bullet, LA citation [11]→[8], receipt 11 removed; Limiting clusters bullet and receipt 12; heading "What residents should be able to expect" and Public hearings bullet; Facebook and Instagram replaced; photo_fallback_reason; MDPI link for receipt 1, preferred_source_link, Sources and Resource; receipt 14 Nature link; Faber alternative copy on receipt 6. No other wording changed. Under the review rule this package is cleared; no new GP loop.
+
+## G11 voice review applied (Claude editorial, December 4, 2026)
+
+GP's two exact deletions from TMS_GP_G11_VOICE_REVIEW_2026-12-04.md applied verbatim: the sentence "Nobody is saying people can't buy a burger." and the paragraph beginning "That matters for how we talk about the businesses on the corner." No other wording changed.
+- Excerpt aligned with GP's G7 body wording (county-level association; white and non-white neighborhoods); no new fact.

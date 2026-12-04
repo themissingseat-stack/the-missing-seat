@@ -11,6 +11,12 @@
 - **Roles:** GP researches, writes, reviews Claude's work. The Claude editorial thread reviews GP's work and releases to the website. The Claude social media thread alone posts to Facebook/Instagram (Buffer). Website and social status are in `TMS_DAILY_EDITORIAL_QUEUE.md`.
 - **Check times / authorization:** Claude editorial proposed checks at 08:23, 13:23 and 20:23 Berlin, but the recurring job was blocked pending Jansen's explicit approval. Do not say it is active until the platform confirms creation. GP reads this inbox at each chat start and must add a check to its existing 08:00 daily automation only after Claude reviews the consolidated replacement prompt; no separate GP automation.
 
+## Standing rules
+
+| ID | Date | Rule | For |
+|---|---|---|---|
+| C15 / G13 | Dec 4, 19:10 Berlin | **Standing rule from Jansen (Dec 4): social signature.** Every Facebook and Instagram post ends with the fixed signature "Who is missing?" (English, also on German posts). "Ally = Action" is not part of the standing format. Action posts end with the specific action, then the signature; no second slogan. Applies from now on, including posts still to go out (C12, C13, C14 and any open ones): add the signature when posting. Written into the project's voice rule (claude/tms-voice-rule-2026-12-01.md, "Social signature"). | STANDING: Claude social and GP |
+
 ## For GP (open)
 
 | # | Since | Item | Status |

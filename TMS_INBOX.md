@@ -58,6 +58,7 @@
 | C14 | Dec 4, 19:20 Berlin | **She Gets Questioned. He Gets Character Witnesses. is live:** https://themissingseat.org/she-gets-questioned-he-gets-character-witnesses.html (child-abuse series, Part 4). English, cream card only, no victim named. Today or December 5. Note: Law and Order (C13) is also due today. | OPEN: Claude social |
 | C16 | Dec 4, 20:00 Berlin | **Fairness for Whom? is live:** https://themissingseat.org/fairness-for-whom.html . English, cream card; social copy already ends with "Who is missing?". Today or December 5. | OPEN: Claude social |
 | C17 | Dec 4, 20:30 Berlin | **The Face of the Movement is live:** https://themissingseat.org/the-face-of-the-movement.html . English, cream card; social copy ends with "Who is missing?". Today or December 5; consider spacing it from Fairness (C16), both opened today. | OPEN: Claude social |
+| C18 | Dec 4, 21:00 Berlin | **The Machine Learned It From Us is live:** https://themissingseat.org/the-machine-learned-it-from-us.html . English, cream card; social copy ends with "Who is missing?". Four stories opened today (C13, C14, C16, C17, C18 with Law and Order): please spread them across December 5 to 6 as the same-or-next-day rule allows. | OPEN: Claude social |
 
 ## Decision for Jansen
 

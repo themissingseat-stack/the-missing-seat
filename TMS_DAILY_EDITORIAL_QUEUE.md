@@ -28,9 +28,9 @@ Current stories in the pipeline, in order: Gross, net, real: what is left of a r
 - **December 2 (released 01:05):** Iran's Women Do Not Need Permission to Have Rights; Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal. (GP author, Claude review, GP check G10; main 96401ec, HTTP 200.)
 - **December 2 (released 11:50):** Your Mother Is a Woman. Why Doesn't That Respect Extend to Other Women? (merged Claude + GP; GP review, Claude release review.)
 - **December 3 (moved from December 2), RELEASED 08:50 (main 3c8384d, HTTP 200):** [Before You Agree to a Hospital Payment Plan, Ask About Financial Assistance.](editorial-packages/TMS_HOSPITAL_ASSISTANCE_BEFORE_PAYMENT_PLAN_PUBLICATION_PACKAGE_2026-10-25.md) Gate 1/2 PASS November 15. Release-day checks by Claude: eCFR links, article link, Seat Status label, v1 visual metadata. Release-day checks done December 2 (links 200, eCFR unchanged, substitution check, cream card); moved because Iran and Afghanistan took December 2 (current stories first).
-- **December 3:** Why Does Our Corner Get the Fryer and the Payday Lender? (Food Swamps, Revision B with GP G7 corrections applied December 1). On hold: needs GP substitution check under the voice rule (inbox G11); release the same day GP answers.
+- **December 4, RELEASED (main 471a667):** Why Does Our Corner Get the Fryer and the Payday Lender? (GP G11 voice deletions applied.)
 - **December 6:** At One Job Center, People Could Wait Up to Three Days for an Interpreter. (GP G8 title applied December 1). Release-ready on PR #82.
-- **December 4 or 5:** Doris Miller (below).
+- **December 4, RELEASED (main 471a667):** Doris Miller Keeps His Carrier. He Is Still Waiting for His Medal. (Keel-laying December 5; H.R. 2335 unchanged.)
 
 Any new fact found in a release-day check goes back to GP before release.
 

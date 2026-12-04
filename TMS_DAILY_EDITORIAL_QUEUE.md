@@ -4,7 +4,7 @@
 
 **Standing rules:** see [TMS_EDITORIAL_STANDARD.md](TMS_EDITORIAL_STANDARD.md), including the 2026-11-04 brand and article-endings standard. It supersedes conflicting generic-signoff instructions anywhere in this ledger.
 
-## UNFINISHED ONLY (single master list, editorial thread) — updated December 4, 2026, 23:00 Berlin
+## UNFINISHED ONLY (single master list, editorial thread) — updated December 4, 2026, 22:10 Berlin (Judge Judy / Elliott intake)
 
 Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
@@ -18,11 +18,12 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
 
 ### 2. Unfinished drafts (written, not cleared)
-- **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
+- **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
 - **Black judges: three texts** — "You See Black Judges on TV. Who Decides Your Case?" (Six New Topics), the Drafts v2 piece, and the live "The Robe Doesn't Erase What the Judge Knows." Overlap check across all three before anything moves; at most one new piece.
 - **We're Allowed to Talk About This** (violence, "Black-on-Black", Chicago; Six New Topics) — this is GP's "Neighborhoods" and "racial stereotypes about violence" item; no separate draft. Check against the live "Black-on-Black Crime: Naming the Violence Without Hiding Its History."
+- **Judge Judy and Jane Elliott: Who Is Really on Trial?** (PR #82, editorial-packages/TMS_JUDGE_JUDY_JANE_ELLIOTT_2026-12-04.md; handoff TMS_JUDGE_JUDY_ELLIOTT_EIGHT_IDEA_HANDOFF_2026-12-04.md) — unfinished manuscript, both reviews outstanding. Absorbs overlapping ideas 4, 6 and 7 of the eight-idea inventory. Keep Jansen's two pull-quote candidates verbatim: "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads."
 - **They Did Fight** (Six New Topics) — unreviewed.
-- **Free Agents** (Six New Topics) — unreviewed.
+- **Free Agents** (Six New Topics) — unreviewed. Do not schedule next to "When an Exception Becomes an Excuse" (bucket 4).
 - **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.
 - **NIH cancellations / Black communities' trust** — working title "They Asked Black Communities to Trust the Research. Then They Cut It Off."; records to recover (continuation inventory).
 - **Democrats/household promises and fast household relief** (two PR #82 drafts, November 23) — evidence refresh; check overlap with the live "The Blue Wave Won Congress. Now Show America What That Victory Is Worth." (GP's "Majority" item, to confirm).
@@ -37,6 +38,10 @@ All three on main; each still needs its release-day checks before use (named by 
 
 ### 4. Ideas (no draft yet)
 - **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
+- **Manufactured Dependency: Who Closed the Other Roads?** (Judge Judy handoff, 02) — idea. Build on conduct, warnings, foreseeable consequences and rejected alternatives; proof of intent optional (voice rule); document intent where supported and keep it distinct from effects.
+- **The Privilege of Being Able to Fail** (handoff, 03) — idea. Must be reconciled with Learned Permission + Who Gets to Assume They'll Be Okay? (bucket 2) before any writing: merge or deliberately split, no duplicate.
+- **America Put Poverty on Trial, and Sold the Commercial Breaks** (handoff, 04) — idea. Research media effects and commercial incentives; do not assume causation.
+- **When an Exception Becomes an Excuse** (handoff, 05) — idea. Distinct from Free Agents; never scheduled side by side with it.
 - **Racial stigma in America and Europe vs. experiences in Africa** — Jansen's starting hypothesis (continuation inventory); idea only.
 
 ### Social posts not yet marked as sent (Claude social)

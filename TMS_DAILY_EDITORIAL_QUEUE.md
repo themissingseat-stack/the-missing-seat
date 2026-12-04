@@ -4,6 +4,30 @@
 
 **Standing rules:** see [TMS_EDITORIAL_STANDARD.md](TMS_EDITORIAL_STANDARD.md), including the 2026-11-04 brand and article-endings standard. It supersedes conflicting generic-signoff instructions anywhere in this ledger.
 
+## UNFINISHED ONLY (single list; replaces any separate GP list) — updated December 4, 2026, 22:30 Berlin
+
+Rule: when an item is done, delete it from this section and record it below. One list, kept by the editorial thread; GP and Claude social add items here, not in a second list.
+
+### Editorial thread (Claude)
+1. **Job Center** ("At One Job Center, People Could Wait Up to Three Days for an Interpreter.") — release December 6 (reminder set; package ready on PR #82).
+2. **Asperger piece** (PR #82, 90efb51) — Claude review, then release.
+
+### GP
+3. **Child-abuse series Part 5** — GP drafts (the Texas cases, RAINN, German law, the store illustration move here from Part 4).
+4. **Child-abuse series Parts 1 to 3** — not yet on PR #82; the writing thread hands them over, GP applies its two open fixes (the survivor line in Editorial One; label the figures in Editorial Three as federal sentencing data), then Claude editorial releases. Part 4 is live (December 4).
+5. **Learned Permission** (film piece) and **Black Judges** — in "Drafts v2"; GP owes the Gate 1 items. Note for the duplicate check: "The Robe Doesn't Erase What the Judge Knows" is already live.
+6. **Nolan Wells** — GP recovers the package, updates court and hearing status, then review.
+7. **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.
+8. **Gross/net/real** — GP: complete calculations.
+9. **Spain** — GP: after official results; cut to about 1,800 words.
+10. **Race-media knowledge series** (four briefs, PR #82 research folder, December 3) — briefs only; writing not started.
+
+### Claude social (posts not yet marked as sent in TMS_INBOX)
+11. Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Social thread: mark each as sent in TMS_INBOX; this line shrinks as you do.
+
+### Already done (do not re-list): released on the website
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30).
+
 ## November 29 reconciliation (Claude editorial thread)
 
 Since November 26 the Claude editorial thread reviews and releases website editorials (Jansen, November 26; see [PUBLISHER_STATUS.md](https://github.com/themissingseat-stack/tms-social-publisher/blob/main/PUBLISHER_STATUS.md)). Under Jansen's November 27 pace rule, more than one fully reviewed story may go live per day. All three pages below returned HTTP 200 again on November 29. Remove them from the unpublished reserve.

@@ -4,9 +4,10 @@
 
 - Author: Jansen / The Missing Seat
 - Completed: October 16, 2026; refreshed November 15, 2026; independent-review fixes applied November 16, 2026; title changed December 1, 2026 (GP G8)
-- Status: CLEARED FOR RELEASE (Gate 1/2 PASS, see Review records). NOT RELEASED.
+- Status: RELEASED December 6, 2026. GP G17 voice deletions applied verbatim.
 - Slug: at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter
 - Canonical URL: https://themissingseat.org/at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter.html
+- Published: December 6, 2026
 - Country: United States
 - Topic: Disability Rights; Work; Government Accountability
 - Seat Affected: Disabled job seekers using publicly funded employment and training services
@@ -59,7 +60,7 @@ What the department lacked, GAO found, was a written procedure for routinely ana
 
 Guidance is a second gap. Of the nine local areas GAO visited, seven said they knew the department's accessibility guidance and six had used it. But officials in five areas said they were not aware of or had not used its promising practices guide, a document of recommended approaches for job center staff. As of January 2026, the department had also taken that guide off its website to review it against the administration's priorities, with a return it had estimated for summer 2025, and had not put it back. The department does not evaluate how widely any of its accessibility guidance is known or used.
 
-GAO identified this as an oversight risk. It did not find that every center failed, and nothing here suggests officials meant to exclude anyone. A fair manager can say that no single accommodation works for everyone, and that is true: a workstation that suits a wheelchair user does nothing for an interpreter request. Staff need room to respond to the individual. That judgment works better when someone is clearly responsible for the arrangement and the person knows where to go if the first answer fails.
+GAO identified this as an oversight risk. Staff need room to respond to the individual. That judgment works better when someone is clearly responsible for the arrangement and the person knows where to go if the first answer fails.
 
 ### What Labor has agreed to, and what it has not
 
@@ -69,7 +70,7 @@ The department agreed to the second: a written procedure for routinely analyzing
 
 It disagreed with the first, which asks for more complete data on participants' disability types. GAO found that about 80,000 participants, 43 percent of those who reported a disability, did not report the type, and that completeness ranged from 2 percent to nearly 100 percent by state. The department said it does not require participants to disclose their disability type, that disclosure is voluntary, and that more technical assistance in states with nearly complete data could lead states to pressure people who would rather not answer. GAO replied that it does not propose requiring disclosure, that its recommendation points to states where data are less complete, and that the department could help states understand what their privacy rules allow. It added that, according to DOL officials, the department does not plan to target assistance to those states.
 
-Both concerns are reasonable. Health information is sensitive, and no one should be pushed to name a diagnosis to get help. But without some reliable picture, the department cannot easily see where access breaks down.
+Health information is sensitive, and no one should be pushed to name a diagnosis to get help. But without some reliable picture, the department cannot easily see where access breaks down.
 
 ### One rule change worth knowing
 
@@ -120,9 +121,6 @@ Ask your local center two things this month: who arranges access when I request 
 5. 29 CFR 38.69 (filing, 180 days), 38.72 (written Notice of Final Action within 90 days, 30 days to the Civil Rights Center) and 38.76 (no notice after 90 days, 120 days from original filing). https://www.ecfr.gov/current/title-29/part-38
 6. U.S. Department of Labor, final rule, Rescission of Affirmative Outreach Requirements for Recipients of WIOA Title I Financial Assistance, 91 FR 37309, Federal Register Doc. 2026-12645, published June 23, 2026, effective July 24, 2026. https://www.federalregister.gov/documents/2026/06/23/2026-12645/rescission-of-affirmative-outreach-requirements-for-recipients-of-wioa-title-i-financial-assistance
 
-## What this article does and does not claim
-
-Barriers are attributed to local officials GAO interviewed, or to GAO's own observation where it says so. Open recommendations are not a finding that any center broke the law. GAO's twelve site visits cannot be generalized, so no national rate is claimed. The disclosure disagreement is presented from both sides. No exclusion count, hiring loss or racial disparity is asserted. Advice to readers is a practical request for access, not a promise of approval.
 
 ## Originality and selection rubric
 
@@ -138,6 +136,8 @@ If you need a service, describe the access you need before the appointment, ask 
 
 The full article explains what GAO found, what the department agreed to, and where it disagreed. https://themissingseat.org/at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter.html
 
+Who is missing?
+
 ## Instagram: English
 
 A job center can be open and still leave someone unable to use the help.
@@ -150,6 +150,8 @@ If you need a service: describe the access you need before your appointment, ask
 
 The full article has the details. https://themissingseat.org/at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter.html
 
+Who is missing?
+
 ## Review records
 
 - Gate 1: PASS. GP independent review November 16 (fixes applied); GP GAO status check November 29 (all three recommendations open, FY2027 date); Claude editorial release review November 30 (`TMS_CLAUDE_REVIEW_JOB_CENTER_2026-11-30.md`).
@@ -157,3 +159,5 @@ The full article has the details. https://themissingseat.org/at-one-job-center-p
 - Applied December 1 (Claude editorial): title and slug; old HOLD and status lines and image concept replaced by current metadata and v1 cream card; paragraph "The missing seat belongs ..." removed as directed by the publishing board; link placeholders replaced with the canonical URL; body subheadings moved under "Website editorial". No other wording changed.
 - Earlier history (November 15 to 16): fixes from GP's independent review applied; social copy plain text, no hashtags, emoji or "Ally = Action"; United States only, English copy only.
 - Still on release day: live duplicate check, HTTP 200, Gate 3.
+
+- December 6: GP G17 targeted voice review (9e4317c): PASS with exact deletions, applied verbatim by Claude editorial (three sentences; section "What this article does and does not claim"). Signature "Who is missing?" added to both social posts. Release-day check: GAO-26-107473 still lists three open recommendations; no live duplicate.

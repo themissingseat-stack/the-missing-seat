@@ -122,6 +122,11 @@ Ask your local center two things this month: who arranges access when I request 
 6. U.S. Department of Labor, final rule, Rescission of Affirmative Outreach Requirements for Recipients of WIOA Title I Financial Assistance, 91 FR 37309, Federal Register Doc. 2026-12645, published June 23, 2026, effective July 24, 2026. https://www.federalregister.gov/documents/2026/06/23/2026-12645/rescission-of-affirmative-outreach-requirements-for-recipients-of-wioa-title-i-financial-assistance
 
 
+## Sources
+
+- GAO-26-107473, full report: https://files.gao.gov/reports/GAO-26-107473/index.html
+- GAO-26-107473, report page: https://www.gao.gov/products/gao-26-107473
+
 ## Originality and selection rubric
 
 Outcome: publication candidate after both independent gates pass. Closest published items: "The Disability Hiring Duty Stayed. The Audits Stopped." (federal contractors' hiring duties and suspended audits), "The Disaster Plan Included Everyone. The Training for Disability Access Disappeared." (emergency planning), and the job-support handoff package (sequential vocational rehabilitation and Medicaid funding). This piece concerns access to workforce-program services, outside training and the use of monitoring reports. Institutions, evidence and reader action differ. Titles of the live pages were confirmed in the repository on November 15. The original title echoed "The Apartment Was Available. Access Still Wasn't."; it was replaced on December 1 (GP G8).

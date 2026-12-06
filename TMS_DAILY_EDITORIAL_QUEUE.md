@@ -35,6 +35,9 @@ All three on main; each still needs its release-day checks before use (named by 
 - **Germany Offers Disability Advice Before You Apply. Here Is Where to Start.** editorial-packages/TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md — Gate 1/2 PASS November 24 (#15).
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
+### Exceptions to the daily limit (inbox R3)
+- Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
+
 ### Cleared, waiting (one website editorial per day, inbox R1)
 - None at the moment. Next cleared piece gets the next free day.
 

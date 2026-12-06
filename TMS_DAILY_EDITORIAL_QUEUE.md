@@ -9,7 +9,7 @@
 Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
 ### 1. Active commissions (current or date-bound; go first)
-- **Asperger piece** (PR #82, 90efb51) — unfinished draft with Jansen's expedited priority: Claude review next, then release. Do not let it fall behind ordinary drafts.
+- **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.

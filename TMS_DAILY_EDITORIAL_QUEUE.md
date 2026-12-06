@@ -48,7 +48,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Mark each as sent in TMS_INBOX.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center (Dec 6). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
 
 ## November 29 reconciliation (Claude editorial thread)
 

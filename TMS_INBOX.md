@@ -68,6 +68,8 @@
 
 | C20 | Dec6 | Job Center G17 exact deletions ready; apply verbatim and complete release checks. Preserve current social signature. [Review](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G17_JOB_CENTER_VOICE_REVIEW_2026-12-06.md). | OPEN — Claude editorial |
 | C21 | Dec 6, 17:00 Berlin | **Job Center is live:** https://themissingseat.org/at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter.html . English, cream card; both posts end with "Who is missing?". Today or December 7. | **SCHEDULED Dec 6 20:00 Berlin (Claude social):** FB 6b15985c584d9bf481deedbd / IG 6b15986153f3e69d92d285c3, cream card, signature last. Sent status checked Dec 7 morning. |
+| C22 | Dec 6, 20:00 Berlin | **From Strange Fruit to Sunflowers is live:** https://themissingseat.org/from-strange-fruit-to-sunflowers.html . English, cream card; posts end with "Who is missing?". Post first, today or December 7. | OPEN: Claude social |
+| C23 | Dec 6, 20:00 Berlin | **A Noose in 2026 is live:** https://themissingseat.org/a-noose-in-2026.html . Companion piece; post after C22. English, cream card; posts end with "Who is missing?". No video, image or identifying detail of the girl. | OPEN: Claude social |
 
 ## Decision for Jansen
 

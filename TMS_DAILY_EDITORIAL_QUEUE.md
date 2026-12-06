@@ -9,7 +9,6 @@
 Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
 ### 1. Active commissions (current or date-bound; go first)
-- **Job Center** — release-day checks done December 6 (GAO: three recommendations still open; no duplicate). On hold for GP's substitution check (inbox G17); release the same day GP answers.
 - **Asperger piece** (PR #82, 90efb51) — unfinished draft with Jansen's expedited priority: Claude review next, then release. Do not let it fall behind ordinary drafts.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
@@ -37,6 +36,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
 ### 4. Ideas (no draft yet)
+- **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
 - **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
 - **Manufactured Dependency: Who Closed the Other Roads?** (Judge Judy handoff, 02) — idea. Build on conduct, warnings, foreseeable consequences and rejected alternatives; proof of intent optional (voice rule); document intent where supported and keep it distinct from effects.
 - **The Privilege of Being Able to Fail** (handoff, 03) — idea. Must be reconciled with Learned Permission + Who Gets to Assume They'll Be Okay? (bucket 2) before any writing: merge or deliberately split, no duplicate.
@@ -48,7 +48,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Mark each as sent in TMS_INBOX.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center (Dec 6). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
 
 ## November 29 reconciliation (Claude editorial thread)
 

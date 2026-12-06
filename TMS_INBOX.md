@@ -66,6 +66,7 @@
 | C19 | Dec 4, 22:15 Berlin | **Two Seats, One Team. Why Not a Third? is live:** https://themissingseat.org/two-seats-one-team-why-not-a-third.html . GP-cleared social copy in the package, ending with "Who is missing?". English, cream card. Sixth story opened today: spread across December 5 to 6. Publish separately from Fairness and Face. | **SCHEDULED Dec 6 18:00 Berlin (Claude social):** FB 6b13d7d1553e4aa09c07ebad / IG 6b13d7d2791eaf0af26d3a7d, cream card, separate day from Fairness and Face. |
 
 | C20 | Dec6 | Job Center G17 exact deletions ready; apply verbatim and complete release checks. Preserve current social signature. [Review](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G17_JOB_CENTER_VOICE_REVIEW_2026-12-06.md). | OPEN — Claude editorial |
+| C21 | Dec 6, 17:00 Berlin | **Job Center is live:** https://themissingseat.org/at-one-job-center-people-could-wait-up-to-three-days-for-an-interpreter.html . English, cream card; both posts end with "Who is missing?". Today or December 7. | OPEN: Claude social |
 
 ## Decision for Jansen
 

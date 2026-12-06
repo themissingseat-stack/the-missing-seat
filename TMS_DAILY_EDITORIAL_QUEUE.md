@@ -35,6 +35,9 @@ All three on main; each still needs its release-day checks before use (named by 
 - **Germany Offers Disability Advice Before You Apply. Here Is Where to Start.** editorial-packages/TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md — Gate 1/2 PASS November 24 (#15).
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
+### Cleared, waiting (one website editorial per day, inbox R1)
+- None at the moment. Next cleared piece gets the next free day.
+
 ### 4. Ideas (no draft yet)
 - **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
 - **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.

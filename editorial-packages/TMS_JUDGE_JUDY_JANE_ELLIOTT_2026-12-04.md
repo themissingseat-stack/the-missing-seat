@@ -78,7 +78,7 @@ Sometimes we are not judging the quality of the decision at all. We are judging 
 
 ### The judge knows institutions fail
 
-Judge Judy knows institutions fail. As supervising judge of Manhattan Family Court, she called the system's bureaucracy "a disaster." [2]
+Judge Judy knows institutions fail. Writing in 2021 about Sheindlin's years in Manhattan Family Court, reporter Josh Getlin recalled that she called its bureaucracy "a disaster." [2]
 
 That makes the question even more important.
 
@@ -119,7 +119,7 @@ Judge Judy demands personal responsibility. Jane Elliott showed how fast changed
 ## Receipts
 
 1. Fox News, "The Kelly File," rush transcript, October 11, 2013: Sheindlin on government, dependency and personal responsibility. https://www.foxnews.com/transcript/judge-judy-sheindlin-on-taking-personal-responsibility
-2. Josh Getlin, Los Angeles Times, on his February 1993 profile of Sheindlin: she called the bureaucracy "a disaster." https://www.yahoo.com/news/improbable-true-story-judge-judy-120011400.html
+2. Josh Getlin, Los Angeles Times, June 8, 2021 retrospective on his February 1993 reporting: Getlin recalls that Sheindlin called the Family Court bureaucracy "a disaster." https://www.latimes.com/entertainment-arts/tv/story/2021-06-08/judge-judy-final-episode-cbs-imdb-tv-amazon
 3. PBS FRONTLINE, "A Class Divided" (March 26, 1985): the day after King was killed, Elliott divided her third-grade class by eye color. https://www.pbs.org/wgbh/frontline/documentary/class-divided
 4. Smithsonian Magazine, "Lesson of a Lifetime": April 5, 1968, Riceville, Iowa. https://www.smithsonianmag.com/science-nature/lesson-of-a-lifetime-72754306/
 5. Federal Reserve History, "Redlining": the FHA institutionalized redlining; the 1968 Fair Housing Act outlawed it. https://federalreservehistory.org/essays/redlining ; Fishback et al., NBER Working Paper 29244: the FHA did not insure mortgages in neighborhoods where most urban Black Americans lived. https://nber.org/papers/w29244
@@ -140,7 +140,7 @@ America did that for generations, in housing, hiring and benefits. Then it judge
 
 Personal responsibility matters. It is not institutional immunity. Before you condemn people for taking the easiest road, investigate who closed the other roads.
 
-[Article link added at release]
+https://themissingseat.org/judge-judy-and-jane-elliott-who-is-really-on-trial.html
 
 Who is missing?
 

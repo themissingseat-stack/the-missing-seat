@@ -1,8 +1,38 @@
 # Judge Judy and Jane Elliott: Who Is Really on Trial?
 
-Status: unfinished manuscript, not release-approved. Both editorial reviews outstanding. Source claims require independent verification.
+## Publication metadata
 
-## Original manuscript
+- Author: The Missing Seat (manuscript from GP, PR #82 commit 992c03d, December 4, 2026; source check, package and voice-rule edits by Claude editorial, December 7, 2026)
+- Status: CLAUDE EDITORIAL REVIEW DONE (December 7). With GP for review of Claude's changes (inbox G19). Regular editorial: one-per-day limit applies (inbox R1). Not released.
+- Slug: judge-judy-and-jane-elliott-who-is-really-on-trial
+- Canonical URL: https://themissingseat.org/judge-judy-and-jane-elliott-who-is-really-on-trial.html
+- Country: United States
+- Seat Status: Seat Denied
+- Excerpt: Judge Judy asks people to take responsibility for their lives. Jane Elliott asks people to take responsibility for what was done to the lives of others. America keeps demanding the first without examining the second.
+
+## Prospective visual metadata
+
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline Judge Judy and Jane Elliott: Who Is Really on Trial?
+- preferred_source_link: https://www.pbs.org/wgbh/frontline/documentary/class-divided
+- photo_fallback_reason: Photos of Judy Sheindlin and Jane Elliott are licensed press images; TV and documentary stills are not used. Original cream card.
+
+## The Short Version
+
+**The question:** America demands personal responsibility from poor people and rarely asks the same of the institutions that shaped their choices.
+
+**The two teachers:** In 2013, Judy Sheindlin told Fox News that government had become too big and too willing to take care of people. In 1968, Jane Elliott showed a class of third graders how quickly changed conditions change results.
+
+**The argument:** Personal responsibility is not institutional immunity. Before condemning people for taking the easiest road, investigate who closed the other roads.
+
+## Website editorial
 
 *Personal responsibility. Institutional responsibility. Why does America so often demand one without examining the other?*
 
@@ -10,7 +40,7 @@ Judge Judy has spent decades telling people to take responsibility for their liv
 
 There is room for both conversations. The problem begins when we have one without the other.
 
-In 2013, Judith Sheindlin criticized government assistance policies that, in her view, encouraged people to depend on others rather than support themselves.
+In October 2013, Judith Sheindlin told Fox News that "the government today is too big," and that government had told people, in effect, "If you can't take care of yourself, we'll take care of you." [1]
 
 Fair enough. Government policies should be examined for the behavior they encourage.
 
@@ -20,7 +50,7 @@ What about government policies that made it easier for one family to buy a house
 
 What about the institutions that made certain opportunities practically unavailable and then judged people for failing to take advantage of them?
 
-In 1968, Jane Elliott divided her elementary school students according to the color of their eyes. She gave one group advantages and subjected the other to restrictions and degrading treatment.
+On April 5, 1968, the day after Martin Luther King Jr. was killed, Jane Elliott divided her third graders in Riceville, Iowa, by the color of their eyes. [3][4] She gave one group advantages and subjected the other to restrictions and degrading treatment.
 
 The children had not suddenly become more or less intelligent. Their teacher had changed the conditions under which they were expected to perform.
 
@@ -32,11 +62,11 @@ Would we call that an honest assessment?
 
 America does not have to imagine the entire scenario. Parts of it are documented in its own government records.
 
-Federal housing policies helped institutionalize racial exclusion. Employment experiments have demonstrated that otherwise comparable applicants can receive different treatment based on perceived race. Even today, some public assistance recipients must calculate whether accepting a better-paying job could leave their families financially worse off.
+### The record
 
-None of this suggests that every poor person makes good decisions. Nor does it suggest that every wealthy person owes their success to discrimination.
+The Federal Housing Administration institutionalized redlining, refusing to insure mortgages in the neighborhoods where most Black Americans lived. [5] In a nationwide experiment, researchers sent more than 83,000 fictitious applications to 108 of the largest U.S. employers; applications with distinctively Black names were less likely to get a call back than identical ones with white names. [6] And today, families receiving public assistance can lose more in benefits than they gain from a raise. The federal government calls it a benefit cliff, and its own researchers study how often it makes a better-paying job a bad deal. [7]
 
-It means that the decisions people make cannot always be separated from the conditions under which they make them.
+The decisions people make cannot be separated from the conditions under which they make them.
 
 And here is something we don't discuss nearly enough.
 
@@ -46,7 +76,9 @@ We celebrate the first person's courage and criticize the second person's judgme
 
 Sometimes we are not judging the quality of the decision at all. We are judging the person's ability to absorb its consequences.
 
-Judge Judy's criticism of institutional failure should not be overlooked either. During her judicial career, she challenged bureaucratic practices and intervened when she believed authorities had acted unjustly. She understood that institutions could fail the people they were supposed to serve.
+### The judge knows institutions fail
+
+Judge Judy knows institutions fail. As supervising judge of Manhattan Family Court, she called the system's bureaucracy "a disaster." [2]
 
 That makes the question even more important.
 
@@ -66,15 +98,73 @@ We need to examine the rules that govern access to housing, employment, credit, 
 
 And we need to stop confusing an explanation with an excuse.
 
-Before we criticize someone for choosing the easiest available road, perhaps we should investigate who closed the other roads, who put up the barriers and who benefited from keeping them there.
+Before we criticize someone for choosing the easiest available road, we should investigate who closed the other roads, who put up the barriers and who benefited from keeping them there.
 
 America has spent generations putting people on trial for their circumstances.
 
-Perhaps it is time to put some of those circumstances on trial.
+It is time to put some of those circumstances on trial.
 
 **Personal responsibility is not institutional immunity.**
 
-— The Missing Seat
+## Pull Up A Chair
 
-## Research leads (not verified in this handoff)
-Fox News 2013 Sheindlin interview; Los Angeles Times 1993 Law and Disorder; PBS Jane Elliott interviews and A Class Divided; Federal Reserve History Redlining; HHS December 2024 benefits cliffs research; NBER Systemic Discrimination Among Large U.S. Employers. Verify original quotations and evidence before release. Do not invent a direct debate or treat the classroom exercise as a controlled study.
+1. Watch FRONTLINE's "A Class Divided" (PBS, 1985), free online: https://www.pbs.org/wgbh/frontline/documentary/class-divided
+2. If you work with families on public assistance, try the HHS marginal tax rate calculator before advising anyone on a raise or a new job: https://aspe.hhs.gov/topics/policy-regulation/poverty-economic-mobility/marginal-tax-rates-program-cliffs
+3. Next time someone is judged for a bad decision, ask one more question: what would the same decision have cost someone with money?
+
+## Seat Summary
+
+Judge Judy demands personal responsibility. Jane Elliott showed how fast changed conditions change results. The federal government drew red lines around Black neighborhoods, large employers still call back Black names less often, and benefit cliffs punish raises. Personal responsibility matters. It is not institutional immunity.
+
+## Receipts
+
+1. Fox News, "The Kelly File," rush transcript, October 11, 2013: Sheindlin on government, dependency and personal responsibility. https://www.foxnews.com/transcript/judge-judy-sheindlin-on-taking-personal-responsibility
+2. Josh Getlin, Los Angeles Times, on his February 1993 profile of Sheindlin: she called the bureaucracy "a disaster." https://www.yahoo.com/news/improbable-true-story-judge-judy-120011400.html
+3. PBS FRONTLINE, "A Class Divided" (March 26, 1985): the day after King was killed, Elliott divided her third-grade class by eye color. https://www.pbs.org/wgbh/frontline/documentary/class-divided
+4. Smithsonian Magazine, "Lesson of a Lifetime": April 5, 1968, Riceville, Iowa. https://www.smithsonianmag.com/science-nature/lesson-of-a-lifetime-72754306/
+5. Federal Reserve History, "Redlining": the FHA institutionalized redlining; the 1968 Fair Housing Act outlawed it. https://federalreservehistory.org/essays/redlining ; Fishback et al., NBER Working Paper 29244: the FHA did not insure mortgages in neighborhoods where most urban Black Americans lived. https://nber.org/papers/w29244
+6. Kline, Rose and Walters, "Systemic Discrimination Among Large U.S. Employers," NBER Working Paper 29053 (2021), Quarterly Journal of Economics (2022): 83,000+ applications, 108 employers, distinctively Black names reduce contact by 2.1 percentage points. https://www.nber.org/papers/w29053
+7. HHS ASPE, "Effective Marginal Tax Rates/Benefit Cliffs" series and "Understanding Economic Risk for Low-Income Families" (2024). https://www.aspe.hhs.gov/marginal-tax-rate-series
+
+## Sources
+
+- Preferred visual source link (receipt 3): https://www.pbs.org/wgbh/frontline/documentary/class-divided
+
+## Facebook: English
+
+Judge Judy has spent decades telling people to take responsibility for their lives. Jane Elliott has spent decades asking people to take responsibility for what was done to the lives of others.
+
+In 1968, Elliott divided her third graders by eye color. The children did not get smarter or slower. Their teacher changed the conditions.
+
+America did that for generations, in housing, hiring and benefits. Then it judged the results as personal choices.
+
+Personal responsibility matters. It is not institutional immunity. Before you condemn people for taking the easiest road, investigate who closed the other roads.
+
+[Article link added at release]
+
+Who is missing?
+
+## Instagram: English
+
+Personal responsibility is not institutional immunity.
+
+Before you condemn people for taking the easiest road, investigate who closed the other roads.
+
+Judge Judy and Jane Elliott: who is really on trial?
+
+Link in bio.
+
+Who is missing?
+
+## Review records
+
+- Manuscript: GP (PR #82, 992c03d, December 4). Unfinished status was about sources and reviews; the text was complete.
+- Claude editorial review and package, December 7. Changes to GP's text, each labeled:
+  1. Fact, made specific: "In 2013, Judith Sheindlin criticized government assistance policies…" now quotes her October 11, 2013 Fox News interview [1].
+  2. Fact, narrowed to what is supported: "During her judicial career, she challenged bureaucratic practices and intervened when she believed authorities had acted unjustly" had no source. Replaced with the documented 1993 quote that the bureaucracy was "a disaster" [2]. The argument (she knows institutions fail) stays.
+  3. Fact, made specific: Elliott's exercise dated to April 5, 1968, Riceville, Iowa [3][4]; the three general "record" sentences now carry the FHA, NBER and HHS evidence [5][6][7].
+  4. Voice rule, defensive writing removed: "None of this suggests that every poor person makes good decisions. Nor does it suggest that every wealthy person owes their success to discrimination." Deleted; "It means that the decisions…cannot always be separated" became "The decisions…cannot be separated."
+  5. Voice rule, hedge removed (substitution 6, handed-back conclusion): "perhaps we should investigate" became "we should investigate"; "Perhaps it is time" became "It is time." Both are Jansen's original statements, now stated as TMS's position.
+  6. Two subheads added ("The record," "The judge knows institutions fail"). The duplicate sign-off "— The Missing Seat" removed (the site adds the byline).
+- Substitution check (Claude editorial, on GP's manuscript): items 4 and 5 above; otherwise none found. Overlap: distinct from Learned Permission / Who Gets to Assume They'll Be Okay? (no shared examples); the "ability to absorb consequences" line overlaps with the idea "The Privilege of Being Able to Fail," which must now be built so it does not repeat this piece.
+- For GP (G19): review only the changed lines (items 1–6) and the package sections (Short Version, Seat Summary, Receipts, social copy), per Review rounds rule 2. One round.

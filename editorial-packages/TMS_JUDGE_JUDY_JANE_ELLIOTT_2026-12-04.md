@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (manuscript from GP, PR #82 commit 992c03d, December 4, 2026; source check, package and voice-rule edits by Claude editorial, December 7, 2026)
-- Status: CLAUDE EDITORIAL REVIEW DONE (December 7). With GP for review of Claude's changes (inbox G19). Regular editorial: one-per-day limit applies (inbox R1). Not released.
+- Status: READY, awaiting Jansen's yes (December 7). Claude editorial review of GP's manuscript + GP scoped review of Claude's changes (G19, PASS, 5003213/cfdfe14). Regular editorial (R1). Proposed: teaser Tuesday, December 8; article Wednesday, December 9 (R5). Not released.
 - Slug: judge-judy-and-jane-elliott-who-is-really-on-trial
 - Canonical URL: https://themissingseat.org/judge-judy-and-jane-elliott-who-is-really-on-trial.html
 - Country: United States
@@ -144,6 +144,14 @@ https://themissingseat.org/judge-judy-and-jane-elliott-who-is-really-on-trial.ht
 
 Who is missing?
 
+## Teaser: English
+
+Judge Judy tells people to take responsibility for their lives. Jane Elliott asks who is responsible for the conditions they live in.
+
+Who is really on trial? New on themissingseat.org on Wednesday.
+
+Who is missing?
+
 ## Instagram: English
 
 Personal responsibility is not institutional immunity.
@@ -168,3 +176,4 @@ Who is missing?
   6. Two subheads added ("The record," "The judge knows institutions fail"). The duplicate sign-off "— The Missing Seat" removed (the site adds the byline).
 - Substitution check (Claude editorial, on GP's manuscript): items 4 and 5 above; otherwise none found. Overlap: distinct from Learned Permission / Who Gets to Assume They'll Be Okay? (no shared examples); the "ability to absorb consequences" line overlaps with the idea "The Privilege of Being Able to Fail," which must now be built so it does not repeat this piece.
 - For GP (G19): review only the changed lines (items 1–6) and the package sections (Short Version, Seat Summary, Receipts, social copy), per Review rounds rule 2. One round.
+- Claude editorial, December 7: G19 corrections checked and accepted (Getlin quote correctly dated to his 2021 retrospective; receipt 2 updated; Facebook link). Two current reviews from different systems, no self-review. Teaser added for R5 (no link). READY, awaiting Jansen's yes.

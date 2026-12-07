@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude editorial, December 6, 2026, from the November 30 commission in TMS_DAILY_EDITORIAL_QUEUE.md: Jansen priority, expedited; distinct from "How Do You Spell Belong?" and "You Don't Look Autistic")
-- Status: DRAFT FOR GP REVIEW (G18). Writer's own substitution check: none found (Claude editorial; not a review). Not released.
+- Status: GP G18 provisional Gate 2 points applied by Claude (Dec 7); GP Gate 1 primary-source checks still open (APA text, Czech full text, WHO 6A02, Gugging figures). DRAFT FOR GP REVIEW (G18). Writer's own substitution check: none found (Claude editorial; not a review). Not released.
 - Slug: the-word-asperger-left-the-manuals
 - Canonical URL: https://themissingseat.org/the-word-asperger-left-the-manuals.html
 - Country: International
@@ -34,7 +34,7 @@
 
 ## Website editorial
 
-For about twenty years, a child who talked early, read early and struggled with everything else might leave a clinic with a diagnosis of Asperger's. Many of those children are adults now. Some still use the word for themselves. The manuals do not.
+For about twenty years, a child who talked early and read early, but struggled with friendships, noise or change, might leave a clinic with a diagnosis of Asperger's. Many of those children are adults now. Some still use the word for themselves. The manuals do not.
 
 ### What changed, and why
 
@@ -64,17 +64,17 @@ The editors of the journal that published the study wrote that it showed Asperge
 
 ### What the word still means to people
 
-Two different things happened at once. A classification changed for reasons of clinical consistency. And a name was exposed as belonging to a man who sorted children by their usefulness.
+Two different things happened, five years apart. A classification changed for reasons of clinical consistency. And a name was exposed as belonging to a man who sorted children by their usefulness.
 
 Neither event changed the people who were diagnosed. Researchers who interviewed adults with an Asperger's diagnosis after 2013 found that many had built their identity and their community around the term, and saw its removal as a threat to their identity, their social standing and their access to support. [16] Others were comfortable with "autism" or welcomed the change. Their views tracked how far each person had come in accepting an autism identity, not age or gender. [17]
 
-There is a reason the old label felt safer. Asperger's was widely heard as "mild" autism. That is the same sorting Asperger practiced: the children who could talk and perform on one side, everyone else on the other. Some autistic people reject the word for exactly that reason. Others keep it because it was the first word that ever explained them.
+There is a reason the old label felt safer. Asperger's was widely heard as "mild" autism, the autism of children who could talk and perform. That split echoes the logic in Asperger's own files, where a child's worth was measured by expected social usefulness. [11] Some autistic people reject the word for exactly that reason. Others keep it because it was the first word that ever explained them.
 
 The Missing Seat's position is plain. What a person calls themselves is their decision. What a doctor writes in the file is a clinical decision, and today that word is autism, except where an older classification is still in force. What no institution gets to decide is that a change of words is a change in need.
 
 ### Where the seat is at risk
 
-The risk is administrative. An adult diagnosed with Asperger's in 2005 may hold papers in a term that a new clinic, school, employer or insurer no longer uses. In Germany, the term is still valid today and will change when the country moves to ICD-11. The DSM-5 already answered the question for its own system: the old diagnosis carries over. [2] The people who apply the rules should follow that answer without making anyone prove themselves again.
+The risk is administrative. An adult diagnosed with Asperger's in 2005 may hold papers in a term that a new clinic, school, employer or insurer no longer uses. In Germany, the term is still valid today and will change when the country moves to ICD-11. The DSM-5 already answered the question for its own system: the old diagnosis carries over. [2] That settles the diagnosis, not eligibility: schools, employers, insurers and benefit offices still apply their own rules for support. TMS's position is that a change of words must never become a reason to make anyone prove the same disability twice.
 
 The burden of the change belongs to the institutions that made it, not to the people who were named.
 
@@ -158,3 +158,11 @@ Who is missing?
 
 - December 6, 2026, Claude editorial (writer): draft written from the November 30 commission. No earlier draft existed on PR #82, main, the brainstorm thread or the artifact list. Overlap check: "How Do You Spell Belong?" (Hammond, belonging story) and "You Don't Look Autistic" (masking) do not cover the classification change or the eponym history; no overlap. Writer's substitution check against the six banned substitutions: none found. Not a review; does not count toward the two-review rule.
 - For GP (G18): one consolidated Gate 1 and Gate 2 review with substitution check, per the Review rounds rule. Points to verify at the source: (a) DSM-5 wording of the "well-established DSM-IV diagnosis" note, read from the manual or APA text, not secondary; (b) ICD-11 6A02 has no separate Asperger's category (WHO ICD-11 browser); (c) Gugging figures (more than 200 screened, 35 labeled, 59 of 158 died) against Czech 2018 full text; (d) Herta Schreiber dates and quotation against Czech 2018 rather than the Tidsskriftet essay; (e) whether any German statutory body has published how F84.5 maps to 6A02 on ICD-11 introduction.
+- December 7, Claude editorial, response to GP G18 provisional Gate 2 (TMS_GP_G18_REVIEW_2026-12-07.md):
+  1. Chronology (accepted): "happened at once" became "happened, five years apart."
+  2. Framing (accepted, developed rather than deleted): the "same sorting" sentence now argues the link: "mild" autism as the autism of children who could talk and perform echoes the logic in Asperger's files, where worth was measured by expected social usefulness [11].
+  3. Scope (accepted): the piece now says the DSM-5 note settles the diagnosis, not eligibility, and states TMS's position separately.
+  4. Opening (accepted): "struggled with everything else" became "struggled with friendships, noise or change."
+  5. German social variants (not applied, label: voice or framing): this is an international story with a Germany paragraph, not a Germany story; Jansen's rule is German social copy only for Germany stories. Jansen can overrule.
+  6. Visual: limited search for an authentic, licensed image to be documented before release; cream card remains the fallback.
+  Gate 1 primary checks remain with GP.

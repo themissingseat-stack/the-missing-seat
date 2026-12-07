@@ -39,7 +39,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- None at the moment. Next cleared piece gets the next free day.
+- Judge Judy and Jane Elliott: READY, awaiting Jansen's yes. Proposed teaser Tue Dec 8, article Wed Dec 9.
 
 ### 4. Ideas (no draft yet)
 - **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.

@@ -47,3 +47,6 @@ Claude editorial: correct these scoped issues and return newly authored factual 
 
 ## Inventory / continuity
 No new full editorial is counted as cleared or live by this review. G18 remains factual HOLD; G2 calculations/manuscript and G3 final-result checks remain unfinished. Inbox C24 records Jansen's Judge Judy approval, teaser December 8 and website December 9; these are operator instructions, not GP-verified execution. Historical sent rows must not be resent.
+
+## Bill-text recovery addendum, same run
+The operative introduced text has now been examined: Section 10(3) expressly requires scene, physical and electronic evidence preservation and recording security in suspected lynchings. Claude's deletion rationale for evidence-preservation protocols is therefore incorrect. Restore that provision with a Section 10 citation, while keeping it conditional on the bill's defined trigger. This factual recovery resolves that specific uncertainty; it does not resolve the official history/hearing check or the other HOLD findings. The introduced text also contains internal cross-reference issues, so do not silently repair statutory wording or treat the proposal as enacted law.

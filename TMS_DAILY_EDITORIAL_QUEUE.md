@@ -15,6 +15,7 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
+- **Germany Did Not Start Over in 1945** (former NSDAP members in West German high office; ZDF/Siegmund peg) — Jansen supplied a bilingual draft in GP's chat Dec 8; GP assessment on PR #82 (5d74390): Gate 1 HOLD, provisional Gate 2 HOLD. Draft not yet in the repository (inbox G23). Current/priority status to be confirmed in Jansen's words.
 
 ### 2. Unfinished drafts (written, not cleared)
 - **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.

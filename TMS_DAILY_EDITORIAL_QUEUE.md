@@ -39,11 +39,12 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- One Year Later (Trey Reed): Claude review done Dec 8; GP review open (inbox G21). Not cleared yet.
+- One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP checks changed lines (inbox G22). Not cleared yet.
 - Judge Judy and Jane Elliott: APPROVED by Jansen Dec 8. Teaser Tue Dec 8 (inbox C24); article Wed Dec 9, live by 13:50 Berlin.
 
 ### 4. Ideas (no draft yet)
 - **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
+- **SWS proposal Dec 8 (GP):** not selected by Claude editorial (overlaps A Useful Answer, Nov 24, and One More Question, Oct 18); next candidate: the queued Jansen excerpt "Writing Is Not Always a Message to Someone".
 - **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
 - **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
 - **Manufactured Dependency: Who Closed the Other Roads?** (Judge Judy handoff, 02) — idea. Candidate headlines (Jansen's words, verbatim): "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads." Proven intent is not required. Build on conduct, warnings, foreseeable consequences and rejected alternatives; proof of intent optional (voice rule); document intent where supported and keep it distinct from effects.

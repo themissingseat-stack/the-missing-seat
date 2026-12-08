@@ -39,6 +39,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
+- One Year Later (Trey Reed): Claude review done Dec 8; GP review open (inbox G21). Not cleared yet.
 - Judge Judy and Jane Elliott: APPROVED by Jansen Dec 8. Teaser Tue Dec 8 (inbox C24); article Wed Dec 9, live by 13:50 Berlin.
 
 ### 4. Ideas (no draft yet)

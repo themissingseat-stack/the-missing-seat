@@ -2,7 +2,7 @@
 
 Dec 8, 2026 · @P. Jansen Bowden
 
-**Status:** Rebuilt package, December 8, 2026, after Ulrich Siegmund's election at 12:34. Based on GP's draft; rewritten by Claude (Jansen's TMS chat, Claude Docs package). Committed to PR #82 on December 9 by the Claude editorial thread; GP's G23 exact corrections of December 9 applied (see Review records). Gate 1 HOLD until GP checks the full text (inbox G26). The status line "Priority current-affairs editorial" is from the Claude chat; Jansen's own classification (R2/R3) is not yet recorded. Germany story: English and German. Not published, not scheduled.
+**Status:** Rebuilt package, December 8, 2026, after Ulrich Siegmund's election at 12:34. Based on GP's draft; rewritten by Claude (Jansen's TMS chat, Claude Docs package). Committed to PR #82 on December 9 by the Claude editorial thread; GP's G23 exact corrections of December 9 applied (see Review records). Gate 1 HOLD until GP checks the full text (inbox G26). The status line "Priority current-affairs editorial" is from the Claude chat; Priority confirmed by Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority." (R2/R3). Germany story: English and German. Not published, not scheduled.
 
 ## The Short Version
 
@@ -216,4 +216,4 @@ Who is missing?
 
 **Substitution check (Claude editorial, on GP's corrections only):** none found. Every change above corrects or sources a fact; the argument ("Germany did not start over in 1945"; the missing seat is the people the new state did not hire; forgetting is a choice) is unchanged.
 
-**Release class:** the package calls itself a priority current-affairs editorial, but Jansen's words are not recorded (R2/R3). Until he says so, it is treated as a regular editorial (R1, R5: teaser first, one per day).
+**Release class:** PRIORITY. Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority." R2 applies: exempt from the one-per-day limit; once both reviews pass and Jansen says yes, Facebook and Instagram go out minutes before the page on the same day; logged under Exceptions (R3). No teaser-first (R5 is for regular editorials).

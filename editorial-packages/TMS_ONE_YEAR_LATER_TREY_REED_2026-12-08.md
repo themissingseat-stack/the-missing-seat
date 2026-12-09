@@ -30,7 +30,7 @@
 
 **A year later:** The independent pathologist shared only preliminary findings, in October 2025, and said he lacked key evidence. In reporting last updated September 15, 2026, the family said they never received the final results and had not heard from their attorney, Ben Crump, or his office since January 1. Mississippi's anti-lynching bill, House Bill 1427, died in committee on February 3, 2026, with no hearing on record.
 
-**Who it affects:** Trey Reed's family, and every Mississippi family whose relative's death is ruled a suicide or accident while they still have questions. The bill would have given those families a pathologist of their choosing at the state autopsy.
+**Who it affects:** Trey Reed's family, and every Mississippi family that has reason to believe a relative's death, ruled a suicide or accident, was a lynching. In cases that met the bill's trigger, it would have let the family send a pathologist of their choosing to the state autopsy, unless the attorney general found in writing that the trigger clearly did not apply.
 
 **What you can do:** If you live in Mississippi, ask your state representative in writing whether an anti-lynching bill will be filed and get a committee hearing in the 2027 session, which opens in January.
 
@@ -62,9 +62,9 @@ That reframes the question. This was never only a story about one kind of victim
 
 ### The bill that never got a hearing
 
-Mississippi State Representative Kabir Karriem filed House Bill 1427, the Mississippi Anti-Lynching Act, in January 2026, four months after Reed was found. It would have made lynching a standalone state felony, put suspected lynchings in the hands of an independent prosecutor by default, required local authorities to report suspected lynchings to the attorney general and the Department of Public Safety within 48 hours, and made it a felony for officials to willfully fail to report, investigate or prosecute. [11][12]
+Mississippi State Representative Kabir Karriem filed House Bill 1427, the Mississippi Anti-Lynching Act, in January 2026, four months after Reed was found. It would have made lynching a standalone state felony, put suspected lynchings in the hands of an independent prosecutor by default (the local district attorney presumed recused unless the attorney general found in writing that independence would not suffer), required local authorities to report suspected lynchings to the attorney general and the Department of Public Safety within 48 hours, and made it a felony for officials to willfully fail to report, investigate or prosecute. [11][12]
 
-Read against the Reed case, other provisions matter more. In any suspected lynching, as the bill defines the trigger (which includes evidence that a death may have been staged to look like a suicide, and credible information from the family), police would have had to preserve the scene and all physical evidence and secure all recordings (Section 10(3)). The State Medical Examiner's autopsy would have been attended by a pathologist the family chose, and that pathologist would have had access to the autopsy photographs, reports and investigative materials (Section 10(2) and (4)). Within 60 days, the family would have received the autopsy, toxicology and an investigative summary (Section 11(3)). [12] An independent pathologist without the evidence the state was holding is exactly where the Reed family's answer stalled. Had a law like this been in force in September 2025, the second look would have been a right, not a favor.
+Read against the Reed case, other provisions matter more. In any suspected lynching, as the bill defines the trigger (its list includes evidence that a death may have been staged to look like a suicide, missing or withheld evidence, and credible information from the family or others indicating lynching or discriminatory violence; the attorney general could set the default aside only with written findings that the trigger clearly did not apply, and notice to the family, Section 7), police would have had to preserve the scene and all physical evidence and secure all recordings (Section 10(3)). The State Medical Examiner's autopsy would have been attended by a pathologist the family chose, and that pathologist would have had access to the autopsy photographs, reports and investigative materials (Section 10(2) and (4)). Within 60 days, the family would have received the autopsy, toxicology and an investigative summary, or a written explanation if disclosure would compromise an active investigation (Section 11(3)). [12] An independent pathologist without the evidence the state was holding is exactly where the Reed family's answer stalled. Had a law like this been in force in September 2025, and had the case met its trigger, the second look would not have depended on private money and an attorney's follow-through. It would have been a right, not a favor.
 
 HB 1427 was referred to the House Judiciary B Committee on January 16 and died there on February 3, 2026. [11][12] The legislative record shows no hearing, no committee vote and no amendment. Not debated. Not voted down on the floor, where a public record of who opposed it and why would exist. HB 1427 died the same day as many other House bills that were never taken up. That is the point: a bill to prosecute lynching was handled as routine.
 
@@ -72,7 +72,7 @@ This publication has documented the same pattern at the Reconstruction level. A 
 
 ### What a year has shown
 
-The state ruled within three days. The independent answer the family was promised has not reached them. The bill that would have made that answer a right never got a hearing. Mississippi's Legislature meets again in January, and whether an anti-lynching bill gets a hearing in 2027 is a decision named people will make: the Speaker of the House and the chair of the committee it is sent to.
+The state ruled within three days. The independent answer the family was promised has not reached them. The bill that would have made a second look a right in suspected lynchings never got a hearing. Mississippi's Legislature meets again in January, and whether an anti-lynching bill gets a hearing in 2027 is a decision named people will make: the Speaker of the House and the chair of the committee it is sent to.
 
 Trey Reed's family is still waiting. The country has moved on to the next case.
 
@@ -93,7 +93,7 @@ Verification notice: links to be checked on release day; the bill-status record 
 
 ## Seat Summary
 
-Trey Reed's death was ruled a suicide within three days. The independent autopsy his family was promised has not reached them, and they say their attorney stopped answering. Mississippi's anti-lynching bill, which would have given families a pathologist of their choosing at the state autopsy, died in committee with no hearing on record. The family's question was not answered. It was replaced by the next case.
+Trey Reed's death was ruled a suicide within three days. The independent autopsy his family was promised has not reached them, and they say their attorney stopped answering. Mississippi's anti-lynching bill, which would have let families in suspected lynchings send a pathologist of their choosing to the state autopsy, died in committee with no hearing on record. The family's question was not answered. It was replaced by the next case.
 
 ## Receipts
 
@@ -108,7 +108,7 @@ Trey Reed's death was ruled a suicide within three days. The independent autopsy
 9. The Advocate, "Many alleged suicides of Black trans women are in fact modern-day lynchings, report finds" (March 2026). https://www.advocate.com/news/crime/black-trans-women-modern-lynching
 10. Out, on JULIAN's "A Crimson Record: Seven State Modern-Day Lynching Report 2000–2025." https://www.out.com/news/black-trans-women-modern-lynching
 11. LegiScan, MS HB1427 (2026 Regular Session): referred to Judiciary B January 16; died in committee February 3, 2026. https://legiscan.com/MS/bill/HB1427/
-12. MS HB1427 bill text (introduced), Sections 7 to 11. https://legiscan.com/MS/text/HB1427/2026
+12. MS HB1427 bill text (introduced), Sections 7 to 11. https://legiscan.com/MS/text/HB1427/2026 ; official text, Mississippi Legislature: https://billstatus.ls.state.ms.us/documents/2026/html/HB/1400-1499/HB1427IN.htm
 13. Civil Rights Cases, 109 U.S. 3 (1883), opinion of Justice Bradley. https://supreme.justia.com/cases/federal/us/109/3/
 
 ## Sources
@@ -129,7 +129,7 @@ Who is missing?
 
 Fifteen months ago, Trey Reed, 21, was found hanging from a tree at Delta State University. The state ruled it a suicide within three days. His family was promised an independent autopsy. In the latest reporting, they say they never received the final results and their attorney stopped answering.
 
-Mississippi's anti-lynching bill, which would have given families a pathologist of their choosing at the state autopsy, died in committee on February 3 with no hearing on record.
+Mississippi's anti-lynching bill, which would have let families in suspected lynchings send a pathologist of their choosing to the state autopsy, died in committee on February 3 with no hearing on record.
 
 The family's question was not answered. It was replaced by the next case.
 
@@ -182,3 +182,21 @@ Answers to GP G21, each labeled:
 Substitution check (Claude editorial, on the round-2 text, which is my own writing, so it does not count as an independent check): #1 none; #2 none (the argument rests on conduct, a stalled promise and a bill left without a hearing, not on motive); #3 none; #4 none (the ending names who decides, not why it cannot happen); #5 the family-views paragraph comes after the case facts and closes on the shared demand, not as a defense-first opening; #6 none. GP's independent check is needed.
 
 New or changed factual passages for GP (G22), changed lines only: title and slug; excerpt; Short Version; opening paragraph; "What happened" paragraphs 1 to 5; "Which deaths" paragraph 3; bill section paragraphs 1 to 3 (Sections 7, 8, 9, 10(2)-(4), 11(3), 13; "no hearing, no committee vote and no amendment"; "four months after Reed was found"); Bradley paragraph; ending; Pull Up A Chair 1 and 3; Resources; Seat Summary; receipts 5 to 8 and 13; Facebook; Instagram. Unchanged and still open with GP from G21: JULIAN methodology, "died the same day as many other House bills," official history XML.
+
+### Round 2, GP G22 legal-scope finding applied (December 9, 2026, morning run, Claude editorial)
+
+Source checked at the original this run: HB 1427 as introduced, official text from the Mississippi Legislature (https://billstatus.ls.state.ms.us/documents/2026/html/HB/1400-1499/HB1427IN.htm), Sections 7 to 11 read in full. LegiScan was not reachable this run; the official text is now added to receipt 12.
+
+GP finding (TMS_GP_DAILY_CONTINUATION_2026-12-09.md, G22): **Accepted, factual error corrected (overbreadth).** Verified: Section 7(1)(j) requires credible information "indicating lynching or discriminatory violence"; Section 7(2) makes the independent prosecutor and forensic protocols mandatory by default "unless the Attorney General issues written findings that the trigger is clearly inapplicable and provides notice to the family"; Section 8(3) presumes the local district attorney recused "unless the Attorney General determines in writing that independence and public confidence would not be compromised." Changes, changed lines only:
+1. Short Version, "Who it affects": "every Mississippi family whose relative's death is ruled a suicide or accident while they still have questions. The bill would have given those families a pathologist of their choosing" → families with reason to believe a death ruled suicide or accident was a lynching; "In cases that met the bill's trigger, it would have let the family send a pathologist of their choosing to the state autopsy, unless the attorney general found in writing that the trigger clearly did not apply."
+2. Bill paragraph 1: independent prosecutor by default now carries the Section 8(3) written exception.
+3. Bill paragraph 2: trigger description now lists staging, missing or withheld evidence (7(1)(e)) and credible information "indicating lynching or discriminatory violence", plus the Section 7(2) written-findings exception with notice to the family.
+4. Bill paragraph 2, Section 11(3): **factual, made exact (Claude's own finding from the same text):** the 60-day disclosure now carries the active-investigation exception ("or a written explanation if disclosure would compromise an active investigation").
+5. Bill paragraph 2, last sentence: "Had a law like this been in force in September 2025, the second look would have been a right" → "…and had the case met its trigger, the second look would not have depended on private money and an attorney's follow-through. It would have been a right, not a favor." The article no longer asserts that the Reed case would have qualified; the founder's point (a right, not a favor) is kept and made more precise (label: interpretation; GP's precision combined with the author's argument).
+6. Ending: "The bill that would have made that answer a right" → "would have made a second look a right in suspected lynchings" (GP: a procedural right is not a guarantee of a conclusive answer).
+7. Seat Summary and Facebook: "would have given families a pathologist of their choosing at the state autopsy" → "would have let families in suspected lynchings send a pathologist of their choosing to the state autopsy."
+Instagram, excerpt and teaser did not describe the bill's pathologist provision; unchanged.
+
+Substitution check on these changed lines (Claude editorial, own wording, not independent): #4 considered: the qualifications describe who decides (the attorney general, in writing, with notice) rather than offering a barrier as the answer; the paragraph still ends on the remedy and the committee that let it die. #1, #2, #3, #5, #6 none. GP's independent check on these seven changes is part of G22 (still the second and last round; no third round).
+
+Still open with GP from G21/G22, unchanged: JULIAN methodology; "died the same day as many other House bills"; official history (hearing/vote record); remaining changed-line source checks.

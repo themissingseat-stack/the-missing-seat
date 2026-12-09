@@ -41,7 +41,6 @@ All three on main; each still needs its release-day checks before use (named by 
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
-- Judge Judy and Jane Elliott: APPROVED by Jansen Dec 8. Teaser Tue Dec 8 (inbox C24); article Wed Dec 9, live by 13:50 Berlin.
 
 ### 4. Ideas (no draft yet)
 - **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
@@ -59,7 +58,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Mark each as sent in TMS_INBOX.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Judge Judy and Jane Elliott (Dec 9). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
 
 ## November 29 reconciliation (Claude editorial thread)
 

@@ -15,7 +15,7 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
-- **Germany Did Not Start Over in 1945** (former NSDAP members in West German high office; ZDF/Siegmund peg) — Jansen supplied a bilingual draft in GP's chat Dec 8; GP assessment on PR #82 (5d74390): Gate 1 HOLD, provisional Gate 2 HOLD. Draft not yet in the repository (inbox G23). Current/priority status to be confirmed in Jansen's words.
+- **Germany Did Not Start Over in 1945** (former NSDAP members in West German high office; ZDF/Siegmund peg) — Jansen supplied a bilingual draft in GP's chat Dec 8; GP assessment on PR #82 (5d74390): Gate 1 HOLD, provisional Gate 2 HOLD. Draft not yet in the repository (inbox G23, BLOCKED Dec 9: GP cannot retrieve the original; not to be reconstructed). Current/priority status to be confirmed in Jansen's words.
 
 ### 2. Unfinished drafts (written, not cleared)
 - **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
@@ -40,11 +40,12 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP checks changed lines (inbox G22). Not cleared yet.
+- One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 - Judge Judy and Jane Elliott: APPROVED by Jansen Dec 8. Teaser Tue Dec 8 (inbox C24); article Wed Dec 9, live by 13:50 Berlin.
 
 ### 4. Ideas (no draft yet)
 - **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
+- **SWS proposal Dec 9 (GP):** "A promise needs a next step…" not selected (overlaps A Useful Answer, Nov 24; TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-09.md on PR #82).
 - **SWS proposal Dec 8 (GP):** not selected by Claude editorial (overlaps A Useful Answer, Nov 24, and One More Question, Oct 18); next candidate: the queued Jansen excerpt "Writing Is Not Always a Message to Someone".
 - **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
 - **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.

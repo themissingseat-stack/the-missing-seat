@@ -40,7 +40,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- Good Things Are Happening (Born Free): proposed for Saturday Dec 12 (Feel-Good slot; Tuesday and Saturday Feel-Good slots per GP C28, to be confirmed by Jansen). Claude review done; GP full clearance open (G25).
+- Good Things Are Happening (Born Free): proposed for Saturday Dec 12 (Feel-Good slot; every Tuesday and Saturday, confirmed by Jansen Dec 10, inbox R6). Claude review done; GP full clearance open (G25).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 
 ### 4. Ideas (no draft yet)

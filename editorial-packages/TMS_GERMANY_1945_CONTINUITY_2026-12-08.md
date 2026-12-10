@@ -1,16 +1,41 @@
 # Germany Did Not Start Over in 1945
 
-Dec 8, 2026 · @P. Jansen Bowden
+## Publication metadata
 
-**Status:** Rebuilt package, December 8, 2026, after Ulrich Siegmund's election at 12:34. Based on GP's draft; rewritten by Claude (Jansen's TMS chat, Claude Docs package). Committed to PR #82 on December 9 by the Claude editorial thread; GP's G23 exact corrections of December 9 applied (see Review records). Gate 1 HOLD until GP checks the full text (inbox G26). The status line "Priority current-affairs editorial" is from the Claude chat; Priority confirmed by Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority." (R2/R3). Germany story: English and German. Not published, not scheduled.
+- Author: The Missing Seat (earlier draft: Jansen's package from GP's chat; bilingual revision by Claude in Jansen's TMS chat, December 8, 2026; GP G23 corrections December 9; package format and GP G26 precision changes by Claude editorial, December 10)
+- Status: NOT CLEARED. Gate 1 HOLD (GP G26, December 10: remaining primary and biographical checks open). Provisional GP Gate 2 HOLD answered December 10 (see Review records); Claude's December 10 changes go to GP as G27. PRIORITY (Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority."): R2, socials minutes before the page, logged under Exceptions (R3). Not published, not scheduled.
+- Slug: germany-did-not-start-over-in-1945
+- Canonical URL: https://themissingseat.org/germany-did-not-start-over-in-1945.html
+- Published: not yet
+- Country: Germany
+- Location: Germany (Saxony-Anhalt; West German states, 1950 to 1979; Federal Ministry of Justice)
+- Topic: Power & Accountability; Democracy & Government; Missing History
+- Seat Affected: The jurists, exiles, resisters and survivors the postwar state did not bring back to the table
+- Seat Status: Seat Denied
+- Excerpt: Saxony-Anhalt has elected Germany's first AfD minister-president, and much of the coverage calls it a first since 1945. At least seven former Nazi Party members led West German states. The people who resisted Hitler were often the ones left out.
+- Language note: English article with the German Leitartikel below; Facebook and Instagram in English and German (Germany story).
+
+## Prospective visual metadata
+
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream text card. No outside photograph attached.
+- image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
+- image_alt_text: Cream text card with the headline Germany Did Not Start Over in 1945
+- preferred_source_link: https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
+- photo_fallback_reason: No Berliner Zeitung or agency photo of Siegmund with item-level rights was identified (Jansen confirmed, December 8); historical portraits of the seven men were not searched item by item. Original cream card.
 
 ## The Short Version
 
 - On December 8, 2026, Saxony-Anhalt's Landtag elected Ulrich Siegmund minister-president, the first from the AfD. His state party is classified as right-wing extremist. At least five votes came from outside the AfD parliamentary group, in a secret ballot.
 - Much of the coverage calls him the first far-right head of a German state since 1945. In democratic West Germany, at least seven former Nazi Party members became minister-presidents. One became Chancellor.
-- They were not hidden. They were protested, promoted and, in one case, praised at his funeral as an opponent of the regime. The people who resisted Hitler were often the ones left out of the new state.
+- They were not hidden. Bartram's cabinet was publicly protested while he held office. All of them were promoted, and one was praised at his funeral as an opponent of the regime. The people who resisted Hitler were often the ones left out of the new state.
 
-## Editorial
+## Website editorial
 
 At 12:34 on December 8, 2026, the Landtag of Saxony-Anhalt elected Ulrich Siegmund minister-president. He received 44 of 83 votes in the second round. The AfD group holds 39 seats, so at least five votes came from outside the AfD parliamentary group. The ballot was secret. \[1\]\[2\]\[18\]\[19\] His state party is classified as right-wing extremist by Saxony-Anhalt's domestic intelligence service. \[16\]
 
@@ -34,7 +59,7 @@ After the war, at least seven former NSDAP members went on to lead West German s
 - **Helmut Lemke**, Schleswig-Holstein, 1963–1971. Joined the NSDAP in 1932, headed a Nazi Party district court from 1933 and became mayor of Eckernförde that May. \[6\]
 - **Hans Filbinger**, Baden-Württemberg, 1966–1978. As a naval prosecutor in 1945, he was ordered to seek the death penalty against the sailor Walter Gröger, and did. Gröger was executed on March 16, 1945. \[12\]
 
-Their records differed. Some joined early and served the regime directly; others joined late and stayed passive. But none of this was secret. People protested at the time. The voters and parties that elevated these men knew enough to ask.
+Their records differed. Some joined early and served the regime directly; others joined late and stayed passive. But this was not done in secret. Bartram's cabinet was publicly protested and raised in the British House of Commons while he held office. The parties that elevated these men knew enough to ask.
 
 **The people who were not hired**
 
@@ -46,7 +71,7 @@ That is the missing seat in this story. The new republic made room for the peopl
 
 Filbinger resigned in 1978, after the death sentences came out. \[12\] In 2007, a sitting CDU minister-president, Günther Oettinger, called him an opponent of the Nazi regime at his funeral. \[13\]\[21\] He distanced himself from those passages only after heavy public pressure. \[17\] That is how a country edits its memory: not by denying the past, but by softening it, one eulogy at a time.
 
-So when Germany says "first since 1945," we should hear what that phrase leaves out. The danger today is real, and Siegmund's government must be judged on what it does to the rights of the people with the least power. But a democracy that tells itself it started clean will misread how extremism returns. It did not come back from nowhere. Much of it never fully left.
+So when Germany says "first since 1945," we should hear what that phrase leaves out. The danger today is real, and Siegmund's government must be judged on what it does to the rights of the people with the least power. But a democracy that tells itself it started clean will misread how extremism returns. It did not come back from nowhere. After 1945, men who had served the dictatorship were given posts in state chancelleries and ministries, and their records were later softened in public. Much of what they stood for never fully left.
 
 Germany did not start over in 1945. It rebuilt itself with many of the people who had been there before. That is part of the German story too.
 
@@ -76,7 +101,7 @@ Mindestens sieben ehemalige NSDAP-Mitglieder wurden später für CDU oder CSU Mi
 - **Helmut Lemke**, Schleswig-Holstein, 1963–1971. NSDAP-Eintritt 1932, ab 1933 Leiter des NSDAP-Kreisgerichts, im Mai 1933 Bürgermeister von Eckernförde. \[6\]
 - **Hans Filbinger**, Baden-Württemberg, 1966–1978. Als Marineankläger beantragte er 1945 auf Anweisung die Todesstrafe gegen den Matrosen Walter Gröger. Gröger wurde am 16. März 1945 hingerichtet. \[12\]
 
-Ihre Lebensläufe unterschieden sich. Manche traten früh ein und dienten dem Regime direkt, andere traten spät ein und blieben passiv. Geheim war nichts davon. Es gab schon damals Protest. Die Wähler und Parteien, die diese Männer nach oben brachten, wussten genug, um zu fragen.
+Ihre Lebensläufe unterschieden sich. Manche traten früh ein und dienten dem Regime direkt, andere traten spät ein und blieben passiv. Aber das geschah nicht im Verborgenen. Gegen Bartrams Kabinett wurde schon während seiner Amtszeit öffentlich protestiert, und das britische Unterhaus befasste sich damit. Die Parteien, die diese Männer nach oben brachten, wussten genug, um zu fragen.
 
 **Die Menschen, die nicht eingestellt wurden**
 
@@ -88,7 +113,7 @@ Das ist der fehlende Platz in dieser Geschichte. Die junge Republik machte Platz
 
 Filbinger trat 1978 zurück, nachdem die Todesurteile bekannt geworden waren. \[12\] 2007 nannte ihn ein amtierender CDU-Ministerpräsident, Günther Oettinger, in seiner Trauerrede einen Gegner des NS-Regimes. \[13\]\[21\] Erst nach massivem öffentlichem Druck distanzierte er sich von diesen Passagen. \[17\] So bearbeitet ein Land sein Gedächtnis: nicht durch Leugnen, sondern durch Weichzeichnen, eine Trauerrede nach der anderen.
 
-Wenn Deutschland also „erstmals seit 1945“ sagt, sollten wir hören, was diese Formel auslässt. Die Gefahr heute ist real, und Siegmunds Regierung muss daran gemessen werden, was sie mit den Rechten der Menschen macht, die am wenigsten Macht haben. Aber eine Demokratie, die sich erzählt, sie habe sauber angefangen, versteht nicht, wie Extremismus zurückkehrt. Er kam nicht aus dem Nichts zurück. Vieles davon war nie ganz weg.
+Wenn Deutschland also „erstmals seit 1945“ sagt, sollten wir hören, was diese Formel auslässt. Die Gefahr heute ist real, und Siegmunds Regierung muss daran gemessen werden, was sie mit den Rechten der Menschen macht, die am wenigsten Macht haben. Aber eine Demokratie, die sich erzählt, sie habe sauber angefangen, versteht nicht, wie Extremismus zurückkehrt. Er kam nicht aus dem Nichts zurück. Nach 1945 erhielten Männer, die der Diktatur gedient hatten, Ämter in Staatskanzleien und Ministerien, und ihre Lebensläufe wurden später öffentlich weichgezeichnet. Vieles von dem, wofür sie standen, war nie ganz weg.
 
 Deutschland hat 1945 nicht bei null angefangen. Es hat sich mit vielen der Menschen wieder aufgebaut, die schon vorher da waren. Auch das gehört zur deutschen Geschichte.
 
@@ -101,6 +126,13 @@ A country is not measured by whether it condemns its past. It is measured by who
 - Look up who governed your own state after 1949. State government websites list every minister-president since 1946, and the Konrad Adenauer Foundation publishes biographies of CDU office holders, including their NSDAP records.
 - Ask your school or your child's school, in writing, whether history lessons cover how former Nazis returned to office in the Federal Republic, not only how the dictatorship ended.
 - Read the summary of "Die Akte Rosenburg," the Justice Ministry's own 2016 study of its postwar staff. The ministry publishes an English edition as a free PDF. \[15\]
+
+## Resources: Germany
+
+1. Federal Ministry of Justice, "Die Akte Rosenburg" (2016), the ministry's own study of its postwar staff, free PDF: German edition https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Akte_Rosenburg_Geschichtsband_1.pdf?__blob=publicationFile&v=13 ; English edition https://www.bmj.de/SharedDocs/Publikationen/DE/Broschueren_Sprachvarianten/Akte_Rosenburg_EN_Geschichtsband_1.pdf
+2. Konrad Adenauer Foundation, biographies of CDU office holders (Geschichte der CDU, Personen): https://www.kas.de/web/geschichte-der-cdu/personen
+3. Landtag von Sachsen-Anhalt, official record of the December 8, 2026 election: https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
+4. Your state government's website lists every minister-president since the state was founded; the Bavarian portal is one example: https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/
 
 ## Seat Summary
 
@@ -130,33 +162,39 @@ On December 8, 2026, Saxony-Anhalt elected Ulrich Siegmund, the first AfD minist
 20. Hansard, House of Commons, November 27, 1950, "Ministers, Schleswig-Holstein": the official reply said five of six ministers had some connection with the party or a Nazi organization. [api.parliament.uk](https://api.parliament.uk/historic-hansard/commons/1950/nov/27/ministers-schleswig-holstein)
 21. Tagesthemen (ARD), 2007: Oettinger's funeral address calling Filbinger "ein Gegner des NS-Regimes". [tagesschau.de](https://www.tagesschau.de/tagesthemen/video-ts-8280.html)
 
-## Social copy
+## Sources
 
-**Facebook (English)**
+- Preferred visual source link (receipt 18): https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
+
+## Facebook: English
 
 On December 8, Saxony-Anhalt elected Ulrich Siegmund minister-president, the first from the AfD, with at least five votes from outside the AfD parliamentary group in a secret ballot. Much of the coverage calls it a first since 1945. But at least seven former Nazi Party members went on to lead West German states for the CDU or CSU. One, Kurt Georg Kiesinger, became Chancellor. In 1957, 42 of the 55 senior Federal Justice Ministry officials examined by the ministry's own study had been party members, while jurists who went into exile or joined the resistance were rarely hired. In 1932, the first Nazi minister-president of a German state was elected in Anhalt, today part of Saxony-Anhalt. Germany did not start over in 1945. It rebuilt itself with many of the people who had been there before.
 
-\[Article link added at release\]
+https://themissingseat.org/germany-did-not-start-over-in-1945.html
 
 Who is missing?
 
-**Facebook (Deutsch)**
+## Facebook: German
 
 Am 8. Dezember hat Sachsen-Anhalt Ulrich Siegmund zum Ministerpräsidenten gewählt, den ersten der AfD. In geheimer Wahl kamen mindestens fünf Stimmen von außerhalb der AfD-Fraktion. In vielen Berichten heißt es: erstmals seit 1945. Doch mindestens sieben ehemalige NSDAP-Mitglieder wurden später für CDU oder CSU Ministerpräsidenten westdeutscher Länder. Einer, Kurt Georg Kiesinger, wurde Bundeskanzler. 1957 waren 42 von 55 leitenden Beamten des Bundesjustizministeriums, die die hauseigene Studie untersucht hat, ehemalige Parteimitglieder, während Juristen aus dem Exil oder dem Widerstand kaum eingestellt wurden. 1932 wurde in Anhalt, heute Teil von Sachsen-Anhalt, der erste NS-Ministerpräsident eines deutschen Landes gewählt. Deutschland hat 1945 nicht bei null angefangen. Es hat sich mit vielen der Menschen wieder aufgebaut, die schon vorher da waren.
 
-\[Link wird bei Veröffentlichung ergänzt\]
+https://themissingseat.org/germany-did-not-start-over-in-1945.html
 
 Who is missing?
 
-**Instagram (English and German)**
+## Instagram: English
 
 Germany did not start over in 1945. At least seven former Nazi Party members led West German states. One became Chancellor. The Justice Ministry rarely hired jurists who had resisted.
 
-———
+https://themissingseat.org/germany-did-not-start-over-in-1945.html (Link in bio)
+
+Who is missing?
+
+## Instagram: German
 
 Deutschland hat 1945 nicht bei null angefangen. Mindestens sieben ehemalige NSDAP-Mitglieder führten westdeutsche Bundesländer. Einer wurde Bundeskanzler. Juristen aus dem Widerstand stellte das Justizministerium kaum ein.
 
-Link in bio.
+https://themissingseat.org/germany-did-not-start-over-in-1945.html (Link in der Bio)
 
 Who is missing?
 
@@ -184,7 +222,7 @@ Who is missing?
 
 **Substitution check (Claude, writer):** none found. GP runs the independent check.
 
-**GP Gate 1 and substitution check:** *pending*
+**GP Gate 1 and substitution check:** GP G26 (December 10, PR #82 247b10f, TMS_GP_G26_REVIEW_2026-12-10.md): Gate 1 HOLD, provisional Gate 2 HOLD; "No formulaic defense-first language found". Answered below, December 10.
 
 ## Review records
 
@@ -217,3 +255,25 @@ Who is missing?
 **Substitution check (Claude editorial, on GP's corrections only):** none found. Every change above corrects or sources a fact; the argument ("Germany did not start over in 1945"; the missing seat is the people the new state did not hire; forgetting is a choice) is unchanged.
 
 **Release class:** PRIORITY. Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority." R2 applies: exempt from the one-per-day limit; once both reviews pass and Jansen says yes, Facebook and Instagram go out minutes before the page on the same day; logged under Exceptions (R3). No teaser-first (R5 is for regular editorials).
+
+### December 10, 2026: Claude editorial thread (scheduled inbox check, C29)
+
+**GP G26 record checked** (TMS_GP_G26_REVIEW_2026-12-10.md, PR #82 247b10f). GP reviewed the exact Claude revision (blob 97073c4), not its own work. Accepted as recorded, no text change needed:
+
+- Landtag article confirms December 8 election, 44 votes in the second ballot, 83 total (receipt 18). GP notes the 12:34 time and the 39-seat AfD group are not established by that page; they rest on receipts 1, 2 and 19 and stay on GP's Gate 1 list.
+- AFP, October 10, 2016 (justiceinfo.net, receipt 15) recovered: it reports both the higher party-member share than in the Nazi period and the ministry's failure to hire exiles and resisters. The two body claims now rest on directly examined reporting. Study cohort name still open (GP: do not equate department heads with all senior officials; the text says "senior officials … examined by the ministry's own historical study" and stays as is until GP names the cohort).
+- JTA protest link (receipt 8): retrieval failed again for GP (access, not disproof). Stays open on GP's Gate 1 list.
+- Imagined return-from-exile paragraph: GP says keep it as an invitation to imagine, not an anecdote. Unchanged.
+
+**Changes made (Claude editorial wording; GP checks them as G27):**
+
+1. Short Version, bullet 3. Label: unsupported claim (only Bartram's protest is documented; "They were protested" read as all seven). Old: "They were not hidden. They were protested, promoted and, in one case, praised at his funeral as an opponent of the regime." New: "They were not hidden. Bartram's cabinet was publicly protested while he held office. All of them were promoted, and one was praised at his funeral as an opponent of the regime." Point kept: not hidden, promoted, praised.
+2. "The men who came back", closing lines, EN and DE. Label: unsupported claim (GP: "none of this was secret" and what all voters knew are broader than the documented protests). Old: "But none of this was secret. People protested at the time. The voters and parties that elevated these men knew enough to ask." New: "But this was not done in secret. Bartram's cabinet was publicly protested and raised in the British House of Commons while he held office. The parties that elevated these men knew enough to ask." DE likewise ("Aber das geschah nicht im Verborgenen. Gegen Bartrams Kabinett wurde schon während seiner Amtszeit öffentlich protestiert, und das britische Unterhaus befasste sich damit. Die Parteien, …"). The judgment stays; it now rests on receipts 8 and 20, and on the parties, who chose the candidates, rather than on every voter.
+3. "Forgetting is a choice", EN and DE. Label: interpretation of evidence (GP: show the actual continuity in staffing and rehabilitation instead of asserting a causal chain into today's government). Old: "It did not come back from nowhere. Much of it never fully left." New: "It did not come back from nowhere. After 1945, men who had served the dictatorship were given posts in state chancelleries and ministries, and their records were later softened in public. Much of what they stood for never fully left." DE likewise. The conclusion is kept (TMS opinion layer) and now names the documented continuity (the seven, the Rosenburg findings, the Oettinger eulogy) instead of being weakened.
+
+**Package repairs (format, no argument change):** Publication metadata (slug, canonical URL, Country Germany, Seat Status "Seat Denied", excerpt) and prospective visual metadata (cream card, fallback reason) added; "## Editorial" renamed "## Website editorial"; "## Resources: Germany" and "## Sources" added; both Facebook link placeholders replaced by the canonical URL; the combined bilingual Instagram with the "———" separator split into "## Instagram: English" and "## Instagram: German" (same wording as before), each with the article URL before the signature so the publisher does not append it after "Who is missing?". Parser (tms-social-publisher lib/package-parser.js, December 10): URL, country and Seat Status read; remaining problems are only lifecycle "draft" and no publication date, as expected before release.
+
+**For GP (G27), one round, changed lines only:** items 1 to 3 above with substitution check; the four Resources entries (entries 2 and 4 use the parent pages of receipts 6 and 11 and were not opened in this run, so please confirm or replace the URLs); Seat Status and excerpt. Your G26 Gate 1 list stays open as you recorded it. Exact corrections count as cleared.
+
+**Substitution check (Claude editorial, on GP's G26 findings as applied):** none found. No finding was used to remove the conclusion (#6) or to demand proof of intent (#2); change 3 adds evidence to the inference instead of softening it (#3 not triggered). Claude wrote the revision, so this check does not count as the independent one.
+

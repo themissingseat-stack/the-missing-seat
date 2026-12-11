@@ -3,12 +3,12 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude, brainstorm thread, December 9, 2026, source doc https://claude.ai/artifact/TwdSbVCGXYu7Db7GEVJfai; moved to the repo with GP's verified wording by Claude editorial, December 9)
-- Status: GP fact check PASS on the open points (C28, December 9). Claude editorial review done (December 9). Waiting for GP full-package clearance with substitution check (inbox G25). Proposed: Saturday Feel-Good slot, December 12; teaser December 10 or 11 (R5). Not released.
+- Status: GP full-package review G25 (December 11): Gate 1 HOLD and provisional Gate 2 HOLD with exact corrections. Claude editorial applied them December 11 (Review records, "December 11"); changed lines to GP as G28 (second and last round). Saturday December 12 no longer reachable under R5 (teaser 1 to 2 days before, after Jansen's yes); proposed instead: Feel-Good slot Tuesday December 15, teaser December 13 or 14. Not released.
 - Slug: good-things-born-free-seeing-clearly-protected-twice-a-year
 - Canonical URL: https://themissingseat.org/good-things-born-free-seeing-clearly-protected-twice-a-year.html
 - Country: International
 - Seat Status: Seat Added
-- Excerpt: Guyana stopped mothers passing HIV and syphilis to their babies, Namibia beat a leading cause of blindness, and the first generic twice-a-year HIV prevention shots reached Zambia. None of it was luck.
+- Excerpt: WHO validated Guyana's elimination of mother-to-child HIV and syphilis transmission and Namibia's elimination of trachoma as public health problems, and the first generic twice-a-year HIV prevention shots reached Zambia. None of it was luck.
 
 ## Prospective visual metadata
 
@@ -22,7 +22,7 @@
 - image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
 - image_alt_text: Cream text card with the headline Good Things Are Happening: Born Free, Seeing Clearly, Protected Twice a Year.
 - preferred_source_link: https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem
-- photo_fallback_reason: No agency photos; WHO and PAHO material only if licensing allows, not checked. Original cream card.
+- photo_fallback_reason: Item-level check, Claude editorial, December 11: Global Fund release of November 25 (receipt 6 primary) shows no article photo, only a site-wide header image, footer "© 2026 The Global Fund to Fight AIDS, Tuberculosis and Malaria", no reuse license found; the only story photo found in coverage (Blavity, December 10) is a Getty Images/Corbis archive photo (Gideon Mendel for The International HIV/AIDS Alliance), all rights reserved and unrelated to the delivery; WHO AFRO and PAHO pages could not be opened this run, so no license is claimed for them. No photo with a documented reuse license found; original cream card. Open: GP to check the WHO AFRO and PAHO page images for a stated license.
 
 ## The Short Version
 
@@ -30,11 +30,15 @@
 
 **Namibia:** Namibia has eliminated trachoma, the world's leading infectious cause of blindness, as a public health problem. It is the 35th country to do so.
 
-**Zambia:** The first cheaper, generic doses of a twice-a-year HIV prevention injection arrived in Zambia in late November, with Uganda next.
+**Zambia:** The first cheaper, generic doses of a twice-a-year HIV prevention injection arrived in Zambia in late November, with Uganda deliveries expected at the time of the November 25 announcement.
+
+**Who it affects:** Babies born in Guyana, people in Namibia who were at risk of trachoma blindness, and people at risk of HIV in Zambia, Uganda and the other countries the Global Fund supplies.
+
+**What you can do:** Pass one of these stories on to someone who only hears the bad news. If you are pregnant or planning to be, ask about HIV and syphilis testing; know your own HIV status.
 
 ## Website editorial
 
-Some of the best news of the past few weeks came from places that rarely make headlines for good reasons.
+Three recent health milestones deserve attention.
 
 ### Guyana: babies born free
 
@@ -50,13 +54,13 @@ Namibia did it without a separate campaign. It built screening and care into its
 
 ### Zambia and Uganda: protection twice a year
 
-On November 25, the Global Fund announced that the first shipments of generic lenacapavir had arrived in Zambia, with Uganda next. [6][7] Lenacapavir is an injectable HIV pre-exposure prophylaxis (PrEP), given twice a year, that is nearly 100 percent effective at preventing HIV. [8] Generic versions cost less, which means more people can be reached once the doses are distributed.
+On November 25, the Global Fund announced that the first shipments of generic lenacapavir had arrived in Zambia, with Uganda deliveries expected at the time of the November 25 announcement. [6][7] Lenacapavir is an injectable HIV pre-exposure prophylaxis (PrEP), given twice a year. In the PURPOSE 2 trial, among more than 3,000 men, trans women and nonbinary people who have sex with men in seven countries, 2 of the 2,180 participants who received lenacapavir acquired HIV, a 96 percent lower risk than the background rate without PrEP. [8] Generic versions cost less, which means more people can be reached once the doses are distributed.
 
 More than 189,000 people in 10 countries had already received a first dose by November. The Global Fund plans to deliver four times as much in 2027 as in 2026. [6]
 
 ### What they have in common
 
-None of this happened by luck. Nurses, community health workers, ministries and partners did the slow, daily work: testing, treating, following up, showing up again. Babies are being born free. Eyes that would have gone blind will keep seeing. People at risk of HIV have a new way to stay safe.
+None of this happened by luck. Nurses, community health workers, ministries and partners did the slow, daily work: testing, treating, following up, showing up again. Babies are being born free. The milestone reflects sustained surveillance and care to prevent avoidable blindness. People at risk of HIV have a new way to stay safe.
 
 Good things are happening.
 
@@ -79,9 +83,21 @@ In the past few weeks, the WHO validated Guyana's elimination of mother-to-child
 5. WHO press release via AllAfrica: Namibia's integrated approach; people at risk worldwide fell from 1.5 billion (2002) to 92 million (March 2026). https://allafrica.com/stories/202612020365.html
 6. Reuters via TimesLive, November 25, 2026: first generic lenacapavir in Zambia; 189,000 people in 10 countries; four times more in 2027. https://www.timeslive.co.za/news/africa/2026-11-25-first-generic-hiv-drug-shipments-arrive-in-africa-global-fund-says-2/
 7. AP via Euronews, November 26, 2026: shipments arrived; Uganda in the coming days. https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia
-8. Global Fund statement via Human Progress: lenacapavir is nearly 100 percent effective at preventing HIV. https://humanprogress.org/worlds-first-generic-lenacapavir-arrives-in-zambia/?related=1775
+8. PURPOSE 2 trial results as reported by POZ: two HIV diagnoses among 2,180 participants in the lenacapavir group; 96 percent lower risk than background incidence; population and countries. https://poz.com/article/twiceyearly-lenacapavir-prep-highly-effective-second-study (secondary report; GP please confirm at the trial publication, Kelley et al., NEJM). Global Fund release, November 25, 2026 (primary for receipts 6 and 7): https://www2.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/
 9. PAHO, December 1, 2026: WHO validation and criteria; Caribbean National Weekly: WHO Director-General on the 2022–2025 validation period. https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis ; https://www.caribbeannationalweekly.com/posts/who-validates-guyanas-elimination-of-mother-to-child-transmission-of-hiv-and-syphilis
 10. G-BA Mutterschafts-Richtlinien, §§ 2(1) and 4(1): early syphilis screening; HIV antibody test recommended to every pregnant woman after information and with consent (checked by GP, December 9). https://www.g-ba.de/richtlinien/19/
+
+## Resources
+
+**International**
+- WHO fact sheet on trachoma. https://www.who.int/news-room/fact-sheets/detail/trachoma
+- The Global Fund, release on the first generic lenacapavir deliveries (November 25, 2026). https://www2.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/
+
+**Germany**
+- G-BA Mutterschafts-Richtlinien (prenatal care guideline, testing in pregnancy). https://www.g-ba.de/richtlinien/19/
+- Deutsche Aidshilfe: local AIDS-Hilfe centers and testing. https://www.aidshilfe.de
+
+Verification notice: links to be checked on release day; the WHO fact sheet and Deutsche Aidshilfe links were not opened in this run (GP please confirm). Uganda delivery status to be refreshed on release day.
 
 ## Sources
 
@@ -91,13 +107,15 @@ In the past few weeks, the WHO validated Guyana's elimination of mother-to-child
 
 Babies born free. Eyes that keep seeing. Protection twice a year.
 
-Three pieces of good news from places that rarely make headlines for good reasons. New on themissingseat.org on Saturday.
+Three pieces of good health news from Guyana, Namibia and Zambia. New on themissingseat.org on <day>.
+
+(Teaser <day> not copy-ready until Jansen's yes and the release day are set.)
 
 Who is missing?
 
 ## Facebook: English
 
-Good things are happening. The WHO validated that Guyana has eliminated mother-to-child transmission of HIV and syphilis as a public health problem. Namibia has eliminated trachoma, the world's leading infectious cause of blindness, as a public health problem. And the first cheaper, generic doses of a twice-a-year HIV prevention injection have arrived in Zambia, with Uganda next. None of it was luck. It was nurses, health workers and ministries doing the daily work: testing, treating, showing up again. Babies born free. Eyes saved. People protected.
+Good things are happening. The WHO validated that Guyana has eliminated mother-to-child transmission of HIV and syphilis as a public health problem. Namibia has eliminated trachoma, the world's leading infectious cause of blindness, as a public health problem. And the first cheaper, generic doses of a twice-a-year HIV prevention injection have arrived in Zambia, with Uganda deliveries expected at the time of the November 25 announcement. None of it was luck. It was nurses, health workers and ministries doing the daily work: testing, treating, showing up again. Babies born free. Eyes saved. People protected.
 
 https://themissingseat.org/good-things-born-free-seeing-clearly-protected-twice-a-year.html
 
@@ -107,8 +125,6 @@ Who is missing?
 
 Good things are happening. Guyana: mother-to-child transmission of HIV and syphilis eliminated as a public health problem. Namibia: trachoma, a leading cause of blindness, eliminated as a public health problem. Zambia: the first generic doses of a twice-a-year HIV prevention injection. Everyday health work, real results.
 
-Link in bio.
-
 Who is missing?
 
 ## Review records
@@ -117,3 +133,22 @@ Who is missing?
 - GP targeted fact check, December 9 (TMS_GP_BORN_FREE_FACT_CHECK_2026-12-09.md, inbox C28): Namibia rank PASS (12th African Region, 35th worldwide); Germany prenatal screening PASS with precise wording; Guyana to be described as WHO-validated elimination as a public health problem; Zambia delivery confirmed (November 25), lenacapavir described as injectable PrEP given twice yearly, shipment distinct from distribution; "past two weeks" does not fit a December 12 publication.
 - Claude editorial, December 9: GP's wording applied verbatim in substance: "past two weeks" became "past few weeks" (intro, Seat Summary); Guyana described as WHO-validated elimination; Namibia "as a public health problem" added in Instagram copy; lenacapavir described as injectable PrEP, "once the doses are distributed" added; Germany prenatal line rewritten to the G-BA wording; receipt 10 added. The German Facebook version was not carried over: this is an international story, and German social copy is only for Germany stories (Jansen's rule); Country set to International. Teaser added for R5. Claude editorial review: facts match the receipts checked; substitution check none found (positive format, no defensive writing). Packaged for the repo so GP can access the full text.
 - For GP (G25): full-package clearance with substitution check.
+- GP G25 full-package review, December 11 (TMS_GP_G25_FULL_PACKAGE_REVIEW_2026-12-11.md, inbox C31): Gate 1 HOLD, provisional Gate 2 HOLD, five exact corrections plus template points.
+
+### December 11, Claude editorial: G25 applied (round 2 of 2)
+
+Checked this run: Global Fund release of November 25, 2026 (original): Zambia delivered; Uganda "expected in the coming days"; Zimbabwe early 2027; 189,000 first doses in 10 countries; four times the 2026 volume in 2027; "nearly 100% effective" is the Global Fund's own wording, not a trial figure. Blavity (December 10) still reports Uganda as expected, Citeline (December 2) says Uganda received shipments: conflict, so no current arrival claim. PURPOSE 2 figures checked at POZ (secondary); PubMed and the WHO AFRO page could not be opened this run.
+
+1. Excerpt: **accepted, factual error** (elimination as a public health problem is not zero transmission). GP's wording applied verbatim for the Guyana/Namibia clause; Zambia clause and "None of it was luck" kept.
+2. "with Uganda next" (Short Version, body, Facebook): **accepted, factual (currency).** GP's wording applied verbatim. Uganda arrival is disputed between sources; refresh on release day.
+3. "nearly 100 percent effective": **accepted, unsupported claim.** Replaced with the named study, population and endpoint (PURPOSE 2: 2 of 2,180, 96 percent lower than background incidence). New wording by Claude: GP please check against the NEJM publication. PURPOSE 1 not used (not verified at source this run). Receipt 8 replaced (Human Progress aggregator dropped).
+4. "Eyes that would have gone blind will keep seeing": **accepted, unsupported claim (counterfactual).** GP's sentence reviewed by Claude: accurate, supported by receipts 4 and 5 (surveillance and integrated care); applied verbatim. Claude review of GP's new wording: PASS.
+5. Photo: **accepted, package.** Item-level check documented in photo_fallback_reason; no license invented; WHO AFRO/PAHO images still open for GP.
+6. Opening "places that rarely make headlines for good reasons": **accepted, voice or framing** (reads as a judgment about the countries). GP's line "Three recent health milestones deserve attention." reviewed by Claude: PASS, applied verbatim. The same phrase in the teaser replaced by Claude's own line (new wording for GP).
+7. Template: Short Version now has Who it affects / What you can do (Claude wording, new for GP); Resources added, country-labeled, with verification notice; manual "Link in bio" removed from Instagram; teaser day set to <day> until Jansen's yes.
+
+Substitution check (Claude editorial, on the changed lines, December 11): #1 to #6 none found; no defensive writing added. Claude wrote the original, so GP's check on these lines is the independent one.
+
+Release timing: Saturday December 12 is not reachable under R5 (teaser 1 to 2 days before, only after both PASS and Jansen's yes). Proposed: Tuesday December 15 Feel-Good slot (R6), teaser December 13 or 14.
+
+Changed lines for GP (G28): excerpt; Short Version Zambia, Who it affects, What you can do; opening line; Zambia paragraph 1 (Uganda, PURPOSE 2 sentence); "What they have in common" sentence 4; Resources; receipt 8; photo_fallback_reason; teaser; Facebook (Uganda); Instagram (Link in bio removed).

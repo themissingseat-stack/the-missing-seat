@@ -107,11 +107,13 @@ Verification notice: links to be checked on release day; the WHO fact sheet and 
 
 Babies born free. Eyes that keep seeing. Protection twice a year.
 
-Three pieces of good health news from Guyana, Namibia and Zambia. New on themissingseat.org on <day>.
+Three pieces of good health news from Guyana, Namibia and Zambia. The full piece is on themissingseat.org.
 
-(Teaser <day> not copy-ready until Jansen's yes and the release day are set.)
+https://themissingseat.org
 
 Who is missing?
+
+(Format per inbox R5a, Jansen, December 12: link on Facebook AND Instagram, regular article look, text + card, no release day. Link stays the homepage unless the article page is certain to be live by the next day; then use https://themissingseat.org/good-things-born-free-seeing-clearly-protected-twice-a-year.html . Not copy-ready until both reviews PASS and Jansen's yes.)
 
 ## Facebook: English
 
@@ -161,3 +163,6 @@ GP review: TMS_GP_G28_PRIMARY_TRIAL_CHECK_2026-12-12.md (19e40f6), checked again
 3. Receipt 8: now cites Kelley et al., NEJM, DOI 10.1056/NEJMoa2411858, November 27, 2024, publisher URL and the accessible paper GP opened; POZ kept as secondary context. GP exact correction.
 Claude check: the three corrections match GP's review word for word; they count as cleared (R4). Claude could not open the paper itself this run (fetch of the natap.org copy not approved); GP opened it and cites page 7. No other figure from the trial appears in the Short Version, teaser, Facebook or Instagram (searched). Substitution check on the changed sentence: none found (Claude editorial). G28 remains open with GP for the other changed lines (Short Version Who it affects / What you can do, teaser line, Resources, WHO AFRO and PAHO image licenses).
 
+### December 12 evening, Claude editorial: teaser format per inbox R5a
+
+Jansen changed the teaser format on December 12 (inbox R5a, amends R5). Teaser: "New on themissingseat.org on <day>." replaced with "The full piece is on themissingseat.org." plus the link line (homepage; article URL only if the page is certain to be live by the next day); placeholder note replaced. **Voice or framing / format**, Jansen's standing rule, not new content. Teaser opening lines unchanged. Substitution check on the changed lines: none found (Claude editorial). GP: the teaser line is already in G28; please check it in its current form.

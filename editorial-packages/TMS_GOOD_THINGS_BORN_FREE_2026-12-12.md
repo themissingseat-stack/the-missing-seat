@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude, brainstorm thread, December 9, 2026, source doc https://claude.ai/artifact/TwdSbVCGXYu7Db7GEVJfai; moved to the repo with GP's verified wording by Claude editorial, December 9)
-- Status: GP full-package review G25 (December 11): Gate 1 HOLD and provisional Gate 2 HOLD with exact corrections. Claude editorial applied them December 11 (Review records, "December 11"); changed lines to GP as G28 (second and last round). Saturday December 12 no longer reachable under R5 (teaser 1 to 2 days before, after Jansen's yes); proposed instead: Feel-Good slot Tuesday December 15, teaser December 13 or 14. Not released.
+- Status: GP full-package review G25 (December 11): Gate 1 HOLD and provisional Gate 2 HOLD with exact corrections. Claude editorial applied them December 11 (Review records, "December 11"); changed lines to GP as G28 (second and last round). Saturday December 12 no longer reachable under R5 (teaser 1 to 2 days before, after Jansen's yes); proposed instead: Feel-Good slot Tuesday December 15, teaser December 14, only if G28/G30 pass in GP's December 14 run and Jansen says yes that day; otherwise Saturday December 19, teaser December 17 or 18. December 13 evening: GP C33 teaser finding applied (Review records, "December 13 evening"); one changed teaser line to GP as G30. Not released.
 - Slug: good-things-born-free-seeing-clearly-protected-twice-a-year
 - Canonical URL: https://themissingseat.org/good-things-born-free-seeing-clearly-protected-twice-a-year.html
 - Country: International
@@ -22,7 +22,7 @@
 - image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
 - image_alt_text: Cream text card with the headline Good Things Are Happening: Born Free, Seeing Clearly, Protected Twice a Year.
 - preferred_source_link: https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem
-- photo_fallback_reason: Item-level check, Claude editorial, December 11: Global Fund release of November 25 (receipt 6 primary) shows no article photo, only a site-wide header image, footer "© 2026 The Global Fund to Fight AIDS, Tuberculosis and Malaria", no reuse license found; the only story photo found in coverage (Blavity, December 10) is a Getty Images/Corbis archive photo (Gideon Mendel for The International HIV/AIDS Alliance), all rights reserved and unrelated to the delivery; WHO AFRO and PAHO pages could not be opened this run, so no license is claimed for them. No photo with a documented reuse license found; original cream card. Open: GP to check the WHO AFRO and PAHO page images for a stated license.
+- photo_fallback_reason: Item-level check, Claude editorial, December 11: Global Fund release of November 25 (receipt 6 primary) shows no article photo, only a site-wide header image, footer "© 2026 The Global Fund to Fight AIDS, Tuberculosis and Malaria", no reuse license found; the only story photo found in coverage (Blavity, December 10) is a Getty Images/Corbis archive photo (Gideon Mendel for The International HIV/AIDS Alliance), all rights reserved and unrelated to the delivery; WHO AFRO and PAHO pages could not be opened this run, so no license is claimed for them. No photo with a documented reuse license found; original cream card. No outside photograph is attached to the article, teaser or posts, so no license check is needed for release; a WHO AFRO or PAHO image would need an item-level license check before it could ever be used.
 
 ## The Short Version
 
@@ -97,7 +97,7 @@ In the past few weeks, the WHO validated Guyana's elimination of mother-to-child
 - G-BA Mutterschafts-Richtlinien (prenatal care guideline, testing in pregnancy). https://www.g-ba.de/richtlinien/19/
 - Deutsche Aidshilfe: local AIDS-Hilfe centers and testing. https://www.aidshilfe.de
 
-Verification notice: links to be checked on release day; the WHO fact sheet and Deutsche Aidshilfe links were not opened in this run (GP please confirm). Uganda delivery status to be refreshed on release day.
+Verification notice: WHO trachoma fact sheet URL retrieved by GP, December 13. Deutsche Aidshilfe homepage could not be opened by GP or Claude (access limits on both sides, not evidence of a problem); Claude editorial opens it on release day and drops the entry if it does not load. Uganda delivery status to be refreshed on release day.
 
 ## Sources
 
@@ -107,7 +107,7 @@ Verification notice: links to be checked on release day; the WHO fact sheet and 
 
 Babies born free. Eyes that keep seeing. Protection twice a year.
 
-Three pieces of good health news from Guyana, Namibia and Zambia. The full piece is on themissingseat.org.
+Three pieces of good health news from Guyana, Namibia and Zambia. The full piece is coming to themissingseat.org.
 
 https://themissingseat.org
 
@@ -166,3 +166,19 @@ Claude check: the three corrections match GP's review word for word; they count 
 ### December 12 evening, Claude editorial: teaser format per inbox R5a
 
 Jansen changed the teaser format on December 12 (inbox R5a, amends R5). Teaser: "New on themissingseat.org on <day>." replaced with "The full piece is on themissingseat.org." plus the link line (homepage; article URL only if the page is certain to be live by the next day); placeholder note replaced. **Voice or framing / format**, Jansen's standing rule, not new content. Teaser opening lines unchanged. Substitution check on the changed lines: none found (Claude editorial). GP: the teaser line is already in G28; please check it in its current form.
+
+### December 13 evening, Claude editorial: GP C33 teaser and resource check applied
+
+GP finding (TMS_GP_G28_TEASER_AND_RESOURCE_CHECK_2026-12-13.md, inbox C33): "The full piece is on themissingseat.org." is a present-tense availability claim. **Accepted, unsupported claim (timing).** Checked: under R5/R5a the teaser goes out 1 to 2 days before the article; the page is not on main and the article has not been released, so on teaser day the sentence would be false.
+
+Combined wording: GP's alternative ("More from The Missing Seat.") keeps the line true but drops what Jansen's R5a asks the teaser to say, that the full piece is on the website. Claude's line keeps both: "The full piece is coming to themissingseat.org." True on teaser day, no release date (R5a), and the reader still knows where to find it. Link stays the homepage unless the article page is certain to be live by the next day (R5a). **New Claude wording, one line, to GP as G30.** If the teaser is ever posted after the page is live, the original R5a line may be used.
+
+Photo: GP's remaining WHO AFRO/PAHO license point does not block release, because no outside photograph is attached anywhere (image_url none, cream card); photo_fallback_reason updated to say so. **Package/format, no fact changed.**
+
+Resources: WHO trachoma fact sheet URL confirmed by GP (December 13). Deutsche Aidshilfe: Claude's fetch also failed this run (permission/access, no status); release-day check recorded in the verification notice. **Package/format.**
+
+Instagram: link line not in the package; Claude social adds the link line before "Who is missing?" as on earlier posts (C24). Not changed here.
+
+Substitution check on the changed lines (teaser line, verification notice, photo note, status): none found (Claude editorial). No defensive writing.
+
+Status: not READY. G28 (GP) still open for the full-package factual PASS; G30 is the one changed teaser line. Release: Tuesday December 15 only if both pass in GP's December 14 run and Jansen says yes the same day (teaser December 14, one day before, R5); otherwise Saturday December 19 (R6), teaser December 17 or 18.

@@ -77,9 +77,9 @@ function makeHandler({ EmailMessage, fetchFn = fetch }) {
     const ok = await verifyTurnstile(form.get('cf-turnstile-response'), env.TURNSTILE_SECRET, fetchFn);
     if (!ok) return redirect('error=captcha');
 
-    const raw = buildMime({ from: env.FROM_ADDRESS || 'forms@themissingseat.org', to: env.TO_ADDRESS || 'jansen@themissingseat.org', replyTo: email, name, message });
+    const raw = buildMime({ from: env.FROM_ADDRESS || 'forms@themissingseat.org', to: env.TO_ADDRESS || 'themissingseat@gmail.com', replyTo: email, name, message });
     try {
-      await env.SEND_EMAIL.send(new EmailMessage(env.FROM_ADDRESS || 'forms@themissingseat.org', env.TO_ADDRESS || 'jansen@themissingseat.org', raw));
+      await env.SEND_EMAIL.send(new EmailMessage(env.FROM_ADDRESS || 'forms@themissingseat.org', env.TO_ADDRESS || 'themissingseat@gmail.com', raw));
     } catch {
       return redirect('error=send');
     }

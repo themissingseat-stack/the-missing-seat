@@ -3,10 +3,10 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "send_email": [
-    { "name": "SEND_EMAIL", "destination_address": "jansen@themissingseat.org" }
+    { "name": "SEND_EMAIL", "destination_address": "themissingseat@gmail.com" }
   ],
   "vars": {
     "FROM_ADDRESS": "forms@themissingseat.org",
-    "TO_ADDRESS": "jansen@themissingseat.org"
+    "TO_ADDRESS": "themissingseat@gmail.com"
   }
 }

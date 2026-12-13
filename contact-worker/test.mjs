@@ -18,7 +18,7 @@ test('valid submission sends mail and redirects', async () => {
   sent.length = 0;
   const r = await makeHandler({ EmailMessage, fetchFn: okFetch })(post(good), env);
   assert.equal(r.status, 303); assert.match(loc(r), /sent=1/); assert.equal(sent.length, 1);
-  assert.equal(sent[0].to, 'jansen@themissingseat.org');
+  assert.equal(sent[0].to, 'themissingseat@gmail.com');
   assert.match(sent[0].raw, /Reply-To: ada@example\.org/);
 });
 test('wrong origin is rejected', async () => {

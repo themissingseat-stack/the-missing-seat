@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude, brainstorm thread, December 9, 2026, source doc https://claude.ai/artifact/TwdSbVCGXYu7Db7GEVJfai; moved to the repo with GP's verified wording by Claude editorial, December 9)
-- Status: GP full-package review G25 (December 11): Gate 1 HOLD and provisional Gate 2 HOLD with exact corrections. Claude editorial applied them December 11 (Review records, "December 11"); changed lines to GP as G28 (second and last round). Saturday December 12 no longer reachable under R5 (teaser 1 to 2 days before, after Jansen's yes); proposed instead: Feel-Good slot Tuesday December 15, teaser December 14, only if G28/G30 pass in GP's December 14 run and Jansen says yes that day; otherwise Saturday December 19, teaser December 17 or 18. December 13 evening: GP C33 teaser finding applied (Review records, "December 13 evening"); one changed teaser line to GP as G30. Not released.
+- Status: GP G28 final Gate 1 PASS / final Gate 2 PASS and G30 PASS, December 13, 2026. READY for Claude editorial's approval request to Jansen under R4. Not published or scheduled. Proposed December 15 release remains subject to Jansen's yes and the R5a teaser; otherwise December 19.
 - Slug: good-things-born-free-seeing-clearly-protected-twice-a-year
 - Canonical URL: https://themissingseat.org/good-things-born-free-seeing-clearly-protected-twice-a-year.html
 - Country: International
@@ -42,9 +42,9 @@ Three recent health milestones deserve attention.
 
 ### Guyana: babies born free
 
-On World AIDS Day, December 1, Guyana received a WHO certificate at a ceremony in Georgetown. The WHO validated that the country has eliminated mother-to-child transmission of HIV and syphilis as a public health problem. [1][2][9] It means that from 2022 to 2025, Guyana kept the number of babies infected by their mothers below the WHO's strict limits, for example fewer than 2 in 100 for HIV where mothers do not breastfeed. [9] HIV and syphilis still exist in Guyana; what has changed is that mothers are far less likely to pass them on.
+On World AIDS Day, December 1, Guyana received a WHO certificate at a ceremony in Georgetown. The WHO validated that the country has eliminated mother-to-child transmission of HIV and syphilis as a public health problem. [1][2][9] It means that from 2022 to 2025, Guyana kept the number of babies infected by their mothers below the WHO's strict limits, for example an HIV transmission rate below 2 percent among babies born to women living with HIV in non-breastfeeding populations. [9] HIV and syphilis still exist in Guyana; what has changed is that mothers are far less likely to pass them on.
 
-How did they do it? Public health care is free in Guyana. The country built HIV and syphilis testing and treatment into everyday care for pregnant women, everywhere in the country. [3] Guyana is the 16th country or territory in Latin America and the Caribbean to reach this milestone. [2] Health Minister Frank Anthony says the next goal is to do the same for hepatitis B. [1]
+How did they do it? Public health care is free in Guyana. The country built HIV and syphilis testing and treatment into everyday care for pregnant women, everywhere in the country. [3] Health Minister Frank Anthony says the next goal is to do the same for hepatitis B. [1]
 
 ### Namibia: eyes saved
 
@@ -77,7 +77,7 @@ In the past few weeks, the WHO validated Guyana's elimination of mother-to-child
 ## Receipts
 
 1. Guyana Chronicle: WHO certificate received on World AIDS Day at the Arthur Chung Conference Centre; Minister Frank Anthony on hepatitis B. https://guyanachronicle.com/?p=743719
-2. UNAIDS press statement, December 1, 2026: Guyana is the 16th country or territory in Latin America and the Caribbean to be certified. https://unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct
+2. UNAIDS press statement, December 1, 2026: Guyana validation. Its 16th-country figure covers HIV, syphilis, or both, rather than dual elimination alone; the nonessential rank sentence has been removed. https://unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct
 3. Health Policy Watch: free public health care; HIV and syphilis services built into maternal and child health care nationwide. https://healthpolicy-watch.news/guyana-eliminates-mother-to-child-hiv-transmission-eswatini-makes-progress/
 4. WHO Regional Office for Africa, "Namibia eliminates trachoma as a public health problem" (December 2, 2026): 12th in the WHO African Region, 35th worldwide. https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem
 5. WHO press release via AllAfrica: Namibia's integrated approach; people at risk worldwide fell from 1.5 billion (2002) to 92 million (March 2026). https://allafrica.com/stories/202612020365.html
@@ -95,9 +95,9 @@ In the past few weeks, the WHO validated Guyana's elimination of mother-to-child
 
 **Germany**
 - G-BA Mutterschafts-Richtlinien (prenatal care guideline, testing in pregnancy). https://www.g-ba.de/richtlinien/19/
-- Deutsche Aidshilfe: local AIDS-Hilfe centers and testing. https://www.aidshilfe.de
+- Federal health portal: HIV information and testing options in Germany. https://gesund.bund.de/hiv-aids
 
-Verification notice: WHO trachoma fact sheet URL retrieved by GP, December 13. Deutsche Aidshilfe homepage could not be opened by GP or Claude (access limits on both sides, not evidence of a problem); Claude editorial opens it on release day and drops the entry if it does not load. Uganda delivery status to be refreshed on release day.
+Verification notice: WHO trachoma and gesund.bund.de resources opened by GP, December 13. The latter replaces the inaccessible Aidshilfe homepage; no claim that Aidshilfe itself is unavailable. Uganda's expectation is explicitly dated to November 25; refresh only if adding a newer delivery claim. Claude editorial verifies final links and live status at release.
 
 ## Sources
 
@@ -182,3 +182,18 @@ Instagram: link line not in the package; Claude social adds the link line before
 Substitution check on the changed lines (teaser line, verification notice, photo note, status): none found (Claude editorial). No defensive writing.
 
 Status: not READY. G28 (GP) still open for the full-package factual PASS; G30 is the one changed teaser line. Release: Tuesday December 15 only if both pass in GP's December 14 run and Jansen says yes the same day (teaser December 14, one day before, R5); otherwise Saturday December 19 (R6), teaser December 17 or 18.
+
+
+### December 13, GP: consolidated G28 final review and G30 closure
+
+Full current package read at commit 5d728c3; earlier G25, December12 trial correction and December13 continuation reconciled. Detailed final evidence record: TMS_GP_BORN_FREE_G28_G30_FINAL_2026-12-13.md.
+
+Gate 1 PASS after the following bounded factual/resource corrections applied by GP under R4: remove the nonessential Guyana ranking sentence (UNAIDS's denominator includes HIV, syphilis or both); state explicitly that the under-2-percent HIV transmission threshold concerns babies born to women living with HIV in non-breastfeeding populations; replace the inaccessible Aidshilfe homepage resource with the opened federal health portal supporting the existing testing advice. No change to the positive thesis, trial figures, other milestones or social copy.
+
+Final Gate 2 PASS: full body, Short Version, actions, resources, excerpt, visual metadata, teaser and social source strings inspected after factual resolution. The positive public-service account stands; no forced grievance. Substitution check #1-#6: none found. No defensive writing added. Claude's prior independent reviews of the exact GP-origin opening/blindness wording are preserved above.
+
+G30 PASS: "Three pieces of good health news from Guyana, Namibia and Zambia. The full piece is coming to themissingseat.org." is accurate before publication, preserves the website pointer and introduces no new health claim. Keep the homepage link for the pre-release teaser and the exact final signature. No release date is promised in that copy.
+
+Photo issue CLOSED for this cream-card package: actual item-level research is already documented; no WHO/PAHO or other outside photo is used. Unneeded licence recovery does not hold up the article. Trial denominator 2,179 and 96-percent incidence comparison reconfirmed at the original paper. German prenatal/testing advice checked against current G-BA and the federal health portal. Final automatic caption transformation, card rendering, Buffer and public website checks remain the respective release operators' production tasks, not missing editorial approval.
+
+READY for Claude editorial to ask Jansen for publication approval under R4. No website publication, teaser scheduling, Buffer action or production merge by GP.

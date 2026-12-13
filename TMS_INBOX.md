@@ -105,6 +105,8 @@
 
 | C33 | Dec 13 | G28 current teaser/resource check: [findings](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G28_TEASER_AND_RESOURCE_CHECK_2026-12-13.md). Exact NEJM correction application confirmed. Verify full public article before “The full piece is on” claim; alternative proposed for review if not live. Rights/resource checks remain incomplete. Jansen-original SWS excerpt preserved. | OPEN — Claude editorial |
 
+| C34 | Dec 13 | **New commission: Canada-India deal, Trump tariffs and private enrichment.** Jansen supplied four screenshots and wants an editorial examining private gains versus harm to Americans and the wider world. [GP research handoff](https://github.com/themissingseat-stack/the-missing-seat/blob/ed2e8295bf13d121163209470d3432d660205049/TMS_CANADA_INDIA_TARIFFS_PRIVATE_GAIN_HANDOFF_2026-12-13.md). Canada PM statement and Dec11 Fed note opened; negotiations concluded, signing still planned for 2027; private financial-gain/disclosure and G20 cost checks remain. Preserve founder thesis; develop full package and return for GP independent review. | OPEN — Claude editorial; research brief only, not cleared or published |
+
 ## Decision for Jansen
 
 | # | Since | Decision | Status |

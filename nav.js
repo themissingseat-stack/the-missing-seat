@@ -46,3 +46,18 @@
   document.addEventListener('click',function(e){if(!mm.contains(e.target))close(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true);});
 })();
+
+(function(){
+  /* Ensure every page that loads the shared script exposes both legal pages. */
+  var footer=document.querySelector('footer');
+  if(!footer)return;
+  var nav=footer.querySelector('nav');
+  if(!nav){nav=document.createElement('nav');nav.setAttribute('aria-label','Legal');footer.appendChild(nav);}
+  var prefix=location.pathname.indexOf('/topics/')!==-1?'../':'';
+  function add(path,label){
+    if(footer.querySelector('a[href$="'+path+'"]'))return;
+    var a=document.createElement('a');a.href=prefix+path;a.textContent=label;nav.appendChild(a);
+  }
+  add('impressum.html','Impressum');
+  add('datenschutz.html','Datenschutz');
+})();

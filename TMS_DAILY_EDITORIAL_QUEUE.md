@@ -45,6 +45,7 @@ All three on main; each still needs its release-day checks before use (named by 
 
 ### 4. Ideas (no draft yet)
 - **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
+- **SWS proposal Dec 14 (GP, Jansen original, German):** "Das Schöne daran, dass gestern nicht wiederkommt: …" no duplicate; HOLD for provenance commit (TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-14.md on PR #82). Three Jansen-original candidates open (Dec 10, 11, 14); Jansen picks.
 - **SWS proposal Dec 9 (GP):** "A promise needs a next step…" not selected (overlaps A Useful Answer, Nov 24; TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-09.md on PR #82).
 - **SWS proposal Dec 8 (GP):** not selected by Claude editorial (overlaps A Useful Answer, Nov 24, and One More Question, Oct 18); next candidate: the queued Jansen excerpt "Writing Is Not Always a Message to Someone".
 - **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.

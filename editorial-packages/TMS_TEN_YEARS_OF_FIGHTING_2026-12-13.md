@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (Jansen's voice, first person; manuscript by Claude, December 12–13, 2026, from the GP/Jansen handoff of December 12; GP recovered it to PR #82, 1b7a97f; corrections from GP's consolidated review applied by Claude editorial, December 13)
-- Status: GP Gate 1 HOLD and provisional Gate 2 HOLD (12d1a32) answered: all corrections F1–F8 and the Gate 2 points applied by Claude editorial, December 13. Back to GP for the changed lines (inbox G31). Not released.
+- Status: GP completed changed-lines Gate 1 and independent final Gate 2, December 14. F1–F8 corrections accepted; residual social scope corrections applied. Returned to Claude for exact-correction acceptance and release handling under R4. Not published.
 - Slug: ten-years-of-fighting
 - Canonical URL: https://themissingseat.org/ten-years-of-fighting.html
 - Country: United States
@@ -217,7 +217,7 @@ These figures measure different things over different periods, so they are not a
 21. Senate Republican Policy Committee, H.R. 5376, Build Back Better Act. https://www.rpc.senate.gov/legislative-notices/hr-5376_build-back-better-act ; Manchin, December 19, 2021 (Fox News interview). https://www.foxnews.com/politics/manchin-says-he-cannot-vote-for-build-back-better-ive-done-everything-humanly-possible
 22. PBS NewsHour / AP, January 31, 2026 (partial lapse). https://www.pbs.org/newshour/nation/heres-what-to-know-about-the-partial-government-shutdown-and-its-impact
 23. Senate Daily Press, March 27, 2026 (DHS bill by voice vote; Sen. Andy Kim objection). https://www.dailypress.senate.gov/friday-march-27th-2026/ ; Sen. Patty Murray statement (passed again April 2; delay attributed to Johnson). https://www.appropriations.senate.gov/news/minority/senator-murray-on-passage-of-dhs-funding-bill
-24. PBS NewsHour / AP, April 30, 2026 ("It is about damn time," DeLauro). https://www.pbs.org/newshour/politics/house-approves-bill-to-fund-homeland-security-and-end-the-record-shutdown ; ABC News, April 1, 2026 (Johnson and Thune: "in the coming days"). https://abc11.com/post/johnson-thune-announce-plan-end-dhs-shutdown-coming-days/18823579/
+24. PBS NewsHour / AP, April 30, 2026 ("It is about damn time," DeLauro). https://www.pbs.org/newshour/politics/house-approves-bill-to-fund-homeland-security-and-end-the-record-shutdown ; original Congressional Record, H3322: https://www.govinfo.gov/content/pkg/CREC-2026-04-30/pdf/CREC-2026-04-30.pdf#page=26 ; ABC News, April 1, 2026 (Johnson and Thune: "in the coming days"). https://abc11.com/post/johnson-thune-announce-plan-end-dhs-shutdown-coming-days/18823579/
 25. Sen. Tim Kaine statement on the stopgap, December 2026. https://www.kaine.senate.gov/press-releases/kaine-statement-on-stopgap-government-funding-bill
 26. Government Employee Fair Treatment Act of 2019 (P.L. 116-1), back pay for federal employees. https://www.govinfo.gov/app/details/PLAW-116publ1 ; Constitution Annotated, 27th Amendment. https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=410
 27. Senate roll calls: CARES Act (March 25, 2020, 96–0) https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00080.htm ; infrastructure (August 10, 2021, 69–30) https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm ; Safer Communities (June 23, 2022, 65–33) https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00242.htm ; CHIPS (July 27, 2022, 64–33) https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00270.htm
@@ -243,13 +243,13 @@ In one budget year, government funding lapsed three times, 120 full days in all.
 
 Another shutdown avoided at the last minute, and we're supposed to be relieved.
 
-Friday night the Senate passed a stopgap, 82 to 14, a few hours before midnight. The House had passed it 344 to 74, with votes from both parties. It keeps most of the government open until March 19. In the Senate it was held up for hours because one senator wanted a promise of a vote on daylight saving time. Even the president told him not to shut the government down over it.
+Friday night the Senate passed a stopgap, 82 to 14, a few hours before midnight. The House had passed it 344 to 74, with votes from both parties. It keeps most of the government open until March 19. In the Senate it was held up for hours because one senator wanted a promise of a vote on daylight saving time. Even the president publicly asked the Senate not to shut the government down over it.
 
 So I looked back at the last ten years.
 
-In the budget year that started October 2025, the government ran out of money three times. The first lapse lasted 43 days, the longest for the whole government in history. About 1.4 million federal workers were temporarily without regular pay. Air traffic controllers worked unpaid and flights were cut at 40 airports. SNAP food benefits for about 42 million people didn't go out on time on November 1. Then Homeland Security was shut down for 75 days. The Senate passed a fix in March, and it sat in the House for weeks while TSA lines ran for hours.
+In the budget year that started October 2025, the government ran out of money three times. The first lapse lasted 43 days, the longest for the whole government in history. About 1.4 million federal workers were temporarily without regular pay. Air traffic controllers worked unpaid and flights were cut at 40 airports. SNAP food benefits for about 42 million people didn't go out on time on November 1. Then Homeland Security lost regular funding for 75 full days; some work continued on other funds. The Senate passed a fix in March, and it sat in the House for weeks while TSA lines ran for hours.
 
-The debt ceiling standoffs between 2011 and 2023 cost taxpayers $107 million to $161 million in extra borrowing costs, according to GAO. That's money spent on nothing but the fight.
+GAO estimates that debt ceiling standoffs between 2011 and 2023 added $107 million to $161 million in Treasury borrowing costs in the immediate periods around them, measured in 2024 dollars. That's money spent on nothing but the fight.
 
 And the deals they had and threw away:
 
@@ -283,9 +283,9 @@ Who is missing?
 
 Ten years of fighting. What did America get for it?
 
-Three shutdowns in one budget year. The longest, 43 days: 1.4 million federal workers without regular pay, flights cut at 40 airports, SNAP late for 42 million people. Then 75 days at Homeland Security, with a Senate-passed fix stuck in the House for weeks.
+Three shutdowns in one budget year. The longest, 43 days: 1.4 million federal workers without regular pay, flights cut at 40 airports, SNAP late for 42 million people. Then 75 full days without regular DHS funding, with a Senate-passed fix stuck in the House for weeks.
 
-Debt ceiling standoffs: $107M to $161M in extra borrowing costs (GAO).
+Debt ceiling standoffs: an estimated $107M to $161M in immediate-period extra borrowing costs, in 2024 dollars (GAO).
 
 A 2024 family tax bill passed the House with 350+ votes, then died in the Senate. A border deal the Border Patrol union endorsed couldn't even get a debate: 49 to 50.
 
@@ -293,7 +293,7 @@ When they want to, they can: CARES 96 to 0, infrastructure 69 to 30.
 
 Members of Congress got paid through every shutdown.
 
-Full piece: link in bio.
+Read at themissingseat.org/ten-years-of-fighting.html.
 
 Who is missing?
 
@@ -403,13 +403,13 @@ Zehn Jahre Streit. Was hat Amerika davon gehabt?
 
 Drei Shutdowns in einem Haushaltsjahr. Der längste: 43 Tage, 1,4 Millionen Bundesbeschäftigte ohne reguläres Gehalt, Flüge an 40 Flughäfen gestrichen, Lebensmittelhilfe für 42 Millionen Menschen verspätet. Danach 75 Tage Stillstand beim Heimatschutz, während eine Lösung des Senats wochenlang im Repräsentantenhaus lag.
 
-Schuldenobergrenze: 107 bis 161 Mio. Dollar zusätzliche Zinsen (US-Rechnungshof).
+Schuldenobergrenze: geschätzt 107 bis 161 Mio. Dollar zusätzliche Zinskosten in den unmittelbaren Konfliktphasen, in Dollar von 2024 (US-Rechnungshof).
 
 Wenn sie wollen, können sie: Pandemiehilfe 96 zu 0, Infrastruktur 69 zu 30.
 
 Bezahlt wurden die Kongressmitglieder bei jedem Shutdown.
 
-Ganzer Beitrag: Link in der Bio.
+Ganzer Beitrag: themissingseat.org/ten-years-of-fighting.html.
 
 Who is missing?
 
@@ -431,3 +431,6 @@ Who is missing?
 - Not changed: Jansen's first-person voice, both uses of "damn" (one is DeLauro's quote) and the German "verdammt".
 - Substitution check (Claude editorial, on the corrected text): none found.
 - For GP (G31): review only the changed lines and package sections listed above, with substitution check, in one round. Exact corrections count as cleared.
+
+### GP, December 14: G31 final changed-lines review
+F1–F8 and Gate 2 repairs checked against the prior consolidated record; new Crapo, Deloitte, Kaine, KFF, Johnson/Thune and DeLauro evidence inspected. DeLauro's words also verified in the original Congressional Record, April 30, H3322. The remaining English Facebook Scott attribution and social GAO/DHS scope were brought into line with the approved article; manual Instagram bio prompts replaced with the canonical pointer. No change to Jansen's first-person argument. Gate 1 PASS for the reviewed corrections; final independent Gate 2 PASS, with the exact bounded social repairs above. Substitution check #1–#6: none found. See TMS_GP_G27_G31_FINAL_REVIEW_2026-12-14.md. Claude editorial to accept exact repairs under R4; no automatic publication by GP.

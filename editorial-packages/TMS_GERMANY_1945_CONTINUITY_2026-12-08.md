@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (earlier draft: Jansen's package from GP's chat; bilingual revision by Claude in Jansen's TMS chat, December 8, 2026; GP G23 corrections December 9; package format and GP G26 precision changes by Claude editorial, December 10)
-- Status: NOT CLEARED. Gate 1 HOLD (GP G26, December 10: remaining primary and biographical checks open). Provisional GP Gate 2 HOLD answered December 10 (see Review records); Claude's December 10 changes go to GP as G27. December 14: GP partial G27 record (Hansard and Oettinger checks resolved; Gate 1 and provisional Gate 2 still HOLD; see Review records). PRIORITY (Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority."): R2, socials minutes before the page, logged under Exceptions (R3). Not published, not scheduled.
+- Status: GP completed Gate 1 and independent final Gate 2 on December 14; bounded source/wording repairs applied below. Returned to Claude editorial for acceptance of the exact repairs and release handling. Not published or scheduled.
 - Slug: germany-did-not-start-over-in-1945
 - Canonical URL: https://themissingseat.org/germany-did-not-start-over-in-1945.html
 - Published: not yet
@@ -33,11 +33,11 @@
 
 - On December 8, 2026, Saxony-Anhalt's Landtag elected Ulrich Siegmund minister-president, the first from the AfD. His state party is classified as right-wing extremist. At least five votes came from outside the AfD parliamentary group, in a secret ballot.
 - Much of the coverage calls him the first far-right head of a German state since 1945. In democratic West Germany, at least seven former Nazi Party members became minister-presidents. One became Chancellor.
-- They were not hidden. Bartram's cabinet was publicly protested while he held office. All of them were promoted, and one was praised at his funeral as an opponent of the regime. The people who resisted Hitler were often the ones left out of the new state.
+- They were not hidden. Bartram's cabinet was questioned in the British House of Commons while he held office. All of them were promoted, and one was praised at his funeral as an opponent of the regime. The people who resisted Hitler were often the ones left out of the new state.
 
 ## Website editorial
 
-At 12:34 on December 8, 2026, the Landtag of Saxony-Anhalt elected Ulrich Siegmund minister-president. He received 44 of 83 votes in the second round. The AfD group holds 39 seats, so at least five votes came from outside the AfD parliamentary group. The ballot was secret. \[1\]\[2\]\[18\]\[19\] His state party is classified as right-wing extremist by Saxony-Anhalt's domestic intelligence service. \[16\]
+At 12:34 on December 8, 2026, the Landtag of Saxony-Anhalt elected Ulrich Siegmund minister-president. He received 44 of 83 votes in the second round. The AfD group holds 39 seats, so at least five votes came from outside the AfD parliamentary group. The ballot was secret. \[1\]\[2\]\[18\]\[19\]\[22\] His state party is classified as right-wing extremist by Saxony-Anhalt's domestic intelligence service. \[16\]\[23\]
 
 Much of the coverage calls it a first since 1945. The New York Times wrote of the country's first far-right state government since the end of the Nazi era. \[4\] The Berliner Zeitung challenged ZDF's version of that claim on December 8, pointing out that six heads of German states after the war had carried an NSDAP membership card. \[3\]
 
@@ -51,7 +51,7 @@ The history starts in the same place. On May 21, 1932, the Landtag of the Free S
 
 After the war, at least seven former NSDAP members went on to lead West German states for the CDU or CSU.
 
-- **Walter Bartram**, Schleswig-Holstein, 1950–1951. Joined the NSDAP in 1937. \[7\] The American Jewish Committee publicly protested his appointment, and he admitted that a majority of his cabinet had been party members. \[8\] The British House of Commons had already discussed his cabinet in November 1950. \[20\]
+- **Walter Bartram**, Schleswig-Holstein, 1950–1951. Joined the NSDAP in 1937. \[7\] In April 1951 he admitted that a majority of his cabinet had been party members. \[8\] The British House of Commons had already discussed his cabinet in November 1950. \[20\]
 - **Egon Reinert**, Saarland, 1957–1959. Joined the NSDAP in 1933. \[14\]
 - **Kurt Georg Kiesinger**, Baden-Württemberg, 1958–1966, then Chancellor, 1966–1969. Joined in 1933. From 1940 he worked in the Foreign Office, rising to deputy head of the department for broadcast propaganda abroad. \[9\]
 - **Franz-Josef Röder**, Saarland, 1959–1979. Joined the NSDAP in August 1933. \[10\]
@@ -59,7 +59,7 @@ After the war, at least seven former NSDAP members went on to lead West German s
 - **Helmut Lemke**, Schleswig-Holstein, 1963–1971. Joined the NSDAP in 1932, headed a Nazi Party district court from 1933 and became mayor of Eckernförde that May. \[6\]
 - **Hans Filbinger**, Baden-Württemberg, 1966–1978. As a naval prosecutor in 1945, he was ordered to seek the death penalty against the sailor Walter Gröger, and did. Gröger was executed on March 16, 1945. \[12\]
 
-Their records differed. Some joined early and served the regime directly; others joined late and stayed passive. But this was not done in secret. Bartram's cabinet was publicly protested and raised in the British House of Commons while he held office. The parties that elevated these men knew enough to ask.
+Their records differed. Some joined early and served the regime directly; others joined late and stayed passive. But this was not done in secret. Bartram's cabinet was raised in the British House of Commons while he held office. The parties that elevated these men knew enough to ask.
 
 **The people who were not hired**
 
@@ -79,7 +79,7 @@ Germany did not start over in 1945. It rebuilt itself with many of the people wh
 
 **Deutschland hat 1945 nicht bei null angefangen**
 
-Am 8. Dezember 2026 um 12:34 Uhr hat der Landtag von Sachsen-Anhalt Ulrich Siegmund zum Ministerpräsidenten gewählt. Im zweiten Wahlgang erhielt er 44 von 83 Stimmen. Die AfD-Fraktion hat 39 Sitze; mindestens fünf Stimmen kamen von außerhalb der AfD-Fraktion. Die Wahl war geheim. \[1\]\[2\]\[18\]\[19\] Sein Landesverband wird vom Verfassungsschutz Sachsen-Anhalt als rechtsextremistisch eingestuft. \[16\]
+Am 8. Dezember 2026 um 12:34 Uhr hat der Landtag von Sachsen-Anhalt Ulrich Siegmund zum Ministerpräsidenten gewählt. Im zweiten Wahlgang erhielt er 44 von 83 Stimmen. Die AfD-Fraktion hat 39 Sitze; mindestens fünf Stimmen kamen von außerhalb der AfD-Fraktion. Die Wahl war geheim. \[1\]\[2\]\[18\]\[19\]\[22\] Sein Landesverband wird vom Verfassungsschutz Sachsen-Anhalt als rechtsextremistisch eingestuft. \[16\]\[23\]
 
 In vielen Berichten heißt es, das sei eine Premiere seit 1945. Die New York Times schrieb von der ersten rechtsextremen Landesregierung seit dem Ende der NS-Zeit. \[4\] Die Berliner Zeitung widersprach am 8. Dezember der ZDF-Version dieser Aussage: Sechs Landeschefs der Nachkriegszeit hatten ein NSDAP-Parteibuch. \[3\]
 
@@ -93,7 +93,7 @@ Die Geschichte beginnt am selben Ort. Am 21. Mai 1932 wählte der Landtag des Fr
 
 Mindestens sieben ehemalige NSDAP-Mitglieder wurden später für CDU oder CSU Ministerpräsidenten westdeutscher Länder.
 
-- **Walter Bartram**, Schleswig-Holstein, 1950–1951. NSDAP-Eintritt 1937. \[7\] Das American Jewish Committee protestierte öffentlich gegen seine Ernennung; er räumte ein, dass die Mehrheit seines Kabinetts Parteimitglieder gewesen war. \[8\] Das britische Unterhaus hatte sein Kabinett bereits im November 1950 erörtert. \[20\]
+- **Walter Bartram**, Schleswig-Holstein, 1950–1951. NSDAP-Eintritt 1937. \[7\] Im April 1951 räumte er ein, dass die Mehrheit seines Kabinetts Parteimitglieder gewesen war. \[8\] Das britische Unterhaus hatte sein Kabinett bereits im November 1950 erörtert. \[20\]
 - **Egon Reinert**, Saarland, 1957–1959. NSDAP-Eintritt 1933. \[14\]
 - **Kurt Georg Kiesinger**, Baden-Württemberg, 1958–1966, danach Bundeskanzler, 1966–1969. NSDAP-Eintritt 1933. Ab 1940 im Auswärtigen Amt, zuletzt stellvertretender Leiter der Rundfunkpolitischen Abteilung, die für Auslandspropaganda zuständig war. \[9\]
 - **Franz-Josef Röder**, Saarland, 1959–1979. NSDAP-Eintritt im August 1933. \[10\]
@@ -101,7 +101,7 @@ Mindestens sieben ehemalige NSDAP-Mitglieder wurden später für CDU oder CSU Mi
 - **Helmut Lemke**, Schleswig-Holstein, 1963–1971. NSDAP-Eintritt 1932, ab 1933 Leiter des NSDAP-Kreisgerichts, im Mai 1933 Bürgermeister von Eckernförde. \[6\]
 - **Hans Filbinger**, Baden-Württemberg, 1966–1978. Als Marineankläger beantragte er 1945 auf Anweisung die Todesstrafe gegen den Matrosen Walter Gröger. Gröger wurde am 16. März 1945 hingerichtet. \[12\]
 
-Ihre Lebensläufe unterschieden sich. Manche traten früh ein und dienten dem Regime direkt, andere traten spät ein und blieben passiv. Aber das geschah nicht im Verborgenen. Gegen Bartrams Kabinett wurde schon während seiner Amtszeit öffentlich protestiert, und das britische Unterhaus befasste sich damit. Die Parteien, die diese Männer nach oben brachten, wussten genug, um zu fragen.
+Ihre Lebensläufe unterschieden sich. Manche traten früh ein und dienten dem Regime direkt, andere traten spät ein und blieben passiv. Aber das geschah nicht im Verborgenen. Das britische Unterhaus befasste sich schon während Bartrams Amtszeit mit seinem Kabinett. Die Parteien, die diese Männer nach oben brachten, wussten genug, um zu fragen.
 
 **Die Menschen, die nicht eingestellt wurden**
 
@@ -130,9 +130,9 @@ A country is not measured by whether it condemns its past. It is measured by who
 ## Resources: Germany
 
 1. Federal Ministry of Justice, "Die Akte Rosenburg" (2016), the ministry's own study of its postwar staff, free PDF: German edition https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Akte_Rosenburg_Geschichtsband_1.pdf?__blob=publicationFile&v=13 ; English edition https://www.bmj.de/SharedDocs/Publikationen/DE/Broschueren_Sprachvarianten/Akte_Rosenburg_EN_Geschichtsband_1.pdf
-2. Konrad Adenauer Foundation, biographies of CDU office holders (Geschichte der CDU, Personen): https://www.kas.de/web/geschichte-der-cdu/personen
+2. Konrad Adenauer Foundation, Helmut Lemke biography (including Nazi Party membership and postwar offices): https://www.kas.de/de/web/geschichte-der-cdu/personen/biogramm-detail/-/content/helmut-lemke-v1
 3. Landtag von Sachsen-Anhalt, official record of the December 8, 2026 election: https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
-4. Your state government's website lists every minister-president since the state was founded; the Bavarian portal is one example: https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/
+4. Bavarian state government, Alfons Goppel biography and cabinet: https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/dr-h-c-alfons-goppel/
 
 ## Seat Summary
 
@@ -147,8 +147,8 @@ On December 8, 2026, Saxony-Anhalt elected Ulrich Siegmund, the first AfD minist
 5. Landesarchiv Sachsen-Anhalt, Quellennah Heft 2: Freyberg elected by the Anhalt Landtag in Dessau on May 21, 1932, the first National Socialist minister-president of a German state. [landesarchiv.sachsen-anhalt.de](https://landesarchiv.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/Bibliothek_LHA/05._Online-Angebote/Quellennah/Heft_02/Thema_01/aslo_qn--heft_02--q_01e.pdf#page=2); Landtag Sachsen-Anhalt, historical publication [landtag.sachsen-anhalt.de](https://www.landtag.sachsen-anhalt.de/fileadmin/Bilder/Landtagsgebaeude/Historische_Landtagsgebaeude.pdf#page=48); Land Sachsen-Anhalt, exhibition "Bernburg 1933" [sachsen-anhalt.de](https://www.sachsen-anhalt.de/fileadmin/Bibliothek/STGS/Ausstellung_Bernburg_1933.pdf)
 6. Konrad-Adenauer-Stiftung, biography of Helmut Lemke. [kas.de](https://www.kas.de/web/geschichte-der-cdu/personen/biogramm-detail/-/content/helmut-lemke-v1)
 7. Konrad-Adenauer-Stiftung, biography of Walter Bartram: NSDAP from 1937, "passive" member. [kas.de](https://www.kas.de/en/web/geschichte-der-cdu/personen/biogramm-detail/-/content/walter-bartram-v1)
-8. Jewish Telegraphic Agency archive: American Jewish Committee protest against Bartram's appointment; April 30, 1951: Bartram (spelled "Bertram" in the archive) admits a majority of his cabinet were former Nazi Party members. [jta.org](https://www.jta.org/archive/american-jewish-committee-protests-appointment-of-nazis-to-government-of-schleswig) and [jta.org](https://www.jta.org/archive/majority-members-of-cabinet-in-schleswig-holstein-are-former-nazis-premier-admits)
-9. Konrad-Adenauer-Stiftung, biography of Kurt Georg Kiesinger. [kas.de](https://kas.de/en/web/geschichte-der-cdu/biogram-detail/-/content/kurt-georg-kiesinger-2)
+8. Jewish Telegraphic Agency archive, April 30, 1951: Bartram (spelled "Bertram" in the archive) admits a majority of his cabinet were former Nazi Party members. [jta.org](https://www.jta.org/archive/majority-members-of-cabinet-in-schleswig-holstein-are-former-nazis-premier-admits). Archive search text recovered December 14; the separate protest item remains inaccessible and is not relied on in the release text.
+9. Konrad-Adenauer-Stiftung, biography of Kurt Georg Kiesinger. [kas.de](https://www.kas.de/de/web/geschichte-der-cdu/personen/biogramm-detail/-/content/kurt-georg-kiesinger-v1)
 10. Deutsche Biographie, Franz-Josef Röder: NSDAP member from August 1, 1933. [deutsche-biographie.de](https://www.deutsche-biographie.de/gnd118601784.html)
 11. Bavarian state government portal, Dr. h.c. Alfons Goppel: minister-president December 11, 1962 to November 7, 1978; SA 1933 and NSDAP 1937, which the portal describes as apparently formal memberships. [bayern.de](https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/dr-h-c-alfons-goppel/)
 12. Jüdische Allgemeine, "Hans Filbinger": Filbinger as prosecutor in the Gröger case; Landeszentrale für politische Bildung BW: resignation on August 7, 1978. [juedische-allgemeine.de](https://www.juedische-allgemeine.de/allgemein/ein-nationalsozialist) and [lpb-bw.de](https://www.lpb-bw.de/trauerrede-filbinger)
@@ -161,6 +161,10 @@ On December 8, 2026, Saxony-Anhalt elected Ulrich Siegmund, the first AfD minist
 19. tagesschau.de, December 8, 2026: AfD group of 39 seats; secret ballot. [tagesschau.de](https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html)
 20. Hansard, House of Commons, November 27, 1950, "Ministers, Schleswig-Holstein": the official reply said five of six ministers had some connection with the party or a Nazi organization. [api.parliament.uk](https://api.parliament.uk/historic-hansard/commons/1950/nov/27/ministers-schleswig-holstein)
 21. Tagesthemen (ARD), 2007: Oettinger's funeral address calling Filbinger "ein Gegner des NS-Regimes". [tagesschau.de](https://www.tagesschau.de/tagesthemen/video-ts-8280.html)
+
+22. BR24, December 8, 2026 ticker, 12.34 entry: election result, 39 AfD members, secret ballot. https://www.br.de/nachrichten/deutschland-welt/sachsen-anhalt-ticker-im-rueckblick-vom-7-und-8-dezember,Vcob5cc
+23. Ministry of the Interior of Saxony-Anhalt, current extremist-party classification: https://mi.sachsen-anhalt.de/verfassungsschutz/themenfelder/page/rechtsextremismus
+24. Ministry Rosenburg study, accessible copy of the ministry publication, pp. 30–32 (sample of leadership officials, not department heads alone): https://tp-presseagentur.de/wp-content/uploads/2016/12/Akte_Rosenburg.pdf
 
 ## Sources
 
@@ -186,7 +190,7 @@ Who is missing?
 
 Germany did not start over in 1945. At least seven former Nazi Party members led West German states. One became Chancellor. The Justice Ministry rarely hired jurists who had resisted.
 
-https://themissingseat.org/germany-did-not-start-over-in-1945.html (Link in bio)
+https://themissingseat.org/germany-did-not-start-over-in-1945.html 
 
 Who is missing?
 
@@ -194,7 +198,7 @@ Who is missing?
 
 Deutschland hat 1945 nicht bei null angefangen. Mindestens sieben ehemalige NSDAP-Mitglieder führten westdeutsche Bundesländer. Einer wurde Bundeskanzler. Juristen aus dem Widerstand stellte das Justizministerium kaum ein.
 
-https://themissingseat.org/germany-did-not-start-over-in-1945.html (Link in der Bio)
+https://themissingseat.org/germany-did-not-start-over-in-1945.html 
 
 Who is missing?
 
@@ -296,3 +300,6 @@ Who is missing?
 **Substitution check (Claude editorial, on GP's December 14 record):** none found. GP imposed no intent test and kept the conclusion. This is Claude's check of GP's review, not an independent review of Claude's own revision.
 
 **Release class unchanged:** PRIORITY (R2). Not cleared, not scheduled, not published.
+
+### December 14: GP G27 completed review and bounded repairs
+See TMS_GP_G27_G31_FINAL_REVIEW_2026-12-14.md. The Rosenburg primary publication was opened via its mirrored ministry PDF: the studied leadership cohort supports 42/55, not an assertion about department heads alone. BR24 confirms 12:34 and 39 seats; the interior ministry confirms classification. Biographies checked. Resources 2 and 4 replaced with opened specific biographies because their parent routes failed or redirected. The inaccessible AJC protest detail is replaced by verified contemporaneous Commons scrutiny and the recovered April 1951 admission; this is a source-limited factual repair, not a finding that the protest did not happen. The public-notice argument and the TMS opinion 'Much of what they stood for never fully left' remain. No in-text opinion marker requested. GP substitution check #1–#6: none found. Claude accepts these exact bounded repairs under R4; no fresh open-ended review requested.

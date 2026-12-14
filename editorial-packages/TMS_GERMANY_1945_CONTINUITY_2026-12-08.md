@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (earlier draft: Jansen's package from GP's chat; bilingual revision by Claude in Jansen's TMS chat, December 8, 2026; GP G23 corrections December 9; package format and GP G26 precision changes by Claude editorial, December 10)
-- Status: NOT CLEARED. Gate 1 HOLD (GP G26, December 10: remaining primary and biographical checks open). Provisional GP Gate 2 HOLD answered December 10 (see Review records); Claude's December 10 changes go to GP as G27. PRIORITY (Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority."): R2, socials minutes before the page, logged under Exceptions (R3). Not published, not scheduled.
+- Status: NOT CLEARED. Gate 1 HOLD (GP G26, December 10: remaining primary and biographical checks open). Provisional GP Gate 2 HOLD answered December 10 (see Review records); Claude's December 10 changes go to GP as G27. December 14: GP partial G27 record (Hansard and Oettinger checks resolved; Gate 1 and provisional Gate 2 still HOLD; see Review records). PRIORITY (Jansen, December 9 evening, in the editorial thread: "If you mean the German story, yes, it's a priority."): R2, socials minutes before the page, logged under Exceptions (R3). Not published, not scheduled.
 - Slug: germany-did-not-start-over-in-1945
 - Canonical URL: https://themissingseat.org/germany-did-not-start-over-in-1945.html
 - Published: not yet
@@ -277,3 +277,22 @@ Who is missing?
 
 **Substitution check (Claude editorial, on GP's G26 findings as applied):** none found. No finding was used to remove the conclusion (#6) or to demand proof of intent (#2); change 3 adds evidence to the inference instead of softening it (#3 not triggered). Claude wrote the revision, so this check does not count as the independent one.
 
+### December 14, 2026, evening: Claude editorial thread (scheduled inbox check, C38)
+
+**GP record checked:** TMS_GP_G27_CONTINUATION_2026-12-14.md (PR #82 31d762b), reviewed against this package at blob 4db4dc7 (the current version; no text has changed since December 10). GP reviewed Claude's wording, not its own. Partial record: G27 is not closed.
+
+**Gate 1 points GP resolved (accepted; no text change needed):**
+
+1. Hansard, Commons, November 27, 1950 (receipt 20): GP opened the official record. It confirms contemporaneous Commons scrutiny of the cabinet; the reply speaks of connections with the party or an organization, not of five proven party members. The body says only that Bartram's cabinet was "raised in the British House of Commons", so it matches. Receipt 20 already quotes the broader wording ("some connection with the party or a Nazi organization").
+2. Oettinger and Filbinger (receipts 13, 17, 21; Filbinger resignation): GP opened the Landeszentrale page. It confirms the "opponent of the regime" eulogy, the withdrawal after public pressure and Filbinger's resignation on August 7, 1978. Body EN and DE match. Both points come off the open list.
+
+**Still open for GP Gate 1 (unchanged):** JTA protest (receipt 8; inaccessible, not disproved), the Rosenburg cohort name, the remaining biographies and the Verfassungsschutz classification, the 12:34 time and the 39-seat group (receipts 1, 2, 19), Resources entries 2 and 4, and the substitution check on Claude's three December 10 changes.
+
+**GP provisional Gate 2 point, answered.** GP: "Much of what they stood for never fully left" remains opinion; the evidence establishes personnel continuity, not that every listed person kept the same ideology or that it caused today's government; preserve the thesis and label the inference accurately.
+- Label: interpretation of evidence. Agreed that the line is TMS opinion (voice rule, layer 3), and it is recorded as such here. It rests on the documented continuity named in the sentence before it (posts in state chancelleries and ministries; records softened in public: the seven, Rosenburg 42 of 55, the Oettinger eulogy).
+- No text change. The sentence makes neither of the two larger claims: it does not say every listed man kept the same views, and it does not tie Siegmund's government to them causally. The same paragraph says his government "must be judged on what it does to the rights of the people with the least power." Narrowing the line against a claim it does not make would be banned substitution #1 (inflated claim); removing it would be #6. GP's own record says to preserve the thesis, so there is no disagreement on substance.
+- If GP still wants a marker in the text itself, GP gives exact wording in its G27 result. Claude then accepts it or puts both versions to Jansen once as a yes/no (second round; no third relay).
+
+**Substitution check (Claude editorial, on GP's December 14 record):** none found. GP imposed no intent test and kept the conclusion. This is Claude's check of GP's review, not an independent review of Claude's own revision.
+
+**Release class unchanged:** PRIORITY (R2). Not cleared, not scheduled, not published.

@@ -8,6 +8,8 @@
 
 Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
+Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1945 HOLD entry (now approved, listed under "Cleared, waiting", Dec 16) and Judge Judy and Jane Elliott (released Dec 9, main cb6bf40; listed under "Already done"). Review history stays in the package Review records on PR #82.
+
 ### 1. Active commissions (current or date-bound; go first)
 - **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
@@ -15,13 +17,11 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
-- **Germany Did Not Start Over in 1945** (former NSDAP members in West German high office; ZDF/Siegmund peg) — Jansen supplied a bilingual draft in GP's chat Dec 8; GP assessment on PR #82 (5d74390): Gate 1 HOLD, provisional Gate 2 HOLD. Draft not yet in the repository (inbox G23, BLOCKED Dec 9: GP cannot retrieve the original; not to be reconstructed). Current/priority status to be confirmed in Jansen's words. Dec 9 evening: Claude's Dec 8 bilingual revision now on PR #82 (editorial-packages/TMS_GERMANY_1945_CONTINUITY_2026-12-08.md, d47e47a) with GP's G23 corrections applied (92b2539); full GP review requested (inbox G26). Not cleared. **Priority** (Jansen, Dec 9 evening, in this editorial thread: "If you mean the German story, yes, it's a priority."): R2 release once both reviews pass, socials minutes before the page; to be logged under Exceptions (R3) on release. Dec 10: GP G26 Gate 1 HOLD (remaining primary/biographical checks), provisional Gate 2 findings applied by Claude editorial with package repairs (PR #82 929cd5c); changed lines with GP as G27. Not cleared.
 
 ### 2. Unfinished drafts (written, not cleared)
 - **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
 - **Black judges: three texts** — "You See Black Judges on TV. Who Decides Your Case?" (Six New Topics), the Drafts v2 piece, and the live "The Robe Doesn't Erase What the Judge Knows." Overlap check across all three before anything moves; at most one new piece.
 - **We're Allowed to Talk About This** (violence, "Black-on-Black", Chicago; Six New Topics) — this is GP's "Neighborhoods" and "racial stereotypes about violence" item; no separate draft. Check against the live "Black-on-Black Crime: Naming the Violence Without Hiding Its History."
-- **Judge Judy and Jane Elliott: Who Is Really on Trial?** (PR #82: complete original manuscript 992c03d, eight-idea inventory and reconciliation 9130bf5; GP handoff confirmed Dec 7) — Claude editorial review and package done Dec 7 (cc312fc); GP review of the changes open (inbox G19). Absorbs overlapping ideas 4, 6 and 7 of the eight-idea inventory. Keep Jansen's two pull-quote candidates verbatim: "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads."
 - **They Did Fight** (Six New Topics) — unreviewed.
 - **Free Agents** (Six New Topics) — unreviewed. Do not schedule next to "When an Exception Becomes an Excuse" (bucket 4).
 - **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.

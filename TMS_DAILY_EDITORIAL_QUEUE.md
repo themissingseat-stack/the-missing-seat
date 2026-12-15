@@ -11,6 +11,7 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1945 HOLD entry (now approved, listed under "Cleared, waiting", Dec 16) and Judge Judy and Jane Elliott (released Dec 9, main cb6bf40; listed under "Already done"). Review history stays in the package Review records on PR #82.
 
 ### 1. Active commissions (current or date-bound; go first)
+- **My Family Is Not a Religious Test** (Mahmoud v. Taylor and the Dec 14 Polk certiorari denial; current story, R2) — GP draft Dec 15 (PR #82 ef0746a); Claude Gate 1/2 done Dec 15 with ten labeled corrections (PR #82 b6bb6a7); GP checks the changed lines (inbox G34); Jansen decides the Seat Status wording. Not cleared, not published.
 - **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).

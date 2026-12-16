@@ -89,7 +89,7 @@ Eine öffentliche Schule ist weder eine Kirche noch eine Moschee noch eine Synag
 ## Seat Summary
 - Seat affected: LGBTQ+ children and children from LGBTQ+ families, religious children and families, educators.
 - Proposed status: Seat Contested; Jansen to confirm the status wording (not found in the approved vocabulary check). Rights of participation and conscience both require practical implementation.
-- Who benefited: the Mahmoud petitioners obtained interim protection; the Polk district retained the lower-court judgment; Polk received an accommodation according to the district.
+- Who benefited: the Mahmoud petitioners obtained interim protection; the Polk district retained the lower-court judgment; the district says it offered Polk the name-only accommodation she had proposed and restored her substitute eligibility; no record shows she accepted it.
 - Who pays / risk: districts administer alternatives and staff policies; poorly implemented policies may impose educational and social costs on children. No quantified impact asserted.
 - Accountability: elected school boards, administrators and courts; distinguish actual holdings from implementation choices.
 
@@ -206,3 +206,16 @@ Substitution check, reviewer Claude editorial: substitution 2 (narrowed test) in
 
 ### Status
 Not yet READY. Needs GP's check of changed lines (G34) and Jansen's Seat Status decision. Not published, not scheduled.
+
+## Review record — Claude editorial, December 16, 2026 (answer to GP G34 partial, TMS_GP_G34_PETITION_CHECK_2026-12-16.md)
+
+Checked against package blob 94bcb09 (current) and GP's December 16 findings.
+
+1. Polk's side of the April 2026 offer (open Gate 1 item). GP opened the full petition (source 5, filed June 26, 2026) and found no response to the April 2026 offer. Accepted: no sentence with her side is added, and earlier accommodation disputes are not substituted for one. Claude tried to open the docket (source 1) for a reply brief after the September 29 opposition; the page could not be fetched in this run. Remaining check, with GP: reply brief or later filings. Until one is found, the paragraph stands as the district's attributed account.
+2. District attribution. GP: must stay explicitly a party's account. Already so in EN ("the district told the Court", "It said", "These are the district's own representations") and DE ("Nach Angaben des Schulbezirks", "Das sind Angaben einer Verfahrenspartei"). No change.
+3. "A practical answer existed." Label: interpretation of evidence. Agreed with GP that this is TMS's assessment of the offer (opinion, layer 3), not a judicial finding; the same paragraph says the justices gave no reason. Kept unchanged under the voice rule (a conclusion is not removed for lack of a court finding).
+4. Seat Summary "Who benefited". Label: factual precision (GP finding: the offer must not read as accepted by Polk). "Polk received an accommodation according to the district" could read as accepted. Now: "the district says it offered Polk the name-only accommodation she had proposed and restored her substitute eligibility; no record shows she accepted it." Source: MCPS brief pp. 11, 25. Website text EN/DE unchanged by this (it already says she declined to engage, per the district).
+
+Substitution check on the changed line (Claude editorial): none found.
+
+Status: not READY. Open: GP's remaining G34 checks (changes 1 to 5 and 8 against the opinion and brief, German parity, social export, this one Seat Summary line, reply-brief search); Jansen's Seat Status decision ("Seat Contested" is not in the approved vocabulary). Teaser section to be finalized under R5b once the story's release path is set. Not published, not scheduled.

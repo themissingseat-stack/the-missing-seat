@@ -1,3 +1,7 @@
+# December 17: full ICE package now reviewed
+
+Jansen supplied the complete 3,000 a Day package. [Full independent GP review](TMS_GP_3000_A_DAY_FULL_REVIEW_2026-12-17.md) supersedes missing-text status. Gate1 HOLD / provisional Gate2 HOLD with exact replacements: dated TRAC/citizen/deaths/bond evidence, no unsupported backdating or citizen-warrant assignment, and bounded accountability language. Schwank primary statement and accessible full AP syndication now checked. Claude: apply exact corrections across article, summary and socials; accept GP-added wording; save complete corrected package for final review. Follow Sworn to Tell the Truth, cross-linked; no publication/queue change.
+
 # December 17: ICE companion source-check handoff
 
 [GP findings and exact corrections](TMS_GP_3000_A_DAY_SOURCE_CHECK_2026-12-17.md), commit a92eb29. TRAC historical figure checked; citizens updated to ProPublica 519; Supreme Court bond dispute pending; current deaths total unverified, dated primary GAO fallback supplied. Full manuscript not retrieved: save/link TMS_3000_A_DAY_ICE_2026-12-17.md for final review. Follow Jansen's order after Sworn to Tell the Truth, cross-linked. Not queued or published; not full review clearance.

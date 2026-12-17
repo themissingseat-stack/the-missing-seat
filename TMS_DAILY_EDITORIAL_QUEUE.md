@@ -32,7 +32,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 - **Coalition voices** (main: editorial-packages/TMS_2026_COALITION_VOICES_INFLUENCE_ACCOUNTABILITY_PRIORITY_2026-11-16.md) — refresh before release; do not duplicate.
 
 ### 3. Reserve (cleared, held for gaps)
-All three on main; each still needs its release-day checks before use (named by GP, December 4).
+Library: READY since Dec 17 (see Cleared, waiting). All three on main; each still needs its release-day checks before use (named by GP, December 4).
 - **Before Buying It for One Afternoon, Check the Library.** editorial-packages/TMS_BERLIN_LIBRARY_OF_THINGS_2026-11-23.md — Gate 1/2 PASS November 23 (historical queue #14).
 - **Germany Offers Disability Advice Before You Apply. Here Is Where to Start.** editorial-packages/TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md — Gate 1/2 PASS November 24 (#15).
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
@@ -41,6 +41,9 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
+- **Friday Dec 18 (Claude editorial, Dec 17 morning, inbox G36):** My Family Is Not a Religious Test if the remaining G34 checks pass today (current story, R2; teaser ready in the package); otherwise Berlin Library of Things. Teaser this evening for whichever Jansen approves (R5b). Sat Dec 19 stays the Feel-Good slot (R6).
+- **Before Buying It for One Afternoon, Check the Library. (Berlin Library of Things): READY, awaiting Jansen's yes.** GP Gate 1/2 Nov 23 (sources rechecked Dec 17) + Claude independent review Dec 17 (PR #82 5a0d8fe; package copy with Seat Added, signatures, EN/DE teasers on PR #82). Proposed: Fri Dec 18 if My Family is not cleared; otherwise Sun Dec 20 (teaser Sat Dec 19). Release-day check: four official links and card fee/28-day lines.
+- **Sworn to Tell the Truth** and **3,000 a Day** (ICE pair, current, R2, Sworn first): GP C45 corrections applied Dec 17 (PR #82 5252cfd); GP checks changed lines (G38). Not cleared.
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

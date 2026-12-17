@@ -1,0 +1,167 @@
+# His Family Gets Richer. Who Pays for America First?
+
+
+## Publication metadata
+- Author: The Missing Seat; Claude draft, GP consolidated factual repairs December17,2026
+- Status: CORRECTED PACKAGE; GP source decisions completed. Claude independent review/acceptance of repairs and updated social copy required; no self-review or release.
+- Slug: his-family-gets-richer-america-first
+- Canonical URL: https://themissingseat.org/his-family-gets-richer-america-first.html
+- Country: United States
+- Seat Affected: Households paying tariff costs and voters owed records of public decisions and private interests
+- Seat Status: Seat At Risk
+- Excerpt: Tariff research measures household costs. The president's disclosure records private business receipts. The public deserves an accounting of both.
+
+## Prospective visual metadata
+- social_visual_policy: v1
+- image_url: none
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream headline card; no third-party image.
+- image_license_evidence: TMS-owned card artwork
+- image_alt_text: Cream card with the article headline
+- preferred_source_link: https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf
+- photo_fallback_reason: December17 targeted Commons/Doral G20 photo search located agency images offered for licensing, with no TMS reuse licence. No item-level rights-cleared photograph selected; original cream card, no screenshot composite.
+
+## The Short Version
+What happened: Canada and India concluded trade negotiations on December12. The United States and India announced substantial conclusion of their own interim negotiations on December14. Signing and implementation remain ahead.
+
+Who it affects: Households and businesses bearing tariff costs, trading partners planning their next contracts, and voters whose president also has private business interests.
+
+What you can do: Demand tariff-incidence reports, the president's financial disclosures and the contracts and payment records for the G20 at his resort.
+
+## Website editorial
+
+### His Family Gets Richer. Who Pays for America First?
+
+On December 12, 2026, in Ottawa, Prime Minister Mark Carney and Prime Minister Narendra Modi announced that Canada and India had finished negotiating a trade deal. Canada says that once it is fully in place, it will remove or cut barriers on more than 95 percent of trade between the two countries and add nearly 1.5 billion people to Canada's free trade network. The governments' target is CAD70 billion in bilateral trade by 2030.
+
+The deal is not signed. India's commerce ministry says the two countries will work toward signing in 2027. Signing, entry into force and implementation remain ahead. Two days later, the United States and India also announced substantial conclusion of negotiations for an interim trade agreement. Their December 14 joint statement says both countries must still prepare it for signature and entry into force. [19]
+
+The official statement never mentions the United States. It does not have to. Canada's government says the deal is part of "diversifying our partnerships abroad" in "a more uncertain world." On December 1, Canada's international trade minister, Maninder Sidhu, said Canada's aim was to double non-U.S. exports over the next decade. Canada is expanding its options. India's parallel negotiations with Washington show that diversification can mean adding partners, rather than replacing the United States.
+
+Negotiation has not ended the tariff questions. USTR's November 25 announcement and December 3 notice proposed additional India duties of up to 25 percent, net of existing Section 301 duties, with exemptions and possible 17 percent treatment in an agreement context. The notice sets January 5, 2027 for comments and January 25 for hearings. These are proposed actions, not adopted rates. The December 14 interim-agreement announcement does not by itself establish which final rates will apply.
+
+### The promise, and who paid
+
+"America First" tariffs were sold with a simple promise: other countries would pay.
+
+The record says otherwise. A tariff is a tax paid at the American border by the American company bringing the goods in. That company can absorb it, squeeze its foreign supplier, or pass it on to you. Researchers at the Federal Reserve Bank of New York and Columbia University tracked who carried the cost in 2025. Using import data through November 2025, they estimated that nearly 90 percent of the tariff burden fell on U.S. firms and consumers. That is estimated economic incidence across the domestic economy, not a finding that households directly paid 90 percent at checkout.
+
+In a December 11 research note published by the Federal Reserve, Sinem Hacıoğlu-Hoke and Leo Feler examined what that looked like in household purchases. Using purchase records from thousands of households, they found that everyday purchases cost nearly 1 percent more by the end of 2025 than they would have without the new tariffs. People did not stop buying groceries. They cut back on clothes, electronics, toys and home repairs. They estimated that the welfare loss from tariffs on purchases covered by their data was equivalent to about 0.7 percent of income for lower-income households and 0.1 percent for higher-income households. Those are welfare equivalents, not measured reductions in income. The economists called the tariffs on these purchases "regressive."
+
+In plain words: the less you had, the more of it this policy took.
+
+A July Federal Register notice separately implemented Section 301 action covering 60 economies. Its annexes, exemptions and interaction with existing duties matter. A headline tariff rate is not the rate on every imported item. The household costs have to be measured against the actual rules.
+
+### Meanwhile, at the top
+
+In the same year that ordinary households were paying more at the register, the president's own finances were doing fine.
+
+Trump's disclosure for 2025 lists about $635 million in royalties from a meme-coin licensing agreement and more than $500 million in World Liberty token-sale distributions. These are reported business receipts, not an independently audited measure of his personal net profit. The disclosure includes family and entity ownership interests; adding categories without reconciling those interests would produce a misleading take-home total. [20]
+
+While his trade policy imposed documented costs on working families, his business interests received substantial payments in an industry his January 2025 executive order pledged to support. Tariff incidence and private receipts are separate records; neither needs to disappear from an accounting of this presidency. His policy sent families the bill. His businesses kept earning.
+
+Trump hosted the G20 at Trump National Doral on December 14 and 15. The White House says the resort is hosting "at-cost" and will receive no profit from the State Department or any foreign government. In January 2025, the State Department invited American cities to bid to host the summit. In September, the president announced it would be held at his own property. CREW sued the State Department and Secret Service in March for venue-selection and payment-safeguard records. The contracts, charges and delegation payments are the records needed to assess the public costs and private interests.
+
+An at-cost pledge is a claim to test against the accounts. The public should be able to see the contractual terms and what was actually paid.
+
+### The choices partners are making
+
+Canada's agreement and India's parallel U.S. negotiations show governments looking for more than one route to market. That does not settle whether trade policy has improved life for the families expected to pay its costs. A completed negotiation is a stage in a process, not a household benefit already delivered. Publish the schedules, explain the costs and show the results.
+
+### The bill
+
+A policy should be judged by who pays and who gains. Under "America First," American families paid more for less, and the poorest paid the most. Canada expanded its options while India also negotiated with Washington. And the man in charge disclosed substantial private business receipts and hosted the summit at his own resort.
+
+That is not putting America first. It is putting America's families last in line, behind one family in particular.
+
+People who supported this in the name of the working family deserve to see that bill clearly. So does everyone else.
+
+## The Test
+
+Ask three questions of any trade policy, under any president:
+
+1. **Who actually paid?** For 2025, the Fed's answer: mostly Americans, and hardest at the bottom.
+2. **Who gained?** Name the people and the dollar amounts, with dates.
+3. **What are partners choosing?** Examine Canada's diversification and India's parallel U.S. negotiations, then ask what the agreements actually deliver.
+
+Judge the household costs, the promised benefits and the private interests separately. Demand records for each.
+
+## Pull Up A Chair
+
+1. **Ask your members of Congress one question in writing:** Will you require the administration to publish, every quarter, who pays U.S. tariffs (importers, consumers, foreign exporters), using the Fed's own methods? Find them at house.gov and senate.gov.
+2. **Ask for the G20 receipts.** Ask your representative to demand the full contract and payment records between the State Department, the Secret Service and Trump National Doral, and what foreign delegations spent there.
+3. **Read the disclosure yourself.** The president's annual financial disclosure is public through the Office of Government Ethics (oge.gov). It is long. Look up what his family's businesses earned, and from whom.
+4. **Check your own receipts.** Keep one month of grocery and household receipts and compare prices with the same month last year. That comparison shows what your household paid; it does not by itself separate tariffs from other causes.
+
+## Seat Summary
+
+**Who is missing:** the household that paid more for the same groceries and cut back on everything else; workers and farmers owed evidence about what the trade agreements deliver; and the voter who was told someone else would pay.
+
+**Who holds a seat at the table:** the president, his family and his business partners, hosting the world at their own resort.
+
+## Receipts
+
+1. Prime Minister of Canada, "Prime Minister Carney deepens partnership with India across trade, security," Dec 12, 2026 (conclusion of negotiations; 95% of trade; nearly 1.5 billion people; $70 billion by 2030; "diversifying our partnerships abroad"; no U.S. or transnational-repression mention). https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security
+2. Global Affairs Canada, Canada-India joint statement, Dec 12, 2026 (negotiations March 2 to Dec 12, seven rounds). Indexed text per GP; direct fetch failed. https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng
+3. India, Press Information Bureau, Ministry of Commerce, Dec 13, 2026 (work toward signing in 2027). Indexed text per GP. https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348984&lang=2&reg=48
+4. Global Affairs Canada, Sidhu December1 statement: https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-announces-entry-into-force-of-canada-indonesia-comprehensive-economic-partnership-agreement-creating-new-opportunities-for-canadian-.html
+5. Amiti, Flanagan, Heise (NY Fed) and Weinstein (Columbia), "Who Is Paying for the 2025 U.S. Tariffs?", Liberty Street Economics, Feb 12, 2026 (nearly 90% of burden on U.S. firms and consumers; data through Nov 2025). https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/
+6. Hacıoğlu-Hoke and Feler, "Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs," FEDS Notes, Federal Reserve Board, Dec 11, 2026 (nearly 1% on everyday purchases; welfare loss 0.7% vs 0.1% of income; "regressive"; authors' views, not the Board's). https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html
+8. Federal Register July28,2026 notice: https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm
+9. USTR November25 announcement and formal December3 proposed action: https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural ; https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24550.htm
+14. Summit completed December14–15: https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/ ; WhiteHouse at-cost pledge as reported (not proof of accounting): https://www.afp.com/en/white-house-defends-trump-hosting-g20-his-golf-club
+15. CREW's March18,2026 FOIA complaint announcement: https://www.citizensforethics.org/legal-action/lawsuits/crew-sues-state-department-and-secret-service-for-records-on-g20-summit-at-trump-doral/
+
+
+19. USTR December14 U.S.–India joint statement: https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf
+20. Official OGE disclosure, Schedule1 pp1/8 (PDF pp848/855–856): https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
+21. January23,2025 executive order: https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/
+
+## Resources: United States
+- Find your representative: https://www.house.gov/representatives/find-your-representative
+- Contact senators: https://www.senate.gov/senators/senators-contact.htm
+- Financial-disclosure source: receipt20
+- Public proposed-tariff notice: receipt9
+
+## Facebook: English
+Who pays for America First?
+
+Research on the 2025 tariffs found most of the economic burden fell on U.S. firms and consumers. A separate household-purchase study estimated a heavier relative welfare loss for lower-income families.
+
+Trump's 2025 disclosure lists about $635 million in meme-coin licensing royalties and more than $500 million in World Liberty distributions. Those are reported business receipts, not audited personal net profit.
+
+Canada and India finished trade negotiations on December 12. The U.S. and India announced substantial conclusion of their own interim talks on December 14. Signing and implementation still matter.
+
+Families deserve evidence of what they gained. The president owes records of public costs and private interests, including the G20 he hosted at his resort.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Instagram: English
+Families pay the costs of trade policy. The president owes an accounting of what it delivered.
+
+Research found most of the 2025 tariff burden fell on U.S. firms and consumers. Trump's disclosure separately records substantial private crypto-business receipts.
+
+Canada and India finished negotiations; the U.S. and India announced an interim negotiating conclusion too. Agreements still have to be signed and implemented.
+
+Show the household costs, the promised benefits and the private interests. Then show the results.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Teaser: English
+Who paid for America First, and what did the president's businesses receive in the same year?
+
+The full piece is coming to themissingseat.org.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Review records
+Claude original; independent GP review TMS_GP_HIS_CIRCLE_REVIEW_2026-12-17.md. This corrected assembly applies all material factual/scope decisions and integrates December14 U.S.–India announcement. Family title follows documented ownership rather than inventing additional enriched officials. Canada target labeledCAD, relative dates corrected, tariff proposals distinguished from implementation, welfare equivalents from actual income loss, private receipts from personal net profit. Optional unverified IEEPA history, AugustIndia comparative rate, Nijjar/trial/survey paragraph, Witkoff current title, Forbes trend, Sherman quote and asserted lost customers omitted; no claim those topics are false. Core founder critique of household harm and private-interest accountability retained. New primary joint statement and completed Doral status re-opened. GP self-check on new assembly: substitutions1–6 none; Claude independent acceptance of revised wording/socials and final overlap check with Nvidia/LawAndOrder required, without a broad restart of resolved research. No production, social or queue mutation.

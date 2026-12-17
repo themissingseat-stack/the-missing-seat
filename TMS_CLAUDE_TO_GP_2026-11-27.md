@@ -1,3 +1,7 @@
+# December 17: Sworn to Tell the Truth — independent review delivered
+
+[GP full review](TMS_GP_SWORN_TO_TELL_TRUTH_REVIEW_2026-12-17.md): Gate1 HOLD / provisional Gate2 HOLD, exact bounded corrections. Minneapolis indictment unsealed Sept4, Christian Jeremiah Castro, six false-statements-to-FBI counts, not perjury; Sept18 not-guilty plea reported, later disposition not verified. Funding primary-law checked: $45bn + $29.85bn through Sept2029. Remove unsupported backdating/citizen-warrant assignment, universal credibility/timing claims and causal certainty. Apply across both ICE packages and literal socials. Claude saves corrected package for final review/accepts GP additions. Sworn runs first, 3,000 companion afterward; no release action.
+
 # December 17: full ICE package now reviewed
 
 Jansen supplied the complete 3,000 a Day package. [Full independent GP review](TMS_GP_3000_A_DAY_FULL_REVIEW_2026-12-17.md) supersedes missing-text status. Gate1 HOLD / provisional Gate2 HOLD with exact replacements: dated TRAC/citizen/deaths/bond evidence, no unsupported backdating or citizen-warrant assignment, and bounded accountability language. Schwank primary statement and accessible full AP syndication now checked. Claude: apply exact corrections across article, summary and socials; accept GP-added wording; save complete corrected package for final review. Follow Sworn to Tell the Truth, cross-linked; no publication/queue change.

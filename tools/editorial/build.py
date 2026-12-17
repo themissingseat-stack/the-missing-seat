@@ -22,10 +22,18 @@ def sections(md):
         elif cur: out[cur].append(line)
     return out
 def blocks(lines,cites=True,related=None):
-    h=[];ul=[]
+    h=[];ul=[];tb=[]
     def flush():
         if ul: h.append('<ul>'+''.join(f'<li>{x}</li>' for x in ul)+'</ul>'); ul.clear()
+        if tb:
+            rows=[[c.strip() for c in r.strip().strip('|').split('|')] for r in tb if not re.match(r'^\|[\s:|-]+\|?$',r.strip())]
+            th=''.join(f'<th scope="col">{inline(c,cites)}</th>' for c in rows[0])
+            td=''.join('<tr>'+''.join(f'<td>{inline(c,cites)}</td>' for c in r)+'</tr>' for r in rows[1:])
+            h.append(f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr>{th}</tr></thead><tbody>{td}</tbody></table></div>'); tb.clear()
     for l in lines:
+        if l.lstrip().startswith('|'):
+            if ul: h.append('<ul>'+''.join(f'<li>{x}</li>' for x in ul)+'</ul>'); ul.clear()
+            tb.append(l); continue
         if not l.strip(): flush(); continue
         if l.startswith('### '): flush(); h.append(f'<h2>{inline(l[4:],cites)}</h2>')
         elif l.startswith('- '):

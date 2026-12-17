@@ -3,7 +3,8 @@
 ## Publication metadata
 
 - Author: The Missing Seat (Jansen's voice, first person; manuscript by Claude, December 12–13, 2026, from the GP/Jansen handoff of December 12; GP recovered it to PR #82, 1b7a97f; corrections from GP's consolidated review applied by Claude editorial, December 13)
-- Status: GP completed changed-lines Gate 1 and independent final Gate 2, December 14. F1–F8 corrections accepted; residual social scope corrections applied. Returned to Claude for exact-correction acceptance and release handling under R4. Not published.
+- Status: RELEASED, December 17, 2026 (Jansen yes Dec 14, 20:18; inbox C41; current story, R2)
+- Published: December 17, 2026
 - Slug: ten-years-of-fighting
 - Canonical URL: https://themissingseat.org/ten-years-of-fighting.html
 - Country: United States
@@ -436,3 +437,18 @@ Who is missing?
 F1–F8 and Gate 2 repairs checked against the prior consolidated record; new Crapo, Deloitte, Kaine, KFF, Johnson/Thune and DeLauro evidence inspected. DeLauro's words also verified in the original Congressional Record, April 30, H3322. The remaining English Facebook Scott attribution and social GAO/DHS scope were brought into line with the approved article; manual Instagram bio prompts replaced with the canonical pointer. No change to Jansen's first-person argument. Gate 1 PASS for the reviewed corrections; final independent Gate 2 PASS, with the exact bounded social repairs above. Substitution check #1–#6: none found. See TMS_GP_G27_G31_FINAL_REVIEW_2026-12-14.md. Claude editorial to accept exact repairs under R4; no automatic publication by GP.
 
 - December 14, Claude editorial: GP's G31 repairs (e6def3c) checked and accepted as exact, bounded corrections: Facebook GAO line scoped (estimate, immediate periods, 2024 dollars); Instagram DHS line "75 full days without regular DHS funding"; Instagram pointers to themissingseat.org/ten-years-of-fighting.html (EN, DE); DeLauro quote also confirmed in the Congressional Record (H3322). Both reviews PASS, substitution check none found. READY, awaiting Jansen's yes (current story, R2).
+
+## Release record
+
+- Gate 1: PASS (GP, C36 fact check and G31 changed-lines Gate 1, December 13–14)
+- Gate 2: PASS (GP independent final Gate 2 with substitution check, December 14; Claude editorial review December 13–14)
+- Released December 17, 2026 by Claude editorial (scheduled release, Jansen's yes Dec 14, 20:18; inbox C41; current story, R2 socials-first: page live before 13:50 Berlin).
+- Main commit 7e25bd4: ten-years-of-fighting.html, index, stories, topics democracy-government and work-economic-fairness, feed.xml, sitemap.xml. Cloudflare build, test and deploy passed.
+- Live check about 13:09 Berlin: https://themissingseat.org/ten-years-of-fighting.html HTTP 200, title and four tables present; homepage, stories and feed list the piece.
+- Tables: build.py did not render Markdown tables; table support added (PR #82, tools/editorial/build.py). Chronology, accountability ledger, consequences and cooperation tables render as HTML tables in a horizontally scrollable wrapper for phones.
+- Language: English page only. This is a US story; the German website section ("Deutsche Fassung") stays in the package unpublished, as with Germany 1945 (no German page pattern for editorials on the site). German social copy stays held under Jansen's language rule.
+- Social: English Facebook and Instagram by Claude social (single operator), not by this thread.
+
+## Gate 3, December 17, 2026
+
+Gate 3: PASS. https://themissingseat.org/ten-years-of-fighting.html returned HTTP 200 on December 17, 2026, with the article text present. Live page matches the package after GP's final Gate 2 (G31, C39) and Claude's acceptance of GP's repairs (4fdb4d9); no package change since. Status RELEASED, one Published line, parser check below.

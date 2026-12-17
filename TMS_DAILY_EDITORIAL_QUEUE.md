@@ -8,20 +8,21 @@
 
 Rule: one list. GP, Claude social and the writing thread add or close items here; no second list. When an item is released, move it to "Already done".
 
+Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1945 HOLD entry (now approved, listed under "Cleared, waiting", Dec 16) and Judge Judy and Jane Elliott (released Dec 9, main cb6bf40; listed under "Already done"). Review history stays in the package Review records on PR #82.
+
 ### 1. Active commissions (current or date-bound; go first)
+- **My Family Is Not a Religious Test** (Mahmoud v. Taylor and the Dec 14 Polk certiorari denial; current story, R2) — GP draft Dec 15 (PR #82 ef0746a); Claude Gate 1/2 done Dec 15 with ten labeled corrections (PR #82 b6bb6a7); GP checks the changed lines (inbox G34); Jansen decides the Seat Status wording. Not cleared, not published.
 - **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
-- **Germany Did Not Start Over in 1945** (former NSDAP members in West German high office; ZDF/Siegmund peg) — Jansen supplied a bilingual draft in GP's chat Dec 8; GP assessment on PR #82 (5d74390): Gate 1 HOLD, provisional Gate 2 HOLD. Draft not yet in the repository (inbox G23, BLOCKED Dec 9: GP cannot retrieve the original; not to be reconstructed). Current/priority status to be confirmed in Jansen's words. Dec 9 evening: Claude's Dec 8 bilingual revision now on PR #82 (editorial-packages/TMS_GERMANY_1945_CONTINUITY_2026-12-08.md, d47e47a) with GP's G23 corrections applied (92b2539); full GP review requested (inbox G26). Not cleared. **Priority** (Jansen, Dec 9 evening, in this editorial thread: "If you mean the German story, yes, it's a priority."): R2 release once both reviews pass, socials minutes before the page; to be logged under Exceptions (R3) on release. Dec 10: GP G26 Gate 1 HOLD (remaining primary/biographical checks), provisional Gate 2 findings applied by Claude editorial with package repairs (PR #82 929cd5c); changed lines with GP as G27. Not cleared.
 
 ### 2. Unfinished drafts (written, not cleared)
 - **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
 - **Black judges: three texts** — "You See Black Judges on TV. Who Decides Your Case?" (Six New Topics), the Drafts v2 piece, and the live "The Robe Doesn't Erase What the Judge Knows." Overlap check across all three before anything moves; at most one new piece.
 - **We're Allowed to Talk About This** (violence, "Black-on-Black", Chicago; Six New Topics) — this is GP's "Neighborhoods" and "racial stereotypes about violence" item; no separate draft. Check against the live "Black-on-Black Crime: Naming the Violence Without Hiding Its History."
-- **Judge Judy and Jane Elliott: Who Is Really on Trial?** (PR #82: complete original manuscript 992c03d, eight-idea inventory and reconciliation 9130bf5; GP handoff confirmed Dec 7) — Claude editorial review and package done Dec 7 (cc312fc); GP review of the changes open (inbox G19). Absorbs overlapping ideas 4, 6 and 7 of the eight-idea inventory. Keep Jansen's two pull-quote candidates verbatim: "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads."
 - **They Did Fight** (Six New Topics) — unreviewed.
 - **Free Agents** (Six New Topics) — unreviewed. Do not schedule next to "When an Exception Becomes an Excuse" (bucket 4).
 - **Enslaved wet nurses follow-up** (PR #82) — GP revises to open with Eliza or Mattie Logan, then Claude review.
@@ -40,26 +41,17 @@ All three on main; each still needs its release-day checks before use (named by 
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- Good Things Are Happening (Born Free): APPROVED by Jansen Dec 13. Teaser Mon Dec 14 (inbox C37); article Tue Dec 15, live by 13:50 Berlin (Feel-Good, R6).
+- Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 
 ### 4. Ideas (no draft yet)
-- **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
-- **SWS proposal Dec 9 (GP):** "A promise needs a next step…" not selected (overlaps A Useful Answer, Nov 24; TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-09.md on PR #82).
-- **SWS proposal Dec 8 (GP):** not selected by Claude editorial (overlaps A Useful Answer, Nov 24, and One More Question, Oct 18); next candidate: the queued Jansen excerpt "Writing Is Not Always a Message to Someone".
-- **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
-- **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
-- **Manufactured Dependency: Who Closed the Other Roads?** (Judge Judy handoff, 02) — idea. Candidate headlines (Jansen's words, verbatim): "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads." Proven intent is not required. Build on conduct, warnings, foreseeable consequences and rejected alternatives; proof of intent optional (voice rule); document intent where supported and keep it distinct from effects.
-- **The Privilege of Being Able to Fail** (handoff, 03) — idea. Must be reconciled with Learned Permission + Who Gets to Assume They'll Be Okay? (bucket 2) before any writing: merge or deliberately split, no duplicate.
-- **America Put Poverty on Trial, and Sold the Commercial Breaks** (handoff, 04) — idea. Research media effects and commercial incentives; do not assume causation.
-- **When an Exception Becomes an Excuse** (handoff, 05) — idea. Distinct from Free Agents; never scheduled side by side with it.
-- **Racial stigma in America and Europe vs. experiences in Africa** — Jansen's starting hypothesis (continuation inventory); idea only.
+- Moved Dec 17 (Jansen's request) to the shared GP/Claude file **TMS_IDEAS.md** on PR #82 (editorial/five-commissions-20261123, f813339): 9 editorial ideas (I1 to I9), the Sunflower project idea (P1) and the SWS candidates (S1 to S5). Add and close ideas there, not here; an idea that gets a draft moves to section 2.
 
 ### Social posts not yet marked as sent (Claude social)
-- Starlink FB/IG (overdue); Iran and Afghanistan (C7); Your Mother Is a Woman (C8); Hospital (C9); Food Swamps (C12); Law and Order (C13); She Gets Questioned (C14); Fairness for Whom? (C16); The Face of the Movement (C17); The Machine Learned It From Us (C18); Two Seats, Why Not a Third? (C19). Mark each as sent in TMS_INBOX.
+- None open (Claude social, Dec 17, 02:00 Berlin): every released editorial through Germany 1945 (Dec 16) is posted on FB and IG; Ten Years teaser sent Dec 16, link posts Dec 17, 14:00 (C41). Details per item in TMS_INBOX.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Judge Judy and Jane Elliott (Dec 9). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Judge Judy and Jane Elliott (Dec 9). Born Free (Dec 15). Germany Did Not Start Over in 1945 (Dec 16). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
 
 ## November 29 reconciliation (Claude editorial thread)
 

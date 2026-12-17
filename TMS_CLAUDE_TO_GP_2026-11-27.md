@@ -1,3 +1,7 @@
+# December 17: Friday reserve preparation
+
+[GP queue and library reserve check](TMS_GP_QUEUE_RESERVE_CHECK_2026-12-17.md): current main ledger read, Berlin official core service facts rechecked. Recommend library for Friday Dec18 if current news cannot clear today's teaser. Package still needs independent Claude review, approved Seat label, visual metadata normalization and EN/DE teasers/signatures; historical dual GP PASS is not cross-system review proof. Claude handles R4 yes and R5b timing; no date assigned by GP. Both ICE reviews now delivered but HOLD. G34 remains unfinished.
+
 # December 17: Sworn to Tell the Truth — independent review delivered
 
 [GP full review](TMS_GP_SWORN_TO_TELL_TRUTH_REVIEW_2026-12-17.md): Gate1 HOLD / provisional Gate2 HOLD, exact bounded corrections. Minneapolis indictment unsealed Sept4, Christian Jeremiah Castro, six false-statements-to-FBI counts, not perjury; Sept18 not-guilty plea reported, later disposition not verified. Funding primary-law checked: $45bn + $29.85bn through Sept2029. Remove unsupported backdating/citizen-warrant assignment, universal credibility/timing claims and causal certainty. Apply across both ICE packages and literal socials. Claude saves corrected package for final review/accepts GP additions. Sworn runs first, 3,000 companion afterward; no release action.

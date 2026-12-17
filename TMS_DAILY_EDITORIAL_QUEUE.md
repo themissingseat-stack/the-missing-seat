@@ -11,7 +11,7 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1945 HOLD entry (now approved, listed under "Cleared, waiting", Dec 16) and Judge Judy and Jane Elliott (released Dec 9, main cb6bf40; listed under "Already done"). Review history stays in the package Review records on PR #82.
 
 ### 1. Active commissions (current or date-bound; go first)
-- **My Family Is Not a Religious Test** (Mahmoud v. Taylor and the Dec 14 Polk certiorari denial; current story, R2) — GP draft Dec 15 (PR #82 ef0746a); Claude Gate 1/2 done Dec 15 with ten labeled corrections (PR #82 b6bb6a7); GP checks the changed lines (inbox G34); Jansen decides the Seat Status wording. Not cleared, not published.
+- **My Family Is Not a Religious Test** — GP G34 final PASS Dec 17 (61b821c); approved, Friday Dec 18 (see Cleared, waiting; inbox C55).
 - **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
@@ -39,12 +39,15 @@ Library: READY since Dec 17 (see Cleared, waiting). All three on main; each stil
 
 ### Exceptions to the daily limit (inbox R3)
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
+- Dec 19 (planned): Sworn to Tell the Truth, current story (AP investigation Dec 15), alongside the Saturday Feel-Good slot.
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
-- **Friday Dec 18 (Claude editorial, Dec 17 morning, inbox G36):** My Family Is Not a Religious Test if the remaining G34 checks pass today (current story, R2; teaser ready in the package); otherwise Berlin Library of Things. Teaser this evening for whichever Jansen approves (R5b). Sat Dec 19 stays the Feel-Good slot (R6).
-- **Before Buying It for One Afternoon, Check the Library. (Berlin Library of Things): APPROVED by Jansen Dec 17, 13:33 (inbox C52).** Fri Dec 18 if My Family is not cleared by 15:30 (teaser tonight); otherwise Sun Dec 20 (teaser Sat Dec 19). GP Gate 1/2 Nov 23 (sources rechecked Dec 17) + Claude independent review Dec 17 (PR #82 5a0d8fe; package copy with Seat Added, signatures, EN/DE teasers on PR #82). Proposed: Fri Dec 18 if My Family is not cleared; otherwise Sun Dec 20 (teaser Sat Dec 19). Release-day check: four official links and card fee/28-day lines.
-- **My Family Is Not a Religious Test: READY, awaiting Jansen's yes** (GP G34 final PASS Dec 17, 61b821c; inbox C53). Friday Dec 18 if Jansen says yes before tonight's teaser; Library then Sunday (inbox C52).
-- **Sworn to Tell the Truth** and **3,000 a Day: READY, awaiting Jansen's yes** (GP G38 final PASS Dec 17, e18cfe3/080ce6d; inbox C54). Current (R2). Proposed: Sworn teaser Fri Dec 18, article Sat Dec 19; 3,000 a Day teaser Sun Dec 20, article Mon Dec 21.
+- **Release plan, approved Dec 17 (Jansen left the choice to Claude editorial, 15:48; inbox C55 to C57):**
+  - Thu Dec 17: My Family teaser (tonight).
+  - Fri Dec 18: **My Family Is Not a Religious Test** (current, R2); Sworn teaser.
+  - Sat Dec 19: **Sworn to Tell the Truth** (current, R2, exception to R1 next to the Feel-Good slot); Library teaser (EN/DE).
+  - Sun Dec 20: **Before Buying It for One Afternoon, Check the Library.** (approved Dec 17, 13:33); 3,000 a Day teaser.
+  - Mon Dec 21: **3,000 a Day** (current, R2, companion to Sworn).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

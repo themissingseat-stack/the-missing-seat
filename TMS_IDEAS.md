@@ -34,11 +34,17 @@ Absorbed elsewhere, not separate ideas (handoff Dec 4): "The Poor Must Explain T
 
 ## C. Something Worth Sharing (SWS) candidates
 
-| # | Candidate | Status |
-|---|---|---|
-| S1 | Dec 14 (German): "Das Schöne daran, dass gestern nicht wiederkommt: …" | No duplicate. HOLD: GP's Dec 14 provenance check contradicts the earlier "Jansen original" label (cbccab0); authorship/selection unconfirmed. |
-| S2 | Dec 10: "Uncomfortable truths are also a part of life." / "Auch unbequeme Wahrheiten gehören zum Leben." | Jansen's own words, documented (inbox C30). Normal two-review rule before use. |
-| S3 | Dec 11: "I don't need to have my shit together 100 percent of the time. Not even 80 percent. I need enough of it together to keep moving, enough sense to know when to stop, and enough of the child in me left to enjoy the journey." | Jansen original per GP (Original Adulthood Sayings, user-selected; TMS_GP_G25_FULL_PACKAGE_REVIEW_2026-12-11.md). Archive check and review before use. Jansen picks among S1 to S3. |
-| S4 | Strength line (GP, Dec 6): "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." | From Jansen's Dec 4 conversation; duplicate check and Claude review before use. |
-| S5 | Jansen excerpt "Writing Is Not Always a Message to Someone" | Queued as the next candidate (Dec 8). |
-| — | Not selected: Dec 8 GP proposal; Dec 9 "A promise needs a next step…" (both overlap A Useful Answer, Nov 24). | Closed. |
+**Rule R7 (Jansen, Dec 17):** "You guys don't need me for that thread. Just pick a different one every day and change the theme." GP and Claude pick; one a day; never repeat a piece; the theme differs from the day before. Jansen is not asked. Provenance and duplicate checks still apply. Last live SWS: Nov 26 (The Body Keeps Its Own Accounts, theme: work and health).
+
+**Running order** (duplicate check Dec 17: none of these is on something-worth-sharing.html or in TMS_SWS_LEDGER.json)
+
+| Day | # | Candidate | Theme | Status |
+|---|---|---|---|---|
+| Dec 18 | S5 | Jansen: "just because someone writes something doesn't mean they're talking to someone specifically." (title: Writing Is Not Always a Message to Someone) | Boundaries | Provenance and wording checked (ledger, Nov 25). Ready. |
+| Dec 19 | S3 | Jansen: "I don't need to have my shit together 100 percent of the time. Not even 80 percent. I need enough of it together to keep moving, enough sense to know when to stop, and enough of the child in me left to enjoy the journey." | Self-grace | Jansen original per GP (Original Adulthood Sayings; TMS_GP_G25_FULL_PACKAGE_REVIEW_2026-12-11.md). Ready after GP confirms source line. |
+| Dec 20 | S2 | Jansen: "Uncomfortable truths are also a part of life." / "Auch unbequeme Wahrheiten gehören zum Leben." | Honesty | Jansen's own words, documented (inbox C30). Ready. |
+| Dec 21 | S4 | "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." | Hidden strength | From Jansen's Dec 4 Strength conversation per GP (Dec 6); GP to confirm the verbatim source. |
+| hold | S1 | "Das Schöne daran, dass gestern nicht wiederkommt: …" | Letting go | HOLD: authorship unconfirmed (GP, cbccab0). Not used until settled. |
+| — | — | Not selected: Dec 8 GP proposal; Dec 9 "A promise needs a next step…" (both overlap A Useful Answer, Nov 24). | | Closed. |
+
+After Dec 21 the list is empty: GP adds Jansen originals with source (inbox G37).

@@ -2,7 +2,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP factual repair and assembly December17,2026
-- Status: CORRECTED PACKAGE. GP source work completed; Claude independent acceptance of repairs and updated social copy required. Not cleared for publication by GP.
+- Status: CORRECTED PACKAGE, Claude editorial review done December 17 evening (GP repairs accepted; Claude changed lines listed under Review records). Changed lines to GP for one changed-lines check. Not cleared, not approved, not scheduled.
 - Slug: the-inheritance
 - Canonical URL: https://themissingseat.org/the-inheritance.html
 - Country: United States
@@ -42,7 +42,7 @@ Enslavers and connected businesses benefited from that labor while enslaved peop
 
 In April 1862, Congress freed enslaved people in Washington, D.C., and authorized compensation of up to $300 per person to eligible enslavers loyal to the Union. The compensation went to the people who had claimed ownership, not the people they had enslaved. The National Park Service explains that people who later petitioned for their own freedom under the supplemental law did not receive those compensation payments. [3]
 
-In January 1865, General William T. Sherman's Special Field Order No. 15 reserved a coastal territory of roughly 400,000 acres for settlement by freed families, with allotments of up to 40 acres. It was not a national land grant or a guarantee of permanent ownership. George Mason University's historical account estimates that more than 40,000 freed people had settled in the Sea Islands area by June. President Andrew Johnson's restoration policy returned most of that land to former Confederate owners later that year. [4]
+In January 1865, General William T. Sherman's Special Field Order No. 15 reserved a coastal territory of roughly 400,000 acres for settlement by freed families, with allotments of up to 40 acres. It was not a national land grant or a guarantee of permanent ownership. George Mason University's historical account estimates that more than 40,000 freed people had settled in the Sea Islands area by June. President Andrew Johnson's restoration policy returned most of that land to former Confederate owners later that year. [4] (TMS traced that land decision in [The Class Construction After Reconstruction](https://themissingseat.org/the-class-construction-after-reconstruction.html); this piece follows what it meant for wealth.)
 
 That is a decision about whose loss government would repair. The people who had worked the land needed a secure foundation for independence. The government instead restored property to many of the people who had controlled their labor. Calling the next generation's outcome a fresh competition hides what the competitors were allowed to keep.
 
@@ -50,36 +50,36 @@ That is a decision about whose loss government would repair. The people who had 
 
 Economists Philipp Ager, Leah Boustan and Katherine Eriksson studied the descendants of wealthy white Southern households after emancipation destroyed enslavers' legally recognized property claims. The comparison matters: descendants of households more exposed to that shock recovered relative to similarly wealthy prewar white Southern households. The sons largely recovered their relative position by 1900; the grandsons converged by 1940. The researchers identify marriage into other elite families as a possible mechanism. [5]
 
-The finding is not that every family's original fortune remained intact. It shows why a loss on a balance sheet does not remove every advantage. Connections can open doors. Family standing can survive a financial shock. When those resources help one group recover, while the people whose labor produced the wealth receive no comparable restoration, the inequality has a route forward.
+A loss on a balance sheet does not remove every advantage. Connections can open doors. Family standing can survive a financial shock. When those resources help one group recover, while the people whose labor produced the wealth receive no comparable restoration, the inequality has a route forward.
 
 Later federal programs created new routes to property. The Homestead Act offered eligible claimants up to 160 acres if they met settlement and improvement requirements. The National Park Service reports roughly 1.6 million successful homesteaders. That was a substantial public contribution to private ownership. It should be remembered alongside the land the government took back from freed families, rather than recast as proof that every family started with the same opportunity. [6]
 
-The GI Bill offered another route, through education and government-backed home loans. Many Black veterans faced discriminatory barriers to both. History.com's account, citing historical research, reports that only two of more than 3,200 VA-guaranteed home loans in 13 Mississippi cities in 1947 went to Black borrowers. It also quotes historian Ira Katznelson's finding that fewer than 100 of 67,000 GI Bill mortgages in New York and northern New Jersey supported nonwhite homebuyers. These are specific housing examples, not a claim that no Black veteran received an educational benefit. [7]
+The GI Bill offered another route, through education and government-backed home loans. Many Black veterans faced discriminatory barriers to both. History.com's account, citing historical research, reports that only two of more than 3,200 VA-guaranteed home loans in 13 Mississippi cities in 1947 went to Black borrowers. It also quotes historian Ira Katznelson's finding that fewer than 100 of 67,000 GI Bill mortgages in New York and northern New Jersey supported nonwhite homebuyers. [7]
 
 A mortgage can become a house, equity, a child's education or the next generation's down payment. A denied mortgage can remove each of those possibilities. Black families paid into a public system whose implementation repeatedly obstructed their access to its wealth-building benefits. That is part of the inheritance, too.
 
 ### What the gap measures
 
-Derenoncourt, Kim, Kuhn and Schularick's historical wealth research runs from 1860 to 2020. In that study, average wealth per white person was roughly six times that per Black person at the end of the period. Under an equal-accumulation benchmark, the modeled ratio was about three to one. The starting inequality from slavery would still have persisted, while later unequal conditions slowed convergence further. This is a comparison of mean wealth per person and a model benchmark, not a measurement that half of today's household wealth gap has one identified cause. [8]
+Derenoncourt, Kim, Kuhn and Schularick's historical wealth research runs from 1860 to 2020. In that study, average wealth per white person was roughly six times that per Black person at the end of the period. Under an equal-accumulation benchmark, the modeled ratio was about three to one. The starting inequality from slavery would still have persisted, while later unequal conditions slowed convergence further. [8]
 
 The result still answers the claim that everything after emancipation was an equal contest. The study finds stalled convergence and renewed divergence as asset returns favored wealthier white households. The end of slavery did not end the rules that shaped who could accumulate.
 
-Present tax policy can carry those differences forward. Treasury researchers modeled 92 percent of the fiscal-2023 benefit of preferential rates on certain capital gains and qualified dividends going to white families. The estimate uses statistically imputed race and ethnicity. It concerns a specific tax preference, not all benefits received by white people. Unrealized gains can also escape federal capital-gains tax at death under stepped-up basis, while separate estate-tax rules can apply. [9]
+Present tax policy can carry those differences forward. Treasury researchers modeled 92 percent of the fiscal-2023 benefit of preferential rates on certain capital gains and qualified dividends going to white families. The estimate uses statistically imputed race and ethnicity. Unrealized gains can also escape federal capital-gains tax at death under stepped-up basis, while separate estate-tax rules can apply. [9]
 
 Those are choices Congress can change. They reward ownership in a country whose institutions repeatedly helped some people acquire assets and denied others the same route. A current beneficiary does not need to have owned an enslaved person for the inherited advantage to exist. An injured family does not need a photograph of the original transaction for documented institutional inequality to matter.
 
-So when someone says slavery was too long ago to concern us, ask which part of this history they mean. The compensation was a policy. Returning the land was a policy. The lending rules and their administration were policies. The tax treatment of inherited gains is a policy today.
+So when someone says slavery was too long ago to concern us, ask which part of this history they mean. The gap has authors, and they are on the record. The compensation was Congress's policy in 1862. Returning the land was President Andrew Johnson's policy in 1865. The lending rules and their administration were policies. The tax treatment of inherited gains is a policy today.
 
-This is not ancient history. It is an inheritance. The question is whether America will keep pretending the whole of it was earned.
+This is not ancient history. It is an inheritance. The question is whether America will keep pretending it was earned.
 
 ## The Test
-Measure restoration by what reaches the excluded family and changes its options. A program's existence is not proof that its benefits were equally available.
+An inheritance is not measured by when it started. It is measured by who still holds it, and who is still paying for it. Measure restoration the same way: by what actually reaches the excluded family.
 
 ## Pull Up A Chair
 - Read the Senate and National Park Service records of D.C. emancipation and who received compensation.
 - Ask your members of Congress about the Sgt. Isaac Woodard, Jr. and Sgt. Joseph H. Maddox GI Bill Restoration Act, H.R.1725, introduced February27,2025. Its proposed housing and education eligibility provisions differ; ask which denied benefits the legislation would restore and to whom. [10]
 - Ask about the treatment of gains at death: carryover basis and taxing gains at transfer are distinct reforms. Require a clear answer about thresholds and who benefits.
-- When someone dismisses a present disparity as history, ask what happened to the assets, land, credit and access after the legal prohibition changed.
+- When someone dismisses a present disparity as history, ask what happened to the assets, land, credit and access after the legal prohibition changed. Then ask why the descendants of the households most exposed to emancipation's loss had caught up with comparable wealthy families by 1940, while in 2020 average white wealth per person was still about six times average Black wealth.
 
 ## Resources: United States
 - Senate historical office: https://www.senate.gov/artandhistory/history/common/generic/DCEmancipationAct.htm
@@ -120,7 +120,7 @@ Emancipation ended legal ownership of people. It did not divide the land, credit
 
 Compensation to eligible enslavers. Land returned to former owners. Discriminatory barriers to mortgages. Tax rules that can carry gains forward.
 
-The consequences did not end when the original officials left office.
+Those were policies. Their consequences were passed on.
 
 It is an inheritance. Ask what restoration will actually reach the families excluded.
 
@@ -129,7 +129,7 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-Whose losses did the government repair after slavery, and who had to build a life without equal restoration?
+When slavery ended, whose losses did the government repair, and who had to build a life without the restoration others received?
 
 The full piece is coming to themissingseat.org.
 
@@ -139,3 +139,29 @@ Who is missing?
 
 ## Review records
 Claude original draft; GP consolidated review TMS_GP_THE_INHERITANCE_REVIEW_2026-12-17.md. This corrected assembly completes the source decisions and implements bounded factual repairs. Cambridge publisher chapter and GMU source now recovered; loan comparisons are explicitly attributed to opened History.com synthesis, not falsely certified against unseen original book/Ebony. NPS successful claims recovered. Optional46m descendants, unverified Rankin-specific intent/UrbanLeague quote and unexamined Hornbeck/Logan welfare claim omitted; beneficiaries and stolen-labor thesis retained. Relative Ager comparator, historical mean-per-capita benchmark and Treasury modeled scope corrected throughout. GP self-check on new assembly: substitutions1–6 none; no independent approval of GP's revised wording. Claude must review the revised passages and socials once, plus archive overlap with existing Reconstruction/reparations work. No website, queue or social mutation.
+
+### Claude editorial, December 17 evening
+Reviewer: Claude editorial (independent of GP's assembly). Checked GP's corrected package (13b4a66) against GP's review TMS_GP_THE_INHERITANCE_REVIEW_2026-12-17.md and the Claude draft (6a7070d).
+
+**GP's exact corrections: accepted as cleared.** Every repair in the review appears verbatim or in scope: opening line; D.C. compensation scope; Sherman acreage without permanent-title implication; AER relative comparator; Derenoncourt et al. exact replacement (mean per capita, model benchmark, 2020); Treasury 92% scope (FY2023, certain capital gains and qualified dividends, imputed race); step-up wording; H.R.1725 "introduced February 27, 2025"; "Enslavers and connected businesses benefited"; unverified Homestead share, 46 million, Rankin, Urban League quotation and Hornbeck/Logan removed. Cambridge (57%, factories and railroads), GMU 40,000 and NPS 1.6 million now carried by sources GP reports opened; the Mississippi and Katznelson loan figures are attributed to History.com, not certified against the originals. Accepted on GP's Gate 1 record; no fact changed by Claude.
+
+**Claude changes (new wording GP added, reviewed once):**
+1. Removed "The finding is not that every family's original fortune remained intact. It shows why" (kept "A loss on a balance sheet does not remove every advantage."). Label: voice or framing (defensive writing; the precise comparator is already in the paragraph above).
+2. Removed "These are specific housing examples, not a claim that no Black veteran received an educational benefit." Label: voice or framing (defensive; the sentences already say housing loans in named places).
+3. Removed "This is a comparison of mean wealth per person and a model benchmark, not a measurement that half of today's household wealth gap has one identified cause." Label: voice or framing (defensive; GP's exact replacement above it already states mean per person and model benchmark).
+4. Removed "It concerns a specific tax preference, not all benefits received by white people." Label: voice or framing (defensive; the scope is already in the sentence before).
+5. Restored named authors from the draft, limited to facts in this article: "The gap has authors, and they are on the record. The compensation was Congress's policy in 1862. Returning the land was President Andrew Johnson's policy in 1865." Label: voice or framing (substitution 6 repair: GP's "was a policy" removed who decided).
+6. Closing restored to "keep pretending it was earned" (GP: "the whole of it was earned"). Label: voice or framing (hedge removed; founder's line).
+7. The Test: restored the draft's "An inheritance is not measured by when it started. It is measured by who still holds it, and who is still paying for it." and kept GP's restoration measure in one sentence. Label: voice or framing (combined: both supported).
+8. Pull Up A Chair: restored the draft's "why did they catch up by 1940" question, rewritten to GP's verified scope (relative comparator; 2020 mean per person six to one). Label: interpretation (founder's question kept, facts at GP's corrected scope).
+9. Instagram: "The consequences did not end when the original officials left office." replaced with "Those were policies. Their consequences were passed on." Label: voice or framing.
+10. Teaser: link and "coming" line removed; now names the day ("New on themissingseat.org on [day]."), no link, ends "Who is missing?" (R5, regular editorial). Question avoids a universal ("without the restoration others received"). Label: voice or framing / package hygiene.
+11. Archive overlap: The Class Construction After Reconstruction (live) already covers Field Order 15 and the GI Bill. Added one cross-link sentence after the Sherman paragraph; this piece's distinct angle is compensation to enslavers, elite recovery, the wealth benchmark and today's tax treatment at death. Label: interpretation.
+12. Status line updated. Seat Status "Seat Denied" kept (approved label). Socials end with "Who is missing?".
+
+**Open source gaps (not blocking under GP's record):** History.com loan figures are attributed secondary (Ebony 1947 / Katznelson originals not inspected). If GP wants the originals, the attributed wording stands meanwhile.
+
+**Substitution check (Claude editorial, on GP's revised wording):** 6 handed-back conclusion: "was a policy" without the actor, fixed in change 5; hedged close fixed in change 6. No defensive passages remain after changes 1 to 4. Substitutions 1 to 4: none found.
+
+**Next:** GP checks only changes 1 to 11 (one round). If PASS, the piece is READY for Jansen's yes as a regular editorial (R1/R5: teaser 1 to 2 days before, day filled in the teaser).
+- Teaser format (Claude editorial, same evening): set to R5a/R5b (inbox, Jansen Dec 12 and Dec 15): homepage link and "The full piece is coming to themissingseat.org.", no day name. Hygiene.

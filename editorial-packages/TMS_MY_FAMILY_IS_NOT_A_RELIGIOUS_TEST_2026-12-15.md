@@ -159,10 +159,10 @@ https://themissingseat.org
 
 Who is missing?
 
-## Teaser (only if reclassified regular; R5a)
+## Teaser: English
 What does religious freedom mean for the child whose family is in the story being debated? Two cases from one Maryland school district raise a question far bigger than pronouns or children's books.
 
-Read the full piece on The Missing Seat.
+The full piece is coming to themissingseat.org.
 
 https://themissingseat.org
 
@@ -226,3 +226,8 @@ Status: not READY. Open: GP's remaining G34 checks (changes 1 to 5 and 8 against
 GP (relayed by Jansen, Dec 17, 02:12): Polk's October 13 reply brief addresses the offer. Claude opened the brief (docket 26-8, p. 10): it acknowledges MCPS "now agreeing that it would allow Polk to avoid using pronouns," calls the rest "the same accommodation MCPS previously trotted out," which still required compliance with the Guidelines at work, and says no policy change prevents teachers from being required to use pronouns they object to. The brief dates the offer only "early this year." Added one sentence with her side in EN and DE, receipt 7, and the Seat Summary "Who benefited" line now reports her characterization instead of "no record shows she accepted it." Label: factual addition (her side, one sentence, voice rule). The TMS conclusion ("a practical answer existed") is unchanged and is TMS opinion. Remaining G34 items as listed on December 16 stay with GP; Seat Status decision stays with Jansen.
 
 Seat Status: Jansen delegated the choice ("Mach was passt", Dec 17, 02:14 Madrid). Claude set "Seat At Risk", the established value used in earlier packages; "Seat Contested" removed. Seat Status is no longer open.
+
+## Review record — Claude editorial, December 17, 2026, morning (teaser for a Friday Dec 18 release, R5b)
+1. Section renamed "## Teaser: English" (R5b, Jansen Dec 15: every website editorial gets a teaser one day before, current stories included).
+2. "Read the full piece on The Missing Seat." replaced by "The full piece is coming to themissingseat.org." Label: unsupported claim (timing). The teaser goes out the day before the page exists; the replacement is GP's own wording, passed in G30 (Born Free). No other teaser word changed.
+Not READY: GP's remaining G34 checks (or Claude social's fallback check after 15:30, Jansen Dec 17) still stand before the publish question. If they pass today, this teaser can go out this evening for a Friday release.

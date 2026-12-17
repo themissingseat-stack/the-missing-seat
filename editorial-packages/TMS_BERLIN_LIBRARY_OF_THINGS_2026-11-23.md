@@ -7,8 +7,8 @@
 - Topic: Germany & Beyond; Solutions & Participation; Everyday Life, Money & Rights
 - Location: Berlin, Germany
 - Seat Affected: Households wanting occasional access to equipment without buying and storing it
-- Seat Status: A documented opportunity opened; the wider lesson needs careful teaching
-- Status: Complete; current reviews below; unpublished reserve
+- Seat Status: Seat Added
+- Status: Reserve; GP Gate 1/2 PASS Nov 23 (sources rechecked Dec 17); Claude independent review Dec 17; READY, awaiting Jansen's yes; not published
 - Excerpt: Berlin libraries lend useful objects as well as books. The practical question is which branch has the thing, which card you need and how to return it.
 - social_visual_policy: v1
 - image_url: none
@@ -90,6 +90,8 @@ Physical borrowing needs the right library card. Loan periods, availability and 
 
 https://themissingseat.org/berlin-library-of-things-before-buying.html
 
+Who is missing?
+
 ## Instagram: English
 Before buying something for one afternoon, check the library.
 
@@ -97,7 +99,7 @@ Berlin-Mitte's Bibliothek der Dinge lends useful objects. Find the item in the V
 
 https://themissingseat.org/berlin-library-of-things-before-buying.html
 
-Link in bio.
+Who is missing?
 
 ## Facebook: German
 Du brauchst einen Projektor für einen Abend oder ein Gerät für ein einzelnes Vorhaben? Die Bibliotheken in Berlin-Mitte verleihen Alltagsgegenstände über ihre Bibliothek der Dinge.
@@ -106,6 +108,8 @@ Prüfe das konkrete Angebot und den Standort. Frage nach dem passenden Bibliothe
 
 https://themissingseat.org/berlin-library-of-things-before-buying.html
 
+Who is missing?
+
 ## Instagram: German
 Bevor du etwas für einen Nachmittag kaufst, schau in der Bibliothek nach.
 
@@ -113,7 +117,23 @@ Die Bibliothek der Dinge in Berlin-Mitte verleiht praktische Gegenstände. Suche
 
 https://themissingseat.org/berlin-library-of-things-before-buying.html
 
-Link in Bio.
+Who is missing?
+
+## Teaser: English
+Need a projector for an evening or equipment for one project? Berlin-Mitte libraries lend everyday objects through their Bibliothek der Dinge.
+
+The full piece is coming to themissingseat.org.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Teaser: German
+Du brauchst einen Projektor für einen Abend oder ein Gerät für ein einzelnes Vorhaben? Die Bibliotheken in Berlin-Mitte verleihen Alltagsgegenstände über ihre Bibliothek der Dinge.
+
+https://themissingseat.org
+
+Who is missing?
 
 ## Gate 0
 November23: no matching title, library-of-things or catalogue-access thesis in GitHub search or retrieved queue/live archive. Distinct from Saxony repair rebate: access before buying versus reimbursement after paying for repair. New Germany practical/positive package. No claim of newly launched service.
@@ -123,3 +143,23 @@ PASS, GP, November23, version LIBRARY-2026-11-23-A. Opened all four official sou
 
 ## Gate 2
 PASS, GP, separate final editor/Regular Joe read of LIBRARY-2026-11-23-A after fact review. Developed article follows an occasional-use decision through availability, registration and return; public provider and household responsibilities clear. Positive framing describes access without advertising measured success. Transport/access caveats connected to use. No partisan/racial blame, invented anecdotes or motivational ending. Required metadata, short version, full body, action, country resources, summary, sources, notice and EN/DE social copies present. Literal exports have basic punctuation, no markup, no decorative hashtags or emojis, working future canonical URL and both Instagram captions below2200 characters. Originality comparator recorded. Final voice read retained subject-specific detail. Unpublished reserve; no website or Buffer release.
+
+
+## Review record — Claude editorial, December 17, 2026 (independent review; answer to GP's reserve check TMS_GP_QUEUE_RESERVE_CHECK_2026-12-17.md)
+Reviewer: Claude editorial thread. Claude did not write this package; the two November 23 PASS entries are GP's. This is the other-system review required by the two-review rule.
+
+**Gate 1 (facts), scope stated honestly.** Claude could not open the four official pages in this scheduled run (page fetches need an approval no one was present to give). Claude therefore makes no fact correction and calls nothing unconfirmed. The factual basis is GP's Gate 1 (Nov 23) and GP's fresh recheck of all four pages on Dec 17 (card at most 10 euros a year with exemptions/reductions, no extra object-loan charge, physical card for equipment, 28-day loans, ZLB transport restriction, staffed return). Claude checked internal consistency: body, Short Version, Seat Summary, socials and teasers state the same facts; no figure appears in social copy that is not in the body. Release-day check on Dec 18 (or the actual release day) stays required: the four links answer, and the card fee and 28-day line still read the same.
+
+**Gate 2 (voice and editorial).** PASS. Practical service piece; clear route from "do I need to buy this?" to catalogue, card and return. Defensive writing: none (the "no measured savings" paragraph is a stated limit of the evidence, not a hedge on an argument).
+
+**Substitution check (Claude editorial):** none found. #1 inflated claim: none. #2 narrowed test: not applicable, no institutional-bias argument. #3 partial reform as rebuttal: none. #4 barrier instead of answer: none; the piece tells the reader who decides (holding library) and what to ask. #5 defense first: none. #6 handed-back conclusion: none; the piece ends with a concrete action.
+
+**Changes by Claude (labeled):**
+1. Seat Status: sentence replaced by the approved label "Seat Added" (voice or framing; GP finding Dec 17: Claude chooses from the existing vocabulary). The service adds access that did not depend on buying.
+2. "Who is missing?" appended as the last line of all four social exports (standing rule C15).
+3. "Link in bio." / "Link in Bio." removed from both Instagram exports (the link is in the post; same cleanup as Born Free).
+4. New sections "## Teaser: English" and "## Teaser: German" (R5b; Germany story, so both languages). English teaser: first two sentences of the cleared Facebook English copy, verbatim, plus GP's G30-passed line "The full piece is coming to themissingseat.org.", homepage link, signature. German teaser: first two sentences of the cleared German Facebook copy verbatim, homepage link, signature; no new German sentence (so no unreviewed wording enters the teaser).
+5. Status line updated.
+No article-body sentence changed.
+
+No new sentence was written: every change is a label from the existing vocabulary, the standing signature, a deletion, or verbatim reuse of GP-cleared lines. With GP's Gate 1/2 (Nov 23, sources rechecked Dec 17) and this Claude review, the package has two documented reviews, one from each system: **READY, awaiting Jansen's yes.** GP may still flag anything in the inbox; exact corrections count as cleared.

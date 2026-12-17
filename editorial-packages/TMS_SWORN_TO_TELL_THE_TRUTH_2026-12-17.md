@@ -11,17 +11,21 @@
 - Seat Status: Seat Denied
 - Classification: current story (AP investigation Dec 15/16, 2026), R2 once cleared and Jansen says yes; companion "3,000 a Day" follows (Jansen: Sworn first)
 - Language: English (US story)
-- Status: GP Gate 1 HOLD / provisional Gate 2 HOLD (Dec 17) answered; GP's exact corrections applied; GP checks Claude's changed lines (inbox). Not cleared, not published, not scheduled.
+- Status: GP final changed-lines Gate 1 PASS / independent Gate 2 PASS, December 17, with bounded exact corrections applied. Author's prior corrections and GP final review documented. READY for Claude's R4 handling and Jansen's publication yes; R5b teaser first. Not published or scheduled by GP.
 - Excerpt: Federal judges have found more than 40 instances since early 2025 in which ICE officers gave false information in testimony or official records. The standard for sworn truth does not change because of who is being arrested.
 
 ## Prospective visual metadata
 - social_visual_policy: v1
 - image_url: none
-- image_credit: none
-- image_license: none
-- image_alt_text: none
-- photo_fallback_reason: No photograph selected or rights-checked. AP photographs are not licensed for TMS use. Cream text card with the headline.
-- Image concept: Cream text card, headline only.
+- image_credit: The Missing Seat
+- image_license: original
+- image_creator: The Missing Seat
+- image_archive: none
+- image_rights_statement: Original TMS cream headline card; no outside photograph used.
+- image_license_evidence: TMS-owned card artwork; no license claimed for AP photography.
+- image_alt_text: Cream text card with the article headline.
+- preferred_source_link: https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927
+- photo_fallback_reason: December 17 search for a case-specific Commons image (Christian Castro ICE) returned no item with verified rights usable for these documented cases. AP images have no TMS reuse license. No unrelated enforcement photograph used to depict a documented incident. Original cream card.
 
 ## The Short Version
 What happened: An Associated Press review of hundreds of federal court opinions found more than 40 instances since early 2025 in which judges concluded that ICE officers gave false information in testimony or official records, including warrants that did not exist and criminal records people did not have. New officers, veterans and supervisors were among them.
@@ -64,11 +68,11 @@ Look at what was happening around them. In May 2025, White House deputy chief of
 
 Arrest targets and training standards belong in the same oversight inquiry as these findings. The court record shows what the corners were: a warrant that didn't exist, a conviction that never happened, a notice written after the fact. Congress should ask what leaders knew about false records and what they changed after judges identified them.
 
-The pressure is a question for the agency's leadership. It doesn't excuse a single officer. Every one of them swore an oath. Orders do not excuse inventing a warrant. When an officer writes one that does not exist, that is a choice. Making that choice to put a person in a cell is exactly what the Constitution was written to prevent.
+The pressure is a question for the agency's leadership. It doesn't excuse a single officer. Every one of them swore an oath. Orders do not excuse inventing a warrant. When an officer claims to have a warrant that does not exist, that is a choice. Making that choice to put a person in a cell is exactly what the Constitution was written to prevent.
 
 ### Who pays
 
-The people on the other end of these false statements are not abstractions. They are a father in Iowa, a U.S. citizen in New York with a head wound, and two men in Minneapolis who were charged with assault until video contradicted the officers' account. Many of these findings came because a lawyer filed a habeas petition and a federal judge took the time to look. Many detained people have no lawyer at all.
+The people on the other end of these false statements are not abstractions. They are a father in Iowa, a U.S. citizen in New York with a head wound, and two men in Minneapolis who were charged with assault until video contradicted the officers' account. These findings show why legal representation and judicial scrutiny matter. Many detained people have no lawyer at all.
 
 It also costs everyone else. Once judges stop believing an agency's paperwork, every honest officer's word is worth less. When an agency lies to a court, people who have nothing to do with immigration pay for it too.
 
@@ -87,8 +91,8 @@ The standard doesn't change because of who is being arrested.
 
 ## Pull Up A Chair
 1. **Ask your members of Congress one question in writing:** will you require ICE to report every federal court finding of false testimony or falsified records, and what discipline or referral followed? Find them at house.gov and senate.gov.
-2. **Support legal help for detained people.** Many of these findings came after a lawyer filed a habeas petition. Local immigrant legal aid groups and the National Immigrant Justice Center take donations and volunteers.
-3. **Read the record yourself.** Habeas Dockets publishes federal detention cases, and CourtListener posts the rulings for free.
+2. **Support legal help for detained people.** Support lawyers who help detained people bring habeas petitions. Local immigrant legal aid groups and the National Immigrant Justice Center take donations and volunteers.
+3. **Read the record yourself.** The AP investigation links its source material and explains how the court records were examined.
 4. **If you see an arrest,** record from a safe distance and don't interfere. Video is what contradicted the officers' account in Minneapolis.
 5. **Share the AP investigation.** The more people read the judges' own words, the harder they are to ignore.
 
@@ -96,8 +100,8 @@ The standard doesn't change because of who is being arrested.
 - [Find your representative (house.gov)](https://www.house.gov/representatives/find-your-representative)
 - [Find your senators (senate.gov)](https://www.senate.gov/senators/senators-contact.htm)
 - [National Immigrant Justice Center](https://immigrantjustice.org/)
-- [CourtListener](https://www.courtlistener.com/)
-(Release-day check: all four links answer; Habeas Dockets URL to be added only once opened and confirmed.)
+- [AP investigation and linked court reporting](https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927)
+
 
 ## Seat Summary
 **Who is missing:** the father in Iowa, held in violation of a court order, with a notice created afterward to conceal the failure. The U.S. citizen in New York, injured in an operation a judge ruled involved illegal arrests and falsified records. The two men in Minneapolis charged with assault until video contradicted the officers. And detained people trying to challenge their custody without a lawyer.
@@ -194,3 +198,6 @@ New Claude wording for GP to check (changed lines only):
 - Title kept: GP finds the lying allegation supported by attributed findings of intentional deception.
 
 Open for GP: latest December status of the Castro case and any charge against the second officer (not claimed either way in the text); final social length check. Substitution check on the changed lines, please. Exact corrections count as cleared. Second and last round; anything disputed goes to Jansen as one yes/no.
+
+### GP, December 17: G38 completed final review
+Exact corrected package read, including Claude's combined opinion lines, new summaries, headings, companion references and literal social/teaser. Prior source-backed corrections applied. Independent Gate1 PASS for changed facts, final Gate2 PASS; substitution #1–#6 none found. The founder's accountability argument remains. C1/C2 opinions accepted without invented causal confession requirement. Resource destinations checked; unavailable optional CourtListener destination replaced by the opened AP source in Sworn. Visual license enum corrected to original with honest search/fallback record; no outside photo. Sworn's remaining unquantified 'many' finding claims replaced by direct legal-representation argument, and claimed warrant distinguished from writing a warrant. 3,000 IG conviction language aligned to dated TRAC snapshot. Full source and current-case limits in TMS_GP_PRIORITY_REVIEWS_FINAL_2026-12-17.md. GP does not certify actual Buffer export or publication. Claude accepts bounded exact repairs under R4; sequence remains Sworn first, companion second.

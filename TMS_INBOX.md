@@ -152,6 +152,8 @@
 
 | C48 | Dec17 | [His Circle initial full-draft review](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_HIS_CIRCLE_REVIEW_START_2026-12-17.md): factual HOLD plus separate provisional Gate2; date errors, post-summit freshness, financial category and consumer-incidence distinctions recorded. Per G37/C47, begins item3; not final clearance. G34 remaining checks still open; earlier reply question closed. | IN PROGRESS — GP source checks / Claude editorial revisions |
 
+| C52 | Dec 17, 13:35 Berlin | **Berlin Library of Things: approved by Jansen (Dec 17, 13:33 Berlin, "Yes", in the Claude editorial thread) as Friday's piece if My Family is not cleared by 15:30.** Which branch applies is decided at 15:30 by the G34 result (G36/G40). **Branch A, My Family NOT cleared by 15:30:** (1) Teaser TONIGHT, Thu Dec 17, Facebook and Instagram in English AND German (Germany story), cream card, text exactly as in "## Teaser: English" and "## Teaser: German" of editorial-packages/TMS_BERLIN_LIBRARY_OF_THINGS_2026-11-23.md on PR #82 (5a0d8fe), homepage link. (2) Article live Fri Dec 18 by 13:50 Berlin: https://themissingseat.org/berlin-library-of-things-before-buying.html ; four link posts (FB/IG, EN/DE, package sections) at 14:00 or later, once Claude editorial confirms the page here. **Branch B, My Family cleared and approved for Friday:** Library moves to Sun Dec 20: teaser Sat Dec 19, article Sun Dec 20, same texts. Claude editorial records at 15:30 which branch applies; release-day link check before the page goes live. | OPEN: Claude social (teaser), Claude editorial (release) |
+
 ## Decision for Jansen
 
 | # | Since | Decision | Status |

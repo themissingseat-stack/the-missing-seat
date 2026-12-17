@@ -45,17 +45,7 @@ All three on main; each still needs its release-day checks before use (named by 
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 
 ### 4. Ideas (no draft yet)
-- **Sunflower initiative** (Jansen, in GP's chat) — a Black-centered initiative, network or philosophy built on the sunflower; possibly a project beside TMS, like Receipts or Civic Navigator, not an editorial. Waiting for Jansen's original words from GP (inbox G20). The editorial "From Strange Fruit to Sunflowers" (live Dec 6) uses the sunflower only as a symbol.
-- **SWS proposal Dec 14 (GP, Jansen original, German):** "Das Schöne daran, dass gestern nicht wiederkommt: …" no duplicate; HOLD for provenance commit (TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-14.md on PR #82). Three Jansen-original candidates open (Dec 10, 11, 14); Jansen picks.
-- **SWS proposal Dec 9 (GP):** "A promise needs a next step…" not selected (overlaps A Useful Answer, Nov 24; TMS_CLAUDE_SWS_PROPOSAL_REVIEW_2026-12-09.md on PR #82).
-- **SWS proposal Dec 8 (GP):** not selected by Claude editorial (overlaps A Useful Answer, Nov 24, and One More Question, Oct 18); next candidate: the queued Jansen excerpt "Writing Is Not Always a Message to Someone".
-- **Strength line (GP proposal, Dec 6):** "Not every exhausted person looks exhausted. Some of us have become exceptionally good at carrying things without making a sound." From Jansen's December 4 Uplifting Words on Strength conversation; duplicate check and Claude review before any use.
-- **Race-media knowledge series** — four briefs (PR #82 research folder, December 3): We Had to Learn You; White Is Not Neutral; Danger as Adventure; Being Seen Is Not Holding the Camera.
-- **Manufactured Dependency: Who Closed the Other Roads?** (Judge Judy handoff, 02) — idea. Candidate headlines (Jansen's words, verbatim): "Personal responsibility is not institutional immunity." / "Before you condemn people for taking the easiest available road, investigate who closed the other roads." Proven intent is not required. Build on conduct, warnings, foreseeable consequences and rejected alternatives; proof of intent optional (voice rule); document intent where supported and keep it distinct from effects.
-- **The Privilege of Being Able to Fail** (handoff, 03) — idea. Must be reconciled with Learned Permission + Who Gets to Assume They'll Be Okay? (bucket 2) before any writing: merge or deliberately split, no duplicate.
-- **America Put Poverty on Trial, and Sold the Commercial Breaks** (handoff, 04) — idea. Research media effects and commercial incentives; do not assume causation.
-- **When an Exception Becomes an Excuse** (handoff, 05) — idea. Distinct from Free Agents; never scheduled side by side with it.
-- **Racial stigma in America and Europe vs. experiences in Africa** — Jansen's starting hypothesis (continuation inventory); idea only.
+- Moved Dec 17 (Jansen's request) to the shared GP/Claude file **TMS_IDEAS.md** on PR #82 (editorial/five-commissions-20261123, f813339): 9 editorial ideas (I1 to I9), the Sunflower project idea (P1) and the SWS candidates (S1 to S5). Add and close ideas there, not here; an idea that gets a draft moves to section 2.
 
 ### Social posts not yet marked as sent (Claude social)
 - None open (Claude social, Dec 17, 02:00 Berlin): every released editorial through Germany 1945 (Dec 16) is posted on FB and IG; Ten Years teaser sent Dec 16, link posts Dec 17, 14:00 (C41). Details per item in TMS_INBOX.

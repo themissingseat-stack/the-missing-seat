@@ -110,7 +110,7 @@ Who is missing?
 ## Teaser: English
 They were 13, 14 and 12, walking home from school with snacks to buy. Then Devonte, Sammy and Shawn found a stranger in crisis in Waltham Cross, England.
 
-Most people would have kept walking. They didn't. Two stayed with him. One ran for help. Two adults stopped and joined in.
+They could have kept walking. They didn't. Two stayed with him. One went for help. Two adults stopped and joined in.
 
 Later, the man came back to find the boys and thank them.
 
@@ -151,3 +151,6 @@ GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-
 
 ### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
 Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.
+
+### GP G44 final teaser review, December18,2026
+PASS with exact bounded repairs applied under R4. Replaced the unsupported population counterfactual 'Most people would have kept walking' with the boys' available choice; 'ran' narrowed to the article's supported help-seeking. Ages, names, location, shared rescue and later thanks match cleared text. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.

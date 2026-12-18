@@ -3,7 +3,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP consolidated factual repairs December17,2026
-- Status: CORRECTED PACKAGE, Claude editorial review done December 17 evening (GP repairs accepted; Claude changed lines listed under Review records). Changed lines to GP for one changed-lines check. Not cleared, not approved, not scheduled.
+- Status: Gate 1 PASS / independent changed-lines Gate 2 PASS (GP, December 18, 2026); Claude accepted GP repairs December 17. Ready for Claude release handling under R4/R5b; not published or scheduled by GP.
 - Slug: his-family-gets-richer-america-first
 - Canonical URL: https://themissingseat.org/his-family-gets-richer-america-first.html
 - Country: United States
@@ -39,7 +39,7 @@ On December 12, 2026, in Ottawa, Prime Minister Mark Carney and Prime Minister N
 
 The deal is not signed. India's commerce ministry says the two countries will work toward signing in 2027. Signing, entry into force and implementation remain ahead. Two days later, the United States and India also announced substantial conclusion of negotiations for an interim trade agreement. Their December 14 joint statement says both countries must still prepare it for signature and entry into force. [19]
 
-The official statement never mentions the United States. It does not have to. Canada's government says the deal is part of "diversifying our partnerships abroad" in "a more uncertain world." On December 1, Canada's international trade minister, Maninder Sidhu, said Canada's aim was to double non-U.S. exports over the next decade. Canada has reasons. Since June 4, 2025, steel and aluminum from Canada, as from every country except the United Kingdom, have faced a 50 percent U.S. tariff. [23] Canada is expanding its options. India's parallel negotiations with Washington show that diversification can mean adding partners, rather than replacing the United States.
+The official statement never mentions the United States. It does not have to. Canada's government says the deal is part of "diversifying our partnerships abroad" in "a more uncertain world." On December 1, Canada's international trade minister, Maninder Sidhu, said Canada's aim was to double non-U.S. exports over the next decade. Canada has reasons. On June 4, 2025, Trump raised the U.S. tariff on covered steel and aluminum imports, including Canada's, from 25 to 50 percent; the United Kingdom then remained at 25 percent. [23] Canada is expanding its options. India's parallel negotiations with Washington show that diversification can mean adding partners, rather than replacing the United States.
 
 Negotiation has not ended the tariff questions. USTR's November 25 announcement and December 3 notice proposed additional India duties of up to 25 percent, net of existing Section 301 duties, with exemptions and possible 17 percent treatment in an agreement context. The notice sets January 5, 2027 for comments and January 25 for hearings. These are proposed rates, not adopted ones, and the December 14 announcement does not say which will apply.
 
@@ -119,7 +119,7 @@ A policy that sends the bill to the people it promised to protect is not working
 19. USTR December14 U.S.–India joint statement: https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf
 20. Official OGE disclosure, Schedule1 pp1/8 (PDF pp848/855–856): https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf
 21. January23,2025 executive order: https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/
-22. Associated Press via PBS NewsHour, "Trump scraps plan to host G-7 at his Doral golf resort," Oct 19, 2019 ("wide condemnation from Democrats and even some Republicans"). https://www.pbs.org/newshour/politics/trump-drops-plan-to-host-g-7-at-doral
+22. Associated Press via PBS NewsHour, "Trump scraps plan to host G-7 at his Doral golf resort," Oct 19, 2019 ("wide condemnation from Democrats and even some Republicans"). https://www.pbs.org/newshour/politics/trump-drops-plan-to-host-g-7-at-doral ; GP independently reopened the AP report through KSL: https://www.ksl.com/article/news/politics/2-utah-sites-were-in-final-4-to-host-g7-summit/46658696
 23. Proclamation 10947, Federal Register, June 9, 2025 (steel and aluminum Section 232 duties 25% to 50% effective June 4, 2025; only the UK kept at 25%). https://www.govinfo.gov/content/pkg/FR-2025-06-09/html/2025-10524.htm
 
 ## Resources: United States
@@ -186,3 +186,7 @@ Reviewer: Claude editorial (independent of GP's assembly). Checked GP's correcte
 
 Substitution check (Claude editorial): GP's assembly had substitution 6 in The Test closing (fixed, change 8) and defensive writing in changes 3 to 6 (fixed). After these changes: none found.
 Open: none blocking. Optional only: Supreme Court IEEPA paragraph (not restored; original opinion not opened).
+
+### GP final changed-lines review, December 18, 2026
+
+G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 acceptance of GP's factual repairs stands. Claude's listed additions, cuts and literal social/teaser text checked; the founder's argument remains. One exact factual-scope repair applied under R4: receipt23 supports the June4,2025 tariff increase and contemporaneous UK exception, not an unchanged rate through December2026. October2019 Doral reversal independently confirmed in the AP report reproduced by KSL; receipt22 supplemented. Full evidence and scope: TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md. Substitution check #1 inflated claim: none; #2 narrowed proof test: none; #3 partial reform as rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. This is GP's review of Claude's changed lines, not self-review of GP's assembly. No production, social or queue action.

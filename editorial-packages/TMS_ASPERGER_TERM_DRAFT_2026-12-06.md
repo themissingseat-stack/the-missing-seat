@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude editorial, December 6, 2026, from the November 30 commission in TMS_DAILY_EDITORIAL_QUEUE.md: Jansen priority, expedited; distinct from "How Do You Spell Belong?" and "You Don't Look Autistic")
-- Status: GP G18 provisional Gate 2 points applied by Claude (Dec 7); GP Gate 1 primary-source checks still open (APA text, Czech full text, WHO 6A02, Gugging figures). DRAFT FOR GP REVIEW (G18). Writer's own substitution check: none found (Claude editorial; not a review). Not released.
+- Status: GP completed G18 evidence recovery and final independent Gate 2, December 18, 2026. Exact factual/source repairs applied; Claude to accept bounded repairs and new teaser before release handling. No publication or scheduling by GP.
 - Slug: the-word-asperger-left-the-manuals
 - Canonical URL: https://themissingseat.org/the-word-asperger-left-the-manuals.html
 - Country: International
@@ -22,7 +22,7 @@
 - image_license_evidence: Original card rendered by the publisher; not a license for any outside photograph.
 - image_alt_text: Cream text card with the headline The Word Asperger Left the Manuals. The People It Described Did Not.
 - preferred_source_link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5907291
-- photo_fallback_reason: No photograph chosen. Photos of the children named in the historical record are not used; archival portraits of Hans Asperger would put the doctor, not the people, at the center of the card. Original cream card.
+- photo_fallback_reason: December18 public Commons search for autism diagnosis / Asperger manual photographs found generic portraits and cartoons. Item https://commons.wikimedia.org/wiki/File:Autistic_girl.jpg was opened, CC BY2.0 recorded, but rejected because a child's portrait is not evidence about diagnostic transition and TMS has no reporting relationship with this child. No suitable documentary image selected; no claim none exists. Hans Asperger portraits would center the doctor. Original cream card.
 
 ## The Short Version
 
@@ -40,13 +40,13 @@ For about twenty years, a child who talked early and read early, but struggled w
 
 The American Psychiatric Association added Asperger's disorder to its diagnostic manual, the DSM-IV, in 1994. It separated Asperger's from autism by the absence of a significant delay in language and general cognition. [1]
 
-In 2013, the DSM-5 removed it. Asperger's disorder, autistic disorder and the catch-all pervasive developmental disorder not otherwise specified became one diagnosis: autism spectrum disorder. The association said the separate labels were not applied consistently from clinic to clinic. [2][3] Researchers had found that which label a child got depended heavily on where the child was assessed. [4]
+In 2013, the DSM-5 removed it. Asperger's disorder, autistic disorder and the catch-all pervasive developmental disorder not otherwise specified became one diagnosis: autism spectrum disorder. Francesca Happé, a member of the DSM-5 workgroup, explained that the separate labels were applied unreliably across diagnostic centers and clinicians. [1] The label could depend heavily on where the child was assessed. [1]
 
-The manual did not erase people who already had a diagnosis. The DSM-5 says that people with a well-established DSM-IV diagnosis of Asperger's disorder should be given the diagnosis of autism spectrum disorder, without being reassessed to keep it. [2][5]
+The manual did not erase people who already had a diagnosis. The DSM-5 note, reproduced by the CDC, says that people with a well-established DSM-IV diagnosis of Asperger's disorder should be given the diagnosis of autism spectrum disorder. [2]
 
-The World Health Organization followed. Its classification, ICD-11, was adopted in May 2019 and took effect on January 1, 2022. It lists one autism spectrum disorder, described by intellectual development and language ability, with no separate Asperger's category. [6][7]
+The World Health Organization followed. Its classification, ICD-11, was adopted in May 2019 and took effect on January 1, 2022. It lists one autism spectrum disorder, described by intellectual development and language ability, with no separate Asperger's diagnostic category. [6][7][18]
 
-Germany has not switched. ICD-10-GM remains the official classification for diagnoses in German practices and hospitals. In February 2026 the federal institute that maintains it, BfArM, released ICD-11 only as a test version. [8] So a German doctor can still record F84.5, Asperger's syndrome. [9] A person diagnosed in Berlin and a person diagnosed in Boston can receive different words for the same profile in the same year.
+Germany has not switched. ICD-10-GM remains the official classification for diagnoses in German practices and hospitals. In February 2026 the federal institute that maintains it, BfArM, released a nonofficial German ICD-11 test version. [8] So a German doctor can still record F84.5, Asperger's syndrome. [9] A person diagnosed in Berlin and a person diagnosed in Boston can receive different words for the same profile in the same year.
 
 ### The name
 
@@ -54,9 +54,9 @@ In 1981, the British psychiatrist Lorna Wing introduced the term Asperger's synd
 
 In 2018, the medical historian Herwig Czech of the Medical University of Vienna published a study based on Asperger's own case files and personnel records. It concluded that Asperger "managed to accommodate himself to the Nazi regime," publicly legitimized race hygiene policies including forced sterilization, and actively cooperated with the child "euthanasia" program on several occasions. [11]
 
-The records name children. On June 27, 1941, Asperger examined Herta Schreiber, who was two years old. He wrote that she must be an unbearable burden to her mother, who had five healthy children to care for, and that permanent placement at Am Spiegelgrund appeared absolutely necessary. She was admitted on July 1 and died on September 2, 1941, the day after her third birthday. The recorded cause was pneumonia. [11][12] Asperger wrote of Elisabeth Schreiber, no relation, that "Spiegelgrund would be the best possibility." She was transferred in March 1942 and died there that September, shortly before her sixth birthday. [11]
+The records name children. On June 27, 1941, Asperger examined Herta Schreiber, who was two years old. He wrote that she must be an unbearable burden to her mother, who had five healthy children to care for, and that permanent placement at Am Spiegelgrund appeared absolutely necessary. She was admitted on July 1 and died on September 2, 1941, the day after her third birthday. The recorded cause was pneumonia. [11][12] Asperger wrote of Elisabeth Schreiber, no apparent relation, that "Spiegelgrund would be the best possibility." She was transferred in March 1942 and died there that September, shortly before her sixth birthday. [11]
 
-In 1942, Asperger sat on a commission that screened more than 200 children at a home in Gugging. It labeled 35 of them "uneducable" and "unemployable." Of 158 children the commission evaluated, 59 died at Spiegelgrund before the end of the war. [11] At least 789 children and young people died at Spiegelgrund between 1940 and 1945. [13]
+In 1942, Asperger sat on a commission tasked with screening a home with more than 200 residents in Gugging. Its report classified the school-age children, labeling 35 "uneducable" and "unemployable." Czech records that 59 of the 158 children evaluated died at Spiegelgrund before the end of the war. [11] At least 789 children and young people died at Spiegelgrund between 1940 and 1945. [13]
 
 Czech found that Asperger's arguments centered on the "social worth" of children, and that this logic increased the danger to children who could not meet those expectations. [11] Asperger's defenders, most prominently the anthropologist Dean Falk, argue he did not know the referred children would be killed; Czech's published reply disputes that reading of the records. [14]
 
@@ -103,22 +103,22 @@ A manual can retire a word. It cannot retire a person's need for support.
 ## Receipts
 
 1. Francesca Happé, "Why fold Asperger syndrome into autism spectrum disorder in the DSM-5?", Spectrum (The Transmitter): DSM-IV introduced Asperger disorder in 1994, distinguished by no significant delay in language and cognition. https://www.thetransmitter.org/spectrum/why-fold-asperger-syndrome-into-autism-spectrum-disorder-in-the-dsm-5/
-2. American Psychiatric Association, DSM-5 fact sheet, Autism Spectrum Disorder: four DSM-IV disorders, inconsistent application across clinics, single diagnosis. https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Autism-Spectrum-Disorder.pdf
+2. CDC, Clinical Testing and Diagnosis for Autism Spectrum Disorder, updated December3,2026. Reproduces DSM-5 diagnostic criteria and the well-established DSM-IV carryover note. https://www.cdc.gov/autism/hcp/diagnosis/ . Directly opened; the old APA factsheet URL now redirects to404 and is replaced.
 3. Autism Speaks DSM-5 FAQ: DSM-5 took effect in May 2013; four categories consolidated. https://autismspeaks.org/dsm-5/faq
-4. Psychiatric News, October 2012, on Huerta et al.: little agreement from center to center on whether patients received a diagnosis of autism, Asperger's or PDD-NOS. https://psychiatryonline.org/doi/10.1176/pn.47.20.psychnews_47_20_1-a
-5. Huerta and Lord, response letter, American Journal of Psychiatry, 2013: individuals with a well-informed prior diagnosis, including Asperger's disorder, do not have to be rediagnosed. https://psychiatryonline.org/doi/10.1176/appi.ajp.2013.12101376r
-6. Deutsches Ärzteblatt, February 25, 2026: ICD-11 adopted May 2019 by the 72nd World Health Assembly, in force January 1, 2022. https://www.aerzteblatt.de/news/icd-11-als-testversion-verfugbar-c94efcae-b4d0-4e2b-a828-45a30c4a17c0
+6. WHO, Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders (2024). Publication page confirms May2019 adoption and January2022 implementation basis. https://www.who.int/publications/i/item/9789240077263
 7. Der Nervenarzt, October 2025, "The reclassification of neurodevelopmental disorders in ICD-11." https://www.springermedizin.de/the-reclassification-of-neurodevelopmental-disorders-in-icd-11/51520996
-8. Deutsches Ärzteblatt, February 25, 2026: BfArM test version; ICD-10 remains the official classification in Germany until an official switch (same as 6).
+8. BfArM, February23,2026 release of nonofficial test version; ICD-10 remains official until introduction in the respective use. https://www.bfarm.de/DE/Kodiersysteme/News/ICD-11-Testversion_deutsche_ICD-11-Uebers.html ; https://www.bfarm.de/SharedDocs/Pressemitteilungen/DE/2026/pm02-2026.html . Official indexed text recovered; direct full-page fetch failed. Current status corroborated by official F84.5 page, receipt9.
 9. gesund.bund.de (Federal Ministry of Health), ICD code F84.5: Asperger-Syndrom. https://gesund.bund.de/icd-code-suche/f84-5
 10. Barahona-Corrêa and Filipe, "A Concise History of Asperger Syndrome," Frontiers in Psychology, 2016 (Wing 1981; DSM-IV 1994). https://pmc.ncbi.nlm.nih.gov/articles/PMC4725185
-11. Herwig Czech, "Hans Asperger, National Socialism, and 'race hygiene' in Nazi-era Vienna," Molecular Autism 9:29, April 19, 2018: abstract conclusions; Herta and Elisabeth Schreiber; Gugging commission report of February 16, 1942; "social worth." https://pmc.ncbi.nlm.nih.gov/articles/PMC5907291
+11. Herwig Czech, "Hans Asperger, National Socialism, and 'race hygiene' in Nazi-era Vienna," Molecular Autism 9:29, April 19, 2018: abstract conclusions; Herta and Elisabeth Schreiber; Gugging commission report of February 16, 1942; "social worth." https://link.springer.com/article/10.1186/s13229-018-0208-6 ; publisher full text opened December18 with June2021 correction checked: https://link.springer.com/article/10.1186/s13229-021-00433-x
 12. Tidsskrift for Den norske legeforening, 2019, "Asperger, the Nazis and the children": Asperger's note on Herta Schreiber; death on September 2, 1941. https://tidsskriftet.no/en/2019/05/essay/asperger-nazis-and-children-history-birth-diagnosis
 13. Gedenkstätte Steinhof: between August 25, 1940 and June 3, 1945, at least 789 children and young people died at Spiegelgrund. https://gedenkstaettesteinhof.at/en/node/97
 14. Herwig Czech, "Response to 'Non-complicit: Revisiting Hans Asperger's Career in Nazi-era Vienna'," Journal of Autism and Developmental Disorders, 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6667397
 15. Baron-Cohen, Klin, Silberman and Buxbaum, "Did Hans Asperger actively assist the Nazi euthanasia program?", Molecular Autism, April 19, 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC5907469/
 16. Huynh, McCrimmon and Strong, "The Change in Classification of Asperger Syndrome: An Exploration of its Effects on Self-Identity," The Qualitative Report 25(2), 2020 (12 adults). https://nsuworks.nova.edu/tqr/vol25/iss2/7
-17. Smith and Jones, "'Coming Out' with Autism: Identity in People with an Asperger's Diagnosis After DSM-5," Journal of Autism and Developmental Disorders 50(2), 2020 (12 adults, Australia). https://doi.org/10.1007/s10803-019-04294-5
+17. Smith and Jones, "'Coming Out' with Autism: Identity in People with an Asperger's Diagnosis After DSM-5," Journal of Autism and Developmental Disorders 50(2), 2020 (12 adults, Australia). https://link.springer.com/article/10.1007/s10803-019-04294-5
+
+18. WHO CDDR, section6A02, printed pages124–126, Table6.5: intellectual-development and functional-language specifiers. Official PDF indexed passages inspected; direct PDF fetch failed. https://iris.who.int/bitstream/handle/10665/375767/9789240077263-eng.pdf . Publication landing page directly opened (receipt6). No claim that dynamic WHO browser content or a full downloaded PDF was inspected.
 
 ## Sources
 
@@ -154,6 +154,25 @@ Keep your old diagnostic papers. Ask in writing which rule applies to you.
 
 Who is missing?
 
+## Teaser: English
+
+The word Asperger left the diagnostic manuals. The people it described did not.
+
+Some people still call themselves Aspies. Others reject the word. Either way, a change of words is not a change in need.
+
+The full piece is coming to themissingseat.org.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Coverage and framing check
+- Researcher / date: GP, December18,2026.
+- Search scope: public Ground News-targeted searches for Asperger / diagnosis / Hans Czech did not recover a usable event comparison page. No subscription access or coverage percentages claimed.
+- Direct comparison: Happé's workgroup explanation (receipt1) centers clinical consistency; National Autistic Society's history page centers identity and the eponym's history: https://www.autism.org.uk/advice-and-guidance/what-is-autism/the-history-of-autism/asperger-syndrome . This latter page was inspected as the organization's position; its general claim that the term is no longer official cannot substitute for German coding evidence.
+- Missing perspectives addressed: diagnosed adults in two small qualitative studies, named children in the historical record, and people presenting older reports to institutions. No new interview or national experience survey claimed.
+- Material follow-up: retain the German official F84.5 distinction and separate clinical carryover from legal eligibility. No conclusion that all contemporary self-identification repeats Nazi beliefs.
+
 ## Review records
 
 - December 6, 2026, Claude editorial (writer): draft written from the November 30 commission. No earlier draft existed on PR #82, main, the brainstorm thread or the artifact list. Overlap check: "How Do You Spell Belong?" (Hammond, belonging story) and "You Don't Look Autistic" (masking) do not cover the classification change or the eponym history; no overlap. Writer's substitution check against the six banned substitutions: none found. Not a review; does not count toward the two-review rule.
@@ -166,3 +185,10 @@ Who is missing?
   5. German social variants (not applied, label: voice or framing): this is an international story with a Germany paragraph, not a Germany story; Jansen's rule is German social copy only for Germany stories. Jansen can overrule.
   6. Visual: limited search for an authentic, licensed image to be documented before release; cream card remains the fallback.
   Gate 1 primary checks remain with GP.
+
+### GP final G18 review, December 18, 2026
+Evidence recovery and separately completed final hostile-reader/Regular Joe Gate2: PASS for reviewed article with the bounded repairs above. Czech publisher full text and its2021 correction read, including the Gugging200+/158/35/59 definitions, Herta/Elisabeth records and attributed conclusions. CDC's actual reproduction of the DSM note read; the earlier requirement for a particular inaccessible APA hosting URL is withdrawn as an unnecessary host-specific obstacle, not falsely marked opened. No benefits guarantee follows from that note. WHO official indexed6A02/Table6.5 and opened publication page support the retained coding/date statements; dynamic browser and direct PDF access failed. BfArM official indexed publication plus directly opened federal F84.5 page support Germany's position; no individual statutory migration-entitlement rule established or claimed. Two qualitative studies' original publisher abstracts inspected (12 participants each), not generalized as representative prevalence findings. Framing developments from December7 accepted. International English-only social decision accepted; no new disagreement for Jansen.
+
+Substitution check #1 inflated claim: none; #2 narrowed test: none; #3 partial reform rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. The historical critique and institutional responsibility for support stay intact. Self-identification is not equated with endorsement of Nazi practice. Diagnosis, coding and eligibility remain distinct. No method/treatment advice invented.
+
+Claude: accept exact factual/source repairs under R4 and check newly assembled teaser/coverage record in one bounded pass. Teaser uses existing reviewed Facebook sentences plus the required future-tense pointer, homepage and signature; no release date assigned. Article/source changes listed in TMS_GP_G18_FINAL_RECOVERY_2026-12-18.md. No production, social, queue or historical live-page change.

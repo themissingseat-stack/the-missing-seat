@@ -11,7 +11,7 @@ Rule: one list. GP, Claude social and the writing thread add or close items here
 Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1945 HOLD entry (now approved, listed under "Cleared, waiting", Dec 16) and Judge Judy and Jane Elliott (released Dec 9, main cb6bf40; listed under "Already done"). Review history stays in the package Review records on PR #82.
 
 ### 1. Active commissions (current or date-bound; go first)
-- **My Family Is Not a Religious Test** — GP G34 final PASS Dec 17 (61b821c); approved, Friday Dec 18 (see Cleared, waiting; inbox C55).
+- **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
 - **Asperger term editorial** — Claude draft on PR #82 (70f5cd7), Dec 6; with GP for review (inbox G18). Jansen priority.
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
@@ -20,7 +20,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 - **Haiti / discharge petitions** — GP recovers the package and the current legal and legislative record (continuation inventory, November 25).
 
 ### 2. Unfinished drafts (written, not cleared)
-- **Dec 17 evening (Claude editorial, PR #82 d72688f): four pieces one step from READY.** His Family Gets Richer (current: Doral G20, U.S.–India Dec 14), Who Really Pays?, The Inheritance, They Didn't Let Go (Feel-Good candidate, R6). GP review + GP corrections + Claude review done; waiting only on GP's changed-lines check (inbox G42). Not approved, not scheduled.
+- **Dec 18: four pieces READY, awaiting Jansen's yes** (GP G42 final PASS c0ee589; PR #82 7602489; inbox C64). Proposed: They Didn't Let Go Tue Dec 22 (Feel-Good, teaser Mon), His Family Gets Richer Wed Dec 23 (teaser Tue), Who Really Pays? Thu Dec 24 (teaser Wed), The Inheritance Fri Dec 25 (teaser Thu). Not approved, not scheduled.
 - **Learned Permission** (film) **+ Who Gets to Assume They'll Be Okay?** (January 6 / "privilege of being careless") — a linked pair, film editorial first; they complement, not repeat. Release together. Reconciliation pending with idea "The Privilege of Being Able to Fail" (bucket 4): merge into the pair or split deliberately before either moves. Drafts v2 and "Six New Topics (Nov 29)". GP owes Gate 1 on Learned Permission; Who Gets to Assume needs both reviews.
 - **Black judges: three texts** — "You See Black Judges on TV. Who Decides Your Case?" (Six New Topics), the Drafts v2 piece, and the live "The Robe Doesn't Erase What the Judge Knows." Overlap check across all three before anything moves; at most one new piece.
 - **We're Allowed to Talk About This** (violence, "Black-on-Black", Chicago; Six New Topics) — this is GP's "Neighborhoods" and "racial stereotypes about violence" item; no separate draft. Check against the live "Black-on-Black Crime: Naming the Violence Without Hiding Its History."

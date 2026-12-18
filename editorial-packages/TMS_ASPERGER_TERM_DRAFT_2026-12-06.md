@@ -144,13 +144,15 @@ Who is missing?
 
 The word Asperger left the manuals. The people it described did not.
 
-The U.S. manual dropped it in 2013. The WHO dropped it in 2022. Germany still codes it for now.
+The U.S. manual dropped it in 2013. The WHO's ICD-11 took effect in 2022 without a separate Asperger's diagnostic category. Germany still codes it for now.
 
 The name comes from a doctor who sent disabled children to a Vienna clinic where at least 789 children and young people died.
 
 Keep the word or reject it. That is your choice. Your support should not depend on which word your file uses.
 
 Keep your old diagnostic papers. Ask in writing which rule applies to you.
+
+https://themissingseat.org/the-word-asperger-left-the-manuals.html
 
 Who is missing?
 

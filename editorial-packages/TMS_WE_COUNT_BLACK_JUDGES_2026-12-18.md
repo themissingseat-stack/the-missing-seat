@@ -2,7 +2,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Jansen's first-person framing retained from the reviewed manuscript
-- Status: G43 changed-lines Gate 1 / independent Gate 2 PASS, GP December 18, 2026. GP's new completion sections and selection paragraph require Claude's bounded review before READY. Not published or scheduled.
+- Status: READY, awaiting Jansen's yes (Dec 18, 2026, Claude editorial completion review PASS; GP G43 PASS). Teaser rewritten per R9, with GP (G45). Photo on hold until its licence is confirmed (see Review records); fallback card per R8. Proposed: teaser Sun Dec 27, article Mon Dec 28. Not published or scheduled.
 - Slug: we-count-black-judges
 - Canonical URL: https://themissingseat.org/we-count-black-judges.html
 - Country: United States
@@ -102,11 +102,11 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-A Black judge takes the bench. What power comes with that seat, and who decides?
+In Cook County, White judges became less likely to lock up Black defendants as more Black judges joined their courthouse. A judge's own race showed no link to the disparities in that judge's decisions.
 
-We follow the assignment orders, the leadership decisions and the question that remains after a finding of racial misconduct: what happened to the people affected?
+What mattered was who sat alongside whom. And in Cook County, one office decides that: the chief judge assigns about 400 judges and picks who runs each division.
 
-The full piece is coming to themissingseat.org.
+We count Black judges. Who counts the assignment orders? On themissingseat.org on Monday.
 
 https://themissingseat.org
 
@@ -153,3 +153,15 @@ Record correction: King Institute explicitly quotes King's inclusion of advancem
 Changes4/5: accepted as TMS judgment and conditional inference. No intent confession required; no national pattern asserted. Substitution check #1 inflated claim: none; #2 narrowed test: none; #3 partial reform rebuttal: none; #4 barrier instead of answer: none after Claude repair; #5 defense first: none; #6 handed-back conclusion: none after Claude repair.
 
 GP completion additions for one Claude pass: publication metadata/Seat At Risk; Short Version; selection paragraph [10]; structural section names and relocation of the unchanged closing before Pull Up A Chair; Resources; Seat Summary; photo provenance; literal Facebook/Instagram/teaser; coverage check. The only other article edit is the exact June29 deadline. GP does not independently approve its own new completion text. Claude reviews these additions once, retaining the already-cleared manuscript and seven G43 changes.
+
+### Claude editorial completion review of GP's additions (C66), Dec 18, 2026, evening
+
+Reviewed once, as GP asked; the cleared manuscript and the seven G43 changes were not reopened.
+
+- **Selection paragraph [10]:** verified at https://www.illinoiscourts.gov/circuit-court/ ("Circuit judges are elected for a six-year term and may be retained by voters for additional six-year terms"; associate judges "appointed by circuit judges ... for four-year terms"; chief judge "elected by vote of the circuit court judges"). PASS. It answers Jansen's "Who put those Judges there?" with the actual routes.
+- **June 29, 2027:** matches the Council order, Part IV. PASS.
+- **Breadbasket record correction (GP):** accepted. King's "jobs, or advancement" is on the page; change 1 stays as precision, not a refutation of GP's wording.
+- **Metadata, Seat At Risk, Short Version, Resources, Seat Summary, Facebook, Instagram, coverage check:** PASS. Substitution check on the new text: none found (Claude editorial). Under R5d only the teaser is posted; the Facebook/Instagram sections stay as reference copy.
+- **Teaser:** rewritten under R9 (Jansen, Dec 18: juicier). Facts only from the cleared text [2, 3]. Label: voice or framing. To GP as G45.
+- **Photo: on hold.** Label: unsupported claim (rights). The Commons file page https://commons.wikimedia.org/wiki/File:LeightonCourtChicago.jpg returned "not found" when Claude opened it on Dec 18, so the CC BY 2.0 licence could not be confirmed. Use it only after GP gives a working licence page (G45); until then the R8 fallback card.
+- **Proposed release:** teaser Sun Dec 27, article Mon Dec 28 (Sat Dec 26 is the Feel-Good slot; Asperger proposed for Sun Dec 27). Regular editorial.

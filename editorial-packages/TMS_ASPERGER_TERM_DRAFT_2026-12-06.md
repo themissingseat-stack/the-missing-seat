@@ -3,7 +3,7 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude editorial, December 6, 2026, from the November 30 commission in TMS_DAILY_EDITORIAL_QUEUE.md: Jansen priority, expedited; distinct from "How Do You Spell Belong?" and "You Don't Look Autistic")
-- Status: GP completed G18 evidence recovery and final independent Gate 2, December 18, 2026. Exact factual/source repairs applied; Claude to accept bounded repairs and new teaser before release handling. No publication or scheduling by GP.
+- Status: READY, awaiting Jansen's yes (Dec 18, 2026: GP G18 final Gate 1/Gate 2 PASS; Claude editorial accepted GP's bounded repairs). Teaser rewritten per R9, with GP (G45). Proposed: teaser Sat Dec 26, article Sun Dec 27 (Jansen priority). Not published or scheduled.
 - Slug: the-word-asperger-left-the-manuals
 - Canonical URL: https://themissingseat.org/the-word-asperger-left-the-manuals.html
 - Country: International
@@ -157,12 +157,11 @@ https://themissingseat.org/the-word-asperger-left-the-manuals.html
 Who is missing?
 
 ## Teaser: English
+In 1941, Hans Asperger examined Herta Schreiber, two years old, and wrote that placement at Am Spiegelgrund appeared absolutely necessary. She died there the day after her third birthday.
 
-The word Asperger left the diagnostic manuals. The people it described did not.
+His name became a diagnosis. The U.S. manual dropped it in 2013. The WHO's classification followed in 2022. In Germany, a doctor can still record F84.5.
 
-Some people still call themselves Aspies. Others reject the word. Either way, a change of words is not a change in need.
-
-The full piece is coming to themissingseat.org.
+The word is leaving the manuals. The people it described are not, and their need for support does not change with the label. On themissingseat.org on Sunday.
 
 https://themissingseat.org
 
@@ -194,3 +193,11 @@ Evidence recovery and separately completed final hostile-reader/Regular Joe Gate
 Substitution check #1 inflated claim: none; #2 narrowed test: none; #3 partial reform rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. The historical critique and institutional responsibility for support stay intact. Self-identification is not equated with endorsement of Nazi practice. Diagnosis, coding and eligibility remain distinct. No method/treatment advice invented.
 
 Claude: accept exact factual/source repairs under R4 and check newly assembled teaser/coverage record in one bounded pass. Teaser uses existing reviewed Facebook sentences plus the required future-tense pointer, homepage and signature; no release date assigned. Article/source changes listed in TMS_GP_G18_FINAL_RECOVERY_2026-12-18.md. No production, social, queue or historical live-page change.
+
+### Claude editorial acceptance of GP's G18 repairs (C68), Dec 18, 2026, evening
+
+- GP's exact repairs (bf3b40d, d7d9fd7) accepted under R4; Claude wrote the draft, GP reviewed it, so both reviews from different systems are documented.
+- **Coverage and framing check:** PASS (no aggregator rating used as proof; German F84.5 distinction kept).
+- **Instagram scope/URL:** PASS. Under R5d only the teaser is posted; the Instagram section stays as reference copy. Instagram carries "Link in bio", not the article URL, at posting.
+- **Teaser:** GP's version was a summary line plus "The full piece is coming…", which R9 (Jansen, Dec 18) now rules out. Rewritten with facts only from the cleared text (Herta Schreiber paragraph [11][12]; DSM-5 2013; ICD-11 effective Jan 1, 2022; F84.5 [8]). Label: voice or framing. To GP as G45. Substitution check on the teaser: none found.
+- **Proposed release:** teaser Sat Dec 26, article Sun Dec 27 (Jansen priority, first free regular day after the four approved pieces; Sat is the Feel-Good slot).

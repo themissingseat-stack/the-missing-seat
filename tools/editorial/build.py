@@ -27,6 +27,8 @@ def blocks(lines,cites=True,related=None):
         if ul: h.append('<ul>'+''.join(f'<li>{x}</li>' for x in ul)+'</ul>'); ul.clear()
         if tb:
             rows=[[c.strip() for c in r.strip().strip('|').split('|')] for r in tb if not re.match(r'^\|[\s:|-]+\|?$',r.strip())]
+            if not rows:
+                h.extend(f'<p>{esc(r)}</p>' for r in tb); tb.clear(); return
             th=''.join(f'<th scope="col">{inline(c,cites)}</th>' for c in rows[0])
             td=''.join('<tr>'+''.join(f'<td>{inline(c,cites)}</td>' for c in r)+'</tr>' for r in rows[1:])
             h.append(f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr>{th}</tr></thead><tbody>{td}</tbody></table></div>'); tb.clear()
@@ -37,6 +39,7 @@ def blocks(lines,cites=True,related=None):
         if not l.strip(): flush(); continue
         if l.startswith('### '): flush(); h.append(f'<h2>{inline(l[4:],cites)}</h2>')
         elif l.startswith('- '):
+            if tb: flush()
             item=l[2:]
             if related and item.startswith('Related on TMS:'):
                 ul.append(f'Related on TMS: <a href="{related[1]}">{esc(related[0])}</a>')

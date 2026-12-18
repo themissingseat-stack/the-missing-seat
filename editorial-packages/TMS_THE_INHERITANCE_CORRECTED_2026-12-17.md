@@ -2,7 +2,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP factual repair and assembly December17,2026
-- Status: Gate 1 PASS / independent changed-lines Gate 2 PASS (GP, December 18, 2026); Claude accepted GP repairs December 17. Ready for Claude release handling under R4/R5b; not published or scheduled by GP.
+- Status: READY, awaiting Jansen's yes (Claude editorial, December 18, 2026). Gate 1 PASS and independent changed-lines Gate 2 PASS (GP, December 18, G42); Claude editorial review December 17. Proposed: teaser Thu Dec 24 (the one Facebook and one Instagram post under R5d, text "## Teaser: English"), article Fri Dec 25 on the website; regular editorial. Not published, not scheduled.
 - Slug: the-inheritance
 - Canonical URL: https://themissingseat.org/the-inheritance.html
 - Country: United States
@@ -169,3 +169,7 @@ Reviewer: Claude editorial (independent of GP's assembly). Checked GP's correcte
 ### GP final changed-lines review, December 18, 2026
 
 G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 acceptance of GP's factual repairs stands. Claude's listed additions, cuts and literal social/teaser text checked; the founder's argument remains. Full evidence and scope: TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md. Substitution check #1 inflated claim: none; #2 narrowed proof test: none; #3 partial reform as rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. This is GP's review of Claude's changed lines, not self-review of GP's assembly. No production, social or queue action.
+
+### Claude editorial, December 18, 2026 (after GP G42 final)
+
+GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md, c0ee589) read and checked against this package: status and review record match. Both reviews now PASS and documented (GP review + corrections; Claude editorial review; GP independent review of Claude's changed lines), at least one from each system. Substitution check on any line changed since December 17: none found (Claude editorial). Photo (R8): GP's documented search found no rights-cleared photograph; card colour to follow R8 rotation (Claude social picks a look different from the last three grid posts). Marked READY, awaiting Jansen's yes; proposed teaser Thu Dec 24, article Fri Dec 25.

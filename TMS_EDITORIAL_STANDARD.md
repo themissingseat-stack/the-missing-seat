@@ -4,6 +4,34 @@
 
 Companion ledgers: [TMS_DAILY_EDITORIAL_QUEUE.md](TMS_DAILY_EDITORIAL_QUEUE.md) (queue and the Regular Joe comprehension test).
 
+## Standing update 2026-12-18: coverage and framing comparison in every editorial package
+
+Approved by Jansen, December 18, 2026. Add the internal section **`## Coverage and framing check`** to every new full editorial package. Use Ground News where relevant and accessible to compare reporting on the same event, alongside direct reading of the underlying articles. This is a research/review record, not boilerplate for the published article or social copy.
+
+Record:
+- **Check:** researcher, date, event/search terms, Ground News story URL and any date/geographic filters actually used; or a specific unavailable/not-applicable reason.
+- **Coverage and framing:** which sampled outlets report the event, differences in headlines, emphasis, sourcing and omissions. Record the observed sample/time window. A Ground News Blindspot label or absence from its results alone does not establish that an outlet never covered the subject, or why.
+- **Whose perspective is missing:** affected people, Black voices, women, local reporting or other relevant perspectives absent from the sample. Seek those sources directly; left/center/right categories do not measure racial or gender fairness.
+- **What it changes:** the material lead, missing perspective or framing question to investigate, and the original documents/reporting used to resolve it. If nothing material was found, say so without inventing a comparison.
+
+Ground News is a discovery and coverage-comparison aid. Its publication-level political-bias and factuality ratings are attributed third-party assessments, not verdicts on each article or claim. "Center" is not a synonym for accurate; equal space for competing accounts is not required when their evidence differs. A political-leaning label does not discredit documented racism, sexism or the founder's supported argument.
+
+Gate 1 verifies material claims against original documents and reliable reporting, rather than treating an aggregator label as evidence. Gate 2 checks whether the comparison exposed a material omission or selective standard, preserving the distinction between fact, inference and TMS opinion. An unavailable Ground News result, subscription restriction or unsuitable topic does not create a release HOLD by itself: document the limitation and compare directly accessible reporting where useful. Do not claim a search, subscription access or source read that did not occur. No retroactive rewrite of cleared packages or live articles solely to add this section.
+
+Copy into new packages:
+
+```markdown
+## Coverage and framing check
+- Researcher / date:
+- Event, search scope and comparison links:
+- Coverage and framing observed:
+- Whose perspective is missing:
+- Material finding and original-source follow-up:
+- Access limits / not applicable:
+```
+
+Methodology references: https://ground.news/rating-system ; https://ground.news/frequently-asked-questions
+
 ## Standing update 2026-11-15: authentic photography and verified source previews
 
 All **new** full editorial packages must perform a documented search for an authentic, topic-relevant photograph with item-level rights evidence and required attribution. Include `image_url`, `image_credit`, `image_license`, `preferred_source_link` and the extended provenance fields in [TMS_SOCIAL_VISUAL_SCHEMA.md](TMS_SOCIAL_VISUAL_SCHEMA.md). The daily editorial workflow must populate the fields after researching rights, not assume archival images are free to reuse. If no eligible photo exists, a specific fallback reason is mandatory.

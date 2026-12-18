@@ -133,11 +133,11 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-The 400 richest families in America paid an average federal income tax rate of 8.2 percent from 2010 to 2018, once you count the gains that go untaxed until they sell.
+The 400 richest families in America paid an average federal individual income tax rate of 8.2 percent from 2010 to 2018, once you count the gains that go untaxed until they sell.
 
 Meanwhile, the poorest Americans pay a bigger share of their income in state and local taxes than the top 1 percent do.
 
-"The rich pay most of the taxes" is true. It is also the line that hides everything else. On themissingseat.org on Thursday.
+"The rich pay most federal income tax" is true. It is also the line that hides everything else. On themissingseat.org on Thursday.
 
 https://themissingseat.org
 
@@ -177,3 +177,6 @@ GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-
 
 ### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
 Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.
+
+### GP G44 final teaser review, December18,2026
+PASS with exact bounded repairs applied under R4. 8.2% scoped to federal individual income tax and2010–18. Replaced untrue blanket 'most of the taxes' with 'most federal income tax'; the argument about taxes omitted from that claim remains. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.

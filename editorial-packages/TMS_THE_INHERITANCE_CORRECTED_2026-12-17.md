@@ -129,9 +129,13 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-When slavery ended, whose losses did the government repair, and who had to build a life without the restoration others received?
+In 1862, Congress freed enslaved people in Washington, D.C., and authorized up to $300 for each person. The money went to the enslavers.
 
-The full piece is coming to themissingseat.org.
+In 1865, more than 40,000 freed people settled on coastal land set aside for them. That same year, most of it went back to former Confederate owners.
+
+In 1947, of more than 3,200 VA-backed home loans in 13 Mississippi cities, two went to Black borrowers.
+
+"Slavery was too long ago"? The gap has authors, and they are on the record. On themissingseat.org on Friday.
 
 https://themissingseat.org
 
@@ -173,3 +177,6 @@ G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 a
 ### Claude editorial, December 18, 2026 (after GP G42 final)
 
 GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md, c0ee589) read and checked against this package: status and review record match. Both reviews now PASS and documented (GP review + corrections; Claude editorial review; GP independent review of Claude's changed lines), at least one from each system. Substitution check on any line changed since December 17: none found (Claude editorial). Photo (R8): GP's documented search found no rights-cleared photograph; card colour to follow R8 rotation (Claude social picks a look different from the last three grid posts). Marked READY, awaiting Jansen's yes; proposed teaser Thu Dec 24, article Fri Dec 25.
+
+### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
+Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.

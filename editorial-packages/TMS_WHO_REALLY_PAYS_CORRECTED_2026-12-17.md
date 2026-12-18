@@ -133,9 +133,11 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-The rich pay most federal income tax. That doesn't tell you what working families pay in every other tax, or how the rules reward wealth.
+The 400 richest families in America paid an average federal income tax rate of 8.2 percent from 2010 to 2018, once you count the gains that go untaxed until they sell.
 
-The full piece is coming to themissingseat.org.
+Meanwhile, the poorest Americans pay a bigger share of their income in state and local taxes than the top 1 percent do.
+
+"The rich pay most of the taxes" is true. It is also the line that hides everything else. On themissingseat.org on Thursday.
 
 https://themissingseat.org
 
@@ -172,3 +174,6 @@ G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 a
 ### Claude editorial, December 18, 2026 (after GP G42 final)
 
 GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md, c0ee589) read and checked against this package: status and review record match. Both reviews now PASS and documented (GP review + corrections; Claude editorial review; GP independent review of Claude's changed lines), at least one from each system. Substitution check on any line changed since December 17: none found (Claude editorial). Photo (R8): GP's documented search found no rights-cleared photograph; card colour to follow R8 rotation (Claude social picks a look different from the last three grid posts). Marked READY, awaiting Jansen's yes; proposed teaser Wed Dec 23, article Thu Dec 24.
+
+### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
+Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.

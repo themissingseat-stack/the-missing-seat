@@ -157,9 +157,13 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-Who paid for America First, and what did the president's businesses receive in the same year?
+They told you other countries would pay.
 
-The full piece is coming to themissingseat.org.
+Researchers at the New York Fed and Columbia found that nearly 90 percent of the tariff bill landed on American companies and consumers. The less you had, the more of it this policy took.
+
+The same year, the president's financial disclosure listed about $635 million in meme-coin royalties.
+
+Who paid for America First, and who got paid? On themissingseat.org on Wednesday.
 
 https://themissingseat.org
 
@@ -194,3 +198,6 @@ G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 a
 ### Claude editorial, December 18, 2026 (after GP G42 final)
 
 GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md, c0ee589) read and checked against this package: status and review record match. GP's one exact repair (Canada paragraph, receipt 23) checked against Proclamation 10947 (Federal Register, June 9, 2025): it raised the Section 232 steel and aluminum tariff from 25 to 50 percent effective June 4, 2025, with the United Kingdom kept at 25 percent. The repaired sentence states that dated act and no longer claims an unchanged rate through December 2026. Label: factual error (time scope), corrected; Canada's reason to diversify and the household/private-gain argument unchanged. Receipt 22 supplement (AP via KSL) accepted. Both reviews now PASS and documented (GP review + corrections; Claude editorial review; GP independent review of Claude's changed lines), at least one from each system. Substitution check on any line changed since December 17: none found (Claude editorial). Photo (R8): GP's documented search found no rights-cleared photograph; card colour to follow R8 rotation (Claude social picks a look different from the last three grid posts). Marked READY, awaiting Jansen's yes; proposed teaser Tue Dec 22, article Wed Dec 23.
+
+### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
+Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.

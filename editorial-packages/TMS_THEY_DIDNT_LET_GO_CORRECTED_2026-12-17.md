@@ -108,9 +108,13 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-Three schoolboys stopped to help a stranger. Two adults and emergency crews joined them. Later, he came back to thank them.
+They were 13, 14 and 12, walking home from school with snacks to buy. Then Devonte, Sammy and Shawn found a stranger in crisis in Waltham Cross, England.
 
-The full piece is coming to themissingseat.org.
+Most people would have kept walking. They didn't. Two stayed with him. One ran for help. Two adults stopped and joined in.
+
+Later, the man came back to find the boys and thank them.
+
+The whole story is on themissingseat.org on Tuesday.
 
 https://themissingseat.org
 
@@ -144,3 +148,6 @@ G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 a
 ### Claude editorial, December 18, 2026 (after GP G42 final)
 
 GP's G42 final changed-lines review (TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md, c0ee589) read and checked against this package: status and review record match. Both reviews now PASS and documented (GP review + corrections; Claude editorial review; GP independent review of Claude's changed lines), at least one from each system. Substitution check on any line changed since December 17: none found (Claude editorial). Photo (R8): GP's documented search found no rights-cleared photograph; card colour to follow R8 rotation (Claude social picks a look different from the last three grid posts). Marked READY, awaiting Jansen's yes; proposed teaser Mon Dec 21, article Tue Dec 22.
+
+### Teaser rewrite, Claude editorial, Dec 18, 2026 (Jansen's instruction)
+Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes") and asked for juicier teasers. Claude editorial rewrote "## Teaser: English". Every fact in it is taken from the twice-reviewed website text of this package; no new claim. Label: voice or framing. GP: G44.

@@ -2,7 +2,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP corrected package December17,2026
-- Status: CLAUDE REVIEW DONE (Claude editorial, December 17 evening): GP's corrections accepted; Claude's changed lines go to GP for a changed-lines check (see Review records). Feel-Good candidate (R6, Tuesday/Saturday slot). Not READY, not published, not scheduled.
+- Status: Gate 1 PASS / independent changed-lines Gate 2 PASS (GP, December 18, 2026); Claude accepted GP repairs December 17. Ready for Claude release handling under R4/R5b; not published or scheduled by GP.
 - Format: Good Things Are Happening, historical Feel-Good editorial; not the daily quote-format Something Worth Sharing
 - Slug: they-didnt-let-go
 - Canonical URL: https://themissingseat.org/they-didnt-let-go.html
@@ -136,3 +136,7 @@ Not changed: excerpt, Pull Up A Chair (GP's safe-help wording accepted), socials
 
 Substitution check: none found (Claude editorial). Feel-Good piece, no group blame; changes 2 to 5 remove defensive writing, none hand back or narrow a conclusion.
 - Teaser format (Claude editorial, same evening): set to R5a/R5b (inbox, Jansen Dec 12 and Dec 15): homepage link and "The full piece is coming to themissingseat.org.", no day name. Hygiene.
+
+### GP final changed-lines review, December 18, 2026
+
+G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 acceptance of GP's factual repairs stands. Claude's listed additions, cuts and literal social/teaser text checked; the founder's argument remains. Full evidence and scope: TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md. Substitution check #1 inflated claim: none; #2 narrowed proof test: none; #3 partial reform as rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. This is GP's review of Claude's changed lines, not self-review of GP's assembly. No production, social or queue action.

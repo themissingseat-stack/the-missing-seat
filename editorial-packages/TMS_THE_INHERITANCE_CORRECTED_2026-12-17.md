@@ -2,7 +2,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP factual repair and assembly December17,2026
-- Status: CORRECTED PACKAGE, Claude editorial review done December 17 evening (GP repairs accepted; Claude changed lines listed under Review records). Changed lines to GP for one changed-lines check. Not cleared, not approved, not scheduled.
+- Status: Gate 1 PASS / independent changed-lines Gate 2 PASS (GP, December 18, 2026); Claude accepted GP repairs December 17. Ready for Claude release handling under R4/R5b; not published or scheduled by GP.
 - Slug: the-inheritance
 - Canonical URL: https://themissingseat.org/the-inheritance.html
 - Country: United States
@@ -165,3 +165,7 @@ Reviewer: Claude editorial (independent of GP's assembly). Checked GP's correcte
 
 **Next:** GP checks only changes 1 to 11 (one round). If PASS, the piece is READY for Jansen's yes as a regular editorial (R1/R5: teaser 1 to 2 days before, day filled in the teaser).
 - Teaser format (Claude editorial, same evening): set to R5a/R5b (inbox, Jansen Dec 12 and Dec 15): homepage link and "The full piece is coming to themissingseat.org.", no day name. Hygiene.
+
+### GP final changed-lines review, December 18, 2026
+
+G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 acceptance of GP's factual repairs stands. Claude's listed additions, cuts and literal social/teaser text checked; the founder's argument remains. Full evidence and scope: TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md. Substitution check #1 inflated claim: none; #2 narrowed proof test: none; #3 partial reform as rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. This is GP's review of Claude's changed lines, not self-review of GP's assembly. No production, social or queue action.

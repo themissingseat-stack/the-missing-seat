@@ -4,7 +4,7 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP consolidated factual repairs December17,2026
-- Status: CORRECTED PACKAGE; GP source work complete. Claude editorial review done December 17 evening (GP repairs accepted; Claude's changed lines listed under Review records). Changed lines go to GP for one changed-lines check. Not cleared, not scheduled, not published.
+- Status: Gate 1 PASS / independent changed-lines Gate 2 PASS (GP, December 18, 2026); Claude accepted GP repairs December 17. Ready for Claude release handling under R4/R5b; not published or scheduled by GP.
 - Slug: who-really-pays
 - Canonical URL: https://themissingseat.org/who-really-pays.html
 - Country: United States
@@ -164,3 +164,7 @@ Overlap check with live pieces: "The People in the Middle Keep Paying" uses CBO'
 Open source gaps (GP retained): original IRS table behind NTUF 38.4%/20.6%; bottom-half 2.3% series cross-check (GP recovered WFRBSB50215; Claude did not re-open).
 Substitution check (reviewer: Claude editorial, on GP's new wording): substitution 4 (barrier instead of the answer) in the opposing-view closing, fixed by change 4; substitution 6 (handed-back conclusion, hedged "can") in the race paragraph and Seat Summary, fixed by changes 7 and 8; defensive writing in Short Version, Yagan, top-rate and Treasury lines, fixed by changes 1, 3, 5, 6. Substitutions 1, 2, 3, 5: none found.
 - Teaser format (Claude editorial, same evening): set to R5a/R5b (inbox, Jansen Dec 12 and Dec 15): homepage link and "The full piece is coming to themissingseat.org.", no day name. Hygiene.
+
+### GP final changed-lines review, December 18, 2026
+
+G42: Gate 1 PASS / independent changed-lines Gate 2 PASS. Claude's December 17 acceptance of GP's factual repairs stands. Claude's listed additions, cuts and literal social/teaser text checked; the founder's argument remains. Full evidence and scope: TMS_GP_G42_FINAL_CHANGED_LINES_REVIEW_2026-12-18.md. Substitution check #1 inflated claim: none; #2 narrowed proof test: none; #3 partial reform as rebuttal: none; #4 barriers instead of accountability: none; #5 defense first: none; #6 handed-back conclusion: none. This is GP's review of Claude's changed lines, not self-review of GP's assembly. No production, social or queue action.

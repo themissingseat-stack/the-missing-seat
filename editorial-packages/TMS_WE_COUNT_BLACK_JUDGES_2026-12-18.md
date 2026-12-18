@@ -1,12 +1,37 @@
 # We Count Black Judges. Who Decides What They Get to Judge?
 
-**Status (Dec 18, 2026, 20:00 Berlin): Claude editorial review of GP's manuscript done (C65). NOT READY.** Seven labeled changes below go to GP for a changed-lines check (G43). Package sections still missing before release: Short Version, Seat Summary / Seat Status, Coverage and framing check (C63), visual and rights, Teaser and social copy. Nothing scheduled, nothing published.
+## Publication metadata
+- Author: The Missing Seat; Jansen's first-person framing retained from the reviewed manuscript
+- Status: G43 changed-lines Gate 1 / independent Gate 2 PASS, GP December 18, 2026. GP's new completion sections and selection paragraph require Claude's bounded review before READY. Not published or scheduled.
+- Slug: we-count-black-judges
+- Canonical URL: https://themissingseat.org/we-count-black-judges.html
+- Country: United States
+- Release type: Regular editorial, R1/R4/R5b
+- Seat Affected: Black judges whose representation must include institutional authority, and people owed fair treatment and meaningful remedies in court
+- Seat Status: Seat At Risk
+- Excerpt: A seat on the bench is only part of judicial power. Assignment orders, leadership decisions and remedies show what representation actually changes.
 
-Source handoff: `TMS_CLAUDE_BLACK_SOLIDARITY_AND_JUDICIAL_POWER_HANDOFF_2026-12-18.md` (ebc5d5c). GP's manuscript there stays unchanged as the original.
+## Prospective visual metadata
+- social_visual_policy: v1
+- image_url: https://upload.wikimedia.org/wikipedia/commons/d/da/LeightonCourtChicago.jpg
+- image_creator: Stephen Hogan
+- image_credit: Stephen Hogan / Wikimedia Commons, CC BY 2.0
+- image_license: cc by 2.0
+- image_archive: Wikimedia Commons
+- image_rights_statement: Attribution required, license link required, identify any crop or added text. Exterior photograph from October 24, 2017; location context, not evidence of a particular assignment or misconduct incident.
+- image_license_evidence: https://commons.wikimedia.org/wiki/File:LeightonCourtChicago.jpg ; licensing section and July24,2022 Flickr license review state CC BY2.0, superseding the uncertain original CC BY-SA tag.
+- image_alt_text: Exterior of the George N. Leighton Criminal Court Building in Chicago, photographed in 2017.
+- preferred_source_link: https://www.cookcountycourtil.gov/about/organization-court
+- photo_fallback_reason: Item-level eligible photograph found; no fallback needed unless production cannot use it. If production crops or overlays text, credit must identify the modification.
 
-Release type: regular editorial (R1/R5), not current. The Ada Brown order (Dec 16, 2026) is news, but the piece's argument does not depend on the date.
+## The Short Version
+**What happened:** Cook County's chief judge controls judicial assignments and appoints division leaders. Research there links the composition of the bench with sentencing outcomes. Those decisions deserve scrutiny beyond counting Black judges.
 
-## Full editorial
+**Who it affects:** Black judges, the communities that help open institutional doors, and people whose cases depend on fair treatment.
+
+**What you can do:** Ask one court for its assignment orders and leadership criteria. Follow a finding of racial misconduct beyond the sanction to the remedies offered to affected people.
+
+## Website editorial
 
 I want to know what happens after we celebrate. A Black judge takes the bench, the photograph goes up, and the court can say it looks a little more like the people it serves. I understand why that matters. I also want to see the assignment order. Which courtroom did that judge get? Who is likely to stand before them? Who gets the chance to supervise an entire division or decide how the court operates? And when that judge sees something wrong with the way the institution treats people, who will back them if they try to change it?
 
@@ -14,20 +39,30 @@ We know something about what it takes to get people into these rooms. Black fami
 
 Cook County, Illinois, gives us somewhere concrete to ask. Its chief judge assigns roughly 400 judges across the court's divisions and geographic districts and appoints the judges who preside over them. Those are identifiable decisions made inside the court. A study of felony sentencing there by political scientist Allison Harris, published in the American Political Science Review, found that as the share of Black judges in a courthouse rose, White judges became less likely to incarcerate Black defendants. The study also found that a judge's own race, by itself, did not predict the racial disparity in that judge's decisions. What mattered in that study was who served alongside whom. That gives us a reason to pay attention to assignments even after the appointment ceremony is over. [2, 3]
 
+Getting onto the bench and receiving an assignment are separate decisions. In Illinois, circuit judges are elected for six-year terms and may stand for retention. Associate judges are appointed by the circuit judges for four-year terms. Circuit judges elect their chief judge, who in Cook County assigns judges and appoints division and district leaders. Voters, judicial colleagues and court administrators hold different parts of that power. [10]
+
 Now for the question I'd expect to get some flack for. **Are Black judges more likely to be sent to the courtrooms where Black and poor people come before the state, and less likely to get the posts where they can decide how those courtrooms are run?** A criminal courtroom is a place of enormous power when you are the person waiting to learn whether you can go home. It is also possible to wield that power every day and still have little say over the rules, resources, or priorities of the court as a whole. I could find a national snapshot of who served as a state judge in 2014. I couldn't find a national record linking judges to the people and cases they actually handled. I can name who makes assignments in Cook County. I can't yet tell you what those assignments show over time. The court that signs the assignment orders holds the answer. Until courts publish who was sent where, for how long, and who was passed over for the posts that run the building, the people asking carry the whole burden of proof and the institution that could settle it carries none. [2, 4, 5]
 
 As for whether somebody planned it, there are several possibilities worth taking seriously. Someone may have backed a Black judge because they knew the people in that courtroom were being treated unfairly and wanted that to change. Someone may have wanted the court to gain credibility with Black residents while keeping control over the decisions that mattered to them. And a pattern can accumulate through years of separate decisions made by people protecting their own authority. My judgment: a pattern does not need a plan to do its work. If Black judges are trusted with the fate of the person in front of them but not with the rules of the building, that is representation without control, whoever intended it. I'd start with a question we can investigate: **When a judge tried to change a practice that was hurting people, what did the people who backed that judge actually do?**
 
-We should be just as willing to name judges when the record supports it. In 2023, New York's highest court upheld the removal of Robert Putorti, a town and village judge who brandished a loaded gun at a Black litigant who, the court found, "presented no threat to anyone," and it let stand the finding of racial bias: he had "exploited a classic and common racist trope that Black men are inherently threatening or dangerous." This December, the Judicial Council of the Fifth Circuit publicly reprimanded U.S. District Judge Ada Brown, found that she made "racially-charged comments" to an attorney among broader misconduct findings, barred new cases for her through June 2027, and certified to the Judicial Conference that she may have engaged in conduct that could be grounds for impeachment. Through her lawyers she called the hearing a "regretted departure from courtesy." The circumstances differ, and both records belong in the discussion. In either case, I want to know what happens after the disciplinary order. **Did anyone go back to see whose cases might have been affected? Were those people told? Did anybody get a new hearing or another meaningful remedy?** A public sanction tells us what happened to the judge. People who stood in that courtroom deserve an account of what happened to them. [6, 7]
-
-### Pull Up a Chair
-
-Start with one court. Ask its chief judge for assignment orders by year and the criteria for choosing presiding judges. Ask the clerk for public caseload totals by division and whatever aggregate information the court can lawfully provide about the people it serves. Then take one published finding of racial misconduct and follow it past the sanction. Look for an independent case review, notices to affected parties, and records of cases reopened or sentences reconsidered. Cook County identifies the office responsible for assignments and explains how to request public case records. [2, 8]
+We should be just as willing to name judges when the record supports it. In 2023, New York's highest court upheld the removal of Robert Putorti, a town and village judge who brandished a loaded gun at a Black litigant who, the court found, "presented no threat to anyone," and it let stand the finding of racial bias: he had "exploited a classic and common racist trope that Black men are inherently threatening or dangerous." This December, the Judicial Council of the Fifth Circuit publicly reprimanded U.S. District Judge Ada Brown, found that she made "racially-charged comments" to an attorney among broader misconduct findings, barred new cases for her through June 29, 2027, and certified to the Judicial Conference that she may have engaged in conduct that could be grounds for impeachment. Through her lawyers she called the hearing a "regretted departure from courtesy." The circumstances differ, and both records belong in the discussion. In either case, I want to know what happens after the disciplinary order. **Did anyone go back to see whose cases might have been affected? Were those people told? Did anybody get a new hearing or another meaningful remedy?** A public sanction tells us what happened to the judge. People who stood in that courtroom deserve an account of what happened to them. [6, 7]
 
 I'm glad when a Black judge takes the bench. I want us to be there the day after the ceremony, too, asking who chose that courtroom, who controls the rules, and what changed for the people who came there looking for justice.
 
-## Sources
+## Pull Up A Chair
 
+Start with one court. Ask its chief judge for assignment orders by year and the criteria for choosing presiding judges. Ask the clerk for public caseload totals by division and whatever aggregate information the court can lawfully provide about the people it serves. Then take one published finding of racial misconduct and follow it past the sanction. Look for an independent case review, notices to affected parties, and records of cases reopened or sentences reconsidered. Cook County identifies the office responsible for assignments and explains how to request public case records. [2, 8]
+
+## Resources: United States
+- Cook County court organization and assignment authority: https://www.cookcountycourtil.gov/about/organization-court
+- Cook County General Orders: https://www.cookcountycourtil.gov/about/general-orders-cook-county-circuit-court
+- Public case records and data: https://www.cookcountyil.gov/service/circuit-court-public-records-and-data
+- Illinois judicial selection: https://www.illinoiscourts.gov/circuit-court/
+
+## Seat Summary
+Representation changes who is present. Assignment and leadership decisions help determine what power that presence carries. Black communities should be able to follow the people they support into those decisions, and people harmed in court deserve an account of remedies as well as sanctions.
+
+## Receipts
 1. Stanford King Institute, Operation Breadbasket: https://kinginstitute.stanford.edu/operation-breadbasket ("In 1962 the Southern Christian Leadership Conference (SCLC) launched Operation Breadbasket in Atlanta"; "the persuasive power of black ministers and the organizing strength of the churches"; companies asked to "negotiate a more equitable employment practice" where Black workers were underemployed or held to menial positions). Chicago archival follow-up: https://www.chipublib.org/fa-rev-martin-l-deppe-papers/
 2. Circuit Court of Cook County, Organization of the Court: https://www.cookcountycourtil.gov/about/organization-court ("responsible for the assignment of approximately 400 judges throughout the court's ten divisions and six geographic districts"; "The Chief Judge appoints a Presiding Judge to oversee each division/district"). General Orders: https://www.cookcountycourtil.gov/about/general-orders-cook-county-circuit-court
 3. Allison P. Harris, "Can Racial Diversity among Judges Affect Sentencing Outcomes?", American Political Science Review 118(2), 2024 (online June 27, 2023), doi 10.1017/S0003055423000552: https://www.cambridge.org/core/journals/american-political-science-review/article/can-racial-diversity-among-judges-affect-sentencing-outcomes/762B5A7158BC5D864E0333BB9B8C9D9C (abstract: "as the percent of Black judges in a courthouse increases, white judges are less likely to render incarceration sentences in cases with Black defendants"; "I find no relationship between judge's racial identities and disparities in their decisions").
@@ -37,6 +72,53 @@ I'm glad when a Black judge takes the bench. I want us to be there the day after
 7. Judicial Council of the Fifth Circuit, order in Nos. 05-26-90177 and 05-26-90196 (Dec 16, 2026): https://www.ca5.uscourts.gov/docs/84865eeb-18f2-4fca-b1f8-fce9c2cc5550/12.16.2026.JudicialCouncilOrder.05.26.90177and05.26.90196.pdf (Part III.A.1: "numerous harassing, insulting, offensive, and/or racially-charged comments to Mr. Young"; Part IV: "PUBLICLY REPRIMANDS", no new cases "through June 29, 2027", certification under 28 U.S.C. § 354(b)(2); Part II.A.2: "regretted departure from courtesy at one hearing does not warrant a sanction"). Context: ABA Journal, Oct 29, 2026: https://www.abajournal.com/news/article/racial-comments-to-attorney-sparked-investigation-of-federal-judge
 8. Cook County, Circuit Court Public Records and Data: https://www.cookcountyil.gov/service/circuit-court-public-records-and-data ; Clerk's docket limitations: https://app.cookcountyclerkofcourt.org/case-search/about/
 9. Pew Research Center, "Giving and receiving financial help in Black families" (Feb 25, 2026; survey June 2025, 4,271 Black adults): https://www.pewresearch.org/race-and-ethnicity/2026/02/25/giving-and-receiving-financial-help-in-black-families/ ("59% of Black adults gave financial support to family in the prior year"; 42% of non-Black adults; 25% of Black givers vs 12% of non-Black givers report a great deal or fair amount of negative effect).
+10. Illinois Courts, Circuit Court: election, retention, associate appointments and chief judge selection. https://www.illinoiscourts.gov/circuit-court/ . Constitutional vacancy appointments remain a separate route; this paragraph describes regular election/appointment and term structure.
+
+
+## Facebook: English
+A Black judge takes the bench. We celebrate. Then who decides which courtroom they get and whether they ever help run the building?
+
+Cook County's chief judge assigns judges and appoints division leaders. Research there found that White judges became less likely to incarcerate Black defendants as the share of Black judges in a courthouse rose.
+
+Representation matters. So does who controls its reach.
+
+Ask for assignment orders, leadership criteria and the record of what changed. When racial misconduct is established, follow the story past the judge's sanction: what happened to the people whose cases may have been affected?
+
+https://themissingseat.org
+
+Who is missing?
+
+## Instagram: English
+We count Black judges. Who decides what they get to judge?
+
+A seat on the bench matters. So do the assignment order, the leadership posts and the power to change how the institution works.
+
+In Cook County, those decisions have identifiable owners. We can ask for their records.
+
+And when racial misconduct is established, accountability should reach the people who stood in that courtroom. A sanction tells us what happened to the judge. What remedy reached them?
+
+https://themissingseat.org
+
+Who is missing?
+
+## Teaser: English
+A Black judge takes the bench. What power comes with that seat, and who decides?
+
+We follow the assignment orders, the leadership decisions and the question that remains after a finding of racial misconduct: what happened to the people affected?
+
+The full piece is coming to themissingseat.org.
+
+https://themissingseat.org
+
+Who is missing?
+
+## Coverage and framing check
+- Researcher / date: GP, December18,2026.
+- Search scope: public web searches site:ground.news plus Ada Brown, Putorti, Natalie Chase; separate reporting searches and Cook County courthouse Commons search. No usable Ground News comparison page recovered in this search. No subscription access or political coverage percentages claimed.
+- Direct reporting sample: AP Putorti via https://ny1.com/nyc/all-boroughs/ap-top-news/2023/10/19/new-york-judge-fired-for-pointing-gun-at-a-black-man-in-court ; AP Chase via https://ny1.com/nyc/all-boroughs/ap-online/2021/04/19/colorado-judge-resigning-after-censure-for-racial-slur ; Bloomberg Law Brown https://news.bloomberglaw.com/us-law-week/court-says-texas-judge-browns-misconduct-may-merit-impeachment . Opened December18. AP Brown direct fetch failed; search result alone not treated as full-text inspection.
+- Coverage observed: these headlines center the judge's removal, resignation or potential impeachment. This small, nonrepresentative sample does not establish partisan asymmetry or total coverage. Chase is background for this check, not an added article case.
+- Whose perspective needs follow-up: affected litigants and Black court employees; the reviewed article asks for case-review and remedy records instead of treating a sanction as completed repair. No assertion that sampled outlets never interviewed these people.
+- Material follow-up: original Putorti opinion and Brown Council order checked. Selection-versus-assignment mechanism supplied from Illinois Courts. No national assignment pattern inferred from this sample.
 
 ## Review records
 
@@ -61,3 +143,13 @@ Writer: GP. Reviewer: Claude editorial (other system). All sources below opened 
 **Open for GP (changed lines only, G43):** check changes 1–7. Not yet done by anyone: who selects Cook County judges (election / associate-judge selection) if the piece names "who put them there"; Coverage and framing check (C63) for Putorti, Chase, Brown; Short Version, Seat Summary / Seat Status, visual, teaser and social copy. Claude editorial adds these after GP's check unless GP wants to draft them.
 
 **Result:** Claude review PASS with changes 1–7, pending GP's changed-lines check. Not READY.
+
+
+### GP independent G43 review, December 18, 2026
+All seven Claude changes PASS. King Institute, Pew, Harris publisher page, Cook County organization, Putorti opinion and Brown order independently opened; relevant passages inspected. Pew June16–29,2025 /59%/42%/25% scope matches. Putorti quotations match. Brown's office, Council findings, June29,2027 deadline, certification and attributed counsel response match.
+
+Record correction: King Institute explicitly quotes King's inclusion of advancement among Breadbasket aims. Change1's narrower article wording is acceptable, but removing promotion was not a demonstrated factual refutation of GP's original argument. Classify that part as framing/precision, not proof the original substance was false. This does not block the article.
+
+Changes4/5: accepted as TMS judgment and conditional inference. No intent confession required; no national pattern asserted. Substitution check #1 inflated claim: none; #2 narrowed test: none; #3 partial reform rebuttal: none; #4 barrier instead of answer: none after Claude repair; #5 defense first: none; #6 handed-back conclusion: none after Claude repair.
+
+GP completion additions for one Claude pass: publication metadata/Seat At Risk; Short Version; selection paragraph [10]; structural section names and relocation of the unchanged closing before Pull Up A Chair; Resources; Seat Summary; photo provenance; literal Facebook/Instagram/teaser; coverage check. The only other article edit is the exact June29 deadline. GP does not independently approve its own new completion text. Claude reviews these additions once, retaining the already-cleared manuscript and seven G43 changes.

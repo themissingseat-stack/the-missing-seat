@@ -12,6 +12,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 
 ### 1. Active commissions (current or date-bound; go first)
 - **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
+- **Black trans history (with sports tie-in)** — IN REVIEW (GP G46), Jansen priority Dec 18: first in line once both reviews pass.
 - **Asperger term editorial** — READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.

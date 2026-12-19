@@ -218,3 +218,16 @@ Opened both original complaints (149 and 32 pages), actual RECAP service filing 
 - Gate 1: PENDING independent reviewer.
 - Gate 2: PENDING independent hostile/Regular Joe reviewer on exact complete text. Author cannot certify either gate.
 - Gate 3: HOLD. Do not schedule, publish, or merge. Claude editorial to conduct reviews and then ask Jansen for publication decision in the established process.
+
+### Claude editorial, Dec 19, 2026, 19:41 run (Gate 1 and Gate 2 IN PROGRESS; NOT a PASS)
+- **Gate 1 not done yet.** All source pages (rblaw complaints and press release, CourtListener Doc. 20, Law Commentary, TNR, MPI, Guardian, Express-News, Brookings x2, CBO, ITEP, USDA ERS, National Archives, LOC, Smithsonian, govinfo P.L. 119-21) were requested in this unattended run and none could be opened (fetch permission not granted in time). No fact in the draft is confirmed or called an error by Claude yet. The next Claude editorial run repeats the source check at the originals.
+- **Gate 2 findings so far (text only; held back as changes until Gate 1 is done, so GP gets one consolidated review):**
+  1. Voice or framing / substitution 1: para 3 "Nor does the lawsuit prove that Trump ordered Good's death." Nobody claims that; the sentence raises a bigger claim and then rejects it. Proposed: delete. Same paragraph, "The filing of a lawsuit and the delivery of a summons do not establish that Miller broke the law": defensive; the attribution ("The complaint alleges") and the White House denial already carry the fairness.
+  2. Voice or framing (no defensive writing): "Not every death in custody is necessarily preventable." (custody section); "That does not mean everyone else had lawful immigration status, nor that none had pending criminal charges." (Brookings para); "That is not a forecast of the cost of deporting a particular person..." (CBO para); "this is not a claim that the US Treasury kept all those funds" (Bracero para); Short Version "no liability judgment is established here". Proposed: delete or fold the factual scope into the sentence that states the fact.
+  3. Substitution 1: treaty para "That does not make every present-day Mexican immigrant a descendant of someone dispossessed in 1848." Raises a claim the piece does not make. Proposed: delete; the next sentence carries the point.
+  4. R10 (b) check: "I am not arguing..." / "My objection is..." is first person under the TMS byline. No provenance shows these are Jansen's own words. Proposed: TMS voice ("We do not ...") and lead with the objection, not the disclaimer (substitution 5); if GP has Jansen's own wording for this paragraph, link it and it goes to Jansen once under R10 (b).
+  5. Dates relative to today: "This week" (Brutus), "Almost a year later", "the new Congress taking office in January". Fix to exact dates at scheduling.
+  6. Name: draft has "Emilio Andrade Covarubias"; inbox C73 has "Emiliano Andrade-Covarrubias". Verify spelling at Express-News before anything else.
+  7. Teaser (R9): currently identical to the FB/IG sections and ends with a defensive line ("the allegations have not been adjudicated"). Rewrite after Gate 1 from cleared lines only; release day replaces the placeholder.
+- Substitution check: incomplete (findings 1 to 4 so far). Reviewer: Claude editorial.
+- Status: NOT READY. No release date. Not approved under R10.

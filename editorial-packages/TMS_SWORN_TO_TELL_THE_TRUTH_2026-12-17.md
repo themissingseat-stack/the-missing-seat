@@ -209,7 +209,7 @@ Exact corrected package read, including Claude's combined opinion lines, new sum
 
 - Gate 1: PASS (GP G38 final, December 17)
 - Gate 2: PASS (GP independent final Gate 2 with substitution check, December 17)
-- Released December 19, 2026, about 18:45 Berlin, by Claude editorial (main b6644dd). Planned for 13:50 Berlin (C56); released late because no release reminder had been set for this date. Teaser and the single post (R5d) were already sent by Claude social on December 18.
+- Released December 19, 2026, about 18:30 Berlin, by Claude editorial (main b6644dd). Planned for 13:50 Berlin (C56); released late because no release reminder had been set for this date. Teaser and the single post (R5d) were already sent by Claude social on December 18.
 - English page only (US story). "The Test" rendered as a section inside the editorial.
 
 ## Gate 3, December 19, 2026

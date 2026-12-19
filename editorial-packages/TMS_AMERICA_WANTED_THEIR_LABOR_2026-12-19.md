@@ -68,6 +68,8 @@ It is particularly offensive to hear immigrant communities discussed as if nothi
 
 In 2022, the Institute on Taxation and Economic Policy estimates that undocumented immigrants contributed $96.7 billion in federal, state and local taxes. Of that amount, $25.7 billion went toward Social Security and $6.4 billion toward Medicare, including employer and employee payroll tax shares. Workers without lawful status are generally barred from most of the corresponding social-insurance benefits. These are gross tax contributions, not a complete calculation of public costs or of the economy's net benefit from immigration, but they are real contributions that cannot simply be left out of the conversation.
 
+The Congressional Budget Office made the broader economic point in its 2026 outlook: with less net immigration than it had previously anticipated, the added economic output it once projected from population growth would be smaller. That is not a forecast of the cost of deporting a particular person, and an aggregate gain does not tell us how benefits or pressures are shared across households. Still, the government cannot talk about the economy as though the people working in it do not contribute to its output.
+
 The Department of Agriculture's own data show that in 2020 through 2022, 42 percent of surveyed hired crop farmworkers lacked authorization to work. The survey excludes H-2A temporary agricultural workers and livestock workers. Think about that the next time we buy produce and complain about the price. It was someone's work that got that produce out of the ground, and American employers contracted for labor year after year. Workers, consumers, businesses and the public treasury are all connected to that arrangement.
 
 And this did not begin with the current immigration debate. In 1848, after the US-Mexican War, Mexico ceded what the National Archives describes as 55 percent of its territory under the Treaty of Guadalupe Hidalgo. The United States paid $15 million as part of the treaty, but it had obtained the territory following military conquest. The US Senate also removed Article X, which would have expressly protected Mexican land grants. The territory had Indigenous inhabitants and histories of its own; it was not unoccupied land. When people of Mexican descent are spoken of as though they have no history in the American Southwest, the history of the border itself is worth remembering. That does not make every present-day Mexican immigrant a descendant of someone dispossessed in 1848. It does make the story of who belongs in America far more complicated than the current political language suggests.
@@ -129,6 +131,7 @@ What they're owed: Humane treatment, lawful process, independent investigation o
 16. Library of Congress, "1942: Bracero Program," Depression-era repatriation and labor recruitment: https://guides.loc.gov/latinx-civil-rights/bracero-program ; Smithsonian, "The Bracero Program: A Historical Investigation" (contract count and safeguards): https://americanhistory.si.edu/sites/default/files/file-uploader/Bracero%20Historical%20Investigation.pdf
 17. Ramón A. Gutiérrez, Oxford Research Encyclopedia of American History, July 29, 2019, Mexican Immigration to the United States, deferred wages and abuses: https://academic.oup.com/edited-volume/61644/chapter/539878492?searchresult=1 ; Congressional Record, Oct 1, 2002, H6832, transfer of withheld wages through US and Mexican institutions and barriers to collection: https://www.govinfo.gov/content/pkg/CREC-2002-10-01/pdf/CREC-2002-10-01.pdf#page=48
 18. DOJ EOIR, legal assistance and limitations: https://www.justice.gov/eoir/pro-bono-legal-service-providers-if-in-immigration-proceedings
+19. Congressional Budget Office, The Budget and Economic Outlook: 2026 to 2036, economic effects of lower net immigration, correcting its previous larger 2024 forecast estimated under different assumptions: https://www.cbo.gov/publication/62105
 
 ## Facebook: English
 Renée Good was an American citizen, a mother of three. Her family is now suing Stephen Miller and other Trump administration officials under a civil-rights law passed in 1871 to combat the Ku Klux Klan. Miller has been served; the allegations have not been adjudicated.
@@ -141,7 +144,7 @@ We can enforce immigration laws without treating human beings as disposable. Wha
 
 On themissingseat.org [release day].
 
-Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (cropped if applicable).
+Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; original https://www.flickr.com/photos/chaddavisphotography/55084250770/.
 
 https://themissingseat.org
 
@@ -158,7 +161,7 @@ We can enforce immigration laws without treating human beings as disposable. Wha
 
 On themissingseat.org [release day].
 
-Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (cropped if applicable).
+Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; original https://www.flickr.com/photos/chaddavisphotography/55084250770/.
 
 https://themissingseat.org (Link in bio)
 
@@ -175,14 +178,14 @@ We can enforce immigration laws without treating human beings as disposable. Wha
 
 On themissingseat.org [release day].
 
-Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (cropped if applicable).
+Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; original https://www.flickr.com/photos/chaddavisphotography/55084250770/.
 
 https://themissingseat.org
 
 Who is missing?
 
 ## Social production note
-R5d/R9: the above teaser is the ONLY Facebook post and the Instagram variant is the ONLY Instagram post for this editorial. They are NOT three separate social deliveries. Replace bracketed release day once assigned by Claude, use homepage link until release certainty, and adjust photo credit to actual crop (remove conditional parentheses; indicate actual modification or no change). Recount and check the exact final Instagram text after substitution. Use authentic memorial photo if image validation passes; no image purporting to depict an incident it does not show. No publication or social action by GP. No release date assigned.
+R5d/R9: the above teaser is the ONLY Facebook post and the Instagram variant is the ONLY Instagram post for this editorial. They are NOT three separate social deliveries. Replace bracketed release day once assigned by Claude, use homepage link until release certainty, and adjust photo credit to actual crop (indicate actual modification or no change). Recount and check the exact final Instagram text after substitution. Use authentic memorial photo if image validation passes; no image purporting to depict an incident it does not show. No publication or social action by GP. No release date assigned.
 
 ## Visual sourcing record
 - Searched Dec 19: "Renee Good memorial Minneapolis 2026" and "Renee Good memorial Minneapolis January 2026 CC BY SA," identified Commons alternatives including "Justice For Good - I Voted Stickers" and "Minneapolis Police Chief Brian O'Hara at Renee Good Memorial"; selected verified actual community memorial rather than illustration of agents.
@@ -200,6 +203,11 @@ R5d/R9: the above teaser is the ONLY Facebook post and the Instagram variant is 
 - Who enabled: Trump's Jan 20 order; Congress's July 4 law; agency management; allegations concerning Miller's individual conduct specifically pending adjudication.
 - Remedy: independent death/injury reviews; public reporting, notification, legal access, contractor oversight, recovery of wages and actual restoration where possible. Track Ganger docket, review/discipline, compensation and reporting; no assumption of successful litigation.
 - Champion/follow-up consideration: members of Congress overseeing facilities may warrant a separate evidence-based follow-up if their actions and outcomes can be independently established; no endorsement or separate profile in this package.
+
+## Coverage and framing check
+- GP, Dec 19, 2026: searched "Stephen Miller Renee Good civil rights lawsuit December 2026 ground.news site:ground.news" and "Stephen Miller Renée Good lawsuit served Dec 2026 conservative news White House response Miller December 17 18." Ground News returned an Oct 1 filing cluster, not a separately verified Dec 16 service cluster: https://ground.news/article/renee-goods-family-sues-us-government-and-immigration-officials-over-her-killing-in-minneapolis_c6c408/ . Public cluster opened; no geographic filter set, premium factuality/ownership detail unavailable. Observed 502 articles listed, of which 102 left/215 center/57 right were categorized by Ground News; not used as a completeness census. Several listing headlines alone frame the case as wrongful-death litigation versus a Klan-era law or a confrontation with ICE; their full stories were not read merely by seeing this list. No assertion of coverage absence or political motive.
+- Directly opened reporting compared: CBS Minnesota Oct 1 emphasizes relatives, the legal difference between government and individual defendants, and the family's statements; https://www.cbsnews.com/minnesota/news/renee-good-family-civil-lawsuit-against-federal-government-ice-killing-minneapolis/ . The New Republic Dec 17 leads with the Klan-era law and Miller service, includes the actual summons link, and uses more overtly critical commentary; https://newrepublic.com/post/219168/stephen-miller-served-renee-good-lawsuit-violating-kkk-act . Law Commentary Dec 18 focuses on whether a senior official could be personally liable and records the White House's denial, https://www.lawcommentary.com/articles/stephen-miller-renee-good-lawsuit-personal-liability-ice-shooting . TheGrio Dec 17 service result available in search; direct page did not open, so not counted as a full-text read. No matched December Ground News cluster surfaced; cannot infer which outlets ignored the story.
+- Missing perspectives addressed: single-event reporting does not by itself account for detained immigrants, medical custody harms, citizen children affected, worker taxes/labor or historical context; separate sources are linked rather than ascribing those harms to Good's specific litigation. Both complaints, service document, funding statute and White House order were independently opened by the author. Avoid equating a lawsuit with a finding or portraying absence of conviction as proof of lawful status. Ground ratings and generated summaries were not used as evidence for claims. Confirm latest docket/agency response and family/custody case documentation at review.
 
 ## Review records
 ### Author preparation, Dec 19, 2026 (GP; NOT Gate 1 or Gate 2 independent PASS)

@@ -102,7 +102,7 @@ https://themissingseat.org
 Who is missing?
 
 ## Teaser: English
-In Cook County, White judges became less likely to lock up Black defendants as more Black judges joined their courthouse. A judge's own race showed no link to the disparities in that judge's decisions.
+A Cook County study found that White judges became less likely to lock up Black defendants as more Black judges joined their courthouse. In that study, a judge's own race showed no link to the disparities in that judge's decisions.
 
 What mattered was who sat alongside whom. And in Cook County, one office decides that: the chief judge assigns about 400 judges and picks who runs each division.
 
@@ -165,3 +165,6 @@ Reviewed once, as GP asked; the cleared manuscript and the seven G43 changes wer
 - **Teaser:** rewritten under R9 (Jansen, Dec 18: juicier). Facts only from the cleared text [2, 3]. Label: voice or framing. To GP as G45.
 - **Photo: on hold.** Label: unsupported claim (rights). The Commons file page https://commons.wikimedia.org/wiki/File:LeightonCourtChicago.jpg returned "not found" when Claude opened it on Dec 18, so the CC BY 2.0 licence could not be confirmed. Use it only after GP gives a working licence page (G45); until then the R8 fallback card.
 - **Proposed release:** teaser Sun Dec 27, article Mon Dec 28 (Sat Dec 26 is the Feel-Good slot; Asperger proposed for Sun Dec 27). Regular editorial.
+
+### GP G45 changed-teaser and visual check, December 19, 2026
+Both separately performed checks PASS: Gate 1 source match and Gate 2 literal-copy/Regular Joe review. Teaser opening now explicitly attributes both findings to the Cook County study; no new finding added. Courthouse photo rights recovered directly at the Commons item page (including File%3ALeightonCourtChicago.jpg URL form): Stephen Hogan, October 24, 2017, CC BY 2.0, Flickr license review July 24, 2022. Retain credit, license link and modification notice. This resolves the licence HOLD; production media retrieval/appearance is not verified. Full evidence in TMS_GP_G45_REVIEW_2026-12-19.md. No release or scheduling action.

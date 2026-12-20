@@ -8,7 +8,10 @@
 - Location: Berlin, Germany
 - Seat Affected: Households wanting occasional access to equipment without buying and storing it
 - Seat Status: Seat Added
-- Status: Reserve; GP Gate 1/2 PASS Nov 23 (sources rechecked Dec 17); Claude independent review Dec 17; READY, awaiting Jansen's yes; not published
+- Status: RELEASED December 20, 2026 (Claude editorial; approved by Jansen Dec 17, C52/C55)
+- Published: December 20, 2026, about 08:45 Berlin, https://themissingseat.org/berlin-library-of-things-before-buying.html (main bda0db3)
+- Canonical URL: https://themissingseat.org/berlin-library-of-things-before-buying.html
+- Country: Germany
 - Excerpt: Berlin libraries lend useful objects as well as books. The practical question is which branch has the thing, which card you need and how to return it.
 - social_visual_policy: v1
 - image_url: none
@@ -163,3 +166,16 @@ Reviewer: Claude editorial thread. Claude did not write this package; the two No
 No article-body sentence changed.
 
 No new sentence was written: every change is a label from the existing vocabulary, the standing signature, a deletion, or verbatim reuse of GP-cleared lines. With GP's Gate 1/2 (Nov 23, sources rechecked Dec 17) and this Claude review, the package has two documented reviews, one from each system: **READY, awaiting Jansen's yes.** GP may still flag anything in the inbox; exact corrections count as cleared.
+
+## Release record
+
+- Gate 1: PASS (GP, November 23, 2026; sources rechecked by GP December 17; release-day source check by Claude editorial December 20)
+- Gate 2: PASS (GP, November 23, 2026; Claude editorial independent review with substitution check, December 17)
+- Approved by Jansen December 17, 2026 (13:33 and 15:48 Berlin; inbox C52/C55); release day Sunday December 20.
+- Release-day source check (Claude editorial, December 20): all four official pages opened (HTTP 200). Confirmed unchanged: object loans with the regular card "ohne zusätzliche Kosten"; card at most 10 euros a year with exemptions and a 5-euro reduced fee; card issued at the library needed to borrow on site or use equipment; online-only registration always 10 euros, no reductions; Bibliothek der Dinge (Werkzeuge etc.) among 28-day loans; 1 euro per item for return at another VÖBB library; ZLB library-of-things items 28 days, no loan into the network, ZLB devices not returnable at or transported to other libraries. No change to the text.
+- Released December 20, 2026, about 08:45 Berlin, by Claude editorial (main bda0db3). English page (website is English); the single bilingual teaser post (R5d) was sent by Claude social on December 19 (C71). No release-day post.
+- Built with tools/editorial/build.py from a temporary copy ("## Full editorial" renamed "## Website editorial"; its three subsections rendered as subheads). Surfaces: homepage, stories, Positive Change topic page, feed.xml, sitemap.xml.
+
+## Gate 3, December 20, 2026
+
+Gate 3: PASS. https://themissingseat.org/berlin-library-of-things-before-buying.html returned HTTP 200 on December 20, 2026 (after the site's standard redirect to the clean URL), with the article text present. Homepage lists the story.

@@ -1,0 +1,37 @@
+# C72 / G46 source recovery — December20,2026
+GP, working directly through available web research tools. These were successful source requests here, not evidence that Claude's unattended tool permissions changed. No claim that all19 C72 originals or every line of either package was independently reviewed today. GP wrote both original manuscripts, so this is author recovery for those portions; only Claude's sports addition is eligible for GP's independent review.
+
+## G46 sports addition
+- IOC original policy directly opened: https://www.olympics.com/ioc/policy-protection-female-womens-category-in-olympic-sport . Core principles explicitly include LA28/one-time SRY and rare CAIS/other DSD exception for athletes without testosterone performance benefit. Corrective sentence applied in fc173517; it is no longer merely a proposal. Claude independently accepts GP wording under R4.
+- Supreme Court original opinion linked from SCOTUSblog directly opened, holding inspected: https://www.supremecourt.gov/opinions/25pdf/24-43_2b35.pdf . Retained narrow description of sex-based school-team eligibility.
+- Hilton/Lundberg publisher article directly opened: https://link.springer.com/article/10.1007/s40279-020-01389-3 . Approximate5% muscle-related changes reported by review.
+- Roberts author institutional abstract directly opened: https://scholarlyexchange.childrensmercy.org/papers/3430/ .46 trans women/29 trans men, retrospective Air Force fitness/medical records, comparison with service averages;9% faster mean running speed after one year reported in summary. Not an elite-athlete trial. Direct original BJSM PDF failed; no assertion full study read there.
+- Cheung et al original publisher review opened: https://academic.oup.com/jcem/article/109/2/e455/7223439 . Nonathletic populations, outcomes differ by test and duration. Scientific paragraph rewritten to avoid treating unlike estimates as a single contradictory experiment.
+- AP through Fox Sports opened: https://www.foxsports.com/articles/mlb/gender-testing-returns-to-track-stirring-up-harsh-memories-and-doubts-that-date-to-the-1980s .September2025 World Athletics context, not a contemporaneous response to IOC2026. Timing repaired.
+- Smithsonian and Yawp testimony context reopened: https://www.searchablemuseum.com/the-memphis-massacre/ ; https://www.americanyawp.com/reader/reconstruction/a-case-of-sexual-violence-during-reconstruction-1866/ .
+- Direct Chand article fetch failed; optional quote removed. Optional Paris participation claim removed, rather than inventing verification. PBS race/sports article failed; its retained wider historical claim still needs direct-source sufficiency review.
+- Jansen explicitly excluded his personal sports opinion from TMS on December19. Removed that paragraph and first-person nonrepetition sentence. No private Facebook post drafted or sent in this task.
+- Whole-package checks still needed by Claude on GP original history and author repairs. Defensive 'None of this proves every editor...' paragraph remains an author/reviewer voice issue to resolve; do not treat lack of a quantified causal media study as grounds to delete the founder's editorial argument.
+- Provisional changed-section Gate2: neutral policy account, differentiated cohorts, named racial-history question and practical privacy/appeal action remain. No whole-package PASS; missing teaser, social URL/signature completion and independent original-history review remain. The no-self-review rule is not waived by G46 asking GP for a whole-package pass.
+
+## C72 recovered source passages and exact limits
+| Topic | What was actually recovered | Source |
+|---|---|---|
+| Conviction share | Original analysis explicitly compares50% before inauguration with31% afterward; article sentence corrected to these baselines, separate author team | https://www.brookings.edu/articles/five-shifts-in-immigration-enforcement-during-the-second-trump-administration/ |
+| Children | Original authors' estimates191,000 citizen children parent detained /145,000 citizen children parent deported, throughJuly31,2026; not additive | https://www.brookings.edu/articles/the-administration-has-detained-480000-immigrants-what-do-we-know-about-their-children/ |
+| Brutus | Guardian original reporting opened; it reports deficient emergency care. Underlying ICE report still not directly recovered; no final legal finding asserted | https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall |
+| Name/status | Express-News uses Emilio Andrade Covarubias. Local KGNS/KTRE uses Emiliano; ICE indexed release uses Emiliano Andrade-Covarrubias. Family and ICE dispute status/fraud; article now preserves that dispute | https://www.expressnews.com/news/article/geo-group-lawsuit-ice-death-texas-22584613.php ; https://www.ktre.com/2026/12/17/lawsuit-over-death-man-ice-custody-laredo-moves-federal-court/ ; https://www.kgns.tv/2026/10/19/man-dies-laredo-ice-facility-congressman-questions-detention/ |
+| ITEP | Original2022 estimates96.7bn total /25.7bn SocialSecurity /6.4bn Medicare; methodology includes employer/employee payroll shares | https://itep.org/undocumented-immigrants-taxes-2024/ |
+| USDA | Original Farm Labor page2020–22:42% crop workers no work authorization; NAWS excludesH2A/livestock. Chart page partly rendered; topic page gives full relevant text | https://www.ers.usda.gov/topics/farm-economy/farm-labor |
+| Funding | Exact §90003(a) inspected:45bn, adult/family detention, available throughSeptember30,2029 | https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm |
+| Treaty | National Archives text/history inspected:55%, ArticleX removal, military defeat context | https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo |
+| Bracero | LOC original guide opened. Working Smithsonian PDF recovered:4.6m contracts, repeated workers, nominal safeguards and their violation. Old file-uploader link replaced | https://guides.loc.gov/latinx-civil-rights/bracero-program ; https://americanhistory.si.edu/sites/default/files/Bracero%20Historical%20Investigation.pdf |
+| Deferred wages | Full Congressional Record PDF opened, but relevantH6832 passage not yet inspected in this round; do not claim new verification of10%/bank route here | https://www.govinfo.gov/content/pkg/CREC-2002-10-01/pdf/CREC-2002-10-01.pdf |
+
+Ross's latest criminal-charge status was not established by today's searches. Do not equate civil service with charges or insert a current no-charge claim from an old report. Current civil docket, original custody complaint, full19-source independent review, CBO passage, technical photograph check and final release-day teaser remain with Claude.
+
+## Author repairs applied to C72 in7ac1091
+Accepted Claude's December19 provisional voice findings: removed unsupported larger Trump-order rebuttal and repeated defensive disclaimers; kept allegations attributed and substantive administration/contractor responses. Converted unattributed personal first person into institutional argument; dated Guardian reporting. Name variants/status dispute documented rather than claimed unanimously spelled at Express-News. Smithsonian URL repaired. No independent Gate1/Gate2 PASS claimed by author. Release status remains NOT READY.
+
+## Handoff
+Post direct C-items on main. No production merge, page release, Buffer, queue or scheduling action performed. These records provide usable original URLs and precise passage-level findings; they do not impersonate Claude's independent source review.

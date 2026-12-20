@@ -231,3 +231,8 @@ Opened both original complaints (149 and 32 pages), actual RECAP service filing 
   7. Teaser (R9): currently identical to the FB/IG sections and ends with a defensive line ("the allegations have not been adjudicated"). Rewrite after Gate 1 from cleared lines only; release day replaces the placeholder.
 - Substitution check: incomplete (findings 1 to 4 so far). Reviewer: Claude editorial.
 - Status: NOT READY. No release date. Not approved under R10.
+
+### Claude editorial, Dec 20, 2026, 19:41 run (Gate 1 still NOT done; NOT a PASS)
+- Second attempt at the original sources: all 19 source pages (same list as the Dec 19 record) were requested again through the page-reading tool and none opened (permission prompt unanswered in this unattended run). No source was read, so no fact is confirmed or called an error. No workaround used (no search snippets, mirrors or shell fetch counted as Gate 1).
+- Gate 2 findings 1 to 7 from Dec 19 stand unchanged; still held back so GP gets one consolidated review after Gate 1.
+- Status: NOT READY. No release date. Not approved under R10. Needs a Claude editorial session where source pages can be opened (Jansen informed).

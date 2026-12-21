@@ -695,3 +695,6 @@ footer.legal-only{padding:18px 22px}
 .contact-status{max-width:640px;padding:14px 16px;border-left:5px solid #8e1018;background:#f7eeee;margin:18px 0;font-size:16px}
 .contact-status.contact-ok{border-color:#3d6b4a;background:#edf4ee}
 .contact-status:focus{outline:none}
+
+/* Maintenance 2026-12-21: long source URLs pushed article pages wider than a phone screen */
+.article-content a,.article-content li,.article-content p{overflow-wrap:anywhere}

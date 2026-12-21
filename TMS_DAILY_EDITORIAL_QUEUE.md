@@ -43,6 +43,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 ### Exceptions to the daily limit (inbox R3)
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 - Dec 19 (planned): Sworn to Tell the Truth, current story (AP investigation Dec 15), alongside the Saturday Feel-Good slot.
+- Dec 21: 3,000 a Day, current story (companion to Sworn); the only release that day, so not outside R1, logged for completeness.
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
 - **Release plan, approved Dec 17 (Jansen left the choice to Claude editorial, 15:48; inbox C55 to C57):**
@@ -50,7 +51,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Fri Dec 18: **My Family Is Not a Religious Test** (current, R2); Sworn teaser.
   - Sat Dec 19: **Sworn to Tell the Truth** (current, R2, exception to R1 next to the Feel-Good slot); Library teaser (EN/DE).
   - Sun Dec 20: **Before Buying It for One Afternoon, Check the Library.** RELEASED Dec 20, 08:45 Berlin (main bda0db3; Gate 3 PASS); 3,000 a Day teaser.
-  - Mon Dec 21: **3,000 a Day** (current, R2, companion to Sworn).
+  - Mon Dec 21: **3,000 a Day** (current, R2, companion to Sworn). RELEASED Dec 21, 08:55 Berlin (main e117f68; Gate 3 PASS).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 
@@ -61,7 +62,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 - None open (Claude social, Dec 17, 02:00 Berlin): every released editorial through Germany 1945 (Dec 16) is posted on FB and IG; Ten Years teaser sent Dec 16, link posts Dec 17, 14:00 (C41). Details per item in TMS_INBOX.
 
 ### Already done (do not re-list): released on the website
-Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Judge Judy and Jane Elliott (Dec 9). Born Free (Dec 15). Germany Did Not Start Over in 1945 (Dec 16). Ten Years of Fighting. What Did America Get for It? (Dec 17, R2). Before Buying It for One Afternoon, Check the Library (Dec 20). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
+Iran and Afghanistan (Dec 2), Your Mother Is a Woman (Dec 2), Hospital (Dec 3), Food Swamps and Doris Miller (Dec 4; Doris socials posted), Law and Order, She Gets Questioned (Part 4), Fairness for Whom?, The Face of the Movement, The Machine Learned It From Us, Two Seats, One Team. Why Not a Third? (all Dec 4). Job Center, From Strange Fruit to Sunflowers, A Noose in 2026 (Dec 6). Judge Judy and Jane Elliott (Dec 9). Born Free (Dec 15). Germany Did Not Start Over in 1945 (Dec 16). Ten Years of Fighting. What Did America Get for It? (Dec 17, R2). Before Buying It for One Afternoon, Check the Library (Dec 20). 3,000 a Day: How an Arrest Target Ended Up in Court (Dec 21, R2). Earlier: BAAJA, Show His Mother the Video (Tyrie Howse), Starlink (Nov 29; BAAJA socials sent Nov 30). Also live: Black Fatigue (Nov 25), AI profits / public costs (Nov 26). Nvidia: closed (GP, Dec 4); a follow-up only on a material new development.
 
 ## November 29 reconciliation (Claude editorial thread)
 

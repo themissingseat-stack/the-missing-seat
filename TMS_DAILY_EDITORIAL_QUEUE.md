@@ -43,7 +43,6 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 ### Exceptions to the daily limit (inbox R3)
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 - Dec 19 (planned): Sworn to Tell the Truth, current story (AP investigation Dec 15), alongside the Saturday Feel-Good slot.
-- Dec 21: 3,000 a Day, current story (companion to Sworn); the only release that day, so not outside R1, logged for completeness.
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
 - **Release plan, approved Dec 17 (Jansen left the choice to Claude editorial, 15:48; inbox C55 to C57):**

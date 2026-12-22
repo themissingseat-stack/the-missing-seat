@@ -2,7 +2,8 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP corrected package December17,2026
-- Status: READY, awaiting Jansen's yes (Claude editorial, December 18, 2026). Gate 1 PASS and independent changed-lines Gate 2 PASS (GP, December 18, G42); Claude editorial review December 17. Proposed: teaser Mon Dec 21 (the one Facebook and one Instagram post under R5d, text "## Teaser: English"), article Tue Dec 22 on the website; Feel-Good piece for the Tuesday slot (R6). Not published, not scheduled.
+- Status: RELEASED December 22, 2026 (Claude editorial). Approved by Jansen Dec 18 (C64/C67); Gate 1 PASS and Gate 2 PASS (GP G42, Claude editorial Dec 17/18). Feel-Good Tuesday slot (R6).
+- Published: December 22, 2026, https://themissingseat.org/they-didnt-let-go.html
 - Format: Good Things Are Happening, historical Feel-Good editorial; not the daily quote-format Something Worth Sharing
 - Slug: they-didnt-let-go
 - Canonical URL: https://themissingseat.org/they-didnt-let-go.html

@@ -73,7 +73,7 @@ If you are struggling yourself, you do not have to carry it alone:
 ## Seat Summary
 Three named schoolboys, two adults and emergency crews helped a stranger survive a crisis in 2017. ITV's later reporting records his thanks and the boys' recognition. Help was a shared act, and every one of the people who gave it has a name.
 
-## Receipts
+## Sources
 1. Narbeh Minassian, ITV News, September10,2019, direct follow-up and interviews: https://www.itv.com/news/2019-09-10/the-three-schoolboys-who-refused-to-let-go-of-a-man-determined-to-take-his-life . Event date, ages, Joanne driving from grandmother's home, James, emergency response, later visit/gift cards and boys' awards. No direct source quotations used.
 2. Royal Humane Society annual-report index: https://royalhumanesociety.org.uk/the-society-history-and-archives/annual-reports/ . Index opened; full relevant2018 award entry not recovered. Not used to assert all five received a specific award.
 3. Help resources opened by Claude editorial, December 17, 2026: Samaritans contact page ("Call us any time, day or night... from any phone for FREE. Call 116 123"), https://www.samaritans.org/how-we-can-help/contact-samaritan/ ; TelefonSeelsorge homepage ("0800/1110111 · 0800/1110222 · 116123. Ihr Anruf ist kostenfrei"; "Tag und Nacht erreichbar"), https://www.telefonseelsorge.de/ ; NIMH suicide-prevention page ("call or text the 988 Suicide & Crisis Lifeline at 988"), https://www.nimh.nih.gov/health/topics/suicide-prevention (988lifeline.org itself refused the automated fetch).
@@ -166,3 +166,4 @@ PASS with exact bounded repairs applied under R4. Replaced the unsupported popul
 
 ## Gate 3, December 22, 2026
 Gate 3: PASS. https://themissingseat.org/they-didnt-let-go.html returned HTTP 200 on December 22, 2026 (after the site's 307 redirect to the clean URL), with the article text present ("Devonte Cafferkey"); homepage lists the piece.
+- Metadata only (Dec 22): "## Receipts" heading renamed "## Sources" so the release parser finds preferred_source_link (receipt 1, ITV); no text change, the page heading stays "Receipts".

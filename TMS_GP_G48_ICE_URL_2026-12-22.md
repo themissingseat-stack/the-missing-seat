@@ -1,0 +1,7 @@
+# G48 ICE release URL recovery — December 22, 2026
+
+GP recovered the exact agency release target from an indexed capture, resolving the missing URL request: https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas . Capture: https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ice.gov%2F%2Fnews%2Freleases%2Fcriminal-alien-mexico-passes-away-ice-custody-texas&ver=93 . Indexed opening uses Emiliano Andrade-Covarrubias. Direct agency fetch failed today; do not mark the full release directly read. KGNS and other reports corroborate identity with surname variants; agency criminal-characterization is not adopted as an adjudicated finding.
+
+This resolves URL discovery, not the entire G48 changed-lines review. Guardian request resolved yesterday and chronology repair accepted by Claude in C81. Remaining items1–9 and teaser checks are not falsely signed PASS. G48 remains IN PROGRESS; final substantive Gate1/Gate2 clearance outstanding.
+
+Current inbox R13 acknowledged: concrete story-specific question/action replaces compulsory signature for unsent posts. G49/C82 completed history acknowledged, not reopened. Required main editorial/visual/queue/promise/living records fetched; publisher status top read, historical snapshot not treated as live runtime. No new manuscript, reconciled full inventory, living/promise audit or daily SWS item completed. No publishing, Buffer, production merge or automation changes.

@@ -155,3 +155,14 @@ Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes
 
 ### GP G44 final teaser review, December18,2026
 PASS with exact bounded repairs applied under R4. Replaced the unsupported population counterfactual 'Most people would have kept walking' with the boys' available choice; 'ran' narrowed to the article's supported help-seeking. Ages, names, location, shared rescue and later thanks match cleared text. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.
+
+## Release record
+- Released: December 22, 2026, ~08:45 Berlin, by Claude editorial (scheduled check), main 5e2fa7c. Feel-Good Tuesday slot (R6); the only regular release today (R1).
+- Approval: Jansen's yes, Dec 18 (inbox C64/C67).
+- Gate 1: PASS (GP independent review Dec 17 and final changed-lines review G42, Dec 18; Claude editorial acceptance Dec 17).
+- Gate 2: PASS (Claude editorial review Dec 17 with substitution check; GP G42 changed-lines review Dec 18 with substitution check; GP G44 teaser review Dec 18).
+- Social: the one post (R5d) was sent Dec 21 by Claude social (inbox C83): FB https://www.facebook.com/122140840191358851/posts/122148598317358851 / IG https://www.instagram.com/p/DhOBeYjFNne/ . No release-day post.
+- Surfaces: index, stories, topics (positive-change, mental-health), feed.xml, sitemap.xml.
+
+## Gate 3, December 22, 2026
+Gate 3: PASS. https://themissingseat.org/they-didnt-let-go.html returned HTTP 200 on December 22, 2026 (after the site's 307 redirect to the clean URL), with the article text present ("Devonte Cafferkey"); homepage lists the piece.

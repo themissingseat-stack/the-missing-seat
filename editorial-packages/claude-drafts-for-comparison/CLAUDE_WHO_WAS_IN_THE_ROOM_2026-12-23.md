@@ -42,7 +42,7 @@ The people were given a voice and false control. Not because a vote never matter
 
 ## Who Got Paid
 
-In April 1862, Congress ended slavery in Washington, D.C. It also paid compensation: [up to $300 for each person freed](https://www.nps.gov/articles/000/emancipation-in-washington-dc.htm). Compensation went to eligible former enslavers loyal to the Union. The National Archives reports that commissioners approved 930 petitions in full or part covering 2,989 people; a separate Archives account reports almost $1 million paid for the freedom of approximately 3,100. These are differently reported figures, not numbers to add together.
+In April 1862, Congress ended slavery in Washington, D.C. It also authorized compensation: the total awards were capped at $300 multiplied by the number of people held under validated claims, under [section 3 of the act](https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg376-2.pdf). Compensation went to eligible former enslavers loyal to the Union. The National Archives reports that commissioners approved 930 petitions in full or part covering 2,989 people; a separate Archives account reports almost $1 million paid for the freedom of approximately 3,100. These are differently reported figures, not numbers to add together.
 
 The act set aside something for the freed, too: [no more than $100 each](https://www.archives.gov/exhibits/featured-documents/dc-emancipation-act/transcription.html), for eligible people who voluntarily chose emigration. It was not general compensation for enslavement.
 
@@ -100,7 +100,7 @@ Power stayed remarkably close to where it started. Some exclusions were written 
 
 ## What Opened the Door
 
-In March 1965, 6.7 percent of eligible Black Mississippians were registered to vote. By September 1967, it was [59.8 percent](https://www.epi.org/chart/freedom-to-vote-figure-a-black-voter-registration-in-selected-southern-states-before-and-after-the-voting-rights-act-of-1965/).
+The U.S. Commission on Civil Rights estimated that 6.7 percent of Mississippi's nonwhite voting-age population was registered before the 1965 Voting Rights Act, based on November 1964 data published in March 1965. By September 1967 its adjusted estimate was 59.8 percent; the unadjusted figure was 41.1 percent, with many registrants' race unknown. Even the unadjusted comparison shows substantial change. [The Commission's 1968 report, pp. 13–14](https://www.crmvet.org/docs/ccr_voting_south_6805.pdf#page=22) explains its sources and assumptions.
 
 The 15th Amendment had not changed in those two years. It had been sitting there since 1870. What changed was that people marched, sued, bled and buried their dead until Congress passed a law with force behind it.
 
@@ -159,7 +159,7 @@ The new rules were never put to the voters.
 
 Go back a century. In 1787, 55 men wrote the Constitution. About 25 of them were enslavers. James Madison said the people were the fittest to choose a president. Then he explained why that was a problem for the South.
 
-In 1862, Congress paid up to $300 for each person freed from slavery in Washington, D.C. It paid the enslavers.
+In 1862, Congress authorized compensation to eligible enslavers in Washington, D.C., with aggregate awards capped at $300 for each person held under a validated claim.
 
 The rules look broken if you think they were built to protect everybody. They look a lot less broken if you ask who was in the room when they were written, and who was kept out.
 
@@ -174,6 +174,8 @@ What decision about your life is being made this month, and who is in that room?
 - GP2 D.C. emancipation: National Archives exhibit and 2002 release both recovered. Kept conflicting 2,989 petition-based and approximately 3,100 release figures distinct. Eligibility/voluntary emigration corrected.
 - GP3 Mississippi: Facing History quotation confirmed; federal district court memorandum dated Aug 19, 2025, [document 264 p. 57](https://www.mpbonline.org/bento-api/filer-file-download/419183/#page=57) identifies contemporary Jackson Clarion-Ledger (not published convention proceedings), but exact original issue/date not recovered. Quote remains attributed, not certified original-read. NPS nomination p. 26 reports 8,615 vs 167,205 voting-age Black males; Mississippi Encyclopedia [disfranchisement](https://mississippiencyclopedia.org/entries/disfranchisement/) reports 9,036 votes cast, not registrations. Keep measures distinct.
 - GP4 representation: [Senate Historical Office list](https://www.senate.gov/senators/african-american-senators.htm) confirms 14; [Court official FAQ](https://www.supremecourt.gov/about/faq_justices.aspx) confirms 116. Secondary [demographic count](https://www.yahoo.com/news/116-supreme-court-justices-us-140029414.html) supports 108 white men; no official demographic table opened. Independently validate the classification if retained.
-- GP5 constitutional comparison: original 2024 Supreme Court opinion, holding and dissent excerpts opened. Added majority rationale, correct immunity tiers and legal distinction; not an originality claim or proof of a single causal design. Source for historical cases and exact voting-registration dates still to be checked as part of full review.
+- GP5 constitutional comparison: original 2024 Supreme Court opinion, holding and dissent excerpts opened. Added majority rationale, correct immunity tiers and legal distinction; not an originality claim or proof of a single causal design. Source for historical cases still to be checked as part of full review.
 - GP6 distinctness: read both PR82 files Nine Seats Should Never Mean Power Without an Answer (court reform, ethics, jurisdiction and remedies) and We Count Black Judges (Cook County assignment authority, representation and sentencing). This is broader historical architecture of political exclusion, appropriation, compensation and enforcement; keep judicial discussion as one mechanism, not a second reform or assignment article.
 - GP7 voice: tightened overgeneralizations, retained the founder's “The people were given a voice and false control” and “The rules look broken…” together with the counterexample of organizing and 1965 enforcement. No final independent PASS claimed. Claude editorial must review changed lines, full source scope, package metadata/visual/teaser/social and release readiness. Original newspaper still open.
+
+- GP8 follow-up source closure: original 12 Stat. 376–378 opened, section 3 is an **aggregate** cap, not necessarily a per-person payment limit; §11 emigration support not general compensation. Original USCCR May 1968 Political Participation, pp. 13–14, footnotes b–d: November 1, 1964 Mississippi baseline reported March 1965; September 30, 1967 post-Act data; adjusted 59.8% incorporates unknown race, unadjusted 41.1%. Corrected main and social copy accordingly. NPS Foner article confirms public education and interracial Reconstruction government's accomplishments. No release clearance.

@@ -1,4 +1,4 @@
-<!-- DRAFT by Claude (brainstorm chat), Dec 23, 2026. Not reviewed, not approved. Editable original: https://claude.ai/artifact/3Eq2cqg31Z7QELcTb9zZUv -->
+<!-- Joint working draft by Claude and GP, Dec 23, 2026. GP changes labeled at end. Independent Claude editorial review open; not approved. -->
 
 # Who Was in the Room?
 
@@ -20,9 +20,9 @@ Dec 23, 2026 · @P. Jansen Bowden
 
 ## The Room
 
-In the summer of 1787, 55 men came to Philadelphia to write the rules for a new country. [About 25 of them held other human beings as property](https://battlefields.org/learn/articles/slavery-and-constitution).
+Fifty-five men attended the Constitutional Convention in Philadelphia in 1787. They were there to decide who would exercise the power of a new federal government. [About 25 of them held other human beings as property](https://battlefields.org/learn/articles/slavery-and-constitution).
 
-No woman was a delegate. No Black person was a delegate. No Native nation had a seat, though the land in question was theirs or had been.
+There was not a woman or a Black person among those delegates. Indigenous nations had no representatives in the room. When the delegates decided how ordinary people would be represented, millions of people had no direct say in the terms of their representation.
 
 The document they produced begins with “We the People.” It is one of the most famous phrases in the world. It is also a claim made by people who had just decided, among themselves, who the people were.
 
@@ -30,7 +30,7 @@ On July 19, James Madison of Virginia took up the question of how to choose a pr
 
 That is worth reading twice. A direct vote of the people was on the table. One recorded reason for passing it over was that slavery made it inconvenient.
 
-The delegates had already agreed to count three of every five enslaved people when dividing seats in the House. Electors were tied to those seats. So the people held in bondage added to the power of the states that held them, in Congress and in choosing presidents. Presidents chose the judges. The judges decided what the rules meant.
+The Constitution eventually counted three-fifths of the enslaved population toward congressional apportionment, even though enslaved people could not vote. Electoral votes were tied to the number of House members and senators. The people kept in bondage therefore increased the representation of the states that held them, including their influence over the presidency. Presidents nominated judges and the Senate confirmed them. Those judges would decide what the rules meant.
 
 ## The Distance
 
@@ -38,13 +38,13 @@ There was a stated reason for keeping power at arm’s length. The framers feare
 
 But look at where the walls were placed. Under the original design, voters directly chose one part of the national government: the House. State legislatures picked senators until the 17th Amendment in 1913. Electors picked the president, and still do. [None of the 116 people who have served on the Supreme Court was elected](https://usafacts.org/articles/the-viz-lab/supreme-court-tenure/).
 
-The people were given a voice and false control.
+The people were given a voice and false control. Not because a vote never mattered, but because having a say did not mean having the same authority as the people empowered to make or interpret the rules. Even the vote was unequally available. That distinction between a voice and actual decision-making power runs through the country's history.
 
 ## Who Got Paid
 
-In April 1862, Congress ended slavery in Washington, D.C. It also paid compensation: [up to $300 for each person freed](https://www.nps.gov/articles/000/emancipation-in-washington-dc.htm). The money went to the enslavers. Over nine months, the government spent [almost $1 million for the freedom of about 3,100 people](https://www.archives.gov/press/press-releases/2002/nr02-38).
+In April 1862, Congress ended slavery in Washington, D.C. It also paid compensation: [up to $300 for each person freed](https://www.nps.gov/articles/000/emancipation-in-washington-dc.htm). Compensation went to eligible former enslavers loyal to the Union. The National Archives reports that commissioners approved 930 petitions in full or part covering 2,989 people; a separate Archives account reports almost $1 million paid for the freedom of approximately 3,100. These are differently reported figures, not numbers to add together.
 
-The act set aside something for the freed, too: [no more than $100 each](https://www.archives.gov/exhibits/featured-documents/dc-emancipation-act/transcription.html), and only for those who agreed to leave the country.
+The act set aside something for the freed, too: [no more than $100 each](https://www.archives.gov/exhibits/featured-documents/dc-emancipation-act/transcription.html), for eligible people who voluntarily chose emigration. It was not general compensation for enslavement.
 
 So when someone says the nation would not know how to calculate a debt like that, the record answers. It calculated one. It had commissioners, petitions and a price per person. It knew exactly how to pay. It chose whom.
 
@@ -62,17 +62,17 @@ It was taken by judges. In the *Slaughter-House Cases* in 1873, *United States v
 
 And it was taken by paperwork. In 1890, Mississippi called a convention to write a new state constitution. Black residents were [about 57 percent of the population](https://www.ebsco.com/research-starters/law/mississippi-constitution-disfranchises-black-voters). Of [134 delegates, one was Black](https://facinghistory.org/resource-library/quotes-mississippi-constitutional-convention-1890).
 
-The convention’s president, Solomon S. Calhoon, did not hide the purpose. “We came here to exclude the Negro,” he said.
+The convention’s president, Solomon S. Calhoon, did not hide the purpose. “We came here to exclude the Negro,” he said, according to [Facing History](https://www.facinghistory.org/resource-library/quotes-mississippi-constitutional-convention-1890). A 2025 federal district court memorandum in case 4:22-cv-00062-SA, document 264, page 57, traces the quotation to expert testimony describing the contemporary Jackson Clarion-Ledger report; the original newspaper issue remains to be recovered.
 
-The new constitution brought a poll tax and a literacy test. It was [never put to the voters](https://mississippitoday.org/2024/11/01/on-this-day-in-1890-mississippi-adopted-a-new-constitution/). By 1892, only about nine thousand Black Mississippians were registered.
+The new constitution brought a poll tax and a literacy test. It was [never put to the voters](https://mississippitoday.org/2024/11/01/on-this-day-in-1890-mississippi-adopted-a-new-constitution/). A [National Park Service historical nomination](https://npgallery.nps.gov/NRHP/GetAsset/NHLS/69000087_text#page=26) reports that by 1892 the number of Black male voters had been reduced from a voting-age population of 167,205 to 8,615. The distinction matters: a separate scholarly account reports 9,036 Black people actually voted in that year's congressional elections, a different measure and source.
 
-The one Black delegate, Isaiah T. Montgomery, voted for it. He hoped the new tests would be applied equally. They were not. One seat in a room of 134 is not power. Sometimes it is cover.
+The one Black delegate, Isaiah T. Montgomery, voted for it. He hoped the new tests would be applied equally. They were not. His presence did not give Black Mississippians the power to prevent the new rules. Counting who was present without asking who controlled the outcome would miss the most important part of the story.
 
 ## The Count
 
-After Blanche K. Bruce left the Senate in 1881, no Black American served there again until 1967. As of this writing, the Senate has had [14 Black members](https://en.wikipedia.org/wiki/List_of_African-American_United_States_senators) in its entire history.
+After Blanche K. Bruce left the Senate in 1881, no Black American served there again until 1967. As of this writing, the Senate has had [14 Black members](https://www.senate.gov/senators/african-american-senators.htm) in its entire history.
 
-Of the 116 justices of the Supreme Court, [108 have been white men](https://www.aol.com/116-supreme-court-justices-us-140029334.html). Three have been Black.
+The Supreme Court's official count is [116 justices](https://www.supremecourt.gov/about/faq_justices.aspx), starting with its first members in 1789 and including its latest appointment in 2022. Six have been women and three have been Black, one of whom is a woman. The combined historical count of white men has been reported as 108. That demographic count is a secondary-source count, not the Court's own demographic table.
 
 One president has been Black.
 
@@ -82,11 +82,11 @@ Those numbers do not prove what any one official intended. They show who has bee
 
 The pattern did not end with poll taxes. It moved into how the law is read.
 
-The Constitution does not say that a president is immune from criminal prosecution. In 2024, the Supreme Court found broad immunity for official acts anyway.
+The Constitution contains no express grant of presidential immunity from criminal prosecution. In [Trump v. United States](https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf) (2024), the Supreme Court recognized absolute immunity for exercises of a former president's exclusive constitutional powers, at least presumptive immunity for other official acts, and no immunity for unofficial acts. The majority reasoned that the separation of powers required protection for executive decision-making; the dissent argued the text, history and structure did not support such broad immunity.
 
 The Constitution does say that no state shall deny any person the equal protection of the laws. It does say the right to vote shall not be denied on account of race. For most of a century, courts and Congress let states do both.
 
-Put those side by side. Where the text was silent, power was given protection. Where the text spoke plainly for Black Americans, they were told to wait.
+Put those side by side. Where the text was silent, the Court drew protection for executive power from the Constitution's structure. Where explicit constitutional guarantees promised equal protection and protection against racial exclusion from voting, judicial interpretation and political retreat often narrowed the available means of enforcement. The doctrines address different legal questions. The comparison asks why interpretation and enforcement have afforded protection so differently, not whether the cases are legally identical.
 
 That comparison is our analysis, not a court’s finding. The words on the page are there for anyone to check.
 
@@ -96,7 +96,7 @@ The rules look broken if you think they were built to protect everybody.
 
 They look a lot less broken if you ask who was in the room when they were written, and who was kept out.
 
-Power stayed close to where it started. That is not an accident of history. It is what a design does when the people it leaves out are not there to object.
+Power stayed remarkably close to where it started. Some exclusions were written into the original settlement, some were later deliberately restored, and others persisted through the way institutions exercised their authority. The proof lies in such decisions as the 1890 convention, not in assuming that every official who inherited the system shared a single intention.
 
 ## What Opened the Door
 
@@ -113,7 +113,7 @@ History does not show that the people have been in control. It shows something h
 Most of the rooms that shape your life are not in Washington, and many are open to you.
 
 1. **Find one meeting.** Look up the next public meeting of your city council, county commission, school board or election board. Read the agenda. Ask who is affected and whether any of them will be there.
-2. **Answer the jury summons.** A jury is one of the few places where ordinary people decide, and the government has to accept it.
+2. **Answer the jury summons.** A jury gives ordinary people a formal role in deciding facts under the law; its authority is real, though verdicts and proceedings remain subject to legal rules.
 3. **Check your registration.** Then help one person who has been dropped, moved or never asked.
 
 ### Resources: United States
@@ -153,7 +153,7 @@ Checked December 23, 2026.
 
 “We came here to exclude the Negro.”
 
-The president of Mississippi’s constitutional convention said that in 1890. Out loud. The state was majority Black. Of 134 delegates, one was Black.
+The president of Mississippi’s constitutional convention is quoted saying those words in 1890. The state was majority Black. Of 134 delegates, one was Black.
 
 The new rules were never put to the voters.
 
@@ -166,3 +166,14 @@ The rules look broken if you think they were built to protect everybody. They lo
 The full piece is coming to themissingseat.org.
 
 What decision about your life is being made this month, and who is in that room?
+
+
+## GP co-writing and source notes — December 23, 2026 (internal)
+
+- GP1 founding: opened Madison July 19 notes, exact electors passage confirmed; one delegate's recorded reasoning, not exclusive explanation. American Battlefield Trust approximate 25 of 55 confirmed as secondary estimate. Appointment chain and apportionment clarified; Jansen's two core lines preserved verbatim.
+- GP2 D.C. emancipation: National Archives exhibit and 2002 release both recovered. Kept conflicting 2,989 petition-based and approximately 3,100 release figures distinct. Eligibility/voluntary emigration corrected.
+- GP3 Mississippi: Facing History quotation confirmed; federal district court memorandum dated Aug 19, 2025, [document 264 p. 57](https://www.mpbonline.org/bento-api/filer-file-download/419183/#page=57) identifies contemporary Jackson Clarion-Ledger (not published convention proceedings), but exact original issue/date not recovered. Quote remains attributed, not certified original-read. NPS nomination p. 26 reports 8,615 vs 167,205 voting-age Black males; Mississippi Encyclopedia [disfranchisement](https://mississippiencyclopedia.org/entries/disfranchisement/) reports 9,036 votes cast, not registrations. Keep measures distinct.
+- GP4 representation: [Senate Historical Office list](https://www.senate.gov/senators/african-american-senators.htm) confirms 14; [Court official FAQ](https://www.supremecourt.gov/about/faq_justices.aspx) confirms 116. Secondary [demographic count](https://www.yahoo.com/news/116-supreme-court-justices-us-140029414.html) supports 108 white men; no official demographic table opened. Independently validate the classification if retained.
+- GP5 constitutional comparison: original 2024 Supreme Court opinion, holding and dissent excerpts opened. Added majority rationale, correct immunity tiers and legal distinction; not an originality claim or proof of a single causal design. Source for historical cases and exact voting-registration dates still to be checked as part of full review.
+- GP6 distinctness: read both PR82 files Nine Seats Should Never Mean Power Without an Answer (court reform, ethics, jurisdiction and remedies) and We Count Black Judges (Cook County assignment authority, representation and sentencing). This is broader historical architecture of political exclusion, appropriation, compensation and enforcement; keep judicial discussion as one mechanism, not a second reform or assignment article.
+- GP7 voice: tightened overgeneralizations, retained the founder's “The people were given a voice and false control” and “The rules look broken…” together with the counterexample of organizing and 1965 enforcement. No final independent PASS claimed. Claude editorial must review changed lines, full source scope, package metadata/visual/teaser/social and release readiness. Original newspaper still open.

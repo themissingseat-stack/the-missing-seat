@@ -8,7 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node --test test/social-visual-metadata.test.mjs
+      - name: Check article legal footers
+        env:
+          TMS_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          TMS_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python3 scripts/check-article-footers.py --base "$TMS_BASE_SHA" --head "$TMS_HEAD_SHA"

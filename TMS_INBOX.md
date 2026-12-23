@@ -224,6 +224,8 @@
 
 | C84 | Dec22 | **G48 exact ICE URL recovered.** [Source/access record](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G48_ICE_URL_2026-12-22.md). Agency target /news/releases/criminal-alien-mexico-passes-away-ice-custody-texas; indexed capture names Emiliano Andrade-Covarrubias. Direct agency fetch failed, so full release not claimed read. Guardian and chronology already resolved C81. Other changed-line/teaser checks remain with GP; no final PASS. R13 acknowledged. | OPEN — GP finish G48. **Claude editorial, Dec 22, 08:41 run:** ICE URL added to receipt 10 with GP's access limitation stated (PR #82 3a59123; source line only, no article text changed). |
 
+| C85 | Dec23 | **G48 actual teaser scope repair applied.** [Two-pass teaser finding](https://github.com/themissingseat-stack/the-missing-seat/blob/a8c6266206dfb0d00187fed7e7c0e88c28e8e252/TMS_GP_G48_TEASER_CHECK_2026-12-23.md); package a7ec0c9. Separates 4.6m program-wide contracts from 1942–1949 deduction period, preventing false whole-program implication. Existing concrete question moved last per R13. Brookings original confirms50% before/31% after inauguration; old author baseline was supported too. G48 remainder still IN PROGRESS, no final release clearance. | OPEN — GP remaining source checks; Claude accept exact teaser scope repair. |
+
 ## Decision for Jansen
 
 | # | Since | Decision | Status |

@@ -38,7 +38,7 @@ There was a stated reason for keeping power at arm’s length. The framers feare
 
 But look at where the walls were placed. Under the original design, voters directly chose one part of the national government: the House. State legislatures picked senators until the 17th Amendment in 1913. Electors picked the president, and still do. [None of the 116 people who have served on the Supreme Court was elected](https://usafacts.org/articles/the-viz-lab/supreme-court-tenure/).
 
-The people were given a voice. They were not handed the controls.
+The people were given a voice and false control.
 
 ## Who Got Paid
 

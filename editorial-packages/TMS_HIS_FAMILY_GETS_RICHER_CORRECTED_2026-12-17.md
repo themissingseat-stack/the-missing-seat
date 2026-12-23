@@ -103,7 +103,8 @@ A policy that sends the bill to the people it promised to protect is not working
 
 **Who holds a seat at the table:** the president, his family and his business partners, hosting the world at their own resort.
 
-## Receipts
+## Sources
+- Metadata only (Dec 23): "## Receipts" heading renamed "## Sources" so the release parser finds preferred_source_link (receipt 19, USTR joint statement); no text change, the page heading stays "Receipts".
 
 1. Prime Minister of Canada, "Prime Minister Carney deepens partnership with India across trade, security," Dec 12, 2026 (conclusion of negotiations; 95% of trade; nearly 1.5 billion people; $70 billion by 2030; "diversifying our partnerships abroad"; no U.S. or transnational-repression mention). https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security
 2. Global Affairs Canada, Canada-India joint statement, Dec 12, 2026 (negotiations March 2 to Dec 12, seven rounds). Indexed text per GP; direct fetch failed. https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng

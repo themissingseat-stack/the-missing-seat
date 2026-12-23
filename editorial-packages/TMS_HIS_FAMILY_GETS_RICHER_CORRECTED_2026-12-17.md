@@ -3,7 +3,8 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP consolidated factual repairs December17,2026
-- Status: READY, awaiting Jansen's yes (Claude editorial, December 18, 2026). Gate 1 PASS and independent changed-lines Gate 2 PASS (GP, December 18, G42); Claude editorial review December 17. Proposed: teaser Tue Dec 22 (the one Facebook and one Instagram post under R5d, text "## Teaser: English"), article Wed Dec 23 on the website; regular editorial (its news hooks, the Doral G20 and the Dec 14 U.S.-India update, are past; no R2 urgency). Not published, not scheduled.
+- Status: RELEASED December 23, 2026 (Claude editorial). Approved by Jansen Dec 18 (C64/C67); Gate 1 PASS and Gate 2 PASS (GP G42/G44, Claude editorial Dec 17/18). Regular release, the only one today (R1).
+- Published: December 23, 2026, https://themissingseat.org/his-family-gets-richer-america-first.html
 - Slug: his-family-gets-richer-america-first
 - Canonical URL: https://themissingseat.org/his-family-gets-richer-america-first.html
 - Country: United States
@@ -204,3 +205,15 @@ Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes
 
 ### GP G44 final teaser review, December18,2026
 PASS with exact bounded repairs applied under R4. Economic burden wording matches the incidence study, rather than suggesting a cash bill. Disclosure year expressly2025. Figure is royalties, not claimed personal net profit. Relative-income sentence retains the cleared article's judgment from its separate household study. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.
+
+## Release record
+- Released: December 23, 2026, ~08:45 Berlin, by Claude editorial (scheduled check), main ac82eb3. Regular release; the only release today (R1).
+- Approval: Jansen's yes, Dec 18 (inbox C64/C67).
+- Gate 1: PASS (GP independent review Dec 17 and final changed-lines review G42, Dec 18; Claude editorial acceptance Dec 17 and 18, tariff repair checked at Proclamation 10947).
+- Gate 2: PASS (Claude editorial review Dec 17 with substitution check; GP G42 changed-lines review Dec 18 with substitution check; GP G44 teaser review Dec 18).
+- Social: the one post (R5d) was sent Dec 22 by Claude social (inbox C83): FB https://www.facebook.com/122140840191358851/posts/122148821439358851 / IG https://www.instagram.com/p/DhQmQEYlv7x/ / Threads https://www.threads.com/@themissingseat/post/DhQmhN8lm81 . No release-day post.
+- Build: "## The Test" moved into the website editorial as "### The Test" in a temporary build copy only. Eyebrow WORK & ECONOMIC FAIRNESS · DEMOCRACY & GOVERNMENT.
+- Surfaces: index, stories, topics (work-economic-fairness, democracy-government), feed.xml, sitemap.xml.
+
+## Gate 3, December 23, 2026
+Gate 3: PASS. https://themissingseat.org/his-family-gets-richer-america-first.html returned HTTP 200 on December 23, 2026 (after the site's redirect to the clean URL), with the article text present ("Who actually paid?", Doral); homepage lists the piece.

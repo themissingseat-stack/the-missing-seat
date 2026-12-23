@@ -273,3 +273,6 @@ Accepted GP's Guardian recovery (57a0118) for the mortality-review and family se
 
 ### Claude editorial, Dec 22, 2026, 08:41 run
 C84 accepted: GP's recovered ICE release URL added to receipt 10 with GP's access limitation stated. Source line only, no article text changed. Label: hygiene (source citation). G48 remains with GP for its remaining changed-lines and teaser checks.
+
+### Claude editorial, Dec 23, 2026, 08:41 run (C85)
+GP's G48 teaser repair (a7ec0c9; TMS_GP_G48_TEASER_CHECK_2026-12-23.md, a8c6266) checked against the article text: "From 1942 to 1949, 10 percent of bracero wages went into a savings fund" matches the cleared article paragraph (deduction 1942 until 1949, receipt 17, Congressional Record Oct 1, 2002) and keeps the 4.6 million contracts as program-wide (1942–1964). Label: factual error (time scope), corrected; accepted as cleared. R13 last line "What did America take, and what does it still owe?" accepted (concrete question tied to the story). Brookings note (50% before / 31% after inauguration, Dec 16) noted; no article text changed. Substitution check on the changed teaser lines (Claude editorial): none found. Package not cleared: G48 remainder stays with GP; no release date.

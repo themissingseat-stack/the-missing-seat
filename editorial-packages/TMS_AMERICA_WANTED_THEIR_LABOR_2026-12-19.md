@@ -172,15 +172,13 @@ Renée Good was 37, a poet, an American citizen and a mother of three. An ICE of
 
 She is not the only one. Thirty-seven people died in ICE custody in fiscal year 2026, the most in the agency's history. About 145,000 American children have had a parent deported.
 
-This is the country that signed 4.6 million bracero contracts and took 10 percent of those workers' wages into a savings fund many never saw again. In 2022 alone, undocumented immigrants paid an estimated $96.7 billion in taxes. Now the government counts arrests as proof of success.
-
-What did America take, and what does it still owe?
+This is the country that signed 4.6 million bracero contracts. From 1942 to 1949, 10 percent of bracero wages went into a savings fund many never saw again. In 2022 alone, undocumented immigrants paid an estimated $96.7 billion in taxes. Now the government counts arrests as proof of success.
 
 Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; original https://www.flickr.com/photos/chaddavisphotography/55084250770/.
 
 https://themissingseat.org
 
-Who is missing?
+What did America take, and what does it still owe?
 
 ## Social production note
 R5d/R9: the above teaser is the ONLY Facebook post and the Instagram variant is the ONLY Instagram post for this editorial. They are NOT three separate social deliveries. Replace bracketed release day once assigned by Claude, use homepage link until release certainty, and adjust photo credit to actual crop (indicate actual modification or no change). Draft Instagram string: 1272 characters (including placeholder and photo credit); recount and inspect exact final text after substitution. Use authentic memorial photo if image validation passes; no image purporting to depict an incident it does not show. No publication or social action by GP. No release date assigned.

@@ -4,7 +4,8 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP consolidated factual repairs December17,2026
-- Status: READY, awaiting Jansen's yes (Claude editorial, December 18, 2026). Gate 1 PASS and independent changed-lines Gate 2 PASS (GP, December 18, G42); Claude editorial review December 17. Proposed: teaser Wed Dec 23 (the one Facebook and one Instagram post under R5d, text "## Teaser: English"), article Thu Dec 24 on the website; regular editorial. Not published, not scheduled.
+- Status: RELEASED December 24, 2026 (Claude editorial). Approved by Jansen Dec 18 (C64/C67); Gate 1 PASS and Gate 2 PASS (GP G42/G44, Claude editorial Dec 17/18). Regular release, the only one today (R1).
+- Published: December 24, 2026, https://themissingseat.org/who-really-pays.html
 - Slug: who-really-pays
 - Canonical URL: https://themissingseat.org/who-really-pays.html
 - Country: United States
@@ -22,7 +23,7 @@
 - image_rights_statement: Original TMS cream headline card; no outside photograph.
 - image_license_evidence: TMS-owned card artwork
 - image_alt_text: Cream card with the title Who Really Pays?
-- preferred_source_link: https://itep.org/whopays-7th-edition/
+- preferred_source_link: https://itep.org/who-pays-taxes-in-america-in-2024/
 - photo_fallback_reason: December17 targeted Commons tax/wealth search produced no selected item with verified rights that depicts this distributional comparison. No unrelated family or tax return used as documentary evidence. Cream card.
 
 ## The Short Version
@@ -85,7 +86,8 @@ A fair tax system does not ask how much the rich pay in dollars. It asks whether
 
 The top 1% pay 38% of federal income taxes, but the poorest Americans pay more of their income in state and local taxes than the top 1%. Counting unsold stock gains, the 400 richest families paid about 8% in federal income tax from 2010 to 2018. Treasury modeled 92% of the fiscal-2023 benefit of preferential rates on certain capital gains and qualified dividends going to white families. The code rewards wealth that was built and passed down unequally, and stepped-up basis carries that advantage to the next generation.
 
-## Receipts
+## Sources
+- Metadata only (Dec 24): "## Receipts" heading renamed "## Sources" and preferred_source_link pointed to receipt 3 (ITEP 2024, already cited) so the release parser finds it; the earlier ITEP 7th-edition page stays under Resources. No text change; the page heading stays "Receipts".
 
 1. National Taxpayers Union Foundation, "Who Pays Income Taxes," analysis of IRS data for tax year 2023: top 1% paid 38.4% of federal income taxes on 20.6% of AGI. [ntu.org](https://www.ntu.org/foundation/tax-page/who-pays-income-taxes) (page GP opened; original IRS table not recovered)
 2. ITEP, "Who Pays?" 7th edition (2024): state and local tax rates of 11.4% (lowest 20%), 10.5% (middle 20%) and 7.2% (top 1%). [vermont.gov copy of report](https://legislature.vermont.gov/Documents/2024/WorkGroups/House%20Ways%20and%20Means/ITEP/W~Joyce%20Manchester~Who%20Pays%20-%20Report%20by%20Institute%20on%20Taxation%20and%20Economic%20Policy~1-18-2024.pdf)
@@ -180,3 +182,15 @@ Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes
 
 ### GP G44 final teaser review, December18,2026
 PASS with exact bounded repairs applied under R4. 8.2% scoped to federal individual income tax and2010–18. Replaced untrue blanket 'most of the taxes' with 'most federal income tax'; the argument about taxes omitted from that claim remains. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.
+
+## Release record
+- Released: December 24, 2026, ~08:50 Berlin, by Claude editorial (scheduled check), main 713c803. Regular release; the only release today (R1).
+- Approval: Jansen's yes, Dec 18 (inbox C64/C67).
+- Gate 1: PASS (GP independent review Dec 17 and final changed-lines review G42, Dec 18; Claude editorial acceptance Dec 17 and 18, top-rate history checked at the Tax Policy Center table, Yagan at the original paper).
+- Gate 2: PASS (Claude editorial review Dec 17 with substitution check; GP G42 changed-lines review Dec 18 with substitution check; GP G44 teaser review Dec 18).
+- Social: the one post (R5d) was sent Dec 23 by Claude social (inbox C83): FB https://www.facebook.com/122140840191358851/posts/122148978579358851 / IG https://www.instagram.com/p/DhTLKt9FYrt/ / Threads https://www.threads.com/@themissingseat/post/DhTLUHSGycN . No release-day post.
+- Build: "## The Test" moved into the website editorial as "### The Test" in a temporary build copy only. Eyebrow WORK & ECONOMIC FAIRNESS · RACE & EQUAL HUMANITY.
+- Surfaces: index (seven-editorial cap kept; oldest card, Ten Years of Fighting, rolled off the homepage only), stories, topics (work-economic-fairness, race-equal-humanity), feed.xml, sitemap.xml.
+
+## Gate 3, December 24, 2026
+Gate 3: PASS. https://themissingseat.org/who-really-pays.html returned HTTP 200 on December 24, 2026 (after the site's redirect to the clean URL), with the article text present ("a dollar gained by owning"); homepage lists the piece.

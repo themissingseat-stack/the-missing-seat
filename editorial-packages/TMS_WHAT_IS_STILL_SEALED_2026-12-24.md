@@ -1,0 +1,124 @@
+# One Hundred People Testified About Moore's Ford. No One Can Read What They Said.
+
+## Status
+
+- Author: Claude (Jansen's drafting chat), Dec 24, 2026. Idea I21 ("What Is Still Sealed?"), built into a full package at Jansen's instruction ("Make them all Editorials").
+- Status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. Claude wrote it, so GP runs Gate 1, Gate 2 and the substitution check; Claude editorial does the second review. Not published, queued or committed. This chat cannot write to the repo.
+- Timing: SECOND PIECE in the Cold Case series. Run after "Congress Saved the Board That Opens the Lynching Files" (Dec 22 package). The Board's authority ends Jan 8, 2027 unless the President signs the extension, so this piece loses value after that date. If the bill is signed first, use the "IF SIGNED" ending noted in the Editorial.
+- Theme: Justice and Accountability. Seat: Families of victims whose case files exist but cannot be opened.
+- Overlap check for GP: Cold Case Board package; "Who Gets a Name?"; "If Time Can't Erase a Student Loan" (uses Moore's Ford in one sentence; this piece goes deeper).
+
+## The Short Version
+
+What it says: In 1946 a white mob killed two Black couples at Moore's Ford Bridge in Georgia. A federal grand jury heard from about 100 witnesses and indicted no one. The transcripts are still sealed, and in November 2026 the government again withheld thousands of pages of grand jury material in eight of ten cases.
+
+Who it affects: The descendants of Roger and Dorothy Malcom and George and Mae Murray Dorsey, and every family whose case sits behind a grand jury seal.
+
+What you can do: Ask your senators and the White House to extend the Cold Case Board, and ask the Attorney General to petition the courts the Board has asked about.
+
+## Editorial
+
+On July 25, 1946, a white mob stopped a car at Moore's Ford Bridge in Walton County, Georgia. They took Roger Malcom and Dorothy Malcom, George Dorsey and Mae Murray Dorsey, and shot them. [1][2]
+
+The FBI interviewed more than 2,000 people. About 100 testified before a federal grand jury. Not one indictment came out of it. [3]
+
+What those witnesses said is still hidden. The transcripts sit with the National Archives, under the seal that covers all grand jury testimony. [4]
+
+A historian tried to open them. Anthony Pitch located the transcripts and sued in federal court in 2014. [4][5] A district judge allowed release. The Eleventh Circuit, sitting as a full court, ruled 8 to 4 in 2020 that the records stay sealed, finding that history is not one of the exceptions in the grand jury secrecy rule. [5][6] The case was not taken up further by the Supreme Court. [4]
+
+Congress tried a second route. In 2018 it created the Civil Rights Cold Case Records Review Board to release government records on racial violence from 1940 to 1979. [7] The Board has done real work. In November 2026 it released 23,780 pages across ten cases, the largest release in its history. Nearly 10,000 of those pages concern Moore's Ford. [8]
+
+But 3,748 pages, in eight of the ten cases, were withheld in full because they contain federal grand jury information. [9]
+
+The Board has asked the Attorney General to go to court and seek unsealing in seven of the cases, Moore's Ford among them. [9] Only the Attorney General can make that petition. The Board cannot. Federal Register notices from this year show the Board making the same request in other cases. [10]
+
+Courts do open grand jury records when the government asks. In December 2025, federal judges in Florida and New York granted Justice Department requests to unseal grand jury transcripts from the Jeffrey Epstein investigations. [11] Rule 6(e) did not stop those orders, because the request came from the government, and the public interest was judged to outweigh secrecy.
+
+Moore's Ford never had that request. And the Board that is supposed to make it ends on January 8, 2027, unless the President signs the extension. [8][12]
+
+The FBI and the Georgia Bureau of Investigation closed their investigation in late 2017. [9] No one was prosecuted. The witnesses are almost certainly dead. The question left is what they told the grand jury, and whether the descendants are allowed to know.
+
+Some secrecy rules protect the living. A witness who fears retaliation, an innocent person named in testimony. Those reasons fade after eighty years. The Dorsey and Malcom families have waited since 1946. [1]
+
+The release in November showed the system works when it is asked. Who asks is the Attorney General.
+
+*IF SIGNED before release: replace the last two paragraphs of this section with: "The President has signed the extension. The Board now runs to 2030, with an option for 2031. That gives the Attorney General time to file. The petition has to be filed. No one has to wait for another anniversary."*
+
+## The Test
+
+If a grand jury heard from a hundred people about the murder of four, whose interest does eighty years of silence serve?
+
+## Pull Up A Chair
+
+1. Ask your senators and the White House to extend the Civil Rights Cold Case Records Review Board before January 8. GP: confirm signing status first.
+2. Write to the Attorney General and ask the Department of Justice to petition the courts to unseal the grand jury records the Board has identified, starting with Moore's Ford. GP: confirm the contact route and the Board's request.
+3. Read what has been released. The Board's site is coldcaserecords.gov, and GBI and FBI files on Moore's Ford are part of the November release. GP: confirm site and case summaries.
+4. If you live in Monroe or Walton County, ask your county commission or local library to host the released documents for public reading.
+
+## Seat Summary
+
+Who is missing: Roger and Dorothy Malcom; George and Mae Murray Dorsey; the witnesses who testified and were never named in public.
+
+What they're owed: The record of what was said about their killing.
+
+## Sources and Receipts
+
+All SNIPPET unless marked. GP to open each.
+
+1. BET, appeals court ruling on Moore's Ford records (victims and date; SNIPPET): https://www.bet.com/article/ayshnw/court-grand-jury-records-from-1946-lynching-to-stay-sealed
+2. WSB-TV, Moore's Ford release (July 25, 1946; victims' names; SNIPPET): https://www.wsbtv.com/news/local/walton-county/us-government-unseals-nearly-10000-pages-records-moores-ford-bridge-lynching-investigation/Q267VAZYOJHHNNZMOWQGTUKSYM/
+3. NPR, Oct 25, 2019, on FBI interviews of over 2,000 people and about 100 grand jury witnesses with no indictment (SNIPPET): https://www.npr.org/2019/10/25/773532423/appeals-court-set-to-weigh-in-on-request-to-access-testimony-from-lynching-cold-
+4. AJC opinion, Sept 2026: transcripts held by the National Archives; Pitch suit; Supreme Court declined (via WebFetch summary; the page itself did not give the 2020 date): https://www.ajc.com/opinion/2026/09/opinion-80-years-after-moores-ford-grand-jury-transcripts-must-be-released/
+5. AJC, court weighs release, and Wikipedia summary of Pitch's suit (SNIPPET): https://www.ajc.com/news/sides-argue-over-release-secret-transcripts-lynching-case/90oOUyl3ZmFxgEbNCe3VyN/ and https://en.wikipedia.org/wiki/Moore's_Ford_lynchings
+6. Eleventh Circuit en banc opinion, No. 17-15016, March 27, 2020 (SNIPPET; vote 8-4 from AJC): https://media.ca11.uscourts.gov/opinions/pub/files/201715016.enb.pdf and https://www.ajc.com/news/local/court-transcripts-lynching-investigation-must-remain-secret/0LMevsOyVLZGJA3dcoo2fI/
+7. Civil Rights Cold Case Records Collection Act of 2018, Pub. L. 115-426 (as cited in Federal Register notices; SNIPPET): https://public-inspection.federalregister.gov/2025-21342.pdf
+8. GPB, Board announces largest release, 23,780 pages, 10 cases, nearly 10,000 on Moore's Ford (SNIPPET): https://www.gpb.org/node/1571276
+9. WSB-TV (fetched summary): 3,748 pages withheld in eight of ten cases; Board asked the Attorney General to petition for seven cases; investigation closed late 2017; January 2027 shutdown. The headline says "nearly 10,000 pages"; the body says 23,780 (the larger number covers all ten cases). The page names the Attorney General with a misspelling; this draft does not name him.
+10. Federal Register, Board notices of Sept 11, 2026 (2026-18579) and others on requests to the Attorney General to petition courts: https://www.federalregister.gov/documents/2026/09/11/2026-18579/notice-of-formal-determination-on-records-release
+11. AP via PBS and others, Dec 2025, judges grant requests to unseal Epstein grand jury transcripts (SNIPPET): https://www.pbs.org/newshour/nation/judge-orders-release-of-grand-jury-transcripts-from-abandoned-epstein-investigation-in-florida
+12. Cold Case Board package of Dec 22, 2026 (status line and sources 12 and 13 there).
+
+## Social copy (draft)
+
+Facebook:
+In 1946, a white mob killed two Black couples at Moore's Ford Bridge in Georgia. The FBI interviewed more than 2,000 people. About 100 testified before a federal grand jury. No one was indicted.
+
+What those witnesses said is still sealed.
+
+In November the government released 23,780 pages in ten cases. It held back 3,748 more, in eight of those cases, because they contain grand jury material.
+
+The board that is asking the Attorney General to go to court ends on January 8 unless the President signs its extension.
+
+The Dorsey and Malcom families have waited since 1946.
+
+Full piece on themissingseat.org.
+
+Who is missing?
+
+Instagram (trimmed):
+1946: two Black couples killed at Moore's Ford. About 100 people testified to a federal grand jury. No one was charged.
+
+Eighty years later, the testimony is still sealed.
+
+The board asking to open it ends January 8.
+
+Full piece on themissingseat.org.
+
+Who is missing?
+
+## Review record: C-claude-SEALED-01 (drafting record, not a review)
+
+Choices:
+- Kept the grand jury date out of the text: sources disagree (Wikipedia says the grand jury was charged Dec 2, 1946; an AJC summary says 1947). GP to resolve before any date appears.
+- Used the Epstein unsealings only as a factual example of a government request, with no comment on that case.
+- Did not name the Attorney General because the one source that names him misspells the name.
+- The "Pitch died 2019" detail from the AJC summary is not in the draft; it conflicts with a 2020 ruling in his case unless a successor continued it. GP to check.
+
+Open for GP (Gate 1):
+1. Open the Eleventh Circuit opinion: date, vote, and the holding on a "historical significance" exception.
+2. Confirm the Supreme Court denied review, and the date.
+3. Confirm 23,780 pages, ten cases, 3,748 pages withheld in eight cases, and the seven-case request. Find the Board's own release.
+4. Confirm that only the Attorney General can petition under the 2018 Act, and what the Board has requested for Moore's Ford specifically.
+5. Confirm the "about 100 witnesses" and "over 2,000 interviewed" figures with a primary source.
+6. Signing status of the extension (see Dec 22 package).
+7. The sentence that Rule 6(e) "did not stop" the Epstein orders and why: confirm the court's reasoning (the orders followed Justice Department motions) or cut the sentence.

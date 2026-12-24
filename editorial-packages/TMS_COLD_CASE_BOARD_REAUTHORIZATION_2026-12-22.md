@@ -1,0 +1,117 @@
+# Congress Saved the Board That Opens the Lynching Files. The President Has Not Signed Yet.
+
+## Status
+
+- Author: Claude (Jansen's drafting chat), Dec 22, 2026. Trigger: Jansen's link (Yahoo, Dec 18, 2026).
+- Status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
+- Current story with a hard date: the Board's authority ends Jan 8, 2027 unless the bill is signed. R2 applies; editorial thread decides timing.
+- BEFORE ANY USE: GP must check whether the President has signed it. As of Dec 24, 23:45 (Paris) my searches found no report of a signing. VERIFIED BY SEARCH RESULTS: the House passed the bill on Dec 14, 2026 and sent it to the President; the Board's authority ends Jan 8, 2027 [12][13]. UNVERIFIED LINE FOUND IN THIS FILE (it was not written by this chat in this session, and I could not confirm it): "bill is S. 1510 (companion H.R. 3087, Rep. Watson Coleman); Senate passed it by unanimous consent Dec 15, 2025; the House passed it by voice vote Dec 14, 2026; the enrolled bill is dated Dec 17, 2026 (govinfo)." GP: treat the voice vote, the Senate date and the enrolled date as unverified until checked on Congress.gov and govinfo. The presentment date was not found.
+- UPDATE Dec 25: GP's Dec 24 intake (TMS_GP_HANDOFF_PRIORITY_CHECK_2026-12-24.md on PR #82) verified from the House Calendar and GovInfo: Senate passed S. 1510 by unanimous consent Dec 15, 2025; House passed it under suspension Dec 14, 2026; enrolled Dec 17; presented to the President Dec 18. The tenth day after presentment, Sundays excepted, is Dec 30. Voice-vote wording is not established. No signing or veto confirmed as of Dec 24. GP's proposed status paragraph and safer headline are in that file. Rewrite the headline and "What happens next" on the release date.
+- Timing mechanics to verify (from my memory of the Constitution, not checked): a bill becomes law without signature 10 days after presentment, Sundays excepted, unless Congress has adjourned, in which case it can die by pocket veto. GP/editorial: find the presentment date and compute the date; confirm the adjournment rule. Rewrite the headline and the "What happens next" paragraph to match the status on the day of release.
+- Overlap: Cold Case Board Watch (Jansen's project area) and idea I11 ("If time can't erase a student loan, why does it erase a lynching?"). Check the repo for prior Moore's Ford or Board pieces. Link, do not repeat.
+- Theme: Justice and Accountability. Seat: Families of the victims of unsolved civil-rights-era killings.
+
+## The Short Version
+
+What happened: Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act and sent it to President Trump. It extends the Board that releases federal records on unsolved civil rights killings.
+
+Why it matters: The Board's authority was set to end in January 2027. Its largest release came in November, on the 1946 Moore's Ford Bridge lynching, and hundreds of cases are still waiting.
+
+What you can do: Ask the White House to sign it, and read the records the Board has already released.
+
+## Editorial
+
+Some victims are remembered by name for decades. Others wait for a file number.
+
+Researchers who matched news coverage against the FBI's missing-persons data found that missing Black people were less likely to be covered at all, and got less coverage when they were covered. [10] The silence is older than any news cycle. The federal Cold Case Board has opened files on 76 crimes since it began. [11]
+
+On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. More than 100 people testified before a grand jury. No one was charged. [1] The FBI and the Georgia Bureau of Investigation closed the case in 2017. [1]
+
+In November 2026, 80 years later, the public could finally read part of the file. The Civil Rights Cold Case Records Review Board announced its largest release ever: 23,780 pages on 10 cases, nearly 10,000 of them about Moore's Ford. [2] Some files remain redacted or withheld. [1]
+
+That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says it has released records from nearly 80 cases, and records from hundreds of others are still waiting for review. [3]
+
+Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill extends the Board through 2030, with an option for one more year. [1] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The Senate text also bars one privacy exemption for records dated on or before January 1, 1990. [7]
+
+This is a model for how it can work. The original law was signed by Trump in 2019. [8] The 2022 extension was written by the same two senators. [6] A board made up of four private citizens has done the work. [9]
+
+What remains is a signature. The House passed the bill on Dec 14, and it went to the President. [12] The Board's authority ends on Jan 8, 2027, unless it is renewed. [12] The House bill was led by Rep. Bonnie Watson Coleman with Reps. Brian Fitzpatrick and Mike Lawler, and it extends the Board for four years. [13]
+
+[UPDATE ON RELEASE DAY: replace this paragraph with the signing status and the date. Do not publish this paragraph if the bill has been signed, vetoed or has become law without a signature.]
+
+Eighty years is long enough to wait for a file.
+
+## The Test
+
+If your grandparents had been killed and no one was ever charged, would you want the files open, or would you accept that time has passed?
+
+## Pull Up A Chair
+
+1. Call the White House comment line and ask the President to sign the Civil Rights Cold Case Records Collection Reauthorization Act. GP to verify the number and hours.
+2. Thank your Senators and Representative if they voted for it; ask them if not. GP to confirm the House vote count (Dec 14) and the Senate passage date.
+3. Read the released records on the National Archives Civil Rights Cold Case Records Portal. GP to confirm the portal address (crcca.archives.gov in the Board's FY25 report).
+4. If a family member was a victim of a civil-rights-era killing, tell the Board. GP to verify how to submit information (info@coldcaserecords.gov appears in Federal Register notices).
+
+## Seat Summary
+
+Who is missing: The Dorsey and Malcom families, and the families in hundreds of cases still waiting.
+
+What they're owed: The records, and the time for the Board to finish.
+
+## Sources and Receipts
+
+Status key: OPENED = read this run via stored-copy summary. SNIPPET = search result only.
+
+1. Yahoo News, Dec 18, 2026, "civil rights cold case bill" (bill passed, sent to Trump; Ossoff/Cruz; extension through 2030 with option for 2031; Moore's Ford facts): https://www.yahoo.com/news/us/articles/civil-rights-cold-case-bill-185552296.html (OPENED, stored copy)
+2. GPB: largest release in Board history, 23,780 pages, 10 cases, nearly 10,000 on Moore's Ford: https://www.gpb.org/node/1571276 (SNIPPET)
+3. TheGrio, Dec 14, 2026: shutdown scheduled Jan 8; nearly 80 cases, hundreds waiting; release on Nov 19: https://thegrio.com/2026/12/14/civil-rights-cases-review-board-shutdown/ (SNIPPET)
+4. WSB-TV (quoting the Justice Department notice, "January 2027 shutdown"): https://www.wsbtv.com/news/local/walton-county/us-government-unseals-nearly-10000-pages-records-moores-ford-bridge-lynching-investigation/Q267VAZYOJHHNNZMOWQGTUKSYM/ (SNIPPET)
+5. Cruz press release, Senate unanimous passage: https://www.cruz.senate.gov/newsroom/press-releases/senate-unanimously-passes-sens-cruz-ossoff-bill-to-extend-civil-rights-cold-case-review-board-term (SNIPPET)
+6. Ossoff press releases (2022 law; introduction; Senate passage): https://www.ossoff.senate.gov/es/press-releases/watch-sen-ossoffs-bipartisan-bill-to-help-solve-civil-rights-cold-cases-passes-u-s-senate (SNIPPET)
+7. S. 1510 (119th Congress), engrossed in Senate: https://www.congress.gov/119/bills/s1510/BILLS-119s1510es.pdf (SNIPPET). GP: read the text; the "privacy exemption" sentence summarizes section 2(d) (no application of 5 U.S.C. 552(b)(6) to records on or before Jan 1, 1990).
+8. Cruz press release, Jan 2019, 2018 Act signed; Courthouse News: https://www.cruz.senate.gov/newsroom/press-releases/2019/01/09/sens-cruz-jones-announce-civil-rights-cold-case-records-collection-act-is-signed-into-law ; https://www.courthousenews.com/civil-rights-cold-case-bill-drafted-by-high-schoolers-becomes-law/ (SNIPPET)
+9. Board blog, May 13, 2026 (four-member panel of private citizens): https://www.coldcaserecords.gov/content/blog/2026-05-13-lynchings-abductions-and-fatal-shootings-among-latest-records-released-by-civil-rights-cold-case-records-review-board (SNIPPET)
+
+10. Sommers, "Missing White Woman Syndrome: An Empirical Analysis of Race and Gender Disparities in Online News Coverage of Missing Persons," J. Crim. L. & Criminology 106(2): https://scholarlycommons.law.northwestern.edu/jclc/vol106/iss2/4/ (SNIPPET, abstract). GP: confirm the finding as phrased; the study covers four online outlets in 2013 and a missing-persons sample, not cold cases.
+11. WHRO/NPR, Dec 9, 2026 ("76 crimes the review board has investigated since its inception"): https://whro.org/2026-12-09/a-group-that-reviews-civil-rights-era-cold-cases-could-be-shut-down (SNIPPET). Note: the draft says "opened files on 76 crimes"; GP to align wording with the source.
+12. Black America Web, Dec 16, 2026 ("House passed the bipartisan reauthorization legislation on December 14"; shutdown Jan 8, 2027): https://blackamericaweb.com/2026/12/16/trump-delays-renewal-of-civil-rights-cold-case-review-board/ (SNIPPET). The headline word "delays" is the outlet's framing; the snippet shows only that the bill awaits his signature.
+13. Rep. Watson Coleman press release (House passage; four-year extension; co-leads Fitzpatrick and Lawler): https://watsoncoleman.house.gov/newsroom/press-releases/rep-watson-colemans-civil-rights-cold-case-records-collection-reauthorization-act-passes-the-house-and-heads-to-the-presidents-desk ; Cruz/Ossoff release on House passage: https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-ossoff-bipartisan-bill-to-reauthorize-civil-rights-cold-case-records-review-board-heads-to-presidents-desk (SNIPPET)
+- Signing status as of Dec 24: no report of a signing found (only the 2019 signing of the original Act). GP to check Congress.gov for presentment date, action and any signing statement.
+- Bill numbers: the Senate bill is S. 1510 and a House companion is H.R. 3087 (both introduced April 29, 2025). GP to confirm which bill was passed and presented.
+- The new opening paragraph links two different things (missing-persons coverage and old civil rights killings). The sentence "The silence is older than any news cycle" is TMS interpretation; GP or editorial to keep, soften or cut.
+
+## Social copy (draft; rewrite after GP checks signing status)
+
+Facebook:
+In 1946, a white mob in Monroe, Georgia, killed two Black couples. More than 100 people testified before a grand jury. No one was charged.
+
+This November, 80 years later, the government released nearly 10,000 pages of records on the case. The board that did it was set to shut down in January.
+
+Congress has now passed a bill, sponsored by Senators Ossoff and Cruz, to keep it open through 2030. It is on the President's desk.
+
+Hundreds of cases are still waiting.
+
+Full piece on themissingseat.org.
+
+Who is missing?
+
+Instagram (trimmed):
+80 years later, the files on the Moore's Ford lynching are finally public. The board that released them was set to shut down in January.
+
+Congress passed a bill to keep it open through 2030. It is on the President's desk.
+
+Hundreds of cases are still waiting.
+
+Who is missing?
+
+## Review record: C-claude-COLDCASE-01 (drafting record, not a review)
+
+Open for GP (Gate 1):
+1. Signing status and date; bill number; House vote and sponsors; whether the Board's end date is Jan 8 or "early January" (TheGrio says Jan 8).
+2. Confirm "through 2030 with option for 2031" against the enrolled text; the Ossoff introduction release says 2031, the Cruz release says four years.
+3. Confirm the victims' names (George Dorsey, Mae Murray Dorsey, Roger Malcom, Dorothy Malcom): the Yahoo summary wrote "Georgia W." for George; verify.
+4. Confirm 23,780 pages / 10 cases (GPB snippet) and "nearly 80 cases" (TheGrio).
+5. Confirm the 2017 FBI/GBI closing and 2019 appeals ruling.
+6. Verify "bars one privacy exemption" wording against S. 1510 section 2(d).
+
+Open for editorial: whether "Eighty years is long enough to wait for a file" is acceptable as a closer; the Test line.

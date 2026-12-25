@@ -25,11 +25,11 @@ Some victims are remembered by name for decades. Others wait for a file number.
 
 In a study of four online news outlets, researchers found that missing Black people were less likely to be covered at all and got less coverage when they were covered. [10] The silence is older than any news cycle.
 
-On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. More than 100 people testified before a grand jury. No one was charged. [1] The FBI and the Georgia Bureau of Investigation closed the case in 2017. [1]
+On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. A grand jury heard testimony. No one was charged. [1] The FBI and the Georgia Bureau of Investigation closed the case in 2017. [1]
 
 In November 2026, 80 years later, the public could finally read part of the file. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
 
-That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says it has released records from nearly 80 cases, and records from hundreds of others are still waiting for review. [3]
+That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says hundreds of unresolved civil rights cases are still waiting for review. [14]
 
 Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill extends the Board through 2030, with an option for one more year. [1] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The enrolled bill also bars the use of one federal privacy exemption for covered records created on or before January 1, 1990. [15]
 
@@ -80,29 +80,13 @@ Status key: OPENED = read this run via stored-copy summary. SNIPPET = search res
 - Bill numbers: the Senate bill is S. 1510 and a House companion is H.R. 3087 (both introduced April 29, 2025). GP to confirm which bill was passed and presented.
 - The new opening paragraph links two different things (missing-persons coverage and old civil rights killings). The sentence "The silence is older than any news cycle" is TMS interpretation; GP or editorial to keep, soften or cut.
 
-## Social copy (draft; rewrite after GP checks signing status)
+## Teaser: English
 
-Facebook:
-In 1946, a white mob in Monroe, Georgia, killed two Black couples. More than 100 people testified before a grand jury. No one was charged.
+In 1946, George and Mae Murray Dorsey and Roger and Dorothy Malcom were killed by a white mob near Monroe, Georgia. Eighty years later, almost 10,000 pages about Moore’s Ford were included in the federal Cold Case Board’s largest batch of disclosure decisions. Some grand jury records are still sealed, and hundreds of cases are still waiting for review.
 
-This November, 80 years later, the government released nearly 10,000 pages of records on the case. The board that did it was set to shut down in January.
+https://themissingseat.org
 
-Congress has now passed a bill, sponsored by Senators Ossoff and Cruz, to keep it open through 2030. It is on the President's desk.
-
-Hundreds of cases are still waiting.
-
-Full piece on themissingseat.org.
-
-Who is missing?
-
-Instagram (trimmed):
-80 years later, the files on the Moore's Ford lynching are finally public. The board that released them was set to shut down in January.
-
-Congress passed a bill to keep it open through 2030. It is on the President's desk.
-
-Hundreds of cases are still waiting.
-
-Who is missing?
+Which records has the government agreed to open, and which are families still waiting to read?
 
 ## Review record: C-claude-COLDCASE-01 (drafting record, not a review)
 

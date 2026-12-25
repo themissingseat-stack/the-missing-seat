@@ -1,4 +1,4 @@
-# Congress Saved the Board That Opens the Lynching Files. The President Has Not Signed Yet.
+# Congress Passed the Cold Case Board Extension. What Happens Next?
 
 ## Status
 
@@ -13,7 +13,7 @@
 
 ## The Short Version
 
-What happened: Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act and sent it to President Trump. It extends the Board that releases federal records on unsolved civil rights killings.
+What happened: Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act and sent it to President Trump. It would extend the Board that releases federal records on civil rights cases.
 
 Why it matters: The Board's authority was set to end in January 2027. Its largest release came in November, on the 1946 Moore's Ford Bridge lynching, and hundreds of cases are still waiting.
 
@@ -23,19 +23,19 @@ What you can do: Ask the White House to sign it, and read the records the Board 
 
 Some victims are remembered by name for decades. Others wait for a file number.
 
-Researchers who matched news coverage against the FBI's missing-persons data found that missing Black people were less likely to be covered at all, and got less coverage when they were covered. [10] The silence is older than any news cycle. The federal Cold Case Board has opened files on 76 crimes since it began. [11]
+In a study of four online news outlets, researchers found that missing Black people were less likely to be covered at all and got less coverage when they were covered. [10] The silence is older than any news cycle.
 
 On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. More than 100 people testified before a grand jury. No one was charged. [1] The FBI and the Georgia Bureau of Investigation closed the case in 2017. [1]
 
-In November 2026, 80 years later, the public could finally read part of the file. The Civil Rights Cold Case Records Review Board announced its largest release ever: 23,780 pages on 10 cases, nearly 10,000 of them about Moore's Ford. [2] Some files remain redacted or withheld. [1]
+In November 2026, 80 years later, the public could finally read part of the file. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
 
 That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says it has released records from nearly 80 cases, and records from hundreds of others are still waiting for review. [3]
 
-Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill extends the Board through 2030, with an option for one more year. [1] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The Senate text also bars one privacy exemption for records dated on or before January 1, 1990. [7]
+Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill extends the Board through 2030, with an option for one more year. [1] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The enrolled bill also bars the use of one federal privacy exemption for covered records created on or before January 1, 1990. [15]
 
 This is a model for how it can work. The original law was signed by Trump in 2019. [8] The 2022 extension was written by the same two senators. [6] A board made up of four private citizens has done the work. [9]
 
-What remains is a signature. The House passed the bill on Dec 14, and it went to the President. [12] The Board's authority ends on Jan 8, 2027, unless it is renewed. [12] The House bill was led by Rep. Bonnie Watson Coleman with Reps. Brian Fitzpatrick and Mike Lawler, and it extends the Board for four years. [13]
+The House passed S. 1510 under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16] As of December 25, a signature or veto had not been confirmed. The tenth day after presentment, excluding Sundays, is December 30. A bill can become law without a signature if that period expires and Congress has not adjourned in a way that prevents its return. The Board's authority ends on January 8, 2027, unless the law extends it. [14]
 
 [UPDATE ON RELEASE DAY: replace this paragraph with the signing status and the date. Do not publish this paragraph if the bill has been signed, vetoed or has become law without a signature.]
 
@@ -115,3 +115,11 @@ Open for GP (Gate 1):
 6. Verify "bars one privacy exemption" wording against S. 1510 section 2(d).
 
 Open for editorial: whether "Eighty years is long enough to wait for a file" is acceptable as a closer; the Test line.
+
+### GP December 25, 2026 — priority factual repairs
+
+B1–B3 corrections applied to the manuscript; social copy, reader actions, release-day status and editorial acceptance remain open. Source additions used above:
+
+14. [Board’s November 19 release and January 8 sunset](https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/)
+15. [S. 1510 as enrolled, §§2–3](https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/html/BILLS-119s1510enr.htm)
+16. [Dec 24 House Calendar, S. 1510](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/pdf/CCAL-119hcal-2026-12-24.pdf) and [House floor record](https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7063.htm)

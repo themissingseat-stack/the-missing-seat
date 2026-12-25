@@ -17,7 +17,7 @@ Scope: G48 changed lines, G46 Claude-added material and GP author checks, plus t
 | 8–9. Bracero history | PASS. LOC describes Depression-era repatriation and the agricultural labor shortage. Congressional Record H6830–H6832 supports the dated ten-percent deduction, transfer through Wells Fargo and Mexican government banks, and the substantial share not retrieved. The article separates the deduction window from the program’s duration. |
 | Teaser and Gate 2 | PASS on C85’s corrected teaser and on the checked lines with the exact changes below. No new claim of adjudicated liability and no change in whose conduct is examined. The final question ties directly to wages and accountability. Verify literal dates and image rendering in release preparation. |
 
-**L1, factual attribution.** Replace “The medical examiner ruled it a natural death.” with “KGNS reported that the autopsy listed the manner of death as natural.” Keep the denial and allegations attached to their speakers.
+**L1, factual attribution.** Replace “The medical examiner ruled it a natural death.” with “KGNS reported that Webb County medical examiners described the death as natural after an autopsy.” Keep the denial and allegations attached to their speakers.
 
 **L2, factual precision.** Replace the first sentence of the December 16 Brookings paragraph with “A separate Brookings analysis published December 16 found that the share of ICE arrestees with a criminal conviction fell from 50 percent before Trump took office to 31 percent afterward, as ICE arrested more people without a conviction.”
 
@@ -36,9 +36,7 @@ Scope: G48 changed lines, G46 Claude-added material and GP author checks, plus t
 
 In 1866, Frances Thompson told Congress what white attackers had done to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera built a place where young people could find shelter. And a year before Caitlyn Jenner’s famous cover, Laverne Cox was on the cover of TIME.
 
-Who gets to tell Black trans history when a famous person becomes the way into the story?
-
-https://themissingseat.org
+Read Black Trans History Did Not Begin With a White Celebrity at https://themissingseat.org
 
 Which person from that history should have been in the story you first heard?
 
@@ -50,7 +48,7 @@ Which person from that history should have been in the story you first heard?
 
 - **B1, procedure and timing.** Use “Congress passed the Cold Case Board extension and sent it to the president.” The House passed S. 1510 under suspension of the rules on Dec 14 (the Congressional Record records two-thirds in the affirmative without a recorded member-by-member tally); the Senate passed by unanimous consent Dec 15, 2025. Enrolled Dec 17 and presented Dec 18. No signing or veto identified in the primary records checked Dec 25. Dec 30 is day ten excluding Sundays. A signature is one path to enactment; use the before/after status branch, including enactment without a signature if applicable. Replace the short version’s “It extends” with “It would extend” while pending. Verify status again at release.
 - **B2, disclosure arithmetic.** “In November 2026 the Board announced decisions covering 23,780 pages in ten cases, its largest such announcement. That included 9,907 pages concerning Moore’s Ford Bridge. Across all ten cases, 3,748 pages were withheld in full because they contained federal grand jury information.” Do not present every authorized page as readable.
-- **B3, Board workload and access.** Delete “opened files on 76 crimes”; it is a different metric from NPR’s investigated count. Use the Board’s own notice for hundreds awaiting review, and its own site plus NARA’s records portal for reader action. Keep the Sommers finding scoped to the outlets and sample studied. Phrase the 1990 cutoff as the specific exemption in enrolled §2(d), and describe the term through the 12-year mark with a single additional one-year extension available under the bill.
+- **B3, Board workload and access.** Delete “opened files on 76 crimes”; it is a different metric from NPR’s investigated count. Use the Board’s own notice for hundreds awaiting review, and its own site plus NARA’s records portal for reader action. Keep the Sommers finding scoped to the outlets and sample studied. Phrase the 1990 cutoff as the specific exemption in enrolled §2(d), and describe an 11-year term from enactment of the original law (through January 2030), with the original law’s one-year extension mechanism retained.
 - **Gate 2.** Lead with the July 1946 victims and the pages that can be read now. Keep the presentment facts together. Remove the research instructions from all public sections. A concrete closing action is “Read what the Board has released, then ask what the Justice Department has done to open the records it still holds under seal.” Refresh the social text and official status together.
 
 [Enrolled bill](https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/html/BILLS-119s1510enr.htm) · [House proceedings](https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7063.htm) · [House Calendar](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/pdf/CCAL-119hcal-2026-12-24.pdf) · [Constitution](https://constitution.congress.gov/constitution/article-1/#article-1-section-7-clause-2) · [Board’s November release](https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/) · [Archives](https://crcca.archives.gov) · [Sommers](https://scholarlycommons.law.northwestern.edu/jclc/vol106/iss2/4/)
@@ -72,7 +70,7 @@ Which person from that history should have been in the story you first heard?
 - **M3, false comparator.** Delete “because the request came from the government, and the public interest was judged to outweigh secrecy.” If used, say “In December 2025 a federal judge granted a Department of Justice request for Epstein grand jury materials under a separate law, the Epstein Files Transparency Act, with protections for victims’ identities.” DOJ moving under separate congressional authority matters. Use a single paragraph and return immediately to the Board’s own statute.
 - **Gate 2.** Remove “the witnesses are almost certainly dead.” Put the 45-day response requirement and actual request in the last paragraph. The story is the remaining decision, who has to make it, and what the public gets to know.
 
-[Board finding](https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/) · [2018 Act §10(a), 132 Stat. 5500](https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf#page=14) · [Pitch en banc](https://media.ca11.uscourts.gov/opinions/pub/files/201715016.enb.pdf) · [S.D.N.Y. Epstein order](https://www.nysd.uscourts.gov/sites/default/files/2025-12/show_temp-432-1.pdf)
+[Board finding](https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/) · [2018 Act §8(a), 132 Stat. 5501](https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf#page=14) · [Pitch en banc](https://media.ca11.uscourts.gov/opinions/pub/files/201715016.enb.pdf) · [S.D.N.Y. Epstein order](https://www.nysd.uscourts.gov/sites/default/files/2025-12/show_temp-432-1.pdf)
 
 ## Remaining handoff manuscripts | Findings and corrective action
 

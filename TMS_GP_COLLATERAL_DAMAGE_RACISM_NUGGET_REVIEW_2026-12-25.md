@@ -21,7 +21,7 @@ The Other People Who Get Hurt Become the Alibi
 
 A rule comes down. It never mentions race. It hits Black people hardest, and it hits some white people too. Then someone points to the white person and says: see, it couldn't have been about you.
 
-In 1890, Mississippi wrote voting rules designed to shut out Black voters. In 1898, the U.S. Supreme Court let those rules stand. They "reach weak and vicious white men as well as weak and vicious black men," the Court said.
+In 1890, Mississippi wrote voting rules designed to shut out Black voters. The original list of disqualifying crimes included bigamy. Murder and rape were not. In 1898, the U.S. Supreme Court let those rules stand. They "reach weak and vicious white men as well as weak and vicious black men," the Court said.
 
 In 1985, Alabama defended its 1901 voting ban by arguing that it also targeted poor white people. This time the Supreme Court struck the rule down. By one expert's estimate, by January 1903 it had stripped the vote from about ten Black people for every white person.
 
@@ -45,3 +45,13 @@ When a rule applies to everybody, why did the people who wrote it choose that ru
 - [Fifth Circuit en banc, Harness](https://www.ca5.uscourts.gov/opinions/pub/19/19-60632-CV2.pdf), and [Supreme Court denial with Jackson dissent](https://www.supremecourt.gov/opinions/22pdf/22-412_e2am.pdf).
 - [Fifth Circuit en banc, Hopkins](https://www.ca5.uscourts.gov/opinions/pub/19/19-60662-CV1.pdf) and [Supreme Court docket 24-560](https://www.supremecourt.gov/docket/docketfiles/html/public/24-560.html).
 - [Mississippi Secretary of State, disenfranchising crimes and restoration](https://www.sos.ms.gov/content/documents/elections/2025%20Disenfranchising%20Crimes.pdf).
+
+## Follow-up from Jansen's added Mississippi paragraph
+
+**PASS on the added historical line.** The original 1890 §241 explicitly listed bigamy and omitted both murder and rape. The 1968 amendment added murder and rape. The copy places the contrast next to the original 1890 list so it cannot be read as a description of today's list. [Original §241, Mississippi Department of Archives and History](https://mshistorynow.mdah.ms.gov/issue/mississippi-constitution-of-1890-as-originally-adopted) and [Fifth Circuit, Harness](https://www.ca5.uscourts.gov/opinions/pub/19/19-60632-CV2.pdf).
+
+**Follow-up reporting leads, outside the caption:** Keep the organizing, lawsuits and legislative efforts for a longer piece. “Lost at every door” erases individual restorations and the 2023 panel victory, later reversed on rehearing. The 2024 House reform bill HB 1609 died in Senate committee on April 2. The reproduced March 7 roll call records 96–11, while AP reporting says 99–9. Use “passed the House” until an official journal resolves the discrepancy. [House-passed text](https://billstatus.ls.state.ms.us/documents/2024/html/HB/1600-1699/HB1609PS.htm), [recorded roll-call listing](https://legiscan.com/MS/rollcall/HB1609/id/1405445), [AP via Mississippi Free Press](https://www.mississippifreepress.org/efforts-to-curb-jim-crow-era-voting-restrictions-fail-in-mississippi-legislature/). The 2026 HB 413 died in House committee February 3, per the [official bill record](https://billstatus.lbo.ms.gov/sessions/2026/measures/HB/413).
+
+**Keep dates and denominators visible.** The Sentencing Project's 2024 estimate is 47,932 Mississippians disenfranchised after sentence completion and 68,731 across categories. The nearly 60% Black share cited by the Marshall Project is from a separate 2018 study of people disenfranchised through state convictions from 1994 to 2017, compared with about 36% of the state's adult population in the 2020 Census. The roughly 200 successful individual restorations is a reported approximate count, not a complete government registry. The Guardian had counted 185 by its January 2022 report. [Locked Out 2024](https://www.sentencingproject.org/reports/locked-out-2024-four-million-denied-voting-rights-due-to-a-felony-conviction/), [Marshall Project, March 2024](https://www.themarshallproject.org/2024/03/25/mississippi-voting-rights-ban-felony-conviction), [Guardian, January 2022](https://www.theguardian.com/us-news/2022/jan/08/us-1890-law-black-americans-voting).
+
+“Known isn't the same as noticed” is the proposed follow-up's editorial framing. No claim that every individual official knew the history. No review or approval of a full follow-up manuscript is implied.

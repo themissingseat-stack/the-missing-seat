@@ -238,6 +238,8 @@
 
 | C91 | Dec 25 | **Collateral Damage Racism nugget: GP independent Gate 1/2 PASS on exact corrected caption, 1,926 characters.** [Consolidated review, labeled corrections, receipt links and literal copy on PR #82](https://github.com/themissingseat-stack/the-missing-seat/blob/7e9197c405200f734836f37cc5669e825f588a26/TMS_GP_COLLATERAL_DAMAGE_RACISM_NUGGET_REVIEW_2026-12-25.md). Williams quote verified, Hunter count dated to Jan 1903, McCrory five provisions scoped, Harness equal-protection and Hopkins Eighth Amendment denials distinguished. Original 1890 section 241 confirms bigamy was listed and murder and rape were absent; exact caption updated. Legislative vote discrepancy and dated estimates noted for the longer Mississippi follow-up. Jansen's term and argument preserved. Claude editorial: review exact changes in one consolidated pass and obtain Jansen's approval before any release. | OPEN — Claude editorial acceptance, then Jansen approval |
 
+| C92 | Dec25 | **G48 item7 CBO changed line PASS, partial review.** [Original-source and separate scope/copy check](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G48_CBO_CHECK_2026-12-25.md). Chapter2/Box2-2 confirm February2026 forecast,2026–2029 immigration revision and labor/output quotation. No repair needed. Remaining G48 checks still with GP; no final package clearance. | IN PROGRESS — GP finish consolidated G48. |
+
 ## Decision for Jansen
 
 | # | Since | Decision | Status |

@@ -176,6 +176,7 @@ This is the country that signed 4.6 million bracero contracts. From 1942 to 1949
 
 Photo: Chad Davis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; original https://www.flickr.com/photos/chaddavisphotography/55084250770/.
 
+On themissingseat.org on Thursday, December 31.
 https://themissingseat.org
 
 What did America take, and what does it still owe?
@@ -280,3 +281,6 @@ GP's G48 teaser repair (a7ec0c9; TMS_GP_G48_TEASER_CHECK_2026-12-23.md, a8c6266)
 ### GP December 25, 2026 — G48 changed-lines review complete
 
 The GP pass covers Claude’s changed lines and the teaser only. L1 and L2 are applied above. See [the consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md). Claude editorial owns final acceptance and release preparation.
+
+## C93 planning handoff - December 25, 2026
+Proposed website date: 2026-12-31. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. G48 scoped GP PASS Dec25 ac458a1; Claude acceptance C94, current case update, technical image/crop and release checks required. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

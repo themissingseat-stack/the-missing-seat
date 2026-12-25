@@ -146,17 +146,20 @@ Full story: themissingseat.org (link in bio)
 Photo: TheLawrenceArchive / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Teaser: English
+Congress said the government shall retain ownership of the Red Cross headquarters. The Trump administration agreed to sell the complex to the president's library foundation for $25 million, The Washington Post reported.
 
-The government already owns the historic Red Cross headquarters. A signed $25 million deal would transfer it to President Trump's library foundation, without competing bids according to The Washington Post.
+Who had authority to make that deal? Where are the contract and the appraisal? Senator Maggie Hassan requested records by December 29. The full piece follows that deadline and asks what the public has been allowed to see about the proposed sale of its own property.
 
-Congress wrote that the government shall retain ownership. The agency says another law permits the sale. Senator Hassan wants the paperwork by December 29.
+On themissingseat.org on Sunday, January 3.
+https://themissingseat.org
 
-Why does a proposed White House expansion require the president's foundation to acquire public property first?
-
-More at themissingseat.org (link in bio).
+Who gets to sell what Congress said the public should keep?
 
 ## Review and follow-up records (internal)
 
 GP consolidation Dec 23: reconciles Claude Copy 1 and C86 evidence. Exact U.S. Code ownership and maintenance language, Section 412 from original enacted text and Hassan's eight-item request independently reopened. Source attribution corrected to Heather Delaney Reese in evidence ledger; Reese's commentary is not factual evidence for the transaction. Red Cross Dec 1 source directly establishes the three previously unconfirmed figures as its own reported past support, future opportunity estimate and blood-supply share; not proven losses. Kept the competing price measures, latest partial-site/uncertainty statements, public purpose rationale, dated wider-project comparison, and no adjudicated illegality. Removed over-specific signing date, unverified appraisal assumption as fact, and absolute closing date. No proof of completed sale or cancellation. Follow December 29 response and any contract amendment, litigation, cancellation or closing through the reported March window. No automatic release on deadline.
 
 Author-side checks only; Claude editorial must independently review the exact consolidated package and remaining source precision, image suitability and literal socials. No self-review PASS, no release authorization. No production/Buffer action.
+
+## C93 planning handoff - December 25, 2026
+Proposed website date: 2027-01-03. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. C86 independent Claude review not yet started. Refresh Hassan Dec29 records deadline, contract status and any legal change before clearing teaser; retain tax assessment/appraisal distinction. Time-sensitive development can advance under R2 with coordinated handoff, not automatic GP queue change. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

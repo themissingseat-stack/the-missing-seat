@@ -12,13 +12,13 @@
 
 America, Now What?
 
-In 1988 Congress paid $20,000 to each surviving Japanese American it had locked up in camps. In 1838 Georgetown University sold 272 people for $115,000 to keep its doors open. Today 8,425 of their descendants have been identified. Both facts are public record.
+In 1988 Congress authorized $20,000 payments to eligible survivors of the World War II incarceration of Japanese Americans. In 1838 the Maryland Jesuits agreed to sell 272 enslaved people for $115,000 in a transaction tied to Georgetown College’s finances. By May 2019, the Georgetown Memory Project had identified 8,425 descendants.
 
 H.R. 40, a bill that would only study reparations for slavery, has been introduced since 1989. It has never reached a vote on the House floor.
 
-In Georgia, about 100 people testified to a grand jury about the 1946 lynching at Moore's Ford. No one can read what they said. A federal board created to open files like these is due to end on January 8 unless the bill Congress passed in December becomes law.
+In Georgia, federal grand jury testimony about the 1946 lynching at Moore’s Ford is still sealed. A federal board created to open files like these is due to end on January 8 unless the bill Congress passed in December becomes law.
 
-North Carolina's own commission reported in 2006 that the 1898 overthrow of Wilmington's elected government was a coup, and recommended repair. The repair is not done.
+North Carolina’s own commission documented the 1898 overthrow of Wilmington’s elected government in 2006 and recommended remedies.
 
 America has paid for its wrongs before. It has also written down what it did, and left the reports on a shelf. The country does not lack information. It lacks a decision.
 
@@ -42,3 +42,7 @@ The Missing Seat
 - No hashtags, no em dashes, no citation tags. Ends with one concrete action tied to the story (R13).
 - Substitution check by the writer: no inflated claim, no narrowed test, no partial reform used as rebuttal, no barrier instead of answer, no defense first, no handed-back conclusion. The argument is Jansen's thesis: the information exists, the decision does not. GP and the editorial thread do the official check.
 - Audit: each of the six facts above belongs in the Audit as an entry (decision, who decided, what they knew, what followed). See the audit list in the handoff, section F.
+
+### GP December 25, 2026 — factual repairs to the letter
+
+The revised copy dates the Georgetown count, scopes the 1988 Act and reflects the Moore’s Ford record. Refresh the Board bill and H.R. 40 floor status before delivery. Independent editorial acceptance and Jansen's choice of outlet and signature are pending. [Consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md).

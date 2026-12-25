@@ -1,4 +1,4 @@
-# One Hundred People Testified About Moore's Ford. No One Can Read What They Said.
+# A Grand Jury Heard Witnesses to Moore’s Ford. What They Said Is Still Sealed.
 
 ## Status
 
@@ -10,7 +10,7 @@
 
 ## The Short Version
 
-What it says: In 1946 a white mob killed two Black couples at Moore's Ford Bridge in Georgia. A federal grand jury heard from about 100 witnesses and indicted no one. The transcripts are still sealed, and in November 2026 the government again withheld thousands of pages of grand jury material in eight of ten cases.
+What it says: In 1946 a white mob killed two Black couples at Moore's Ford Bridge in Georgia. A federal grand jury heard testimony and indicted no one. The transcripts are still sealed, and in November 2026 the government again withheld thousands of pages of grand jury material in eight of ten cases.
 
 Who it affects: The descendants of Roger and Dorothy Malcom and George and Mae Murray Dorsey, and every family whose case sits behind a grand jury seal.
 
@@ -20,7 +20,7 @@ What you can do: Ask your senators and the White House to extend the Cold Case B
 
 On July 25, 1946, a white mob stopped a car at Moore's Ford Bridge in Walton County, Georgia. They took Roger Malcom and Dorothy Malcom, George Dorsey and Mae Murray Dorsey, and shot them. [1][2]
 
-The FBI interviewed more than 2,000 people. About 100 testified before a federal grand jury. Not one indictment came out of it. [3]
+The FBI interviewed more than 2,000 people. Witnesses testified before a federal grand jury, and no one was indicted. [3]
 
 What those witnesses said is still hidden. The transcripts sit with the National Archives, under the seal that covers all grand jury testimony. [4]
 
@@ -46,7 +46,7 @@ The Board has already asked. The Justice Department should tell the families how
 
 ## The Test
 
-If a grand jury heard from a hundred people about the murder of four, whose interest does eighty years of silence serve?
+Whose interest does eighty years of silence about the murder of four people serve?
 
 ## Pull Up A Chair
 
@@ -78,33 +78,13 @@ All SNIPPET unless marked. GP to open each.
 11. AP via PBS and others, Dec 2025, judges grant requests to unseal Epstein grand jury transcripts (SNIPPET): https://www.pbs.org/newshour/nation/judge-orders-release-of-grand-jury-transcripts-from-abandoned-epstein-investigation-in-florida
 12. Cold Case Board package of Dec 22, 2026 (status line and sources 12 and 13 there).
 
-## Social copy (draft)
+## Teaser: English
 
-Facebook:
-In 1946, a white mob killed two Black couples at Moore's Ford Bridge in Georgia. The FBI interviewed more than 2,000 people. About 100 testified before a federal grand jury. No one was indicted.
+In 1946, a grand jury heard testimony about the murder of two Black couples at Moore’s Ford Bridge in Georgia. Those records are still sealed. This November, the federal Cold Case Board asked the Attorney General to go to court to open them. Federal law requires him to answer the Board within 45 days.
 
-What those witnesses said is still sealed.
+https://themissingseat.org
 
-In November the government released 23,780 pages in ten cases. It held back 3,748 more, in eight of those cases, because they contain grand jury material.
-
-The board that is asking the Attorney General to go to court ends on January 8 unless the President signs its extension.
-
-The Dorsey and Malcom families have waited since 1946.
-
-Full piece on themissingseat.org.
-
-Who is missing?
-
-Instagram (trimmed):
-1946: two Black couples killed at Moore's Ford. About 100 people testified to a federal grand jury. No one was charged.
-
-Eighty years later, the testimony is still sealed.
-
-The board asking to open it ends January 8.
-
-Full piece on themissingseat.org.
-
-Who is missing?
+Has the Justice Department answered, and when will the families be told what it said?
 
 ## Review record: C-claude-SEALED-01 (drafting record, not a review)
 

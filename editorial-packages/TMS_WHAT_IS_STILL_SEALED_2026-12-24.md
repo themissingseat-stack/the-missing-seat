@@ -24,23 +24,23 @@ The FBI interviewed more than 2,000 people. About 100 testified before a federal
 
 What those witnesses said is still hidden. The transcripts sit with the National Archives, under the seal that covers all grand jury testimony. [4]
 
-A historian tried to open them. Anthony Pitch located the transcripts and sued in federal court in 2014. [4][5] A district judge allowed release. The Eleventh Circuit, sitting as a full court, ruled 8 to 4 in 2020 that the records stay sealed, finding that history is not one of the exceptions in the grand jury secrecy rule. [5][6] The case was not taken up further by the Supreme Court. [4]
+In 2014 historian Anthony Pitch petitioned a federal court for the transcripts. A district judge ordered disclosure. In March 2020 the full Eleventh Circuit reversed, holding that the federal court had no inherent authority to disclose this material outside Rule 6(e)'s exceptions. [6]
 
-Congress tried a second route. In 2018 it created the Civil Rights Cold Case Records Review Board to release government records on racial violence from 1940 to 1979. [7] The Board has done real work. In November 2026 it released 23,780 pages across ten cases, the largest release in its history. Nearly 10,000 of those pages concern Moore's Ford. [8]
+Congress tried a second route. In 2018 it created the Civil Rights Cold Case Records Review Board to release government records on racial violence from 1940 to 1979. [7] The Board has done real work. In November 2026 it announced disclosure decisions on 23,780 pages across ten cases, the largest batch in its history. It included 9,907 pages about Moore's Ford. [9]
 
 But 3,748 pages, in eight of the ten cases, were withheld in full because they contain federal grand jury information. [9]
 
-The Board has asked the Attorney General to go to court and seek unsealing in seven of the cases, Moore's Ford among them. [9] Only the Attorney General can make that petition. The Board cannot. Federal Register notices from this year show the Board making the same request in other cases. [10]
+The Board says it asked Attorney General Todd Blanche to petition for grand jury materials in seven cases, including Moore's Ford. [9] The law gives the Board a route through the Attorney General, who has 45 days to respond and must explain a decision to keep the grand jury information secret. [13] Whether the department filed a petition is still unconfirmed.
 
-Courts do open grand jury records when the government asks. In December 2025, federal judges in Florida and New York granted Justice Department requests to unseal grand jury transcripts from the Jeffrey Epstein investigations. [11] Rule 6(e) did not stop those orders, because the request came from the government, and the public interest was judged to outweigh secrecy.
+In December 2025, a federal judge granted a Department of Justice request for Epstein grand jury materials under a separate law, the Epstein Files Transparency Act, with protections for victims' identities. [14] At Moore's Ford, the statute that matters is the 2018 Cold Case Records Collection Act.
 
-Moore's Ford never had that request. And the Board that is supposed to make it ends on January 8, 2027, unless the President signs the extension. [8][12]
+Moore's Ford has the Board's request. The public should be able to see the department's response. The Board's authority ends on January 8, 2027, unless the reauthorization becomes law. [9][12]
 
-The FBI and the Georgia Bureau of Investigation closed their investigation in late 2017. [9] No one was prosecuted. The witnesses are almost certainly dead. The question left is what they told the grand jury, and whether the descendants are allowed to know.
+The FBI and the Georgia Bureau of Investigation closed their investigation in late 2017. [9] No one was prosecuted. The question left is what they told the grand jury, and whether the descendants are allowed to know.
 
 Some secrecy rules protect the living. A witness who fears retaliation, an innocent person named in testimony. Those reasons fade after eighty years. The Dorsey and Malcom families have waited since 1946. [1]
 
-The release in November showed the system works when it is asked. Who asks is the Attorney General.
+The Board has already asked. The Justice Department should tell the families how it answered and whether it asked a court to open the records.
 
 *IF SIGNED before release: replace the last two paragraphs of this section with: "The President has signed the extension. The Board now runs to 2030, with an option for 2031. That gives the Attorney General time to file. The petition has to be filed. No one has to wait for another anniversary."*
 
@@ -122,3 +122,10 @@ Open for GP (Gate 1):
 5. Confirm the "about 100 witnesses" and "over 2,000 interviewed" figures with a primary source.
 6. Signing status of the extension (see Dec 22 package).
 7. The sentence that Rule 6(e) "did not stop" the Epstein orders and why: confirm the court's reasoning (the orders followed Justice Department motions) or cut the sentence.
+
+### GP December 25, 2026 — priority factual repairs
+
+M1–M3 changes applied in the editorial. Align short and social copy, recheck status on release day and verify the source for any witness total retained. Added primary sources:
+
+13. [Civil Rights Cold Case Records Collection Act of 2018, §8(a)](https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf#page=14)
+14. [S.D.N.Y. order in United States v. Epstein, Dec 10, 2025](https://www.nysd.uscourts.gov/sites/default/files/2025-12/show_temp-432-1.pdf)

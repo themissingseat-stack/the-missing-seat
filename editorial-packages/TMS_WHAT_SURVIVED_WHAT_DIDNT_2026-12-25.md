@@ -92,6 +92,26 @@ Taken back: New Jersey's 1776 vote, the 1875 Civil Rights Act, the Voting Rights
 
 Look up your state's voting restoration rules. Share what you find.
 
+## Extension (Part 2): Why bigamy?
+
+Added Dec 25 after Jansen asked why bigamy is on the 1890 list. What is supported, and what is not:
+
+- Supported: Enslaved people could not legally marry; they married outside the law (Franke, Women's Review of Books, 2018, citing Hunter). After 1865, Southern states legalized freedpeople's marriages (Law and History Review, 2023). Mississippi's 1865 act on freedmen's civil rights let Black people marry or cohabit as couples (Mississippi Black Codes, Nov 25, 1865). Katherine Franke's research documents Reconstruction and Jim Crow-era adultery and fornication complaints against freedpeople (review of Wedlocked, 2015).
+- Supported: The 1890 list was built around crimes the framers thought Black men committed more often; it left out murder and rape (Fifth Circuit; Marshall Project).
+- NOT supported: Any delegate stating why bigamy in particular was chosen. I found none. Do not write that bigamy was chosen because of family separation. Say instead: bigamy fit a world in which slavery had broken up families and the law had made restarting them risky.
+- NOT yet verified: the 1896 Mississippi Supreme Court quote ("furtive offenses ... robust crimes of the whites," Ratliff v. Beale, 74 Miss. 247, 20 So. 865). The case exists (Nov 30, 1896); the search snippets did not show the sentence. GP to read the opinion before the quote is used. The line is 13 words.
+- NOT yet verified: the claim that bigamy cases helped take the vote or fed convict leasing. Franke's snippets show adultery and fornication prosecutions, not bigamy or voting. GP to check Franke's 1999 Yale Journal of Law and the Humanities article before use.
+
+Threads draft (use only after GP clears the quote and the 1865 sentence):
+
+Why was bigamy on Mississippi's 1890 list of crimes that cost you the vote for life?
+
+Slavery sold husbands and wives apart. In 1865 Mississippi started treating freed couples as married.
+
+Murder and rape were not on the list.
+
+No delegate wrote down why bigamy made it. Look at who the list was built for.
+
 ## Review record
 
 Open for GP (Gate 1):
@@ -99,4 +119,5 @@ Open for GP (Gate 1):
 2. Kagan quote: confirm it is under 15 words and quoted from the dissent.
 3. "Eight of the original nine": confirm count.
 4. Electoral College sentence: confirm it states the contested point fairly.
-5. Overlap check: Vote Stripped for Crimes, Statute of Limitations editorial, Felony Voting, Convict Leasing.
+5. Bigamy extension: all items marked NOT supported or NOT yet verified above.
+6. Overlap check: Vote Stripped for Crimes, Statute of Limitations editorial, Felony Voting, Convict Leasing.

@@ -40,7 +40,7 @@ The published official-member XML endpoint failed to open. Public directories id
 
 ## Separate provisional Gate2 and substitution check
 
-Read the complete checked-v0.2 article and social copy after source review. Main argument stands: an explicitly racial selection mechanism survives through named crimes, and individualized restoration does not remove it. Historical Nazi-like neutral framing not introduced; no blanket claim that any White person benefited equally.
+Read the complete checked-v0.2 article and social copy after source review. Main argument stands: an explicitly racial selection mechanism survives through named crimes, and individualized restoration does not remove it. No blanket claim that any White person benefited equally.
 
 Banned substitutions1-6: none introduced by the repairs. In particular, personal restoration is not used as a rebuttal to the structural argument (#3); court holdings are stated and then examined, not substituted for the answer (#4); correction of the racial denominator strengthens the evidence rather than handing the conclusion back (#6).
 

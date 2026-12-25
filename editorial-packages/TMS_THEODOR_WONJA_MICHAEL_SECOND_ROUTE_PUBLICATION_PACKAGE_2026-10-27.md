@@ -151,3 +151,26 @@ Pass. After drafting, checked the original 2015 profile against the Frankfurt mu
 Pass after the factual review. Full 1,089-word developed website prose, restrained headings, counterargument on standards/support, named person and institutions, affected seat/power/burden/benefits and specific library, college and archive actions present. Interpretation is separate from measured results. English and German social versions complete; Instagram lengths 1,003 and 599 characters including hashtags. No long dashes, invented scenes, quotations or collective racial blame. Live archive, repository inventory and closest German history/equality comparators checked, with material differences recorded above. Metadata, receipts, notice, excerpt and image permissions plan present. No visual browser QA claimed.
 
 Completion decision: automatically approved for the existing ledger and queue under the standing instruction. Position 14 after the October 27 release. Not a website revision or research-only candidate. New Germany package 2/2 for October 26–November 1. Refresh sources and relevance, secure image rights if using a photograph, render HTML and verify navigation at eventual release.
+
+## Teaser: English
+Theodor Wonja Michael's schooling and training were obstructed under the Nazis. Years later, an academy gave him another route into education: an entrance examination instead of the usual school certificate, with study support available.
+
+His ability was already there. An institution made a way for him to demonstrate it. His life also includes study, journalism, books and work that belongs in the record of Black German achievement.
+
+On themissingseat.org on Saturday, January 2.
+https://themissingseat.org
+
+What talent are we missing when a closed school door becomes a lifelong verdict?
+
+## Teaser: German
+Theodor Wonja Michaels Schulbildung und Ausbildung wurden unter den Nazis behindert. Später eröffnete ihm eine Akademie einen anderen Weg: eine Aufnahmeprüfung statt des üblichen Schulabschlusses, dazu Unterstützung fürs Studium.
+
+Seine Fähigkeiten waren schon da. Eine Institution schuf einen Weg, sie zu zeigen. Zu seinem Leben gehören auch Studium, Journalismus, Bücher und Arbeit, die zur Geschichte Schwarzer Leistungen in Deutschland zählen.
+
+Am Samstag, 2. Januar, auf themissingseat.org.
+https://themissingseat.org
+
+Welche Begabungen übersehen wir, wenn eine verschlossene Schultür zum lebenslangen Urteil wird?
+
+## C93 planning handoff - December 25, 2026
+Proposed website date: 2027-01-02. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. Full unpublished historical positive package recovered; current central standard, full source refresh, both documented reviews with other-system participation, visual rights and archive duplicate check required. Old author PASS is not current clearance. Remove retired Ally line and repair legacy structure/Seat status in editorial revision before review. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

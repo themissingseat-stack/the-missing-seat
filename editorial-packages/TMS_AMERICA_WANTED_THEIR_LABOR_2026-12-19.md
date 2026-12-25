@@ -50,7 +50,7 @@ Look at what the public has received in return. In a report published October 29
 
 Jean Wilson Brutus, 41, came to the United States from Haiti in 2023 and was paroled into the country to await his immigration hearings. ICE took him into custody on December 11, 2025, and held him at Delaney Hall in Newark, New Jersey. He had a medical emergency there and died in hospital on December 12. ICE called it natural causes. Scripps News had counted twelve emergency calls from the facility in the two months before. On December 16, 2026, the Guardian reported that an ICE mortality review described failures in his emergency medical care, and that his family was still seeking an explanation a year after his death. Whatever decision might ultimately have been made about his immigration case, the government had assumed responsibility for his safety while he was in its custody.
 
-In Texas, the family of Emiliano Andrade-Covarrubias is suing detention contractor GEO Group. The 56-year-old died on October 17, 2026, at GEO's Rio Grande Processing Center in Laredo. His wife says he was a legal resident; ICE says he obtained that status through fraud. His family says he was not given his prescribed medications and that staff failed to respond when he said he felt sick. The medical examiner ruled it a natural death. GEO denies the allegations, and ICE says he received proper medical care. That is a dispute for evidence to resolve, not an excuse for the rest of us to stop asking whether he received the care he needed.
+In Texas, the family of Emiliano Andrade-Covarrubias is suing detention contractor GEO Group. The 56-year-old died on October 17, 2026, at GEO's Rio Grande Processing Center in Laredo. His wife says he was a legal resident; ICE says he obtained that status through fraud. His family says he was not given his prescribed medications and that staff failed to respond when he said he felt sick. KGNS reported that Webb County medical examiners described the death as natural after an autopsy. GEO denies the allegations, and ICE says he received proper medical care. That is a dispute for evidence to resolve, not an excuse for the rest of us to stop asking whether he received the care he needed.
 
 There is a world of difference between processing an immigration case and taking control of a human being's body. If the government puts someone in a facility where they cannot leave to see their own doctor, find their own medication or seek care on their own, the government cannot then wash its hands of what happens to them. Paying a private company to run the facility does not erase that responsibility either.
 
@@ -60,7 +60,7 @@ There is another population that rarely appears in the administration's enforcem
 
 Those children were not immigration offenders. They still needed someone to pick them up from school, pay for the groceries, take them to the doctor and be there when they woke up the next morning. A deportation tally does not tell us who ended up looking after them, which families lost a paycheck, or whether a child had to leave a country in which they possessed citizenship to remain with a parent.
 
-A separate Brookings analysis published December 16 found that the share of ICE arrestees with a criminal conviction fell from 50 percent to 31 percent, because ICE arrested so many more people without one. A description of this operation as simply removing dangerous criminals leaves an enormous part of the actual story out.
+A separate Brookings analysis published December 16 found that the share of ICE arrestees with a criminal conviction fell from 50 percent before Trump took office to 31 percent afterward, as ICE arrested more people without a conviction. A description of this operation as simply removing dangerous criminals leaves an enormous part of the actual story out.
 
 ### What America received, and what it took
 
@@ -276,3 +276,7 @@ C84 accepted: GP's recovered ICE release URL added to receipt 10 with GP's acces
 
 ### Claude editorial, Dec 23, 2026, 08:41 run (C85)
 GP's G48 teaser repair (a7ec0c9; TMS_GP_G48_TEASER_CHECK_2026-12-23.md, a8c6266) checked against the article text: "From 1942 to 1949, 10 percent of bracero wages went into a savings fund" matches the cleared article paragraph (deduction 1942 until 1949, receipt 17, Congressional Record Oct 1, 2002) and keeps the 4.6 million contracts as program-wide (1942–1964). Label: factual error (time scope), corrected; accepted as cleared. R13 last line "What did America take, and what does it still owe?" accepted (concrete question tied to the story). Brookings note (50% before / 31% after inauguration, Dec 16) noted; no article text changed. Substitution check on the changed teaser lines (Claude editorial): none found. Package not cleared: G48 remainder stays with GP; no release date.
+
+### GP December 25, 2026 — G48 changed-lines review complete
+
+The GP pass covers Claude’s changed lines and the teaser only. L1 and L2 are applied above. See [the consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md). Claude editorial owns final acceptance and release preparation.

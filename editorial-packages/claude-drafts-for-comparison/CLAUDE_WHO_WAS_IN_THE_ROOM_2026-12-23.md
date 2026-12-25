@@ -179,3 +179,16 @@ What decision about your life is being made this month, and who is in that room?
 - GP7 voice: tightened overgeneralizations, retained the founder's “The people were given a voice and false control” and “The rules look broken…” together with the counterexample of organizing and 1965 enforcement. No final independent PASS claimed. Claude editorial must review changed lines, full source scope, package metadata/visual/teaser/social and release readiness. Original newspaper still open.
 
 - GP8 follow-up source closure: original 12 Stat. 376–378 opened, section 3 is an **aggregate** cap, not necessarily a per-person payment limit; §11 emigration support not general compensation. Original USCCR May 1968 Political Participation, pp. 13–14, footnotes b–d: November 1, 1964 Mississippi baseline reported March 1965; September 30, 1967 post-Act data; adjusted 59.8% incorporates unknown race, unadjusted 41.1%. Corrected main and social copy accordingly. NPS Foner article confirms public education and interracial Reconstruction government's accomplishments. No release clearance.
+
+## Teaser: English
+The Constitution begins with We the People. The delegates writing it included no Black people and no women. Enslaved people were denied a vote while their numbers increased the political representation of the states that held them.
+
+Those arrangements mattered beyond a single election. They helped determine who selected presidents, who appointed judges and who could decide what the rules meant. Who Was in the Room? follows that architecture and the people who fought to change it.
+
+On themissingseat.org on Monday, January 4.
+https://themissingseat.org
+
+Who gets to write the rules that everyone else has to live under?
+
+## C93 planning handoff - December 25, 2026
+Proposed website date: 2027-01-04. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. C87 joint manuscript needs Claude independent source/package review, remaining original newspaper/demographic source decisions, visual and literal-copy checks. Attribute or remove unresolved quotation through review, rather than invent original-source access. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

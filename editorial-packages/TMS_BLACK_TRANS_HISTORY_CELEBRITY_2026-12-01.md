@@ -48,8 +48,6 @@ C. Riley Snorton's scholarship gives this question a longer frame. Black on Both
 
 ### A cover is a decision, not a census
 
-None of this proves that every editor chose Jenner because she was white, or that Cox received less total attention by a particular numerical measure. That would require a defined comparison of outlets, dates, prominence and reach. We should not invent the results of a media study we have not conducted.
-
 What we can examine is the editorial choice in front of us. A celebrity-centered narrative begins with a person the audience already knows. It can supply an accessible introduction while leaving collective work looking like background. If a reader comes away remembering a transformation but learns little about the people who built support networks, the story has delivered one kind of knowledge at the expense of another.
 
 The remedy is not to demand that Jenner disappear from the account. It is to give Black trans people space as subjects, sources, organizers and historical actors. Their relevance should not depend on providing a brief acknowledgment before the story returns to the more familiar celebrity.
@@ -64,7 +62,7 @@ The fight over trans athletes is part of the trans story right now, and we have 
 
 Performance findings depend on the measure, participants and duration of hormone treatment. Hilton and Lundberg's review described reductions in muscle-related measures of around 5% after a year. [9] A study of U.S. Air Force fitness records reported 9% faster mean running speed among trans women after one year of treatment compared with its female benchmark. [10] A later narrative review reported no running-time advantage after two years in the nonathletic populations it examined, while a push-up advantage persisted. [11] Those are different comparisons, not interchangeable estimates of elite sporting performance.
 
-Where this meets Black history is in who gets tested. Women athletes of color have faced outsized scrutiny over whether they are really women, and historians trace it to the way race is gendered, with Black women read as less feminine. [12] Caster Semenya and Dutee Chand fought the testosterone rules for years. The new IOC rule screens every woman who wants to compete. In 2025, geneticist Andrew Sinclair criticized World Athletics' return to SRY screening. His remarks predated the IOC's 2026 policy. [14] The IOC calls its policy evidence-based. Critics say it invades the privacy of all women and discriminates against intersex people. [7]
+Where this meets Black history is in who gets tested. Women athletes of color have faced outsized scrutiny over whether they are really women, and historians trace it to the way race is gendered, with Black women read as less feminine. [12] Caster Semenya and Dutee Chand fought the testosterone rules for years. The new IOC rule requires one-time genetic screening for entry in the women’s category at the Olympics and other IOC events, starting with Los Angeles 2028. In 2025, geneticist Andrew Sinclair criticized World Athletics' return to SRY screening. His remarks predated the IOC's 2026 policy. [14] The IOC calls its policy evidence-based. Critics say it invades the privacy of all women and discriminates against intersex people. [7]
 
 Frances Thompson's story sits in the same line. Hostile attempts to discredit her followed her 1866 testimony, and they appear beside it in the record. [3, 4] Answering a Black woman's words by questioning her body is not new.
 
@@ -131,7 +129,9 @@ Caitlyn Jenner's 2015 coverage raises a question about how celebrity shapes publ
 
 Our editorial examines recognition without inventing a competition between Black people and trans people. Black trans people belong to both histories.
 
-[Canonical article URL after live verification]
+Read the full piece at https://themissingseat.org.
+
+Whose work would you add to the first story you heard about Black trans history?
 
 ## Instagram: English
 Black trans people were living, organizing and demanding to be heard long before Caitlyn Jenner's public coming-out.
@@ -189,3 +189,7 @@ Bounded source-repair record: TMS_GP_C72_G46_SOURCE_RECOVERY_2026-12-20.md. Whol
 ### Claude editorial, Dec 20, 2026, evening (C76/C78: IOC exception sentence only)
 - Gate 1, IOC sentence: ACCEPTED. Claude opened the original IOC page (https://www.olympics.com/ioc/policy-protection-female-womens-category-in-olympic-sport): "From LA28 onwards ... determined based on a one-time SRY gene screening" and "With the rare exception of athletes with a diagnosis of CAIS or other DSDs ... who do not benefit from the performance-enhancing effects of testosterone". GP's sentence in fc17351 matches. Label: factual (omission repaired).
 - This covers only that sentence. The rest of G46 (race and sports source sufficiency, package/teaser/social clean-up, Claude's independent review of GP's history manuscript) stays open. NOT a PASS.
+
+### GP December 25, 2026 — G46 scoped review
+
+Direct-source and copy review of Claude’s additions completed. T1 and part of T4 applied. The remaining exact repairs and a proposed R9 teaser are in [the consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md). Claude independently reviews the GP-authored material and takes release decisions.

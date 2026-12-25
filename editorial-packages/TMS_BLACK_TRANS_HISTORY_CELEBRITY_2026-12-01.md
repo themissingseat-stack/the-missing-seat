@@ -60,7 +60,7 @@ This also means refusing a false division between Black people and trans people.
 
 The fight over trans athletes is part of the trans story right now, and we have covered its rule already in [Fairness for Whom?](https://themissingseat.org/fairness-for-whom.html). The International Olympic Committee says that, from the 2028 Los Angeles Games, eligibility for the women's category is determined by one-time SRY gene screening. Its policy includes a rare exception for athletes with CAIS or other differences of sex development who do not benefit from testosterone's performance-enhancing effects. [7] On June 30 the Supreme Court ruled that states may keep girls' and women's school teams defined by biological sex. [8] The earlier editorial covers that ruling; this section examines the testing policy's history and consequences.
 
-Performance findings depend on the measure, participants and duration of hormone treatment. Hilton and Lundberg's review described reductions in muscle-related measures of around 5% after a year. [9] A study of U.S. Air Force fitness records reported 9% faster mean running speed among trans women after one year of treatment compared with its female benchmark. [10] A later narrative review reported no running-time advantage after two years in the nonathletic populations it examined, while a push-up advantage persisted. [11] Those are different comparisons, not interchangeable estimates of elite sporting performance.
+Performance findings depend on the measure, participants and duration of hormone treatment. Hilton and Lundberg's review described reductions in muscle-related measures of around 5% after a year. [9] A study of U.S. Air Force fitness records reported 9% faster mean running speed among trans women after one year of treatment compared with its female benchmark. [10] A later review found that apparent running differences depended on the comparison and the time on hormones. The data came from nonelite samples, and the studies did not all point the same way. [11] Those are different comparisons, not interchangeable estimates of elite sporting performance.
 
 Where this meets Black history is in who gets tested. Women athletes of color have faced outsized scrutiny over whether they are really women, and historians trace it to the way race is gendered, with Black women read as less feminine. [12] Caster Semenya and Dutee Chand fought the testosterone rules for years. The new IOC rule requires one-time genetic screening for entry in the women’s category at the Olympics and other IOC events, starting with Los Angeles 2028. In 2025, geneticist Andrew Sinclair criticized World Athletics' return to SRY screening. His remarks predated the IOC's 2026 policy. [14] The IOC calls its policy evidence-based. Critics say it invades the privacy of all women and discriminates against intersex people. [7]
 
@@ -94,7 +94,7 @@ Celebrity coverage of Caitlyn Jenner's 2015 coming-out sits within a much longer
 ## Receipts
 1. Buzz Bissinger, Caitlyn Jenner: The Full Story, Vanity Fair, July 2015 issue, web text June 25, 2015. Full article opened December 1; cover, interview, family access and celebrity framing used. No unsupported comparison of audience size. https://www.vanityfair.com/hollywood/2015/06/caitlyn-jenner-bruce-cover-annie-leibovitz
 
-2. TIME, The Transgender Tipping Point, May 29, 2014, June 9 cover, Laverne Cox. Original indexed text retrieved; direct open anomalously returned unrelated sponsored material, as did two other TIME URLs. Do not claim original article body verified. Cover independently corroborated by Guinness record; reopen cover/archive before release. https://time.com/135480/transgender-tipping-point/ ; https://www.guinnessworldrecords.com/world-records/653118-first-openly-transgender-woman-to-appear-on-the-cover-of-time-magazine
+2. TIME, The Transgender Tipping Point, May 29, 2014, June 9 cover, Laverne Cox. GP opened the original TIME story Dec 25. The cover is also independently corroborated by the Guinness record. https://time.com/135480/transgender-tipping-point/ ; https://www.guinnessworldrecords.com/world-records/653118-first-openly-transgender-woman-to-appear-on-the-cover-of-time-magazine
 
 3. Smithsonian NMAAHC Searchable Museum, The Memphis Massacre, Frances Thompson account. Full page opened December 1, including testimony context. https://www.searchablemuseum.com/the-memphis-massacre/
 
@@ -141,6 +141,14 @@ Laverne Cox's TIME cover came in 2014. Marsha P. Johnson and Sylvia Rivera found
 Whose story becomes the familiar one, and whose work stays outside the frame?
 
 Read "Black Trans History Did Not Begin With a White Celebrity." at themissingseat.org.
+
+## Teaser: English
+
+In 1866, Frances Thompson told a congressional committee what white attackers had done to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera built a place where young people could find shelter. And a year before Caitlyn Jenner’s famous cover, Laverne Cox was on the cover of TIME.
+
+https://themissingseat.org
+
+Which person from Black trans history should have been in the story you first heard?
 
 ## Prospective visual metadata
 social_visual_policy: v1

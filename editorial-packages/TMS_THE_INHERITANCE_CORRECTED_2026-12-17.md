@@ -2,7 +2,8 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Claude draft, GP factual repair and assembly December17,2026
-- Status: READY, awaiting Jansen's yes (Claude editorial, December 18, 2026). Gate 1 PASS and independent changed-lines Gate 2 PASS (GP, December 18, G42); Claude editorial review December 17. Proposed: teaser Thu Dec 24 (the one Facebook and one Instagram post under R5d, text "## Teaser: English"), article Fri Dec 25 on the website; regular editorial. Not published, not scheduled.
+- Status: RELEASED December 25, 2026 (Claude editorial). Approved by Jansen Dec 18 (C64/C67); Gate 1 PASS and Gate 2 PASS (GP G42/G44, Claude editorial Dec 17/18). Regular release, the only one today (R1).
+- Published: December 25, 2026, https://themissingseat.org/the-inheritance.html
 - Slug: the-inheritance
 - Canonical URL: https://themissingseat.org/the-inheritance.html
 - Country: United States
@@ -90,7 +91,8 @@ An inheritance is not measured by when it started. It is measured by who still h
 ## Seat Summary
 The missing restoration belongs to the people whose labor was stolen and whose access to land, lending and asset growth was later restricted. Compensation to eligible D.C. enslavers, land returned under Johnson and discriminatory mortgage access are documented decisions. Their consequences can persist through assets and institutions without a claim about a named person's genealogy.
 
-## Receipts
+## Sources
+- Metadata only (Dec 25): "## Receipts" heading renamed "## Sources" so the release parser finds the preferred source link (receipt 3, senate.gov). No text change; the page heading stays "Receipts".
 1. Jenny Bourne, EH.net, slavery valuation: https://eh.net/encyclopedia/slavery-in-the-united-states/
 2. Calvin Schermerhorn, Unrequited Toil, introduction, Cambridge publisher text: https://www.cambridge.org/core/books/unrequited-toil/introduction/C6589FED614F1DF724814D6CC21A413C
 3. Senate D.C. Emancipation Act https://www.senate.gov/artandhistory/history/common/generic/DCEmancipationAct.htm ; NPS supplemental self-petitions https://www.nps.gov/articles/000/emancipation-in-washington-dc.htm
@@ -183,3 +185,15 @@ Jansen approved the release plan (Dec 18, in the Claude editorial chat: "All yes
 
 ### GP G44 final teaser review, December18,2026
 PASS with exact bounded repairs applied under R4. Eligibility made explicit in D.C. compensation line. Settlement and land-restoration chronology, loan geography/year/denominator match cleared article. Founder conclusion retained. Day points to the article's proposed/approved C67 release day, not the teaser day. Homepage link and signature last; length below2200. Substitution #1–#6: none found after repair; evidence corrected without removing the editorial conclusion. Reviewed only Claude's R9 rewritten teaser; article and other social strings unchanged. Single social post per platform per story under R5d; no release-day second post. No scheduling or publication by GP.
+
+## Release record
+- Released: December 25, 2026, ~08:43 Berlin, by Claude editorial (scheduled check), main c436a4c. Regular release; the only release today (R1).
+- Approval: Jansen's yes, Dec 18 (inbox C64/C67). No stop from Jansen in inbox or queue.
+- Gate 1: PASS (GP source recovery and corrected package Dec 17; Claude editorial review Dec 17; GP G42 changed-lines review Dec 18).
+- Gate 2: PASS (Claude editorial review Dec 17 with substitution check; GP G42 changed-lines review Dec 18 with substitution check; GP G44 teaser review Dec 18).
+- Social: the one post (R5d) was sent Dec 24 by Claude social (inbox C83): FB https://www.facebook.com/122140840191358851/posts/122149136793358851 / IG https://www.instagram.com/p/DhVvzFeoIBI/ / Threads https://www.threads.com/@themissingseat/post/DhVwGNGkV0o . No release-day post.
+- Build: "## The Test" moved into the website editorial as "### The Test" in a temporary build copy only. Eyebrow RACE & EQUAL HUMANITY · WORK & ECONOMIC FAIRNESS.
+- Surfaces: index (seven-editorial cap kept; oldest card, My Family Is Not a Religious Test, rolled off the homepage only), stories, topics (race-equal-humanity, work-economic-fairness), feed.xml, sitemap.xml.
+
+## Gate 3, December 25, 2026
+Gate 3: PASS. https://themissingseat.org/the-inheritance.html returned HTTP 200 on December 25, 2026 (after the site's redirect to the clean URL), with the article text present ("It is an inheritance"); homepage lists the piece.

@@ -23,15 +23,15 @@
 
 What happened: In 1890, Mississippi picked crimes it expected Black people to be convicted of and made them cost you your vote for life. Eight of the original nine are still on the list.
 
-Who it affects: About 69,000 Mississippians, with Black Mississippians far overrepresented (GP's wording: nearly 60% in a 1994 to 2017 study).
+Who it affects: The Sentencing Project estimated 68,731 Mississippians were disenfranchised in 2024, including 43,744 Black people, about 64 percent of the total.
 
 What you can do: Find out if you can vote, and ask your state senator why the list is still there.
 
 ## The Editorial
 
-Terun Moore helped register voters in Mississippi this year. He cannot vote himself. SPLC reported in 2020 that he was convicted as a juvenile of murder and is on parole for life. Murder was added to the state's list in 1968. The ban he lives under is the same ban.
+Terun Moore helped register voters in Mississippi in 2026 but could not cast a ballot himself, according to Bolts' December 23 report. PBS NewsHour's 2019 account identifies his conviction for murder at 17 and his release on parole after 19 years. Murder was added to the state's list in 1968. His exclusion is part of the same system, under a later addition to the list.
 
-This fall, Mississippi elected Scott Colom, a Black Democrat, to the U.S. Senate. The AP called it after several days of counting and reported he is the state's first Black senator since Reconstruction. People like Moore could not cast one of those votes.
+This fall, Mississippi elected Scott Colom, a Black Democrat, to the U.S. Senate. The AP called it on November 11 after several days of counting. He is the state's first Black senator elected since Reconstruction. The certified result gives him a margin of 8,031 votes. People like Moore could not cast one of those votes.
 
 The rule goes back to 1890. The president of the constitutional convention said what the meeting was for: "We came here to exclude the negro."
 
@@ -39,13 +39,13 @@ They could not write that into law, because the Fifteenth Amendment stood in the
 
 Burglary came off the list in 1950. Murder and rape went on in 1968. The other eight never left.
 
-Courts have heard the argument. In 2022 the full Fifth Circuit upheld the list in Harness v. Watson, holding that the 1950 and 1968 amendments cleansed it. Justice Ketanji Brown Jackson dissented when the Supreme Court declined the case in 2023. In 1950, voters could take off burglary or leave the list alone. In 1968, they could add murder and rape or leave it alone. As she wrote, no other change to the original list was ever on offer. Nobody asked voters whether to keep the other eight.
+Courts have heard the argument. In 2022 the full Fifth Circuit upheld the list in Harness v. Watson. The majority expressly acknowledged that, without the amendments, Section 241 would violate the Equal Protection Clause under Hunter v. Underwood. It nevertheless treated the later amendments as reenactment that removed the original discriminatory taint. Justice Ketanji Brown Jackson dissented when the Supreme Court declined the case in 2023. In 1950, voters could take off burglary or leave the list alone. In 1968, they could add murder and rape or leave it alone. As she wrote, no other change to the original list was ever on offer. Nobody asked voters whether to keep the other eight.
 
 Dennis Hopkins brought a different claim, that a lifetime ban is cruel and unusual punishment. A three-judge panel agreed in 2023. The full court reversed it 13 to 6 in July 2024. The Supreme Court declined to hear the case on January 27, 2025.
 
-The legislature has not fixed it either. In March 2024 the state House passed a bill 96 to 11 to restore the vote automatically for many nonviolent convictions. Senate Constitution Chairwoman Angela Hill let the deadline pass without a committee meeting, and the bill died. She told the AP the state already has processes in place. She also said the constitution speaks for itself.
+The legislature has not fixed it either. In March 2024 the state House passed a bill 96 to 11 to restore the vote automatically for many nonviolent convictions. Senate Constitution Chairwoman Angela Hill let the deadline pass without a committee meeting, and the bill died, Mississippi Today reported on April 2, 2024. Hill told the outlet, "The constitution speaks for itself." The Marshall Project reported that October that she had also suggested in a radio interview that the list should perhaps be narrower, without specifying how.
 
-In April 2026 the legislature restored the vote to Dennis Hopkins by passing a bill with his name on it. He sued for everybody. He got it back alone.
+The legislature passed a bill naming Dennis Hopkins, and the governor approved it on April 8, 2026. It restored his voting rights effective July 1. Hopkins had sued for a class of people who had completed their sentences; the personal law restored his rights while the broader ban remained.
 
 If a list was written to keep people out, and it still keeps people out, what exactly did we fix?
 
@@ -70,7 +70,7 @@ Elsewhere: look up your own state. In 2024, Mississippi was one of 11 states tha
 ## Pull Up A Chair
 
 Seat 1: Terun Moore, who registers others and cannot vote.
-Seat 2: Dennis Hopkins, who got his vote back alone.
+Seat 2: Dennis Hopkins, whose personal restoration law left the broader ban in place.
 Seat 3: the voter who has never been told the answer is yes.
 
 ## Seat Summary
@@ -86,7 +86,7 @@ In 1890, Mississippi listed crimes it expected Black people to be convicted of a
 
 The man running the convention said they came to exclude the negro. They could not say it in the law, so they wrote a list.
 
-Dennis Hopkins sued for everybody. He got his vote back alone.
+Dennis Hopkins sued for a class of people who had completed their sentences. He needed a law with his own name on it to get his vote back. The broader ban stayed.
 
 If you live in Mississippi, call 601-359-3770, ask for your state senator and ask: will you take the 1890 crimes off the list? Yes or no.
 
@@ -114,3 +114,8 @@ Open for GP (Gate 1):
 4. Confirm the Colom margin and swearing-in date.
 5. Hill's office should have a chance to respond before this runs.
 6. Overlap: TMS_THE_LIST_FROM_1890 (earlier file, national numbers and three action posts); TMS_VOTE_STRIPPED_FOR_CRIMES_2026-12-24.md.
+
+## GP targeted evidence review - December 25, 2026
+The source questions and additional material corrections above were checked independently of Claude's draft. Detailed source access, page references, labeled changes, provisional voice check and remaining package steps: [GP targeted review](../TMS_GP_LIST_1890_V02_TARGETED_REVIEW_2026-12-25.md). This record supersedes the earlier "not confirmed" notes only for the items specifically recovered: original Harness majority sentence; current Moore voting status and the Bolts quotation; 19-year historical account; Hopkins' 1998 disqualification, six named plaintiffs and personal restoration law; Colom certified 8,031-vote margin; dated 2024 estimate. No new claim of current lifetime parole, exact future swearing-in ceremony or original 1890 newspaper access. Earlier source-list snippets are historical preparation, not blanket verified receipts.
+
+GP source pass on these changed lines: PASS after the exact corrections. Whole-package Gate1 remains HOLD for completion of remaining original-source/reader-resource checks; Gate2 PROVISIONAL/HOLD for the current full package, not final release PASS. No request has been sent to Hill's office. The review includes a ready-to-send request for Claude editorial, with sending/responding status to be logged accurately. Nothing queued or published; the three Threads action posts in the earlier file were not changed.

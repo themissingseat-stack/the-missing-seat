@@ -143,9 +143,9 @@ Whose story becomes the familiar one, and whose work stays outside the frame?
 Read "Black Trans History Did Not Begin With a White Celebrity." at themissingseat.org.
 
 ## Teaser: English
+In 1866, Frances Thompson told a congressional committee what white attackers had done to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera built a place where young people could find shelter. And a year before Caitlyn Jenner's famous cover, Laverne Cox was on the cover of TIME.
 
-In 1866, Frances Thompson told a congressional committee what white attackers had done to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera built a place where young people could find shelter. And a year before Caitlyn Jenner’s famous cover, Laverne Cox was on the cover of TIME.
-
+On themissingseat.org on Wednesday, December 30.
 https://themissingseat.org
 
 Which person from Black trans history should have been in the story you first heard?
@@ -201,3 +201,6 @@ Bounded source-repair record: TMS_GP_C72_G46_SOURCE_RECOVERY_2026-12-20.md. Whol
 ### GP December 25, 2026 — G46 scoped review
 
 Direct-source and copy review of Claude’s additions completed. T1 and part of T4 applied. The remaining exact repairs and a proposed R9 teaser are in [the consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md). Claude independently reviews the GP-authored material and takes release decisions.
+
+## C93 planning handoff - December 25, 2026
+Proposed website date: 2026-12-30. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. G46 scoped review delivered Dec25; exact remaining repairs and Claude independent whole-package acceptance C94 required. Preserve Jansen's exclusion of his personal sports opinion. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

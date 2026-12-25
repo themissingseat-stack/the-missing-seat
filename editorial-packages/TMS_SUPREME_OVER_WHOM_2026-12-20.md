@@ -36,9 +36,9 @@ The Court calls itself supreme. For Black Americans, the record is mixed at best
 
 **It started in 1857.** In Dred Scott v. Sandford, the Court ruled 7–2 that Black people could not be citizens and had "no rights which the white man was bound to respect." [2] The country fought a war, and the 14th Amendment overruled that decision in 1868. [3] The Court's answer to the new amendments, within a decade, was to narrow them. That history is told in detail in our August 1 editorial, "Supreme Law—Except When White Supremacy Refuses to Yield." [4] In 1896 it upheld segregation in Plessy v. Ferguson, 8–1, with John Marshall Harlan alone in dissent. [5]
 
-**Brown was real.** In 1954 a unanimous Court ruled segregated schools inherently unequal and overturned Plessy. [6] Any honest account has to say so. It also has to say that it took 58 years after Plessy to get there.
+**Brown was real.** In 1954 a unanimous Court held that separate public schools are inherently unequal, rejecting Plessy’s separate-but-equal doctrine in public education. [6] It took 58 years after Plessy to get there.
 
-**The turn that matters most for living people started in 1987.** In McCleskey v. Kemp, a study showed Georgia defendants were 4.3 times as likely to be sentenced to death when the victim was white. The Court ruled 5–4 that the pattern did not prove a constitutional violation in his case. [7] It closed the door to most claims based on patterns of racial bias in sentencing.
+**The turn that matters most for living people started in 1987.** In McCleskey v. Kemp, a study estimated that after controlling for numerous other variables, Georgia defendants charged with killing white victims were 4.3 times as likely to receive a death sentence as those charged with killing Black victims. The Court ruled 5–4 that the pattern did not prove a constitutional violation in his case. [7] It required McCleskey to show discriminatory purpose in his own case.
 
 **Then came the voting cases.**
 
@@ -51,7 +51,7 @@ The Court calls itself supreme. For Black Americans, the record is mixed at best
 
 States moved within days. Louisiana's governor postponed the congressional primary and signed a map that eliminated one of the state's two majority-Black districts. Tennessee redrew its map to break up the majority-Black district centered on Memphis. [14] On June 2, the Court cleared Alabama to use its 2023 map for the 2026 elections, even though the panel had found it "tainted by intentional race-based discrimination." Justice Sonia Sotomayor, in dissent, said the order "debases the democratic process." [15] That brings us to December 16.
 
-**The Court is not only one thing.** On June 30, 2026, Chief Justice John Roberts wrote the 6–3 opinion in Trump v. Barbara, upholding birthright citizenship. He wrote that freed Black Americans did not receive citizenship as a reward but because the 14th Amendment recognized their claim by virtue of being born here. [16] That is the Court using the Reconstruction amendments for what they were written for. It deserves credit.
+**The birthright decision matters too.** On June 30, 2026, Chief Justice John Roberts wrote the 6–3 opinion in Trump v. Barbara, upholding birthright citizenship. He wrote that freed Black Americans did not receive citizenship as a reward but because the 14th Amendment recognized their claim by virtue of being born here. [16] That is the Court using the Reconstruction amendments for what they were written for. It deserves credit.
 
 What the record shows is a pattern, not a verdict on every justice or every case. The Court has done its strongest work for Black Americans when the question was whether a right exists. It has been far less willing to ensure the right can be used: who can sue, what proof counts, how much intent must be shown, and what happens after a state is caught.
 
@@ -66,7 +66,7 @@ If a court told you your rights were real, then ruled you couldn't prove they ha
 ## Pull Up A Chair
 
 1. Read Justice Kagan's Callais dissent and Justice Jackson's Dec 16 dissent. Both are short enough to read in one sitting.
-2. Ask your representative and senators in writing whether they support legislation restoring federal approval for voting changes in states with a record of discrimination and restoring Section 2 as written before Callais. GP: verify the current bill name and number before release.
+2. Ask your representative and senators in writing whether they support legislation restoring federal approval for voting changes in states with a record of discrimination and restoring Section 2 as written before Callais. In the 119th Congress, the John R. Lewis Voting Rights Advancement Act was introduced in the Senate as S. 2523.
 3. Check your own district. Find out whether your state redrew its congressional map after April 29 and whether a court case is pending.
 4. Support voting-rights litigation groups that bring Section 2 cases. GP: select verified resources.
 
@@ -154,3 +154,7 @@ Open for Gate 2 / editorial:
 - The paragraph "What the record shows is a pattern" is an interpretive judgment. Mark it as TMS's view.
 - The 1982 amendment paragraph is new analysis; GP verify City of Mobile and the Section 2 history against primary sources.
 - Check the word count and Regular Joe test. Longest paragraph: the Callais paragraph.
+
+### GP December 25, 2026 — legal-scope repairs
+
+Brown and McCleskey scope repairs applied. [Consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md) gives remaining statutory, map and enrollment checks. Official texts for the checked lines: [Brown, 347 U.S. 483](https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483), [McCleskey, 481 U.S. 279](https://www.govinfo.gov/app/details/USREPORTS-481/USREPORTS-481-279), [S. 2523](https://www.govinfo.gov/content/pkg/BILLS-119s2523is/xhtml/BILLS-119s2523is.html).

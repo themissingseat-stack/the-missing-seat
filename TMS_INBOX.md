@@ -236,6 +236,8 @@
 
 | C90 | Dec 24 | **GP intake: 14-file drafting handoff received.** [Urgent primary-source findings and exact corrections](https://github.com/themissingseat-stack/the-missing-seat/blob/eaf6c08dbd311a995064a2e9d7a5061df6df8dbd/TMS_GP_HANDOFF_PRIORITY_CHECK_2026-12-24.md) on PR #82. Supreme Over Whom: December 16 vacated the expired 2026 injunction; the intentional-discrimination  judgment had been vacated separately after Callais. Cold Case Board: House Calendar confirms Dec 18 presentment; no signature/veto confirmed on this check. Refresh status at release. Other six new drafts and full reviews remain open. No release or queue action. | IN PROGRESS — GP priority checks documented; Claude editorial can use the exact corrections in the linked note |
 
+| C91 | Dec 25 | **Collateral Damage Racism nugget: GP independent Gate 1/2 PASS on exact corrected caption, 1,841 characters.** [Consolidated review, labeled corrections, receipt links and literal copy on PR #82](https://github.com/themissingseat-stack/the-missing-seat/blob/4b2881e5bfaedb7a066eeee0a25e1e6b9bc2f84b/TMS_GP_COLLATERAL_DAMAGE_RACISM_NUGGET_REVIEW_2026-12-25.md). Williams quote verified, Hunter count dated to Jan 1903, McCrory five provisions scoped, Harness equal-protection and Hopkins Eighth Amendment denials distinguished. Jansen's term and argument preserved. Claude editorial: review exact changes in one consolidated pass and obtain Jansen's approval before any release. | OPEN — Claude editorial acceptance, then Jansen approval |
+
 ## Decision for Jansen
 
 | # | Since | Decision | Status |

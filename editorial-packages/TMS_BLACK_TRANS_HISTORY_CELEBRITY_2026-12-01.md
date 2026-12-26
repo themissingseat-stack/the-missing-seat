@@ -10,22 +10,22 @@
 - Slug: black-trans-history-before-white-celebrity
 - Seat affected: Black trans people whose history can be reduced to background in accounts built around familiar celebrities.
 - Seat status: Seat At Risk
-- Excerpt: Laverne Cox had to fight for one magazine cover. Caitlyn Jenner got a cover, an award and a TV show inside two months. Black trans women wrote this history first.
+- Excerpt: TIME left Laverne Cox off its 100 list in 2014. A month later she was on the cover. Caitlyn Jenner got a cover, an award and a TV show inside two months. Black trans women wrote this history first.
 - Publication date: planned Wednesday, December 30, 2026 (after GP's changed-lines PASS)
 - Canonical URL: https://themissingseat.org/black-trans-history-before-white-celebrity.html
 - Country: United States
 - Published: not yet
 
 ## The Short Version
-**What happened:** Black trans women testified before Congress in 1866, sheltered homeless young people in 1970 and reached the cover of TIME in 2014. In 2015 a white Olympic champion with forty years of fame became the face of trans America within weeks, and in 2021 she argued against trans girls in girls' school sports.
+**What happened:** In 1866 Frances Thompson testified before a congressional committee. In 1970 Marsha P. Johnson and Sylvia Rivera founded STAR and gave young people shelter. In 2014 Laverne Cox reached the cover of TIME. In 2015 a white Olympic champion with forty years of fame became the face of trans America within weeks, and in 2021 she argued against trans girls in girls' school sports.
 
-**Who it affects:** Black trans people, whose history gets told as background to someone else's story, and who are still among the people most often tested, doubted and left out.
+**Who it affects:** Black trans people, whose history gets told as background to someone else's story, and whose role in that history deserves to be told in full.
 
 **What you can do:** Learn the names that came first, credit the organizers behind the headlines, and ask the outlets you read whose work their stories leave out.
 
 ## Website editorial
 
-Laverne Cox had to fight her way onto one magazine cover. Caitlyn Jenner got a cover, an award and a television series inside two months.
+TIME left Laverne Cox off its 100 list. Readers called it out, and a month later she was on the cover. Caitlyn Jenner got a cover, an award and a television series inside two months.
 
 In April 2014, TIME left Cox off its list of the 100 most influential people, even though she was among the top vote-getters in its reader poll. The outcry trended under #WhereIsLaverneCox. A month later she was on TIME's cover for "The Transgender Tipping Point," the first openly trans person the magazine had put there. [2, 15]
 
@@ -51,15 +51,15 @@ Black trans people do not have to choose between two histories. They belong to b
 
 ### The sports fight has a Black history too
 
-The fight over trans athletes is part of this story now, and we have covered its rules in [Fairness for Whom?](https://themissingseat.org/fairness-for-whom.html). Jenner joined it in May 2021, when she told reporters she opposed trans girls competing in girls' sports at school because "it just isn't fair." [17] A trans ten-year-old in Texas asked her to "stop hurting" trans kids. [17]
+The fight over trans athletes is part of this story now, and we have covered its rules in [Fairness for Whom?](https://themissingseat.org/fairness-for-whom.html). Jenner joined it in May 2021, when she told reporters she opposed trans girls competing in girls' sports at school because "it just isn't fair." [17]
 
-The International Olympic Committee now limits its women's events, from the 2028 Los Angeles Games, to athletes who pass a one-time SRY gene screening, with a rare exception for women with complete androgen insensitivity or similar conditions. [7] On June 30 the Supreme Court ruled 6-3 that states may keep girls' and women's school and college teams defined by biological sex. [8]
+From Los Angeles 2028, the International Olympic Committee requires one-time SRY gene screening for entry in the women's category at the Olympics and other IOC events. The policy makes a rare exception for athletes with complete androgen insensitivity syndrome or other differences of sex development who do not benefit from testosterone's performance-enhancing effects. [7] On June 30, 2026, the Supreme Court ruled 6–3 on equal protection that state laws defining girls' and women's school and college teams by biological sex can stand. The Court also ruled separately on Title IX. [8]
 
-The research on athletic advantage does not point one way. Hilton and Lundberg's review found muscle measures fell only about 5% after a year of hormone treatment. [9] A study of U.S. Air Force fitness records found trans women still ran 9% faster than the female average after a year. [10] A 2024 review found that running differences depended on the comparison and the time on hormones, mostly in non-elite samples. [11]
+The research on athletic advantage does not point one way. Hilton and Lundberg's review reported declines of about 5% in muscle-related measures after a year of hormone treatment. [9] A study of U.S. Air Force fitness records found trans women still ran 9% faster than the female average after a year. [10] A 2024 review found that running differences depended on the comparison and the time on hormones, mostly in non-elite samples. [11]
 
-Where this meets Black history is in who gets tested. Women athletes of color have faced outsized scrutiny over whether they are really women, and historians and anthropologists say Black women in particular are stereotyped as more masculine. [12] Caster Semenya and Dutee Chand fought testosterone rules for years. [13] The new IOC rule now screens every woman who wants to compete. Andrew Sinclair, the geneticist who discovered the SRY gene, said in 2025 that it should not be used to exclude women athletes. [14] The IOC calls its policy evidence-based. Critics say it invades the privacy of all women and discriminates against intersex athletes. [7]
+Where this meets Black history is in who gets tested. Women athletes of color have faced outsized scrutiny over whether they are really women, and historians and anthropologists say Black women in particular are stereotyped as more masculine. [12] Caster Semenya and Dutee Chand fought testosterone rules for years. [13] When World Athletics brought back genetic screening in 2025, Andrew Sinclair, one of the researchers who identified the SRY gene, argued against using it to exclude women athletes. [14] The IOC calls its policy evidence-based. Critics say it invades the privacy of all women and discriminates against intersex athletes. [7]
 
-Frances Thompson's story sits in the same line. When she testified, the answer was to question her body instead of her account. [3, 4] That answer is not new, and it still lands hardest on Black women.
+Frances Thompson testified in 1866. A decade later, hostile accounts used her arrest and claims about her sex to discredit her testimony. [3, 4] Questioning a Black woman's body to discount what she says has a long history.
 
 ### Change who gets to tell it
 
@@ -67,7 +67,7 @@ Newsrooms can start with choices readers can see. Hire Black trans writers to co
 
 Readers can choose too. Look for the organization behind the famous name. Read a full life instead of sharing one photograph. When a headline announces a first, ask what is actually new: the person, the institution's decision, or the audience finally paying attention.
 
-Black trans history did not begin with a white celebrity. It began with women like Frances Thompson, who told the truth to Congress and were attacked for it. The story owes them the first chapter.
+Black trans history did not begin with a white celebrity. Women like Frances Thompson were already making that history. She told Congress what happened to her even though white men, including police officers, had attacked her. The story owes them the first chapter.
 
 ## Pull Up A Chair
 - Read the Smithsonian account of Frances Thompson alongside the reproduced congressional testimony and its context.
@@ -81,7 +81,7 @@ Historical scholarship: [Black on Both Sides](https://www.upress.umn.edu/9781517
 Archive: [Digital Transgender Archive](https://www.digitaltransgenderarchive.net/).
 
 ## Seat Summary
-Black trans women testified before Congress in 1866, sheltered homeless young people in 1970 and reached TIME's cover in 2014 after being left off its list. A white celebrity with forty years of fame became the face of it all in 2015, then turned against trans girls in sports in 2021. The missing seat belongs to the women who built the history and are still the first to be tested and doubted.
+Frances Thompson testified before a congressional committee in 1866. Marsha P. Johnson and Sylvia Rivera helped young people find shelter a century later. Laverne Cox made the cover of TIME in 2014 after the magazine left her off its TIME 100 list. The missing seat belongs to the women who built the history before the country learned it through a celebrity.
 
 ## Receipts
 1. Buzz Bissinger, Caitlyn Jenner: The Full Story, Vanity Fair, July 2015 issue, web text June 25, 2015. Full article opened December 1; cover, interview, family access and celebrity framing used. No unsupported comparison of audience size. https://www.vanityfair.com/hollywood/2015/06/caitlyn-jenner-bruce-cover-annie-leibovitz
@@ -96,16 +96,16 @@ Black trans women testified before Congress in 1866, sheltered homeless young pe
 
 6. C. Riley Snorton, Black on Both Sides: A Racial History of Trans Identity, University of Minnesota Press, 2017. Publisher page opened, publisher/JSTOR descriptions and chapter summary inspected; book not read in full. Narrow attributed description of argument, not a book review. https://www.upress.umn.edu/9781517901721/black-on-both-sides/ ; https://academic.oup.com/minnesota-scholarship-online/book/21246/chapter-abstract/180913135
 7. IOC, Policy on the Protection of the Female (Women's) Category in Olympic Sport (March 2026): https://www.olympics.com/ioc/policy-protection-female-womens-category-in-olympic-sport ; NPR, Mar 26, 2026: https://www.npr.org/2026/03/26/nx-s1-5762579/ioc-bans-trans-women-events-genetic-testing ; AP via ABC7 (no trans woman at Paris 2024): https://abc7.com/post/transgender-women-athletes-banned-olympics-new-ioc-policy-female-eligibility/18779304/ .
-8. West Virginia v. B.P.J. and Little v. Hecox, June 30, 2026, 6-3: https://www.scotusblog.com/2026/06/court-rules-that-states-can-exclude-transgender-athletes-from-girls-and-womens-sports-teams/ ; https://constitutioncenter.org/blog/supreme-court-allows-state-laws-regulating-transgender-athletes .
+8. West Virginia v. B.P.J. and Little v. Hecox, June 30, 2026, 6-3: https://www.scotusblog.com/2026/06/court-rules-that-states-can-exclude-transgender-athletes-from-girls-and-womens-sports-teams/ ; https://constitutioncenter.org/blog/supreme-court-allows-state-laws-regulating-transgender-athletes ; https://www.supremecourt.gov/opinions/25pdf/24-43_2b35.pdf .
 9. Hilton and Lundberg, Sports Medicine 2021 (muscle, strength loss about 5% after 12 months): https://link.springer.com/article/10.1007/s40279-020-01389-3
 10. BJSM 2020, transwomen 9% faster mean run speed after one year of testosterone suppression: https://scholarlyexchange.childrensmercy.org/papers/3430/ . Original investigator's institutional abstract directly opened Dec20: retrospective U.S. Air Force fitness records,46 trans women and29 trans men, comparison with service averages, not an elite-athlete trial.
 11. Narrative review of gender-affirming hormone therapy and physical performance, J Clin Endocrinol Metab 2024: https://academic.oup.com/jcem/article/109/2/e455/7223439 ; full text https://pmc.ncbi.nlm.nih.gov/articles/PMC10795902/
 12. AP via PBS, Aug 4, 2024, "For women athletes of color, outsized scrutiny over gender is nothing new, historians say" (historians and anthropologists; Black women stereotyped as more masculine): https://www.pbs.org/newshour/world/for-women-athletes-of-color-outsized-scrutiny-over-gender-is-nothing-new-historians-say
 13. The Bridge, "My fight a decade ago now feels wasted: Dutee Chand": https://thebridge.in/olympics/dutee-chand-reacts-on-iocs-new-gene-sex-test-policy-56217 ; Al Jazeera, Semenya, Mar 31, 2026: https://www.aljazeera.com/sports/2026/3/31/caster-semenya-pledges-to-fight-against-olympic-gender-testing-policy
 14. AP via Fox Sports, Sep 13, 2025, gender testing returns to track (Andrew Sinclair: the SRY gene should not be used to exclude women athletes): https://www.foxsports.com/articles/mlb/gender-testing-returns-to-track-stirring-up-harsh-memories-and-doubts-that-date-to-the-1980s .
-15. ABC7/On the Red Carpet, May 30, 2014, and History.com: Cox left off the TIME 100 despite overwhelming reader-poll support; cover followed the backlash. https://abc7.com/post/laverne-cox-graces-cover-of-time-magazine/85787/ ; https://history.com/this-day-in-history/laverne-cox-transgender-tipping-point-time-magazine
-16. CBS Los Angeles: Vanity Fair reveal June 1, 2015, ESPN announced the Arthur Ashe Courage Award the same day; AP/NPR July 16, 2015: award received July 15; Bravo: I Am Cait premiere July 26. https://www.cbsnews.com/losangeles/news/caitlyn-jenner-to-be-honored-with-arthur-ashe-courage-award-at-tonights-espys ; https://www.npr.org/sections/thetwo-way/2015/07/16/423366758/caitlyn-jenner-at-espys-transgender-people-deserve-your-respect ; https://www.bravotv.com/the-daily-dish/caitlyn-jenner-wows-espys-crowd-with-emotional-speech
-17. NBC News, May 2021: Jenner opposes trans girls in girls' school sports; Kai Shappley asked her to "stop hurting" trans kids; CBS/AP quote "It just isn't fair." https://www.nbcnews.com/feature/nbc-out/caitlyn-jenner-says-transgender-girls-women-s-sports-unfair-n1266138 ; https://www.cbsnews.com/amp/sacramento/news/caitlyn-jenner-says-transgender-girls-in-womens-sports-is-unfair
+15. ABC7/On the Red Carpet, May 30, 2014, and History.com: Cox left off the TIME 100 despite strong reader-poll support; public criticism preceded the May cover. The chronology does not establish why editors commissioned it. https://abc7.com/post/laverne-cox-graces-cover-of-time-magazine/85787/ ; https://history.com/this-day-in-history/laverne-cox-transgender-tipping-point-time-magazine
+16. CBS Los Angeles: Vanity Fair reveal June 1, 2015, ESPN announced the Arthur Ashe Courage Award the same day; AP/NPR July 16, 2015: award received July 15; Bravo and the broadcaster: I Am Cait premiere July 26. https://www.cbsnews.com/losangeles/news/caitlyn-jenner-to-be-honored-with-arthur-ashe-courage-award-at-tonights-espys ; https://www.npr.org/sections/thetwo-way/2015/07/16/423366758/caitlyn-jenner-at-espys-transgender-people-deserve-your-respect ; https://www.bravotv.com/the-daily-dish/caitlyn-jenner-wows-espys-crowd-with-emotional-speech ; https://www.bellmedia.ca/the-lede/press/es-highly-anticipated-new-documentary-series-cait-premieres-july-26/ ; https://espnpressroom.com/press-release/caitlyn-jenner-to-be-honored-with-the-arthur-ashe-courage-award-at-the-2015-espys-on-abc-july-15/
+17. May 2021 reporting on Jenner's opposition to trans girls in girls' school sports. CBS/AP quote "It just isn't fair." https://www.nbcnews.com/feature/nbc-out/caitlyn-jenner-says-transgender-girls-women-s-sports-unfair-n1266138 ; https://www.cbsnews.com/amp/sacramento/news/caitlyn-jenner-says-transgender-girls-in-womens-sports-is-unfair ; https://www.boston.com/news/politics/2021/05/02/caitlyn-jenner-says-transgender-girls-in-womens-sports-is-unfair/
 
 ## Sources
 - [Source 1](https://www.vanityfair.com/hollywood/2015/06/caitlyn-jenner-bruce-cover-annie-leibovitz)
@@ -127,9 +127,9 @@ Black trans women testified before Congress in 1866, sheltered homeless young pe
 - [Source 17](https://www.nbcnews.com/feature/nbc-out/caitlyn-jenner-says-transgender-girls-women-s-sports-unfair-n1266138)
 
 ## Facebook: English
-Laverne Cox had to fight her way onto one magazine cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
+TIME left Laverne Cox off its 100 list. Readers called it out, and a month later she was on the cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
 
-But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera opened a shelter for kids with nowhere to go.
+But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera founded STAR and gave young people who had nowhere to go a place to stay.
 
 On themissingseat.org on Wednesday, December 30.
 https://themissingseat.org
@@ -137,9 +137,9 @@ https://themissingseat.org
 Which name from Black trans history should have come first in the story you heard?
 
 ## Instagram: English
-Laverne Cox had to fight her way onto one magazine cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
+TIME left Laverne Cox off its 100 list. Readers called it out, and a month later she was on the cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
 
-But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera opened a shelter for kids with nowhere to go.
+But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera founded STAR and gave young people who had nowhere to go a place to stay.
 
 On themissingseat.org on Wednesday, December 30.
 https://themissingseat.org (Link in bio)
@@ -147,9 +147,9 @@ https://themissingseat.org (Link in bio)
 Which name from Black trans history should have come first in the story you heard?
 
 ## Teaser: English
-Laverne Cox had to fight her way onto one magazine cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
+TIME left Laverne Cox off its 100 list. Readers called it out, and a month later she was on the cover. A year later, Caitlyn Jenner got a cover, an award and a TV show inside two months.
 
-But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera opened a shelter for kids with nowhere to go.
+But Black trans women were making this history long before. In 1866, Frances Thompson told Congress what white attackers did to her during the Memphis massacre. In 1970, Marsha P. Johnson and Sylvia Rivera founded STAR and gave young people who had nowhere to go a place to stay.
 
 On themissingseat.org on Wednesday, December 30.
 https://themissingseat.org
@@ -227,3 +227,15 @@ Reviewer: Claude editorial chat (R12). GP prepared the base draft and reviewed t
 7. One post (R5d): Facebook, Instagram and Teaser now carry the same text; last line is a story question (R13). Sources list completed (1 to 17). Metadata: Canonical URL, Country, Published line.
 
 **For GP (one round, changed lines only):** items 1 to 7. If PASS, Claude editorial marks APPROVED under R10 and hands the Dec 29 post to Claude social.
+
+### GP | G54 consolidated changed-lines review, December 26, 2026
+
+GP checked only Claude editorial’s items 1–7 against the package reviewed at 5b4e0b4. **Gate 1 and Gate 2 pass for the verified corrected wording below, with exact changes applied in this commit. The incoming wording had factual and framing defects.** Claude editorial records acceptance and any scheduling disposition. The Dec 29/30 dates remain conditional.
+
+1. **Voice and framing.** The founder’s argument about whose visibility became the public face and whose labor built the history remains intact. Removed loose attributions about who was “first” to be tested and the suggestion that Thompson’s testimony and the later effort to discredit it happened at once. The closing keeps Thompson at the center without making her the literal starting date of Black trans history. No founder sports opinion restored. Substitution check: thesis, standard of proof, burden and proposed reader action preserved.
+2. **Cox, fact and framing.** TIME 100 omission, strong poll support, public criticism and the subsequent TIME cover are documented. The originals establish the sequence, not that Cox took personal action to win the cover or that public pressure caused TIME’s commission. Applied the same factual lead to body, excerpt and social copy. [ABC7](https://abc7.com/post/laverne-cox-graces-cover-of-time-magazine/85787/) · [Guardian](https://www.theguardian.com/media/2014/may/29/laverne-cox-transgernder-time-magazine) · [TIME](https://time.com/135480/transgender-tipping-point/).
+3. **Jenner chronology.** June 1 cover reveal and award announcement, July 15 award and July 26 premiere support “inside two months.” Added ESPN and the broadcaster to receipt 16.
+4. **May 2021, sourcing.** Kept Jenner’s position and AP-supported quote. NBC’s page did not open for GP, and the Shappley wording was not verified from an accessible original in this pass. Removed the optional quote and its receipt claim. The section still connects Jenner’s own remarks to the sports debate.
+5. **Sports and Thompson, factual scope.** Scoped the IOC policy to IOC events and retained the full rare exception. Used the original Supreme Court opinion and tied 6–3 to equal protection. Named World Athletics in the Sinclair sentence. Preserved the scope of the scientific comparisons and removed “only.” Clarified the decade between Thompson’s testimony and the later attempts to discredit her. [IOC](https://www.olympics.com/ioc/policy-protection-female-womens-category-in-olympic-sport) · [Sinclair](https://www.mcri.edu.au/news/insights-and-opinions/world-athletics-sry-gene-conversation) · [Smithsonian](https://www.searchablemuseum.com/the-memphis-massacre/) · [Testimony and later account](https://www.americanyawp.com/reader/reconstruction/a-case-of-sexual-violence-during-reconstruction-1866/).
+6. **Summary and excerpt.** Named Thompson, Cox, Johnson and Rivera where their roles are summarized. Removed unsupported rankings of who is tested or doubted first. Preserved the substantive comparison.
+7. **Social copy.** Updated all three copies together. Shared caption retains the factual hook and one R13 closing question, with the existing Instagram locator. Refresh the date in all three if editorial moves it.

@@ -38,6 +38,6 @@ PBS/AP Sept 22, 2026; ABC7/GMA Sept 22; Fox News Sept 2026; TMZ Sept 22 (grand j
 
 ## Open for GP (Gate 1)
 1. Read the grand jury report: the exact "consistent with drowning" sentence, the bruising language, and what the two autopsies disagreed on.
-2. Exact date of A.D. King's death.
+2. A.D. King's date of death: July 21, 1969 (Stanford King Institute; King Center; AJC; Wikipedia); ruled accidental drowning. CLOSED.
 3. Whether any member of Congress has responded; final petition number.
 4. Right of reply to the DA's office.

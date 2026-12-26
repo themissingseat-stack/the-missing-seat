@@ -13,7 +13,7 @@ In his second term, President Trump has put 27 judges on the federal bench in hi
 
 The other direction is on the record too. Biden's picks were about 63 percent women and a similar share people of color, and he named more Black women to the circuits than every other president combined (ABC News). The bench changes when a president decides it will.
 
-Why does it matter who sits? Not because a judge's race decides a case. TMS has looked at the research, and it points somewhere more specific. A study of Cook County felony sentencing found that white judges became less likely to jail Black defendants as more Black judges joined their courthouse (see We Count Black Judges). The presence in the building changed what happened in the room. A bench that looks like the country is a bench that hears like the country. Today only a handful of Black Americans have ever sat on the Supreme Court. [GP: number, see below.]
+Why does it matter who sits? Not because a judge's race decides a case. TMS has looked at the research, and it points somewhere more specific. A study of Cook County felony sentencing found that white judges became less likely to jail Black defendants as more Black judges joined their courthouse (see We Count Black Judges). The presence in the building changed what happened in the room. A bench that looks like the country is a bench that hears like the country. Of the 116 people who have ever served on the Supreme Court, three have been Black: Thurgood Marshall (1967), Clarence Thomas (1991) and Ketanji Brown Jackson (2022).
 
 Now the second door.
 
@@ -44,7 +44,7 @@ Ask your senators two questions: who are you confirming, and will you fund legal
 7. TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md: Harris, APSR 118(2), 2024 (Cook County).
 
 ## Open for GP (Gate 1)
-1. Number of Black justices ever on the Supreme Court, and how many justices ever (Marshall, Thomas, Jackson; I have not verified the total). Remove the bracketed line in the editorial once confirmed.
+1. CLOSED Dec 26: 116 justices (FJC; Supreme Court FAQ, as of June 2022; CNN/WTOP); three Black justices, Marshall, Thomas, Jackson (CNN/WTOP, USAFacts, Justia). The editorial now states it.
 2. Current share of Black active federal judges (FJC), 2026. The 10 percent figure is from 2020.
 3. "Through September" count of second-term Black appointees (2) may have changed; check the FJC and Bloomberg Law for December.
 4. The paragraph "the parts of the system with the most power ... most likely to appear alone": I wrote it as an observation, and it is not sourced. Source it (bail hearings without counsel, eviction representation rates, custody) or cut it.

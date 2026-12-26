@@ -71,7 +71,7 @@ What does your state constitution still say that no court would enforce? Look it
 3. Wikipedia, 2022 Alabama Recompiled Constitution Ratification Question: 2004 Amendment 2 defeated by 1,850 votes; 2012 Amendment 4 defeated with slightly more than 60% voting no; 2020 Amendment 4 passed with 66.82% (1,222,682 to 607,090). CNN and Ballotpedia: approved nearly 67%.
 4. SPLC: the 1901 constitution established a poll tax, a literacy test and property requirements, and a felony and "moral turpitude" provision targeting crimes the framers believed Black people were more likely to commit.
 5. Plessy has never been explicitly overruled (Wikipedia; Street Law case summary); Brown and later rulings overruled it in effect. A Yale law review footnote lists it as "overruled by Brown," so the point is contested in labels; use "never explicitly overruled, overruled in effect."
-6. Civil Rights Cases (1883): "never been overturned" (UCF Constitutional Law text); Heart of Atlanta Motel (1965) rested on the Commerce Clause.
+6. Civil Rights Cases (1883): "never been overturned" (UCF Constitutional Law text); Heart of Atlanta Motel (1964) rested on the Commerce Clause.
 7. Slaughterhouse Cases: narrowed the Privileges or Immunities Clause; the result stands today (Maryland State Archives text).
 8. Brookings: Black-owned employer businesses up 62% from 2017 to 2023. Mississippi list, 13th Amendment exception and Colom: earlier packages.
 9. NOT verified: the outcome of Alabama's 2022 recompiled constitution vote; which other states still carry dead segregation language; the exact current status of Cruikshank.

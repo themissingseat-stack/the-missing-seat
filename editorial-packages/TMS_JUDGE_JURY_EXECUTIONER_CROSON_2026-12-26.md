@@ -21,9 +21,11 @@ It acted as judge. It decided that any race-conscious law passed by a state or c
 
 It acted as jury. The city had facts: the 0.67 percent number, the testimony about the construction industry, a record of the national history of discrimination in the trade. The Court weighed them and found them wanting. It said the city had not shown a "strong basis in evidence" of its own past discrimination, and that a general pattern of discrimination in society was not enough. In 1980 the Court had upheld a similar 10 percent set-aside by Congress. A city council's findings did not get that deference.
 
+It also weighed who held power. A journal study of the case reports that the Court said strict scrutiny was especially appropriate there because Black residents were half of Richmond and held five of nine council seats (Journal of Urban Affairs, 1995, SNIPPET). Justice Stevens, in a later case, noted in a footnote that a majority of the Richmond council that passed the set-aside were of the same race as its beneficiaries (Adarand, 1995, SNIPPET).
+
 It acted as executioner. The 30 percent rule was struck down. Programs like it across the country fell under the same test, and cities had to spend money on disparity studies to try again.
 
-One of the Court's observations should stay with us. The Court noted that strict scrutiny was especially appropriate there because Black residents were half of Richmond and held five of nine council seats. In other words, Black political power was treated as a reason for suspicion of the remedy. Justice Marshall, joined by Brennan and Blackmun, dissented. [GP: verify the Marshall language and the political-power point against the opinion.]
+One of the Court's observations should stay with us. Black political power was treated as a reason for suspicion of the remedy. Justice Marshall, joined by Brennan and Blackmun, dissented. [GP: verify the political-power point against the opinion text.]
 
 This is how the pattern runs. In Shelby (2013), the Court looked at the record Congress had built and ruled that the Nation "is no longer divided along those lines." The Court decided what the facts were. In Callais (2026), it decided what a legislature may do about them, and Justice Kagan called the result all but a dead letter for Section 2. The Court says the Constitution requires it. But it is the Court that wrote the test, graded the evidence, and carried out the sentence.
 

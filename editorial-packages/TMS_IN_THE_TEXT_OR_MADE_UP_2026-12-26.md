@@ -21,7 +21,7 @@ Then Shelby County v. Holder (2013). The Court, 5 to 4, struck down the formula 
 
 Then Trump v. United States (2024), 6 to 3. The majority held that a president has absolute immunity from criminal prosecution for core official acts. The Constitution has a clause about impeachment and a clause about the Speech or Debate privilege for members of Congress. It has no clause giving a president immunity. Justice Sotomayor's dissent found no support in the text, the history or the precedent. A branch invented a protection for the branch at the top.
 
-Then qualified immunity, which protects police and other officials from being sued even for clear violations unless an earlier court case matched the facts almost exactly. The civil rights law of 1871 says nothing about it. The Court wrote it in the 1960s and 1980s. It is why so many people hurt by officials can win in principle and lose in practice.
+Then qualified immunity, which protects police and other officials from being sued even for clear violations unless an earlier court case matched the facts almost exactly. The civil rights law of 1871 says nothing about it. The Court first wrote it in Pierson v. Ray (1967) and widened it in Harlow v. Fitzgerald (1982). It is why so many people hurt by officials can win in principle and lose in practice.
 
 The pattern goes back to the start. In Dred Scott (1857) the Court struck down a federal law, the Missouri Compromise, for the second time in its history, to protect slaveholders' property. In Lochner (1905), 5 to 4, it struck down a New York limit on bakers' hours by reading a "liberty of contract" into the 14th Amendment that its words did not say. In Hans v. Louisiana (1890) it held a state could not be sued in federal court by its own citizen, though the 11th Amendment's words cover only citizens of other states. In the Civil Rights Cases (1883) it invented a "state action" limit that put private discrimination out of Congress's reach.
 
@@ -41,7 +41,7 @@ Ask your senators: who in this country has the power to set the rules for the Co
 | Congress enforces the 14th and 15th Amendments | "Congruence and proportionality" (Boerne, 1997) |
 | Congress enforces the 15th Amendment | "Equal sovereignty" among states (Shelby, 2013) |
 | No presidential immunity clause | Criminal immunity for core official acts (Trump v. U.S., 2024) |
-| Silent on suing officials; the 1871 statute has no immunity | Qualified immunity (1960s to 1980s) |
+| Silent on suing officials; the 1871 statute has no immunity | Qualified immunity (Pierson, 1967; Harlow, 1982) |
 | Number of justices not set | Nine (Congress, 1869: Congress's choice, not the Court's) |
 | 11th Amendment: citizens of other states | State immunity from its own citizens (Hans, 1890) |
 | 14th Amendment: "liberty" | "Liberty of contract" (Lochner, 1905) |
@@ -67,9 +67,9 @@ Ask your senators: who in this country has the power to set the rules for the Co
 2. Editorial now says "the Constitution Annotated, the government's own guide". Confirm the Cornell page reproduces the Library of Congress text and wording.
 3. The 15th Amendment enforcement clause is Section 2 of that Amendment (text: Congress shall have power to enforce this article by appropriate legislation). Confirm.
 4. Trump v. United States: confirm "the Constitution has no clause giving a president immunity" is stated carefully. The majority argued immunity for core powers from the structure of the Constitution. Soften to "no clause" only if GP agrees, or say "no clause says so; the majority found it in the structure".
-5. Qualified immunity: first case (Pierson v. Ray, 1967) and the expansion (Harlow v. Fitzgerald, 1982). "1960s and 1980s" unverified.
-6. Dred Scott "second time" striking down a federal law: Marbury was the first. Confirm.
-7. Lochner 5-4, New York bakers' hours; Hans v. Louisiana 1890 and its reasoning; Civil Rights Cases 1883 "state action" description.
+5. Qualified immunity: VERIFIED by snippet (Ballotpedia, NAACP LDF, FindLaw, Wikipedia): Pierson v. Ray (Apr 11, 1967) and Harlow v. Fitzgerald (1982). Text now says 1967 and 1982.
+6. Dred Scott "second time" striking down a federal law: consistent with Constitutional Commentary (Minnesota), which describes a half-century gap between Marbury and Dred Scott. GP confirm with a primary count.
+7. Hans v. Louisiana (Mar 3, 1890; Bradley; holds a citizen cannot sue his own state in federal court): VERIFIED by Wikipedia snippet. Lochner (1905; struck NY bakers' hours law) verified by snippets; the 5-4 vote not seen in a snippet. Civil Rights Cases 1883 "state action": unverified.
 8. Emergency docket and "a few pages": factual claim about the shadow docket. Source or cut.
 9. Closing question to senators: Congress's powers over the Court (size, jurisdiction). Confirm Exceptions Clause wording.
 10. Tone check against the voice rule: one defender sentence kept. "Wrote them over it" is the founder's argument; reviewers confirm it reads as his, not mine.

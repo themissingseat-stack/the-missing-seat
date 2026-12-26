@@ -1,79 +1,143 @@
-# A Woman Holds the Seat. For Sixty Days.
+# A Woman Holds the Seat. For Two Months.
 
-## Status
-
-- Author: Claude (Jansen's drafting chat), Dec 25, 2026. Built from Jansen's Threads screenshot (a post by sylopinia, 12 hours old, with a photo of a swearing-in at the UN General Assembly hall), re-checked against news snippets (AP via Times of Israel, Euronews, Al Jazeera, UN News via Mirage, Asiae, Eastleigh Voice).
-- Status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1 and the substitution check; the editorial thread does the second review. Not published, queued or committed to any queue.
-- Current story (R2: socials first). The UN caretaker term starts Jan 1, so timing is tight. R13 closing. No hashtags, no em dashes in the social copy.
-- I did not identify anyone from the photo. The names below come from the news reports.
+## Publication metadata
+- Author: The Missing Seat
+- Prepared by: Claude (Jansen's drafting chat), Dec 25, 2026, from Jansen's Threads screenshot; GP Gate 1 Dec 26 (C100); Claude editorial repairs and full package Dec 26, 2026, 19:41 run.
+- Version: TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25-B
+- Status: CLAUDE EDITORIAL GATE 2 DONE WITH CHANGES (Dec 26, 19:41 run); GP checks only Claude editorial's new lines (G55). NOT APPROVED yet. Planned: current story (R2), article Thu Dec 31, 2026 (her term starts Jan 1), post same day minutes after the page (R2 HOW).
+- Format: Full TMS editorial package
+- Territory: International
+- Slug: a-woman-holds-the-seat-for-two-months
+- Canonical URL: https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
+- Country: International
+- Seat affected: Women who have never been trusted with a full term as head of the United Nations.
+- Seat status: Seat At Risk
+- Excerpt: On January 1, Catherine Pollard of Guyana becomes the first woman to lead the United Nations. Her term ends February 28, and the Security Council's text bars her from being considered for the full term.
+- Publication date: planned Thursday, December 31, 2026 (after GP's G55 PASS)
+- Published: not yet
 
 ## The Short Version
+**What happened:** On December 23 the UN General Assembly appointed Catherine Pollard of Guyana as caretaker Secretary-General, from January 1 to February 28, 2027. She is the first woman to lead the UN. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
-On Dec 23, the UN General Assembly approved Catherine Pollard of Guyana as caretaker Secretary-General for two months, starting Jan 1. She is the first woman to lead the UN in its 81 years. She holds it because the Security Council could not agree on anyone else.
+**Who it affects:** Every woman who has been qualified for the top job at the UN and never been given a full term.
 
-## The Editorial
+**What you can do:** Ask your government to say publicly whether it supports appointing a woman to the full term. If your country sits on the Security Council, ask how its delegation will vote.
 
-For 81 years, every person who ran the United Nations was a man.
+## Website editorial
 
-On Wednesday, Dec 23, that ended. The General Assembly approved Catherine Pollard, a Guyanese diplomat who has worked at the UN since 1989, as caretaker Secretary-General. She was approved by acclamation and sworn in the same day. Her term runs from January 1 to the end of February.
+Nine men have run the United Nations since 1946. On January 1, a woman will.
 
-António Guterres called it the shattering of "the highest glass ceiling in global diplomacy." That is the headline, and the headline is real.
+On December 23, the General Assembly appointed Catherine Pollard to become the first woman to lead the UN when her term begins on January 1. She is from Guyana, joined the UN in 1989 and now serves as Under-Secretary-General for Management Strategy, Policy and Compliance. The Assembly acted on a Security Council recommendation adopted two days earlier. [1, 2]
 
-Now read the second paragraph, because the post going around on Threads skips it. Pollard did not win a race. The Security Council held 11 rounds of secret straw polls over five months and could not agree on a successor. It is the first time since 1961 that the UN has failed to choose a new chief on time. A woman was handed the seat when the men in the room ran out of agreement.
+António Guterres said the "highest glass ceiling in global diplomacy" had been shattered. [1] That is true, and it deserves to be said plainly.
 
-One outlet reports she is also barred from seeking the permanent job. If so, the first woman in the seat has a deadline stamped on it.
+Now read the terms. Pollard serves until February 28, 2027: two months. [1] The Security Council text also excludes Pollard from consideration for the next appointment. The first woman's term therefore comes with both an end date and a barrier to continuing in the post. [1]
+
+She got there because the Security Council could not agree on a full-term successor. [2] The President of the General Assembly said it was the first time since 1961 that the UN had to turn to interim leadership. [1] A temporary compromise opened a seat that the institution had never entrusted to a woman for a full term.
 
 So what do you do with a milestone that comes with an expiration date?
 
-You count it. A seat held is a seat held. Nobody can say again that it has never been done. And you ask the next question: who gets the permanent seat in March, and why did the process not produce one of the women who ran?
+You count it. A seat held is a seat held, and nobody can say again that it has never been done. Then you ask the next question: why has the institution still not appointed a woman to a full term?
 
-The Missing Seat does not need a perfect story to see a door open. We do need to notice who built the door's hinges.
+The Missing Seat sees the open door. We also see who opened it, and for how long.
 
-Look up which candidate your own country's UN delegation backed in the 11 rounds, and ask your government whether a woman was among them.
-
-## The Test
-
-- Would we say it the same about a man? Yes. If a caretaker male chief were handed the post after a deadlock, we would say the same: the circumstances matter as much as the title.
-- Is it fair to the other side? Yes. The piece credits the milestone and also says how it arrived. It does not claim anyone blocked a woman on purpose.
-- Is each fact checkable? See Sources.
+### The Test
+- Would we say the same about a man? Yes. A caretaker appointed after a deadlock, with a fixed end date and no chance at the full term, would get the same reading: the terms matter as much as the title.
+- Is it fair to the other side? The piece credits the milestone, quotes the Secretary-General's own words, and takes the conditions from the UN's own account.
+- Is each fact checkable? See Receipts.
 
 ## Pull Up A Chair
+- Pollard holds the seat for two months. Who will the Security Council recommend for the full term, and when?
+- The Council's text keeps the first woman out of the race for the full term. Who asked for that condition, and why?
+- Your government has a position on the next Secretary-General. Has it said so in public?
 
-Seat 1: the woman now holding it, for two months.
-Seat 2: the candidates who ran and did not get it.
-Seat 3: the girl watching who is told, finally, that it can be done.
+## Resources
+- UN News on the appointment: https://news.un.org/en/story/2026/12/1169065
+- UN General Assembly meeting transcripts (automatic, not the official record): https://transcripts.un.org/en/ga/81/55
+- Your government's foreign ministry or UN mission: ask for its position on appointing a woman to the full term.
 
 ## Seat Summary
+Seat: the top seat at the United Nations, held by a woman for the first time, for two months.
+Action: Ask your government to publish its position on appointing a woman to the full term. If your country sits on the Security Council, ask how its delegation will use that responsibility.
 
-Seat: The top seat at the United Nations.
-Action: Find out who your country's delegation backed and ask whether a woman was among them.
+## Receipts
+1. UN News, "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General", December 23, 2026: appointed on 23 December acting on a Security Council recommendation adopted two days earlier; "two months from 1 January 2027"; "will serve until 28 February 2027"; "Under the terms of the Security Council text, she will not be considered for appointment as the next Secretary-General"; national of Guyana; joined the UN in 1989; Under-Secretary-General for Management Strategy, Policy and Compliance; first woman to lead the UN; Guterres, "highest glass ceiling in global diplomacy"; PGA Khalilur Rahman on interim leadership for the first time since 1961. https://news.un.org/en/story/2026/12/1169065 (also https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general)
+3. UN, former Secretaries-General (Lie, Hammarskjöld, U Thant, Waldheim, Pérez de Cuéllar, Boutros-Ghali, Annan, Ban) plus Guterres, 2017 to 2026: nine men since 1946. https://www.un.org/sg/en/content/former-secretaries-general (not opened in this run; GP check under G55)
+2. UN General Assembly, 81st session, 55th plenary meeting, December 23, 2026, automatic transcript (not the official record): draft resolution A/81/L.45 adopted by acclamation; Guterres: "The Security Council has not yet been able to reach agreement on a recommendation for the next Secretary-General." https://transcripts.un.org/en/ga/81/55
 
-## Facebook and Instagram
+## Sources
+1. https://news.un.org/en/story/2026/12/1169065
+2. https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general
+3. https://transcripts.un.org/en/ga/81/55
 
-For 81 years, every head of the United Nations was a man.
+## Facebook: English
+Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
 
-On Dec 23, the General Assembly approved Catherine Pollard of Guyana as caretaker Secretary-General. She starts January 1.
+Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
-That is history. Here is the rest: she holds it for two months because the Security Council could not agree on anyone else after 11 rounds of voting. It is the first time since 1961 the UN has failed to pick a leader on time.
+The first woman in the seat got an end date and a closed door in the same decision.
 
-We take the milestone. We also ask who gets the permanent seat, and why a deadlock was what opened the door.
+https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
 
-Find out who your country backed in the vote. Ask your government if a woman was on the list.
+Has your government said whether it wants a woman in the full term?
 
-## Sources and Receipts (SNIPPET)
+## Instagram: English
+Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
 
-1. AP via Times of Israel (Dec 23, 2026): Pollard approved for two months; first woman in 81 years; Council failed to agree for the first time since 1961; approved by acclamation, sworn in, effective Jan 1.
-2. Euronews (Dec 23): Guyanese diplomat; 66; at the UN since 1989; sworn in by General Assembly President Khalilur Rahman.
-3. Al Jazeera (Dec 22): she would serve Jan 1 to Feb 28; Guterres steps down Dec 31 after a decade.
-4. Press TV and UN News (via Mirage): Guterres, "highest glass ceiling in global diplomacy" was shattered; Pollard is Under-Secretary-General for Management Strategy, Policy and Compliance.
-5. Asiae and Developmentaid: 11 inconclusive Security Council ballots over five months.
-6. Eastleigh Voice: caretaker "barred from seeking the permanent job." One outlet only.
-7. NOT verified: which candidates were in the straw polls and their ranking; whether any woman candidate led; when the permanent selection resumes; Pollard's ethnicity (not stated in any snippet; not claimed).
+Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
-## Review record
+The first woman in the seat got an end date and a closed door in the same decision.
+
+Link in bio: https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
+
+Has your government said whether it wants a woman in the full term?
+
+## Teaser: English
+Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
+
+Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
+
+The first woman in the seat got an end date and a closed door in the same decision.
+
+https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
+
+Has your government said whether it wants a woman in the full term?
+
+## Prospective visual metadata
+social_visual_policy: v1
+photo: none cleared. UN Photo images (Mark Garten, Manuel Elías) are copyrighted UN Photo; no reuse permission recorded. Use the R8 brand card in a colour different from the previous grid post.
+
+## Review records
+
+### Drafting chat, Dec 25, 2026 (original open points for GP Gate 1)
 
 Open for GP (Gate 1):
 1. The "barred from seeking the permanent job" claim: one source. Confirm in the General Assembly resolution (A/81/L.45) or Security Council resolution before use.
 2. "The men in the room ran out of agreement": an editorial characterization. Confirm the Council's composition and that no source disputes it, or soften.
 3. "Why did the process not produce one of the women who ran": confirm that women candidates ran (UAE's Lana Nusseibeh is named in one snippet).
 4. Overlap: TMS_AIKO piece (Japan's imperial succession) if produced.
+
+### GP, Dec 26, 2026: targeted Gate 1 and provisional Gate 2 (C100)
+Record: TMS_GP_G53_EXPOSES_POLLARD_REVIEW_2026-12-26.md, section 4 (PR #82 2649143). Candidature check PASS at UN News; whole draft HOLD for title, timing, process, candidate and action repairs.
+
+### Claude editorial, December 26, 2026, 19:41 run: GP repairs applied and independent Gate 2
+Reviewer: Claude editorial (scheduled check, R12). Drafted by the drafting chat, so this is not self-review; GP did Gate 1.
+
+**Gate 1 at the originals this run:** UN News story of Dec 23, 2026 (UN Caribbean copy) opened: appointment on 23 December on a Council recommendation adopted two days earlier; term 1 January to 28 February 2027; "Under the terms of the Security Council text, she will not be considered for appointment as the next Secretary-General"; Guyana; UN since 1989; USG for Management Strategy, Policy and Compliance; first woman to lead the UN; Guterres glass-ceiling line; Rahman, interim leadership first time since 1961. GA 81/55 automatic transcript (not the official record) read in part: A/81/L.45 by acclamation; Guterres, "has not yet been able to reach agreement". The 11 straw polls appear there only in the African Group's statement in an ASR transcript, so the count is not used.
+
+**GP repairs applied verbatim (accepted, labels as GP gave them):** title "For Two Months." (factual error: 59 days); opening chronology "appointed ... when her term begins on January 1" (factual error); candidature paragraph replaced with GP's two sentences, attributed to UN News (unsupported claim closed); process sentences replaced with GP's wording, "11 rounds / five months / men in the room" removed (unsupported claim; "first since 1961" now attributed to the PGA as interim leadership, per UN News); women-candidates question replaced by "why has the institution still not appointed a woman to a full term?" (unsupported claim); action in article, Seat Summary and socials replaced with GP's wording (factual error: straw polls are Council-only and secret).
+
+**New Claude editorial wording (for GP, G55, changed lines only):**
+1. Opening line "Nine men have run the United Nations since 1946. On January 1, a woman will." and the same line in the socials (receipt 3, not opened this run).
+2. Paragraph 2 additions: her post, joined 1989, "acted on a Security Council recommendation adopted two days earlier" (receipt 1).
+3. "That is true, and it deserves to be said plainly." (voice; replaces "That is the headline, and the headline is real.")
+4. Closing "The Missing Seat sees the open door. We also see who opened it, and for how long." (voice; replaces the "door's hinges" line, which was unclear).
+5. The Test rewritten (removed the defensive "It does not claim anyone blocked a woman on purpose", voice rule).
+6. Pull Up A Chair rebuilt as three questions; Resources; Seat Summary; Short Version; Excerpt; Seat Status "Seat At Risk".
+7. One post (R2, current story, same day minutes after the page): Facebook, Instagram and Teaser carry the same text, ending in a story question (R13); the line "The first woman in the seat got an end date and a closed door in the same decision." is TMS opinion drawn from receipt 1. No em dashes, no hashtags.
+8. Visual: no cleared photo (UN Photo copyright); R8 card.
+
+**Substitution check (Claude editorial):** none found after the changes. The judgment stays in the text (the milestone is real; the terms limit it; why no full-term woman). The process critique is now built on the UN's own account, not handed back to the reader. Defensive line in The Test removed.
+
+**Gate 2: PASS on the repaired text, subject to GP's G55 check of items 1 to 8.** If GP passes: APPROVED under R10/R14 (Jansen's suggestion; not a brand risk: no claim about Pollard's qualifications, none about any person's motive), release Thu Dec 31 as a current story (R2, logged under R3).
+

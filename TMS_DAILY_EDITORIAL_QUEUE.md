@@ -56,6 +56,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Thu Dec 24: **Who Really Pays?** RELEASED Dec 24, ~08:50 Berlin (main 713c803; Gate 3 PASS).
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals**; Mon Dec 28: **We Count Black Judges** (C75).
+  - Wed Dec 30: **Black Trans History** (APPROVED, C107). Thu Dec 31: **America Wanted Their Labor** (APPROVED, C98) + **A Woman Holds the Seat. For Two Months.** (APPROVED; R2 extra, R3: her UN term starts Jan 1).
   - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**, proposed; Claude review done Dec 26, waiting on GP G52. NOT approved yet.
   - Wed Dec 30: **Black Trans History Did Not Begin With a White Celebrity.** APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run; GP G54 PASS 1193237, accepted 5b52cfe). Post Tue Dec 29 ~18:30 (C107).
   - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).

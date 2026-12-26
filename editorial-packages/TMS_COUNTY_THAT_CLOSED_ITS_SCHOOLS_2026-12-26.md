@@ -1,0 +1,147 @@
+# The County That Closed Its Schools
+
+## Publication metadata
+- Author: The Missing Seat
+- Series: Strict Scrutiny for the People Who Brought It Up (story 6 of the Croson series; first in the suggested first-week order)
+- Prepared by: Claude editorial chat, Dec 26, 2026, evening, from the drafting chat's story list
+- Version: PEC-2026-12-26-A
+- Status: DRAFT FOR JANSEN'S APPROVAL. Facts and quotes from the full Griffin opinion and the sources below. Claude wrote this, so Claude cannot review it: GP Gate 1/Gate 2 and an independent review are still needed. Not scheduled.
+- Published: not yet
+- Slug: the-county-that-closed-its-schools
+- Canonical URL: https://themissingseat.org/the-county-that-closed-its-schools.html
+- Country: United States
+- Seat Status: Seat Denied
+- Seat affected: The Black children of Prince Edward County, Virginia, shut out of school from 1959 to 1964
+- Excerpt: Rather than let Black and white children learn together, a Virginia county closed every public school for five years. White children got private schools paid in part with public money. Black children got nothing. The county said why in writing.
+- preferred_source_link: https://www.law.cornell.edu/supremecourt/text/377/218
+- social_visual_policy: v1
+- photo_fallback_reason: no licensed archival photograph selected; R8 brand card (locked schoolhouse door)
+
+## The Short Version
+**What happened:** In 1959, Prince Edward County, Virginia, closed all its public schools rather than integrate them. White children went to new private schools supported by public tuition grants and tax credits. Most Black children had no formal schooling until 1963. The Supreme Court ordered the county to act in 1964.
+
+**Who it affects:** A generation of Black children in one county, and every family that depends on a public school staying open to everyone.
+
+**What you can do:** Find out who on your school board decides about closing or merging schools, and attend the next meeting where it comes up.
+
+## Website editorial
+
+On April 23, 1951, a 16-year-old named Barbara Rose Johns walked out of Robert Russa Moton High School in Farmville, Virginia, and took the student body with her. [1][2]
+
+Moton was the county's high school for Black students. It was overcrowded, and the students wanted the new building the school board had long promised. [1][6] NAACP lawyers then filed a lawsuit that became one of the five cases decided in *Brown v. Board of Education*. [1][2]
+
+The Black students of Prince Edward County won in 1954. The county answered by closing the schools.
+
+### What the county said
+
+The county's supervisors did not hide their reason. As early as 1956, they resolved that they would not operate public schools "wherein white and colored children are taught together." [3]
+
+In 1959, after a federal appeals court ordered the schools desegregated, the supervisors refused to levy school taxes. They explained that they were "confronted with a court decree which requires the admission of white and colored children to all the schools of the county without regard to race or color." [3]
+
+The public schools did not open that fall. Every other county in Virginia kept its schools running. [3]
+
+### Who got a school
+
+White children did. A private group, the Prince Edward School Foundation, built its own schools for them. [3]
+
+The state began paying tuition grants of $125 to $150 a child for private schools. The county added $100 of its own. A child at the foundation's schools received $225 in grade school and $250 in high school. The county also gave property tax credits of up to 25 percent for donations to private schools. [3]
+
+Black families were offered private schools of their own and turned them down. They kept fighting for the public schools they were owed. [3] For their children, the Supreme Court later wrote, there was no formal education "from 1959 to 1963." [3] Some were sent away to relatives. Others learned in church basements and homes, often from volunteers. [4]
+
+A federal judge looked at everything the supervisors had done and found that "the end result of every action taken by that body ... was designed to preserve separation of the races in the schools of Prince Edward County." [3]
+
+### Five years
+
+On May 25, 1964, the Supreme Court ruled for the Black students in *Griffin v. County School Board of Prince Edward County*. Justice Hugo Black wrote for the Court.
+
+"Closing Prince Edward's schools bears more heavily on Negro children," he wrote, because white children had accredited private schools and Black children had none. [3]
+
+"The time for mere 'deliberate speed' has run out," he wrote, "and that phrase can no longer justify denying these Prince Edward County school children their constitutional rights." [3]
+
+The Court said a federal judge could, if needed, order the supervisors to levy the taxes to reopen the schools. [3] They reopened that fall. [2] Black children had been out of public school for five years.
+
+### Put them to their own test
+
+Today the Supreme Court uses strict scrutiny on laws that use race. We ask the same four questions of Prince Edward County.
+
+1. **What compelling reason did they give?** Their own: no schools "wherein white and colored children are taught together."
+2. **What specific evidence did they offer?** None was needed. They wrote the purpose down.
+3. **Could they have done it with less harm?** Every other county in Virginia kept its schools open.
+4. **Did they follow the same rule for everyone?** White children got schools, with public money behind them. Black children got none.
+
+The Court did not need strict scrutiny to see it. The county had said it out loud.
+
+### Who stands in the Capitol now
+
+On December 16, 2025, a bronze statue of Barbara Rose Johns was unveiled at the U.S. Capitol. It replaced Virginia's statue of Robert E. Lee. [5]
+
+The county closed its schools to keep Black children out. The girl who walked out of Moton is in the Capitol.
+
+### The Test
+
+When the people in charge would rather close something than share it, who do they think it belongs to?
+
+## Pull Up A Chair
+- Find out who on your school board decides about closing or merging schools, and go to the next meeting where it comes up. Ask which children lose the most.
+- Visit the Robert Russa Moton Museum in Farmville, in person or online, and share one student's story from it. [4]
+- Read *Griffin*. It is short. Then ask your state lawmakers how public money for private schools is tracked where you live.
+
+## Resources
+United States: [Robert Russa Moton Museum](https://motonmuseum.org/), [Griffin v. County School Board (full text)](https://www.law.cornell.edu/supremecourt/text/377/218), [National Park Service, Moton High School](https://www.nps.gov/places/virginia-robert-russa-moton-high-school.htm).
+
+## Seat Summary
+Barbara Rose Johns led a student strike in 1951 that became part of Brown v. Board of Education. Prince Edward County answered by closing every public school from 1959 to 1964 and helping fund private schools for white children. Black children went without. The county wrote its reason down. The missing seat is a desk in a public school that was locked for five years.
+
+## Receipts
+1. National Park Service, Robert Russa Moton High School (April 1951; Barbara Johns, 16). https://www.nps.gov/places/virginia-robert-russa-moton-high-school.htm ; NPS, Davis v. County School Board (suit filed May 23, 1951; part of Brown). https://www.nps.gov/brvb/learn/historyculture/virginia.htm
+2. Encyclopedia Virginia, Moton School Strike and Prince Edward County School Closings (strike led by Johns; schools shut five years; Griffin forced reopening in 1964). https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/
+3. Griffin v. County School Board of Prince Edward County, 377 U.S. 218 (1964), decided May 25, 1964, Black, J., for the Court; Clark and Harlan, JJ., disagreed only on the federal courts' power to order reopening. (1956 resolution; 1959 refusal to levy taxes and quoted explanation; every other county open; Prince Edward School Foundation; grants $125/$150, county $100, totals $225/$250; tax credits up to 25%; offer of private schools rejected; no formal education 1959 to 1963; District Court finding; "bears more heavily on Negro children"; "The time for mere 'deliberate speed' has run out"; power to levy taxes.) https://www.law.cornell.edu/supremecourt/text/377/218
+4. Robert Russa Moton Museum, Prince Edward County School Closings (tuition grants for white private schools; churches and Quakers set up schools; Free School 1963-64). https://motonmuseum.org/learn/prince-edward-county-school-closings/ ; HMdb marker (training schools in churches and homes, unpaid teachers). https://www.hmdb.org/m.asp?m=31321
+5. NPR, Dec 16, 2025, Her 1951 walkout helped end school segregation. Now her statue is in the U.S. Capitol. https://www.npr.org/2025/12/16/nx-s1-5645727/barbara-rose-johns-capitol-statue
+6. University of Virginia, Civil Rights Television News glossary, Prince Edward County (strike to get a long-promised new Black high school). https://www2.vcdh.virginia.edu/civilrightstv/glossary/places-020.html
+
+## Facebook: English
+In 1959, a Virginia county closed every public school rather than let Black and white children learn together.
+
+White children got new private schools, paid in part with public tuition grants and tax credits. Black children got nothing for four years.
+
+The county wrote down why: no schools "wherein white and colored children are taught together."
+
+https://themissingseat.org
+
+What would your town do with a school it refused to share?
+
+## Threads: English
+1959: Prince Edward County, Virginia, closed every public school rather than integrate.
+
+White children got private schools, helped by public tuition grants and tax credits. Black children got no formal schooling until 1963.
+
+The county wrote its reason down: no schools "wherein white and colored children are taught together."
+
+What would your town do with a school it refused to share?
+
+## Teaser: English
+In 1959, a Virginia county closed every public school rather than let Black and white children learn together.
+
+White children got new private schools, paid in part with public tuition grants and tax credits. Black children got nothing for four years.
+
+The county wrote down why: no schools "wherein white and colored children are taught together."
+
+Full story on themissingseat.org. [Day and date set at scheduling.]
+https://themissingseat.org
+
+What would your town do with a school it refused to share?
+
+## Image concept
+R8 brand card: a chained schoolhouse door, "1959-1964" in large type. No photographs of identifiable children.
+
+## Review records
+- Gate 1: PENDING (GP)
+- Gate 2: PENDING (GP plus an independent reviewer; Claude is author)
+- Gate 3: PENDING (Jansen)
+
+### Author notes, Claude editorial chat, Dec 26, 2026
+- Every Griffin quote taken from the full opinion text.
+- Counts of children affected differ across sources (about 1,500 to 2,500); none used.
+- "Nothing for four years" in socials matches Griffin's "without formal education from 1959 to 1963"; the five-year figure refers to public schools closed 1959 to 1964.
+- Strike length left out (only a secondary source found).

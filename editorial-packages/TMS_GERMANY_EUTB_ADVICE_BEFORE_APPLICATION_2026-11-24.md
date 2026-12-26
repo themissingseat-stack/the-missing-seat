@@ -5,7 +5,7 @@ Author: Jansen / The Missing Seat
 Completed: November 24, 2026
 Version: EUTB-2026-11-24-A
 Publication date: Unscheduled; complete unpublished reserve
-Status: CLAUDE INDEPENDENT REVIEW DONE Dec 26, 2026 (Gate 1 PASS on all sources Claude could open; Gate 2 PASS with eight defensive-line changes). GP changed-lines check pending (G52). Proposed release Tue Dec 29 if G52 passes by the Dec 27 08:41 run; NOT approved yet.
+Status: CLAUDE DOUBLE REVIEW DONE Dec 26, 2026, evening (GP offline until Dec 27, early morning); FACT UPDATE applied (EUTBV change of Oct 1, 2026). Jansen decides whether it runs Tue Dec 29 before GP is back; otherwise GP checks the changed lines (G52 + this update) first. NOT approved yet.
 Slug: germany-disability-advice-before-the-application
 Topic: People & Opportunity; Everyday Life, Money & Rights
 Territories: People & Opportunity; Solutions & Participation
@@ -75,7 +75,7 @@ It is reasonable to ask whether another advice service makes an already complica
 
 Write down the decision you are trying to make in ordinary language. Bring or describe the relevant letter, ask which parts of the question the service can help with and agree on a short next-step list. Confirm the safe way to share sensitive documents before sending them.
 
-If an official letter contains a deadline, show it at the start. Do not assume booking a counseling appointment files an application, lodges an objection or pauses a time limit. Ask what qualified help you need if the matter requires legal assessment or representation. EUTB's regulation preserves the separate legal-services rules. [3][8] Advice about the route through a system and authority to act in a legal dispute are different questions.
+If an official letter contains a deadline, show it at the start. Booking a counseling appointment does not file an application, lodge an objection or pause a time limit. Since October 1, 2026, EUTB services may also check an individual case legally and help with objections and court proceedings. Each service decides whether it offers this, within the Legal Services Act. [3][8][10] Ask at your first contact whether yours does, and if not, where to get qualified legal help.
 
 ## Resources: Germany
 - [Find an EUTB counseling service](https://www.teilhabeberatung.de/beratung/beratungsangebote-der-eutb)
@@ -97,15 +97,16 @@ You can start with the question you have. Before leaving the appointment, make s
 6. [Fachstelle contact and personal-document warning](https://www.teilhabeberatung.de/kontakt)
 7. [Fachstelle, 2024 counseling and feedback figures](https://www.teilhabeberatung.de/meldung/eutb-aus-perspektive-der-ratsuchenden)
 8. [Legal Services Act section 3](https://www.gesetze-im-internet.de/rdg/__3.html)
+10. [Der Paritätische, Sep 15, 2026: amended EUTBV in force Oct 1, 2026; ban on individual legal review and on support in objection and court proceedings (former section 2(4)) deleted; each provider decides within general law](https://www.der-paritaetische.de/alle-meldungen/aenderung-der-teihabeberatungsverordnung-tritt-anfang-oktober-in-kraft/) ; [Second Amending Ordinance, BGBl. 2026 I Nr. 247, summary](https://nexvyra.de/fakten/ergaenzende-unabhaengige-teilhabeberatung-32-sgb-ix)
 9. [Press photograph and reuse conditions](https://www.teilhabeberatung.de/artikel/pressebereich-der-fachstelle-teilhabeberatung)
 
 ## Verification notice
-Checked November 24, 2026. This is service reporting, not a new entitlement or an individual legal assessment. No interviews conducted. Leipzig is a real listed service, not an invented beneficiary. Feedback is self-selected, not a representative impact evaluation. Dates, availability, access arrangements and agency rules need refresh at release. No claim of a successful benefit award or 2026 expenditure audit.
+Checked November 24, 2026; legal-services change of October 1, 2026 added December 26, 2026. This is service reporting, not a new entitlement or an individual legal assessment. No interviews conducted. Leipzig is a real listed service, not an invented beneficiary. Feedback is self-selected, not a representative impact evaluation. Dates, availability, access arrangements and agency rules need refresh at release. No claim of a successful benefit award or 2026 expenditure audit.
 
 ## Facebook: English
 Germany's EUTB offers free independent guidance about rehabilitation and participation. You can ask before submitting a specific application. Start with the official directory, contact a listed service and explain what you need to decide.
 
-Check communication and access arrangements before traveling. Keep any official deadline separate: a counseling appointment is not an application or an objection. Ask what qualified help is needed if your case requires legal representation.
+Check communication and access arrangements before traveling. Keep any official deadline separate: a counseling appointment is not an application or an objection. Since October, some EUTB services can also help with objections and court cases; ask whether yours does.
 
 https://themissingseat.org/germany-disability-advice-before-the-application.html
 
@@ -121,7 +122,7 @@ Link in bio.
 ## Facebook: German
 Die EUTB bietet kostenlose und unabhängige Orientierung zu Rehabilitation und Teilhabe, auch vor einem konkreten Leistungsantrag. Suchen Sie im offiziellen Beratungsatlas ein Angebot und erklären Sie, welche Entscheidung ansteht.
 
-Fragen Sie vor einem Besuch nach passenden Kommunikations- und Zugangsmöglichkeiten. Behalten Sie Fristen aus Behördenbriefen im Blick. Ein Beratungstermin ist noch kein Antrag oder Widerspruch. Klären Sie, welche qualifizierte Hilfe Sie bei einer rechtlichen Auseinandersetzung brauchen.
+Fragen Sie vor einem Besuch nach passenden Kommunikations- und Zugangsmöglichkeiten. Behalten Sie Fristen aus Behördenbriefen im Blick. Ein Beratungstermin ist noch kein Antrag oder Widerspruch. Seit Oktober dürfen EUTB-Stellen auch bei Widerspruch und Klage helfen. Fragen Sie, ob Ihre Stelle das anbietet.
 
 https://themissingseat.org/germany-disability-advice-before-the-application.html
 
@@ -189,3 +190,16 @@ Sources opened at the original by Claude (Dec 26): Leipzig directory entry [1] (
 
 ## C93 planning handoff - December 25, 2026
 Proposed website date: 2026-12-29. One teaser per channel on the preceding calendar day, FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except the G48 teaser's previously passed wording; its added calendar line still needs editorial acceptance. Historical Gate 1/2 PASS Nov24; current sources, independent other-system review record and photo reuse refresh required. R6 Tuesday constructive service piece. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.
+
+### Claude editorial chat, December 26, 2026, evening: second independent pass (Jansen: GP offline until Dec 27; check twice, question everything, show him)
+
+**Pass 1 (facts at the sources, currency check):** SGB IX section 32 re-opened: para 1 (advice before a concrete application, alongside the agencies' own advice), para 6 (65 million euros from 2023, incl. administration, networking, quality assurance, public information; the text says "ab dem Jahr 2023 ... festgesetzt", our wording keeps that, no "per year" added). **New: the EUTBV was amended with effect from October 1, 2026 (published Sep 4, 2026; Der Paritätische, Sep 15, 2026; BGBl. 2026 I Nr. 247 per secondary summary).** Former section 2(4), which barred individual legal review and support in objection and court proceedings, was deleted; each provider now decides, within the Legal Services Act, whether it offers this. The package (written Nov 24) still told readers EUTB preserves the separate legal-services rules and to look elsewhere for legal help. That was correct in November and is outdated now. No 2025 network-wide feedback figures found; the 2024 figures stay and stay labelled 2024.
+
+**Pass 2 (skeptical reader):** Would a reader be misled? Yes, on legal help (fixed below). Does the piece promise outcomes? No. Is the Leipzig listing an endorsement? It is presented as one listed example with contact data, checked Dec 26 in the 08:41 run. Does any line defend instead of inform? The eight cuts of the morning run removed those; none remain. Teaser: every claim is in the text; it does not mention legal help, so no change needed.
+
+**Changes (labels):**
+1. Factual update: legal-help paragraph in Pull Up A Chair rewritten (since Oct 1, 2026 EUTB services may check individual cases legally and help with objections and court proceedings; each service decides; ask at first contact). New source 10.
+2. Factual update: Facebook English and Facebook German, last sentence replaced to match.
+3. Verification notice: date of the legal-services update added.
+
+**Open:** EUTBV section 2 current consolidated text not openable from here (gesetze-im-internet.de request pending); the change is confirmed by Der Paritätische and the BGBl summary. GP should re-open the consolidated EUTBV when back.

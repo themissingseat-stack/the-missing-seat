@@ -21,17 +21,17 @@
 
 **Who it affects:** Every woman who has been qualified for the top job at the UN and never been given a full term.
 
-**What you can do:** Ask your government to say publicly whether it supports appointing a woman to the full term. If your country sits on the Security Council, ask how its delegation will vote.
+**What you can do:** Ask your government to say publicly whether it supports appointing a woman to the full term. If your country sits on the Security Council, ask which appointment it would publicly support.
 
 ## Website editorial
 
-Nine men have run the United Nations since 1946. On January 1, a woman will.
+The UN’s nine regular Secretaries-General, starting in 1946, have all been men. On January 1, a woman will.
 
-On December 23, the General Assembly appointed Catherine Pollard to become the first woman to lead the UN when her term begins on January 1. She is from Guyana, joined the UN in 1989 and now serves as Under-Secretary-General for Management Strategy, Policy and Compliance. The Assembly acted on a Security Council recommendation adopted two days earlier. [1, 2]
+On December 23, the General Assembly appointed Catherine Pollard to become the first woman to lead the UN when her term begins on January 1. She is from Guyana, joined the UN in 1989 and now serves as Under-Secretary-General for Management Strategy, Policy and Compliance. The Assembly acted on a Security Council recommendation adopted two days earlier. [1, 4]
 
 António Guterres said the "highest glass ceiling in global diplomacy" had been shattered. [1] That is true, and it deserves to be said plainly.
 
-Now read the terms. Pollard serves until February 28, 2027: two months. [1] The Security Council text also excludes Pollard from consideration for the next appointment. The first woman's term therefore comes with both an end date and a barrier to continuing in the post. [1]
+Now read the terms. Pollard serves until February 28, 2027: two months. [1] The Security Council text also excludes Pollard from consideration for the next appointment. The first woman's term therefore comes with both an end date and a barrier to continuing in the post. [4]
 
 She got there because the Security Council could not agree on a full-term successor. [2] The President of the General Assembly said it was the first time since 1961 that the UN had to turn to interim leadership. [1] A temporary compromise opened a seat that the institution had never entrusted to a woman for a full term.
 
@@ -49,11 +49,11 @@ The Missing Seat sees the open door. We also see who opened it, and for how long
 ## Pull Up A Chair
 - Pollard holds the seat for two months. Who will the Security Council recommend for the full term, and when?
 - The Council's text keeps the first woman out of the race for the full term. Who asked for that condition, and why?
-- Your government has a position on the next Secretary-General. Has it said so in public?
+- Has your government publicly backed a candidate for the next full term?
 
 ## Resources
 - UN News on the appointment: https://news.un.org/en/story/2026/12/1169065
-- UN General Assembly meeting transcripts (automatic, not the official record): https://transcripts.un.org/en/ga/81/55
+- Security Council Resolution 2846 (2026), transmitted to the General Assembly: https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Security-Council-Letter-Caretaker-Secretary-General-21-December-2026.pdf
 - Your government's foreign ministry or UN mission: ask for its position on appointing a woman to the full term.
 
 ## Seat Summary
@@ -62,16 +62,19 @@ Action: Ask your government to publish its position on appointing a woman to the
 
 ## Receipts
 1. UN News, "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General", December 23, 2026: appointed on 23 December acting on a Security Council recommendation adopted two days earlier; "two months from 1 January 2027"; "will serve until 28 February 2027"; "Under the terms of the Security Council text, she will not be considered for appointment as the next Secretary-General"; national of Guyana; joined the UN in 1989; Under-Secretary-General for Management Strategy, Policy and Compliance; first woman to lead the UN; Guterres, "highest glass ceiling in global diplomacy"; PGA Khalilur Rahman on interim leadership for the first time since 1961. https://news.un.org/en/story/2026/12/1169065 (also https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general)
-3. UN, former Secretaries-General (Lie, Hammarskjöld, U Thant, Waldheim, Pérez de Cuéllar, Boutros-Ghali, Annan, Ban) plus Guterres, 2017 to 2026: nine men since 1946. https://www.un.org/sg/en/content/former-secretaries-general (not opened in this run; GP check under G55)
 2. UN General Assembly, 81st session, 55th plenary meeting, December 23, 2026, automatic transcript (not the official record): draft resolution A/81/L.45 adopted by acclamation; Guterres: "The Security Council has not yet been able to reach agreement on a recommendation for the next Secretary-General." https://transcripts.un.org/en/ga/81/55
+3. UN Dag Hammarskjöld Library, official list of the nine regular Secretaries-General from Trygve Lie to António Guterres. Gladwyn Jebb, the first Acting Secretary-General, is listed separately and served through February 1, 1946. https://ask.un.org/faq/14625
+4. Security Council Resolution 2846 (2026), adopted December 21, as transmitted to the General Assembly. Operative paragraphs 1–2 recommend the January 1–February 28 term and exclude the caretaker from consideration for the next appointment. https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Security-Council-Letter-Caretaker-Secretary-General-21-December-2026.pdf
 
 ## Sources
 1. https://news.un.org/en/story/2026/12/1169065
 2. https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general
-3. https://transcripts.un.org/en/ga/81/55
+3. https://ask.un.org/faq/14625
+4. https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Security-Council-Letter-Caretaker-Secretary-General-21-December-2026.pdf
+5. https://transcripts.un.org/en/ga/81/55
 
 ## Facebook: English
-Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
+The UN’s nine regular Secretaries-General, starting in 1946, have all been men. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
 
 Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
@@ -82,7 +85,7 @@ https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
 Has your government said whether it wants a woman in the full term?
 
 ## Instagram: English
-Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
+The UN’s nine regular Secretaries-General, starting in 1946, have all been men. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
 
 Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
@@ -93,7 +96,7 @@ Link in bio: https://themissingseat.org/a-woman-holds-the-seat-for-two-months.ht
 Has your government said whether it wants a woman in the full term?
 
 ## Teaser: English
-Nine men have run the United Nations since 1946. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
+The UN’s nine regular Secretaries-General, starting in 1946, have all been men. On January 1, Catherine Pollard of Guyana becomes the first woman to lead it.
 
 Read the terms. She serves until February 28: two months. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
 
@@ -141,3 +144,15 @@ Reviewer: Claude editorial (scheduled check, R12). Drafted by the drafting chat,
 
 **Gate 2: PASS on the repaired text, subject to GP's G55 check of items 1 to 8.** If GP passes: APPROVED under R10/R14 (Jansen's suggestion; not a brand risk: no claim about Pollard's qualifications, none about any person's motive), release Thu Dec 31 as a current story (R2, logged under R3).
 
+### GP | G55 consolidated changed-lines review, December 26, 2026
+
+**Gate 1 and Gate 2 PASS on the exact corrected lines in this commit.** Scoped to Claude editorial's G55 items 1–8. Release decision stays with Claude editorial.
+
+1. Factual scope, exact repair applied to the editorial and three social versions. The UN Library lists nine regular Secretaries-General, from Trygve Lie to António Guterres. Gladwyn Jebb is separately listed as acting through February 1, 1946. “Nine regular Secretaries-General” avoids sweeping him or brief acting arrangements into the count.
+2. Factual PASS. UN News confirms Guyana, 1989 entry, the named Under-Secretary-General post and Assembly appointment on Dec 23. The original signed transmittal confirms that resolution 2846 was adopted Dec 21. Its operative paragraphs confirm January 1 to February 28 and the next-appointment exclusion. “Two months” is the UN’s phrasing and covers 59 calendar days inclusively. Added the original Council text.
+3–5. Voice and Test PASS. The congratulatory line credits the milestone. The ending and the Test retain the institutional question about the terms imposed. No claim has been introduced about the reasons of an individual or the gender of the Council's delegates.
+6. Short Version, excerpt, resources, Seat Summary and Seat At Risk PASS after exact repairs. Replaced the assumption that every government already has a position with a question about public backing. Ask what the delegation will publicly support, without implying a duty to release a private ballot. Primary Council document now sits in Resources.
+7. Social copy PASS after applying the count fix to all three versions. The closed-door line refers to the next appointment, supported by operative paragraph 2. R13 ends with one specific question. Claude editorial/social control the R2 HOW release mechanics and live-link check.
+8. Visual treatment PASS as an R8 brand card. No UN Photo reuse rights claimed. Claude social chooses the palette and confirms the asset.
+
+Substitution check: all six checked. The comparison remains the caretaker term against the still-unfilled full-term seat. No unsupported motive added, scope is explicit, and the practical ask is directed to governments. No brand-risk referral or open editorial dispute identified in these lines.

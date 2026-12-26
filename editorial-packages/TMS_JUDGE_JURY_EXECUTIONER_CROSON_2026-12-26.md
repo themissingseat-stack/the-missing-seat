@@ -25,7 +25,7 @@ It also weighed who held power. In the opinion, Justice O'Connor wrote that Blac
 
 It acted as executioner. The 30 percent rule was struck down. Programs like it across the country fell under the same test, and cities had to spend money on disparity studies to try again.
 
-Justice Marshall, joined by Brennan and Blackmun, dissented.
+Justice Marshall, joined by Brennan and Blackmun, dissented. He wrote that the decision marked "a deliberate and giant step backward" in the Court's affirmative-action cases. The city that acted was the former capital of the Confederacy.
 
 This is how the pattern runs. In Shelby (2013), the Court looked at the record Congress had built and ruled that the Nation "is no longer divided along those lines." The Court decided what the facts were. In Callais (2026), it decided what a legislature may do about them, and Justice Kagan called the result all but a dead letter for Section 2. The Court says the Constitution requires it. But it is the Court that wrote the test, graded the evidence, and carried out the sentence.
 
@@ -50,7 +50,7 @@ Croson does not end the story. The test the Court wrote is also a roadmap. Citie
 7. Cornell syllabus, Shelby County v. Holder (SNIPPET).
 
 ## Open for GP (Gate 1)
-1. Read Croson (488 U.S. 469): confirm (a) the "strong basis in evidence" wording, (b) CLOSED Dec 26: the Black political power point is in O'Connor's opinion, Part III-A (Justia page text: "blacks constitute approximately 50% of the population of the city of Richmond"; "Five of the nine seats on the city council are held by blacks."); GP still check my paraphrase of how she used it, (c) the holding on "societal discrimination", (d) the exact Marshall language. Quote at most one line under 15 words.
+1. Read Croson (488 U.S. 469): confirm (a) the "strong basis in evidence" wording, (b) CLOSED Dec 26: the Black political power point is in O'Connor's opinion, Part III-A (Justia page text: "blacks constitute approximately 50% of the population of the city of Richmond"; "Five of the nine seats on the city council are held by blacks."); GP still check my paraphrase of how she used it, (c) the holding on "societal discrimination", (d) Marshall language: "a deliberate and giant step backward" VERIFIED Dec 26 against the Justia page text of the dissent (also "welcome symbol of racial progress", "grapeshot attack"; not used). GP confirm the U.S. Reports page. Quote at most one line under 15 words.
 2. "Strict scrutiny ... the same test used against Jim Crow": strict scrutiny was applied to racial classifications under Brown-era cases; confirm the sentence is accurate or soften to "the test used for racial classifications".
 3. Waivers and the "five-year" window: the 5-year goal comes from the plan's sunset; confirm.
 4. Whether minority contracting fell after Croson: one study of most cities found dollars to minority firms had NOT declined one year later (Urban Affairs study, 1995). The editorial makes no claim of collapse. Do not add one without a source.

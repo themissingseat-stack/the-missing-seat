@@ -12,6 +12,20 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - December drafts in review: 28
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
 
+## Priority order (Claude editorial, Dec 26, 19:30 Berlin; R1 one regular editorial a day, R2 current stories may go extra)
+
+Dated slots (only final once APPROVED in the inbox):
+- Sun Dec 27: The Word Asperger Left the Manuals (APPROVED)
+- Mon Dec 28: We Count Black Judges (APPROVED)
+- Tue Dec 29: EUTB disability advice (Germany), if GP G52 passes
+- Wed Dec 30: Black Trans History (Claude review done; GP changed-lines check G54)
+- Thu Dec 31: America Wanted Their Labor (APPROVED)
+- Fri Jan 1: A Woman Holds the Seat. For Sixty Days. (UN caretaker; term starts Jan 1, hard deadline; GP C100 title/scope repairs, then Claude Gate 2) — current story, R2
+- Sat Jan 2: Theodor Wonja Michael; Sun Jan 3: Red Cross headquarters; Mon Jan 4: Who Was in the Room? (all need Claude's independent review)
+- Status-dependent: Cold Case Board extension (presentment + 10 days = Dec 30; release-day status check of S. 1510), current story, R2
+
+Then, in this order: current stories first (Lithuania ski-ticket case, Daily Exposés: Overtime, Sewage, Exemption; Resume Robot; Voice on the Phone; County Supervisor/ICE; Dawn Michelle Hunt), then the history series and first-person pieces (Whose Rules?, The Rulebook, The Recipe, Still Written Down, Statute of Limitations, What Survived, The List From 1890 v0.2, The Talk, Torn From the Land / Hickman 1908, Panthers and the Klan, Kachindamoto, Tulsa, Wilmington 1898, Georgetown 272, convict leasing, Moore's Ford, Sold on Contract, Japanese Americans, Vote Stripped, Land Given Back, Time Erases Lynching, Who Gets a Name, Supreme Over Whom). Receipts: A Field Guide v0.1 is a new format, not an editorial; Jansen chooses its layout before it enters the queue.
+
 ## Work order (Jansen, Dec 25: finish all)
 
 1. Cleared reserve: Claude editorial checks each is still current (dates, deadlines, laws), refreshes facts with GP, schedules under R10.
@@ -64,6 +78,8 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - What Hurt Us Survived. What Helped Us Didn't. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHAT_SURVIVED_WHAT_DIDNT_2026-12-25.md`)
 - Who Gets a Name? Who Gets a File Number? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_GETS_A_NAME_2026-12-24.md`)
 - The Sheriff Sold Him for $12 a Month. Who Collected the Labor? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_PROFITED_CONVICT_LEASING_2026-12-24.md`)
+
+### Added Dec 26 (drafting chat): Whose Rules?, The Rulebook, She Used the Power She Was Handed (Kachindamoto), The Recipe, Still Written Down, A Woman Holds the Seat. For Sixty Days. (UN), Receipts: A Field Guide v0.1 (format, not editorial)
 
 ### Added Dec 26: Daily Exposé drafts (ledger, GP Gate 1 under G53)
 

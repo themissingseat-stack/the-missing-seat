@@ -56,6 +56,9 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Thu Dec 24: **Who Really Pays?** RELEASED Dec 24, ~08:50 Berlin (main 713c803; Gate 3 PASS).
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals**; Mon Dec 28: **We Count Black Judges** (C75).
+  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**, proposed; Claude review done Dec 26, waiting on GP G52. NOT approved yet.
+  - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).
+  - Dec 30 and Jan 1 to Jan 4: open until pieces pass (plan status in inbox C98).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

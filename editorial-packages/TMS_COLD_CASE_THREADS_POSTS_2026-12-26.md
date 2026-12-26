@@ -11,14 +11,14 @@ Status: DRAFT. Not queued, not published. This chat does not queue. Needs GP Gat
 - Removed: emoji numbering, "almost nobody is talking about it" (unprovable).
 
 ## Copy-paste: single post (under 500 characters)
-A bipartisan bill is waiting on the President's desk: S. 1510. It would give the Civil Rights Cold Case Records Review Board four more years to open files on unsolved racial killings from 1940 to 1979. It would also bar the personal-privacy exemption for records from 1990 or earlier. The Board's authority ends Jan. 8. Name one unsolved case from your state. Who is still waiting?
+Congress sent a bipartisan bill to the President on Dec. 18: S. 1510. It would give the Civil Rights Cold Case Records Review Board four more years to open files on unsolved racial killings from 1940 to 1979. It would also bar the personal-privacy exemption for records created on or before Jan. 1, 1990. The Board's authority ends Jan. 8. Name one unsolved case from your state. Who is still waiting?
 
 ## Copy-paste: two-post thread
 Post 1:
 S. 1510 passed the Senate by unanimous consent and the House under suspension. Sponsors: Ted Cruz and Jon Ossoff. It was presented to the President Dec. 18. The Board that reviews files on unsolved civil rights killings runs out of authority Jan. 8.
 
 Post 2:
-If enacted, the bill extends the Board four more years, lets it reimburse state and local governments for sending records to the National Archives, and bars the personal-privacy exemption for records from 1990 or earlier. Families have waited decades. Name one unsolved case from your state and share it.
+If enacted, the bill extends the Board four more years, requires state and local governments to send covered records to the National Archives, with reimbursement still optional, and bars the personal-privacy exemption for records created on or before Jan. 1, 1990. Families have waited decades. Name one unsolved case from your state and share it.
 
 ## Open for GP
 1. Signing or veto status on the day of posting; rewrite "waiting on the President's desk" to match.
@@ -26,3 +26,7 @@ If enacted, the bill extends the Board four more years, lets it reimburse state 
 3. Sections 2(b), (c): is transmission mandatory or permissive?
 4. House passage wording (suspension vote type).
 5. The closing action is mine, not sourced. Replace if the editorial thread prefers a different R13 action.
+
+### Claude editorial, December 26, 2026, evening (C106, R4 acceptance)
+
+Accepted GP's bounded repairs (TMS_GP_COLD_CASE_THREADS_REVIEW_2026-12-26.md): (1) "waiting on the President's desk" replaced with the fixed fact "Congress sent ... on Dec. 18"; (2) privacy cutoff now "created on or before Jan. 1, 1990" everywhere; (3) state and local transmission stated as required for covered records, reimbursement optional; (4) House passage is Dec 14 by voice vote under suspension (the companion article already says so; no 415-5 figure appears in either file). Posting-day rule unchanged: refresh signing, veto or expiry status first and rewrite the tense. Not approved for release: the companion article still needs its release-day status paragraph and Claude editorial's Gate 2 on the final text.

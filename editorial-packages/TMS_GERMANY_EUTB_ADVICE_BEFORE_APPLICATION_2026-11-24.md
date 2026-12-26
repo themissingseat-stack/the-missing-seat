@@ -5,6 +5,7 @@ Author: Jansen / The Missing Seat
 Completed: November 24, 2026
 Version: EUTB-2026-11-24-A
 Publication date: Unscheduled; complete unpublished reserve
+Status: CLAUDE INDEPENDENT REVIEW DONE Dec 26, 2026 (Gate 1 PASS on all sources Claude could open; Gate 2 PASS with eight defensive-line changes). GP changed-lines check pending (G52). Proposed release Tue Dec 29 if G52 passes by the Dec 27 08:41 run; NOT approved yet.
 Slug: germany-disability-advice-before-the-application
 Topic: People & Opportunity; Everyday Life, Money & Rights
 Territories: People & Opportunity; Solutions & Participation
@@ -38,7 +39,7 @@ Based on: SGB IX section 32, EUTBV section 2, BMAS guidance, the official EUTB d
 
 ## Full editorial
 
-A disabled parent trying to work out support for family life does not necessarily need another list of agencies. They may need someone who can help turn the question into a next step. In Leipzig, the official EUTB directory lists Leben mit Handicaps e.V., a service with a particular focus on parenthood and disability, alongside counseling in easy language and disability and migration. That is a named place to start, not a claim about an individual family's experience. [1]
+A disabled parent trying to work out support for family life does not necessarily need another list of agencies. They may need someone who can help turn the question into a next step. In Leipzig, the official EUTB directory lists Leben mit Handicaps e.V., a service with a particular focus on parenthood and disability, alongside counseling in easy language and disability and migration. [1]
 
 EUTB stands for Ergänzende unabhängige Teilhabeberatung, usually translated as complementary independent participation counseling. The name is a mouthful. The useful part is that people can ask for orientation before they have submitted a specific application. You do not have to understand the whole system before asking how to approach it. German law expressly places this advice alongside the rehabilitation agencies' own counseling duties. [2]
 
@@ -48,25 +49,25 @@ That distinction can matter when a person is deciding what help to request. Aski
 
 The governing regulation says the counseling is free to the person using it and is not tied to a regional connection or a particular participation impairment. It also says advisers are obliged exclusively to the people seeking advice, and that people with disabilities, people at risk of disability and relatives should participate as advisers as far as possible. [3]
 
-There is a practical idea behind that arrangement. Someone who pays for a service, someone who provides it and someone who needs it may each see a different part of the problem. Independent advice gives the person asking a place to think through choices without making the funder's or provider's interests the starting point. That is the design of the service, not proof that every conversation succeeds.
+There is a practical idea behind that arrangement. Someone who pays for a service, someone who provides it and someone who needs it may each see a different part of the problem. Independent advice gives the person asking a place to think through choices without making the funder's or provider's interests the starting point.
 
 BMAS describes EUTB as a nationwide free offer for disabled people, people with foreseeable disabilities and their relatives. Its examples include independent living and assistive equipment. [4] Those everyday concerns deserve a clear route into advice. Nobody should have to package a question into perfect administrative language before finding out whether help might be available.
 
 ## Find a service, then check whether it fits
 
-The official directory lets readers look for services by place and filter for video counseling, German Sign Language or Lormen, a tactile communication system. It also allows a free-text search. [5] A filter helps narrow a search; it does not establish that a particular appointment is available tomorrow or that every communication need can be met at every office.
+The official directory lets readers look for services by place and filter for video counseling, German Sign Language or Lormen, a tactile communication system. It also allows a free-text search. [5]
 
-The Leipzig listing provides a telephone number, 0341 92787541, and the email address eutb@leben-mit-handicaps.de. It lists opening times and appointments on working days. [1] Check the current listing before traveling. If you need a particular language, a quieter setting, remote access or someone to accompany you, ask about that when arranging the meeting. These are sensible preparation questions, not assurances about services the listing does not promise.
+The Leipzig listing provides a telephone number, 0341 92787541, and the email address eutb@leben-mit-handicaps.de. It lists opening times and appointments on working days. [1] Check the current listing before traveling. If you need a particular language, a quieter setting, remote access or someone to accompany you, ask about that when arranging the meeting.
 
 There is also an important distinction between the local counseling services and the national Fachstelle that supports the network. The Fachstelle's contact page says it does not conduct individual counseling. It warns that personal documents sent there without being requested are deleted. [6] Sending a medical history to the first national email address you find is therefore a poor substitute for contacting the appropriate service and asking how it handles documents.
 
 ## A good conversation is useful. It is not the final outcome.
 
-The network reports 215,689 counseling sessions in 2024 and 3,473 feedback responses. More than 98 percent of those respondents were satisfied overall. [7] That is encouraging feedback from the people who responded. It is not a 98 percent satisfaction finding for all users, and the number of sessions is not necessarily a count of distinct people. It also tells us nothing by itself about how many requested benefits were approved.
+The network reports 215,689 counseling sessions in 2024 and 3,473 feedback responses. More than 98 percent of those respondents were satisfied overall. [7] That is feedback from the people who chose to respond. It does not count how many requested benefits were approved.
 
-That leaves room to recognize useful work without turning a service article into an advertisement. An explanation that helps someone make a decision has value. So does an adviser who helps a parent identify the next office to contact. But the larger public test includes whether people can obtain appointments, understand the next step and eventually get the support for which they qualify. We have not independently measured those results.
+An explanation that helps someone make a decision has value. So does an adviser who helps a parent identify the next office to contact. But the larger public test includes whether people can obtain appointments, understand the next step and eventually get the support for which they qualify.
 
-The funding is public: section 32 SGB IX sets federal funds at 65 million euros from 2023, including administration, networking, quality assurance and public information. [2] That is the statutory funding framework, not a fresh audit of 2026 spending or money paid directly to applicants. The ministry sets the framework, counseling organizations deliver the service, and the responsible benefit agencies retain their decisions. People asking for help still bear the consequences when access or an application fails.
+The funding is public: section 32 SGB IX sets federal funds at 65 million euros from 2023, including administration, networking, quality assurance and public information. [2] The ministry sets the framework, counseling organizations deliver the service, and the responsible benefit agencies retain their decisions. People asking for help still bear the consequences when access or an application fails.
 
 It is reasonable to ask whether another advice service makes an already complicated system more complicated. A useful answer should be judged by what happens at the end of the appointment. Does the person know who to contact, what to prepare and what remains uncertain? An additional conversation earns its place when it makes those choices clearer. It should not become another destination that sends someone away with the same unanswered question.
 
@@ -164,6 +165,27 @@ Am Dienstag, 29. Dezember, auf themissingseat.org.
 https://themissingseat.org
 
 Was würdest du fragen, wenn du mit deinem Problem anfangen könntest statt mit dem Papierkram?
+
+## Review records
+
+### Claude editorial, Dec 26, 2026, 08:41 run (independent review; GP wrote the package and did Gate 1/Gate 2 on Nov 24)
+Sources opened at the original by Claude (Dec 26): Leipzig directory entry [1] (phone 0341 92787541, eutb@leben-mit-handicaps.de, Tue/Wed 13-16, Thu 13-18 and by appointment on all working days; focus parenthood and disability, easy language, disability and migration); SGB IX section 32 [2] via the dejure.org mirror (gesetze-im-internet.de timed out from here): para 1 "bereits im Vorfeld der Beantragung konkreter Leistungen", alongside the Rehabilitationstraeger's advice; para 6 65 million euros from 2023 incl. administration, networking, quality assurance, public information; BMAS overview [4] (neutral, free, nationwide; examples incl. living independently and assistive equipment); directory filters [5] (video, DGS, Lormen, free-text search); Fachstelle contact [6] (no individual counselling; unrequested personal documents deleted); 2024 feedback [7] (215,689 sessions, 3,473 responses, "Mit der Beratung insgesamt zufrieden ... mehr als 98 Prozent"); press gallery terms [9] (media reporting only, BMAS/photographer credit, no edits beyond colour correction, crop, reduction). **Not openable from here:** EUTBV section 2 [3] and RDG section 3 [8] (gesetze-im-internet.de timed out); GP's Nov 24 check of both stands, not re-confirmed by Claude.
+
+**Gate 1: PASS.** Every fact Claude could open matches the text. No factual change.
+
+**Gate 2 (voice, substitution check), reviewer Claude editorial.** Eight changes, all labeled voice or framing (defensive writing, voice rule "No defensive writing"):
+1. Cut "That is a named place to start, not a claim about an individual family's experience."
+2. Cut "That is the design of the service, not proof that every conversation succeeds."
+3. Cut "A filter helps narrow a search; it does not establish that a particular appointment is available tomorrow or that every communication need can be met at every office." (the next paragraph already tells readers to check the listing and ask).
+4. Cut "These are sensible preparation questions, not assurances about services the listing does not promise."
+5. Replaced "That is encouraging feedback from the people who responded. It is not a 98 percent satisfaction finding for all users, and the number of sessions is not necessarily a count of distinct people. It also tells us nothing by itself about how many requested benefits were approved." with **"That is feedback from the people who chose to respond. It does not count how many requested benefits were approved."** (new Claude wording; keeps the self-selection and outcome limits as facts, drops the defensive stack).
+6. Cut "That leaves room to recognize useful work without turning a service article into an advertisement."
+7. Cut "We have not independently measured those results." (the Verification notice already says so).
+8. Cut "That is the statutory funding framework, not a fresh audit of 2026 spending or money paid directly to applicants." (also covered by the Verification notice).
+- Substitutions 1 to 6: none found. The piece keeps its judgment (judge the service by clearer next steps; it must not become another dead end).
+- Teaser: English and German checked against the article: every claim is in the cleared text (free, independent, before an application; advisers obliged to the person asking; appointment does not file an application or stop a deadline). R13 last line is a concrete question. "du" in the German teaser matches the earlier Library teaser. PASS. Claude social uses "## Teaser: English" and "## Teaser: German" (R5d: one bilingual post), not the older Facebook/Instagram sections.
+- Photo: press gallery terms still allow media reporting with credit; publisher must keep the photo unaltered (crop/colour/reduction only), else cream/colour card per R8.
+- Gate 1: Claude PASS. Gate 2: Claude PASS with changes, pending GP check of change 5 and the cuts (G52). If G52 passes, Claude editorial approves under R10 (not an exception: service piece, established topic) for Tue Dec 29, teaser Mon Dec 28.
 
 ## C93 planning handoff - December 25, 2026
 Proposed website date: 2026-12-29. One teaser per channel on the preceding calendar day, FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except the G48 teaser's previously passed wording; its added calendar line still needs editorial acceptance. Historical Gate 1/2 PASS Nov24; current sources, independent other-system review record and photo reuse refresh required. R6 Tuesday constructive service piece. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.

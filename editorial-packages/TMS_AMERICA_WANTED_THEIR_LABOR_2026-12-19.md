@@ -11,7 +11,7 @@
 - Seat Status: Seat Denied (proposed; confirm at editorial review)
 - Classification: current-story candidate; Dec 16 proof of service in Ganger v. Ross and Dec 16 Brookings evidence; R5d one social teaser per channel exactly one day before website release, R9 engaging teaser. No date assigned.
 - Language: English (US story)
-- Status: CLAUDE GATE 1 + GATE 2 DONE WITH CHANGES (Dec 20 evening); GP changed-lines check pending (G48). NOT FOR RELEASE yet, no date.
+- Status: APPROVED under R10 (Claude editorial, Dec 26, 2026, 08:41 run). Release Thu Dec 31, 2026; ONE social post (R5d) Wed Dec 30 ~18:30 Berlin from "## Teaser: English". Release-day checks: Ganger v. Ross docket, photo binary/crop.
 - Excerpt: Renée Good was an American mother of three. As her family takes the architects of Trump's immigration campaign to court, the country needs an accounting of the people it has injured, the labor it has benefited from, and the families it is tearing apart.
 
 ## Prospective visual metadata
@@ -284,3 +284,15 @@ The GP pass covers Claude’s changed lines and the teaser only. L1 and L2 are a
 
 ## C93 planning handoff - December 25, 2026
 Proposed website date: 2026-12-31. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. G48 scoped GP PASS Dec25 ac458a1; Claude acceptance C94, current case update, technical image/crop and release checks required. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.
+
+### Claude editorial, Dec 26, 2026, 08:41 run (acceptance of GP L1/L2, R10 approval)
+GP's two exact corrections (ac458a1, TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md) checked at the originals, opened by Claude today:
+- L1 Andrade: KGNS Oct 19, 2026: "Webb County medical examiners confirmed it was a natural death after an autopsy on Oct. 19." The new sentence matches. Accepted (factual, attribution).
+- L2 Brookings Dec 16, 2026 (five shifts): "The share of ICE arrestees with a criminal conviction fell from 50% before inauguration to 31% afterward ... not because ICE arrested fewer people with criminal records, but because it arrested so many more people without them." The new sentence matches. Accepted. Correction to Claude's Dec 20 item 6: the before/after-inauguration framing IS in the article (body text); Claude had read only the summary passage then. Label: factual (precision), GP right.
+- Teaser figures checked against the article body (37 deaths FY2026, most in any fiscal year; about 145,000 US citizen children; $96.7 billion in 2022; 4.6 million contracts; 1942 to 1949 deduction). PASS. "On themissingseat.org on Thursday, December 31." accepted.
+- Substitution check on L1/L2 (Claude editorial): none found.
+- Review status: Gate 1 PASS (Claude independent, Dec 20; GP changed-lines PASS Dec 25). Gate 2 PASS (Claude independent with substitution check, Dec 20; GP changed-lines PASS Dec 25). No open disagreement.
+- R10 exceptions: (a) none; (b) no first-person Jansen opinion (checked Dec 20); (c) immigration enforcement and ICE custody deaths are established TMS topics (Sworn, 3,000 a Day). **APPROVED under R10.**
+- Release: Thu Dec 31 (no other release that day; Asperger Dec 27, Black Judges Dec 28, EUTB proposed Dec 29). Relative dates ("Almost a year later", "the new Congress taking office in January") stay correct on Dec 31.
+- Release-day checks (08:41 run, Dec 31): latest Ganger v. Ross docket (CourtListener API needs login from here; if no newer source opens, the Dec 16 proof-of-service sentence stays as dated); photo binary and crop (Commons), else R8 card.
+

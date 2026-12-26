@@ -5,12 +5,14 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 ## Summary
 
 - Live on the website: 78 files (some stories have two package files)
-- Approved, scheduled: 2
+- Approved, scheduled: 4 (Asperger Dec 27, Black Judges Dec 28, Black Trans History Dec 30, America Wanted Their Labor Dec 31)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
-- December drafts in review: 28
+- December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 26, 19:41 run (Claude editorial): Black Trans History approved (R10/R14) for Dec 30; Pollard repaired and Claude Gate 2 done, GP G55 pending for Dec 31.
 
 ## Priority order (Claude editorial, Dec 26, 19:30 Berlin; R1 one regular editorial a day, R2 current stories may go extra)
 
@@ -18,9 +20,9 @@ Dated slots (only final once APPROVED in the inbox):
 - Sun Dec 27: The Word Asperger Left the Manuals (APPROVED)
 - Mon Dec 28: We Count Black Judges (APPROVED)
 - Tue Dec 29: EUTB disability advice (Germany), if GP G52 passes
-- Wed Dec 30: Black Trans History (Claude review done; GP changed-lines check G54)
+- Wed Dec 30: Black Trans History (APPROVED under R10/R14, Dec 26; post Dec 29, C107)
 - Thu Dec 31: America Wanted Their Labor (APPROVED)
-- Thu Dec 31 (R2 extra): A Woman Holds the Seat. For Sixty Days. (UN caretaker; must run before her term starts Jan 1; GP C100 title/scope repairs, then Claude Gate 2)
+- Thu Dec 31 (R2 extra): A Woman Holds the Seat. For Two Months. (UN caretaker; must run before her term starts Jan 1; GP C100 repairs applied and Claude Gate 2 done Dec 26, 8974cca; GP G55 changed lines pending)
 - Jan 1 to 3: The List From 1890 v0.2 (new Congress opens Jan 3), once both reviews pass
 - HOLD: Lithuania ski-ticket case (facts disputed)
 - Spacing: List From 1890, The Rulebook and Still Written Down at least a week apart
@@ -41,6 +43,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 - The Word Asperger Left the Manuals. The People It Described Did Not. — Approved (C75): live Sun Dec 27 (`TMS_ASPERGER_TERM_DRAFT_2026-12-06.md`)
 - We Count Black Judges. Who Decides What They Get to Judge? — Approved (C75): live Mon Dec 28 (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)
+- Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Wed Dec 30, post Tue Dec 29 (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
+- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Thu Dec 31, post Wed Dec 30 (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 
 ## 2. Cleared reserve (October/November)
 
@@ -55,8 +59,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 ## 3. December drafts in review
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
-- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — CLAUDE GATE 1 + GATE 2 DONE WITH CHANGES (Dec 20 evening); G (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
-- Black Trans History Did Not Begin With a White Celebrity. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED F (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
 - Congress Passed the Cold Case Board Extension. What Happens Next? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
@@ -82,6 +84,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - What Hurt Us Survived. What Helped Us Didn't. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHAT_SURVIVED_WHAT_DIDNT_2026-12-25.md`)
 - Who Gets a Name? Who Gets a File Number? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_GETS_A_NAME_2026-12-24.md`)
 - The Sheriff Sold Him for $12 a Month. Who Collected the Labor? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_PROFITED_CONVICT_LEASING_2026-12-24.md`)
+
+- Dec 26, 19:41 run (Claude editorial): A Woman Holds the Seat. For Two Months. (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`) — GP C100 repairs applied, full package built, Claude Gate 2 PASS subject to GP G55 check of the new lines; target Thu Dec 31 (R2).
 
 ### Added Dec 26 (drafting chat): Whose Rules?, The Rulebook, She Used the Power She Was Handed (Kachindamoto), The Recipe, Still Written Down, A Woman Holds the Seat. For Sixty Days. (UN), Receipts: A Field Guide v0.1 (format, not editorial)
 

@@ -12,7 +12,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 
 ### 1. Active commissions (current or date-bound; go first)
 - **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
-- **Black trans history (with sports tie-in)** — IN REVIEW (GP G46), Jansen priority Dec 18: first in line once both reviews pass.
+- **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): post Tue Dec 29, article Wed Dec 30 (C107).
 - **Asperger term editorial** — APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
@@ -57,6 +57,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals**; Mon Dec 28: **We Count Black Judges** (C75).
   - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**, proposed; Claude review done Dec 26, waiting on GP G52. NOT approved yet.
+  - Wed Dec 30: **Black Trans History Did Not Begin With a White Celebrity.** APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run; GP G54 PASS 1193237, accepted 5b52cfe). Post Tue Dec 29 ~18:30 (C107).
   - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).
   - Dec 30 and Jan 1 to Jan 4: open until pieces pass (plan status in inbox C98).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).

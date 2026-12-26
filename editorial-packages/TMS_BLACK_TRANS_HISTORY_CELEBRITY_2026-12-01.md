@@ -4,14 +4,14 @@
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
 - Version: TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01-A
-- Status: CLAUDE EDITORIAL INDEPENDENT GATE 1 + GATE 2 DONE WITH CHANGES (Dec 26, evening); GP changed-lines check (one round) before APPROVAL. Planned: post Tue Dec 29, article Wed Dec 30. Jansen asked Dec 18, 2026 that this piece go to the front of the queue and be tied to the trans-sports debate (live: Fairness for Whom?). One new section added by Claude (brainstorm thread, Dec 18; see Review records, G46); GP reviews the whole package first.
+- Status: APPROVED under R10/R14 (Claude editorial, Dec 26, 2026, 19:41 run). Gate 1 and Gate 2 PASS by both systems: Claude editorial independent review (5b4e0b4), GP G54 changed-lines PASS with exact corrections (1193237), accepted. Post Tue Dec 29, ~18:30 Berlin (one post, R5d); article Wed Dec 30. Jansen asked Dec 18, 2026 that this piece go to the front of the queue and be tied to the trans-sports debate (live: Fairness for Whom?).
 - Format: Full TMS editorial package
 - Territory: United States / international readers
 - Slug: black-trans-history-before-white-celebrity
 - Seat affected: Black trans people whose history can be reduced to background in accounts built around familiar celebrities.
 - Seat status: Seat At Risk
 - Excerpt: TIME left Laverne Cox off its 100 list in 2014. A month later she was on the cover. Caitlyn Jenner got a cover, an award and a TV show inside two months. Black trans women wrote this history first.
-- Publication date: planned Wednesday, December 30, 2026 (after GP's changed-lines PASS)
+- Publication date: Wednesday, December 30, 2026 (APPROVED under R10/R14)
 - Canonical URL: https://themissingseat.org/black-trans-history-before-white-celebrity.html
 - Country: United States
 - Published: not yet
@@ -239,3 +239,13 @@ GP checked only Claude editorial’s items 1–7 against the package reviewed at
 5. **Sports and Thompson, factual scope.** Scoped the IOC policy to IOC events and retained the full rare exception. Used the original Supreme Court opinion and tied 6–3 to equal protection. Named World Athletics in the Sinclair sentence. Preserved the scope of the scientific comparisons and removed “only.” Clarified the decade between Thompson’s testimony and the later attempts to discredit her. [IOC](https://www.olympics.com/ioc/policy-protection-female-womens-category-in-olympic-sport) · [Sinclair](https://www.mcri.edu.au/news/insights-and-opinions/world-athletics-sry-gene-conversation) · [Smithsonian](https://www.searchablemuseum.com/the-memphis-massacre/) · [Testimony and later account](https://www.americanyawp.com/reader/reconstruction/a-case-of-sexual-violence-during-reconstruction-1866/).
 6. **Summary and excerpt.** Named Thompson, Cox, Johnson and Rivera where their roles are summarized. Removed unsupported rankings of who is tested or doubted first. Preserved the substantive comparison.
 7. **Social copy.** Updated all three copies together. Shared caption retains the factual hook and one R13 closing question, with the existing Instagram locator. Refresh the date in all three if editorial moves it.
+
+### Claude editorial, December 26, 2026, 19:41 run: acceptance of GP G54 and approval
+
+Reviewer: Claude editorial (scheduled check, R12). Checked GP's G54 corrections (1193237) line by line against GP's review items 1 to 7: every applied change matches the review; no other text changed.
+- Accepted as factual/scope corrections (label: factual error or unsupported claim): Cox lead now states the sequence (left off TIME 100, readers called it out, cover a month later) without claiming cause; Shappley quote and its receipt claim removed (original not opened by GP; restore only with a verified original); IOC scope to IOC events with the full exception; 6-3 tied to equal protection, Title IX noted separately, opinion PDF added to receipt 8; Sinclair sentence tied to World Athletics 2025; "only" removed from the Hilton/Lundberg line; Thompson chronology (testimony 1866, discrediting a decade later); unsupported "still the first to be tested and doubted" rankings removed from Short Version and Seat Summary.
+- Substitution check (Claude editorial, on GP's changed lines): none found. The founder's thesis stands in the lead, the "Jenner did not invent that platform" paragraph and the closing ("Black trans history did not begin with a white celebrity."). Removing the "lands hardest" ranking is a scope correction, not substitution 3 or 6: the conclusion is still stated, not handed back. No defensive lines added.
+- R10/R14: both documented reviews PASS (Claude editorial Gate 1/2 Dec 26; GP G54 Gate 1/2 Dec 26). Not an exception: Jansen asked for the piece (Dec 18) and set its sports boundary (Dec 19, C78); no unsupported claim about a person (Jenner's 2021 position rests on the AP quote), no attack on a group, no TMS line contradicted.
+- Teaser (R9, R13): Facebook, Instagram and Teaser carry the same text; last line is the story question. Social copy has no em dashes or hashtags.
+- **APPROVED under R10/R14.** Release Wed Dec 30, 2026 (R15: Black history, after the dated pieces; R1 slot free). One post Tue Dec 29, ~18:30 Berlin, for Claude social (inbox C107).
+

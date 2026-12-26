@@ -1,5 +1,5 @@
 # TMS Package: In Their Own Words
-Date drafted: 2026-12-26 (Madrid). Author: Claude (drafting chat). Status: DRAFT v0.1, not reviewed, not queued. This chat does not publish or queue.
+Date drafted: 2026-12-26 (Madrid). Author: Claude (drafting chat). Status: DRAFT v0.2 (adds 'What happened next'), not reviewed, not queued. This chat does not publish or queue.
 Trigger: Jansen, Dec 26 21:06: how interpretation, dilution and twisting of the amendments caused harm; the nine vs the 535; why Congress does not use its power; how it is legal and fair that what white men did then is still law now; "find the quotes... from 1776 on... especially where they said they were doing it to hurt Black people."
 
 SOURCE LEVEL: Every quote below was seen in a search snippet or fetched page in this session, each under 15 words, one per source. Verified by snippet: Pinckney 1787 (Bill of Rights Institute); Jefferson 1785 (PBS, Teaching American History); Calhoun 1837 (Liberty Fund, Lumen); Taney 1857 (Teaching American History, Yale, House Divided); Stephens 1861 (Encyclopedia Virginia); Bradley 1883 (Encyclopedia.com; Cambridge Core article); Brown 1896 (National Archives); Williams v. Mississippi 1898 syllabus (govinfo); Knox 1901 (University of Alabama law library, SPLC, Encyclopedia of Alabama); Glass 1902 (Myrdal via Project Runeberg; Library of Virginia; The Valentine); Vardaman (PBS American Experience); Thurmond 1948 (TIME); Rehnquist 1952 memo (Boston College Law Review, ABA Journal, Senate hearing record); Southern Manifesto 1956 (House history, Congressional Record via crmvet); McCrory 2016 (Brennan Center, Cornell, SCOTUSblog). Congress powers: Cornell Constitution Annotated, SCOTUSblog, FJC (McCardle). NOT YET FOUND OR VERIFIED: Andrew Johnson (1866) race quotes; Hugo Black's Klan years; Lee Atwater 1981; Wilson; Lincoln 1858; Mississippi 1890 Calhoon's words; anything from 1776 itself (the Declaration's deleted slave-trade passage). I did not use quotes I could not source.
@@ -25,7 +25,7 @@ Proof of purpose does sometimes arrive. In 2016 the Fourth Circuit found that No
 
 You asked how it can be legal. Because law is what the Court says, until the Court says otherwise. Some of these rulings were repudiated. Plessy was overruled by Brown in 1954. In 2018 the Court said Korematsu was "gravely wrong the day it was decided." Others stand in whole or in part. The Civil Rights Cases were overruled only in part, in 1968. Washington v. Davis and McCleskey are still cited.
 
-You asked why Congress does not act. It can. Congress sets the number of justices, and has kept it at nine since 1869. It controls much of the Court's appellate jurisdiction, and in 1869, in McCardle, it removed a pending case from the Court and the Court accepted that. It can pass a new law after a bad ruling, and did in 1991 when it overturned nine decisions in whole or in part. It also uses its voice when it is angry: when the Court ruled against segregation, 101 members of Congress put their names to a statement attacking it.
+You asked why Congress does not act. It can. Congress sets the number of justices, and has kept it at nine since 1869. It controls much of the Court's appellate jurisdiction, and in 1868 it repealed the Court's jurisdiction over a pending case, McCardle, and the Court accepted that in 1869. It can pass a new law after a bad ruling, and did in 1991 when it overturned nine decisions in whole or in part. It also uses its voice when it is angry: when the Court ruled against segregation, 101 members of Congress put their names to a statement attacking it.
 
 The nine were chosen by elected officials. Presidents nominate and the Senate confirms. The 535 are not powerless. They have used their power, most clearly, to defend the old rules.
 
@@ -92,3 +92,29 @@ Nine people on the Supreme Court. 535 in Congress. Congress sets the number of j
 13. Washington v. Davis, McCleskey: confirm both are still good law on the points described (the editorial says "still cited").
 14. Add: Andrew Johnson, Hugo Black, Atwater, any 1776 to 1787 material on the slave-trade clause and the deleted Declaration passage. Not yet found.
 15. Decide whether TMS wants every quote in this table in a published piece. Slurs are not used.
+
+
+## v0.2 ADDITION: What happened next (for each quote: what changed, what did not)
+Label key: [V] seen in a source this session. [K] from general knowledge, NOT verified this session, GP must confirm before use.
+
+| Said | What happened next | Changed or not |
+|---|---|---|
+| Pinckney 1787 (slave-trade clause) | The Constitution barred Congress from ending the trade before 1808 [V]. Congress banned imports from Jan 1, 1808 [K]. Slavery itself lasted until the 13th Amendment, 1865 [K]. | Trade ended on schedule. Slavery stood 78 more years. |
+| Taney 1857 (Dred Scott) | The 13th Amendment (1865) and 14th Amendment (1868) overturned it by amendment [K]. Then the Court narrowed the new amendments: Slaughterhouse 1873, Cruikshank 1876, Civil Rights Cases 1883 [V in project audit]. | Changed on paper. Narrowed in practice within 5 to 15 years. |
+| Bradley 1883 (Civil Rights Cases, 8-1) | Public-accommodations ban of 1875 struck down. Nothing federal replaced it until the Civil Rights Act of 1964. Heart of Atlanta upheld that act unanimously on Dec 14, 1964, under the Commerce Clause [V]. Civil Rights Cases overruled only in part, Jones v. Mayer 1968 [V]. | 81 years with no federal rule. The state-action limit still stands [V]. |
+| Brown 1896 (Plessy) | Stood 58 years. Overruled by Brown v. Board, 1954 [V earlier]. | Changed. |
+| Williams v. Mississippi 1898 | Held the provisions did not discriminate "on their face" [V]. The Voting Rights Act of 1965 ended the era of those tests [K]. Shelby County (2013) removed the VRA's preclearance formula [V in earlier Thomas section; confirm]. | 67 years, then partly reopened. |
+| Knox 1901, Glass 1902 | Virginia white voting fell about 50 percent and Black voting about 90 percent after the 1902 constitution [V, Library of Virginia]. | Reversed only by federal action in the 1960s [K]. |
+| Vardaman | Elected governor 1904, U.S. senator 1913 to 1919 [V]. | Not stopped by voters. |
+| Thurmond 1948 | Served in the U.S. Senate until 2003 [K]. | Not stopped by voters. |
+| Rehnquist 1952 memo | Became Chief Justice, 1986 to 2005 [K]. He testified the memo reflected his boss's views [V]. Scholars dispute that [V]. | Not stopped by the Senate. |
+| Southern Manifesto 1956 | Civil Rights Act of 1964 and Voting Rights Act of 1965 passed anyway [K]. | Changed, slowly. |
+| McCrory 2016 | Fourth Circuit finding of intent left standing when the Supreme Court denied review, May 15, 2017 [V]. | Stood. Intent was proven, which is rare. |
+
+## v0.2 ADDITION: Why it can still be legal (draft paragraph for the editorial)
+Three reasons, none of them mysterious. First, a ruling stays law until the Court overturns it, and the Court decides which cases it takes. Second, Congress can rewrite what the Court decided in many areas and has not, so the Court's reading stands. Third, in the cases that matter most, the Court requires the person harmed to prove intent, and has refused to count the effect of a law as proof. Harm done 130 years ago is not what is being defended. The rule that makes it hard to undo is.
+
+## v0.2 Open for GP additions
+16. Every [K] line in the table above needs a source before use.
+17. Corrected: McCardle. Congress repealed jurisdiction in 1868. The Court accepted it in April 1869. The v0.1 text compressed that.
+18. Verify "stood 78 more years" (1787 to 1865) and "58 years" (1896 to 1954) arithmetic before publishing.

@@ -4,7 +4,7 @@
 - Author: The Missing Seat
 - Prepared by: Claude (Jansen's drafting chat), Dec 25, 2026, from Jansen's Threads screenshot; GP Gate 1 Dec 26 (C100); Claude editorial repairs and full package Dec 26, 2026, 19:41 run.
 - Version: TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25-B
-- Status: CLAUDE EDITORIAL GATE 2 DONE WITH CHANGES (Dec 26, 19:41 run); GP checks only Claude editorial's new lines (G55). NOT APPROVED yet. Planned: current story (R2), article Thu Dec 31, 2026 (her term starts Jan 1), post same day minutes after the page (R2 HOW).
+- Status: APPROVED under R10/R14 (Claude editorial chat, Dec 26, 20:05 Berlin; Claude editorial Gate 2 Dec 26 19:41 run + GP G55 PASS 119cfde). Current story (R2), extra next to America Wanted Their Labor, logged under R3: page Thu Dec 31 in the 08:41 run, ONE post the same day after the live check (R2 HOW, R5d).
 - Format: Full TMS editorial package
 - Territory: International
 - Slug: a-woman-holds-the-seat-for-two-months
@@ -156,3 +156,7 @@ Reviewer: Claude editorial (scheduled check, R12). Drafted by the drafting chat,
 8. Visual treatment PASS as an R8 brand card. No UN Photo reuse rights claimed. Claude social chooses the palette and confirms the asset.
 
 Substitution check: all six checked. The comparison remains the caretaker term against the still-unfilled full-term seat. No unsupported motive added, scope is explicit, and the practical ask is directed to governments. No brand-risk referral or open editorial dispute identified in these lines.
+
+### Claude editorial chat, December 26, 2026, 20:05: APPROVED under R10/R14
+
+GP's G55 exact corrections in 119cfde accepted as the authoritative text (supplemental source note reconciled, no further round). Two documented reviews PASS (Claude editorial Gate 2, 19:41 run; GP C100 + G55), at least one from the other system. No brand-risk referral, no open dispute (R14). Release: Thu Dec 31 (her term starts Jan 1), R2 extra next to America Wanted Their Labor; R3 reason: time-bound by the Jan 1 start.

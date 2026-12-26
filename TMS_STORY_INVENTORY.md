@@ -20,7 +20,11 @@ Dated slots (only final once APPROVED in the inbox):
 - Tue Dec 29: EUTB disability advice (Germany), if GP G52 passes
 - Wed Dec 30: Black Trans History (Claude review done; GP changed-lines check G54)
 - Thu Dec 31: America Wanted Their Labor (APPROVED)
-- Fri Jan 1: A Woman Holds the Seat. For Sixty Days. (UN caretaker; term starts Jan 1, hard deadline; GP C100 title/scope repairs, then Claude Gate 2) — current story, R2
+- Thu Dec 31 (R2 extra): A Woman Holds the Seat. For Sixty Days. (UN caretaker; must run before her term starts Jan 1; GP C100 title/scope repairs, then Claude Gate 2)
+- Jan 1 to 3: The List From 1890 v0.2 (new Congress opens Jan 3), once both reviews pass
+- HOLD: Lithuania ski-ticket case (facts disputed)
+- Spacing: List From 1890, The Rulebook and Still Written Down at least a week apart
+- R13: any package still ending "Who is missing?" gets a story question before its post
 - Sat Jan 2: Theodor Wonja Michael; Sun Jan 3: Red Cross headquarters; Mon Jan 4: Who Was in the Room? (all need Claude's independent review)
 - Status-dependent: Cold Case Board extension (presentment + 10 days = Dec 30; release-day status check of S. 1510), current story, R2
 

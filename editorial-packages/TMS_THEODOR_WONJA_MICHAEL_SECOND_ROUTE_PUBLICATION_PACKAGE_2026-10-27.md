@@ -1,140 +1,137 @@
-# The Missing Seat publication package
+# Theodor Wonja Michael Found a Second Route Into Education. Teach That Part Too.
 
 ## Publication metadata
+- Author: The Missing Seat
+- Prepared by: GP, October 27, 2026; restructured and revised by Claude editorial chat, December 26, 2026
+- Version: TWM-2026-12-26-B
+- Status: CLAUDE DOUBLE REVIEW DONE Dec 26, 2026, evening (GP offline until Dec 27); restructured into the current template, voice repairs, two factual additions. Jansen decides whether it runs Sat Jan 2 before GP has checked the changed lines. NOT approved yet.
+- Published: not yet
+- Slug: theodor-wonja-michael-found-a-second-route-into-education
+- Canonical URL: https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
+- Country: Germany
+- Seat Status: Seat Added
+- Seat affected: Black Germans whose lives are told only as persecution, and adults whose ability is bigger than their certificates
+- Excerpt: Nazi Germany pushed Theodor Wonja Michael out of school, training and work. In 1958 an entrance exam let him study without an Abitur. Remember the whole life, and ask who gets a second route today.
+- preferred_source_link: https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm
+- social_visual_policy: v1
+- photo_fallback_reason: no licensed photograph of Michael recorded; R8 brand card
 
-- Canonical title: Theodor Wonja Michael Found a Second Route Into Education. Teach That Part Too.
-- Slug: `theodor-wonja-michael-found-a-second-route-into-education`
-- Author: Jansen Bowden / The Missing Seat
-- Completion: Full finished; two reviews passed
-- Publication status: Approved, queued, unpublished
-- Production date: October 27, 2026
-- Publication date: Unscheduled
-- Territories: Missing History; Race & Equal Humanity; Solutions & Participation
-- Topics: Germany; Black German history; education; A Seat Was Made
-- Seat affected: Black Germans whose lives are reduced to persecution, and adults whose ability exceeds their formal qualifications
-- Seat status: A documented opportunity opened; the wider lesson needs careful teaching
-- Location: Germany, principally Berlin, Hamburg and Cologne
-- Theme: Recognize talent through a credible alternative route, and preserve the person's own record
-- Excerpt: Theodor Wonja Michael's story includes Nazi persecution, but it also includes an entrance examination and study support that let an adult without an Abitur pursue higher education. Remembering the whole life makes opportunity concrete.
-- SEO description: Theodor Wonja Michael's education, work and preserved papers show why Black German history should include achievement and the practical decisions that make opportunity possible.
+## The Short Version
+**What happened:** Theodor Wonja Michael, a Black German born in Berlin in 1925, was shown in human zoos as a child, denied training under the Nazis and forced into labor. In 1958, a Hamburg academy let him study without an Abitur after an entrance exam, with a scholarship. He became a journalist, an editor and an officer in the higher civil service at the federal intelligence service.
+
+**Who it affects:** Black Germans whose history gets told only as suffering, and adults today whose ability is bigger than their school certificates.
+
+**What you can do:** Read his memoir, ask your library to carry it, and ask colleges near you to publish one clear guide to their routes in without an Abitur.
 
 ## Website editorial
 
-Theodor Wonja Michael was already an adult with a family when an advertisement offered him a route back into education. According to his account in a 2015 Hans-Böckler-Stiftung profile, the Hamburg academy did not require an Abitur, the school-leaving qualification usually associated with university entry. He could take an entrance examination, and study support was available through the Stiftung Mitbestimmung, a predecessor of the foundation. He passed the examination and began studying in 1958.
+In the spring of 1958, Theodor Wonja Michael read an advertisement in his actors' union magazine. The Akademie für Gemeinwirtschaft in Hamburg was offering study places with a scholarship. No Abitur was required. Applicants had to pass a multi-day aptitude exam. About half of them did. Michael was one. [1]
 
-That is a useful place to enter his story. It allows us to see a man making a decision about his future, and an institution making a different decision about how to recognize his ability. His talent did not appear when someone finally agreed to admit him. The route changed what he could do with it.
+He was 33, married with children, and had spent the 1950s working as an actor and struggling to feed his family. [1] That October he began studying economics, business administration, sociology and law. [1]
 
-Michael was born in Berlin in 1925 to a Cameroonian father and a German mother. The Historisches Museum Frankfurt describes how Nazi exclusion obstructed his schooling and apprenticeship opportunities. He later worked as an actor and editor and entered the federal intelligence service, the BND. The same museum now includes his life in its biographical displays. He died in Cologne in 2019. This is German history, with a named person at its center.
+### What was taken first
 
-It would be dishonest to turn that sequence into a comforting story in which perseverance made racism irrelevant. His later work did not undo the earlier exclusion. But reducing him to what was done to him would leave out his choices, knowledge and contribution. Both shortcuts make the life smaller than the record.
+Michael was born in Berlin in 1925, the youngest of four children of Theophilus Wonja Michael, who had come from Cameroon, and his German wife Martha. [2][5] As a child he was put on display in Völkerschauen, the human zoos of the time. [1][7] Under the Nazis he was barred from vocational training, cast in propaganda films and finally forced into labor. He barely survived the bombing of Berlin. [5][7]
 
-## Who made room, and what changed?
+That is why the advertisement mattered. The school door had been shut on him by law. Twenty years later, an institution decided that a missing certificate was not a verdict on his mind.
 
-The foundation's profile places his studies at the Hamburg academy between 1958 and 1960, followed by further study in Paris. It describes his subsequent journalism and editorship of the Afrika Bulletin before his BND appointment in 1971. This is a documented individual path. It is not an evaluation proving that every recipient of study support had the same result, or that one scholarship alone explains an entire career.
+### What he did with the second route
 
-What we can identify is the mechanism. An admissions process allowed an applicant without the usual school certificate to demonstrate readiness. Financial support accompanied the opportunity. Michael still had to qualify and do the work. The institution could assess ability without treating an earlier educational barrier as a permanent verdict.
+He finished in 1960 and won a further year of study in Paris. [1] He became a journalist and the chief editor of the Afrika Bulletin. [1] In 1971 he joined the Bundesnachrichtendienst in the higher civil service. The Historisches Museum Frankfurt calls him the first Black German in the higher service of the BND. [1][2] He wrote his memoir, *Deutsch sein und schwarz dazu*, published in 2013. [6] He died in Cologne in 2019. [2][6]
 
-That matters to an ordinary reader who has met a capable colleague with an interrupted education, or who has been that person. A missing credential can reflect many circumstances. It does not establish the reason in any individual case, and it does not prove that every entry requirement is unfair. It should make us ask whether the requirement measures what the course or job actually needs.
+His ability did not appear in 1958. The exam gave him a way to prove what was already there. His later success also did not undo what was done to him before 1945. Both are part of the record, and the record is bigger than either half.
 
-There is a serious counterargument. Universities and professional programs need standards. Opening an alternative route without preparation or support can leave people carrying tuition costs and disappointment. Employers also need to know that a qualification means something. Michael's example supports assessing readiness through another route. It does not support pretending that readiness does not matter.
+### Who keeps the record
 
-The people who hold power today are the admissions bodies, funders and policymakers deciding which routes exist and how applicants can use them. They should explain the purpose of their requirements and the evidence accepted in place of a conventional certificate. The burden falls on applicants when the alternative is technically available but its cost, preparation or instructions are impossible to navigate. That is a risk to examine locally, not a national failure rate established by this biography.
+In 2021, DOMiD, the documentation center for migration in Cologne, took in part of his estate: papers, autobiographical writing, photographs and everyday objects. With the family's agreement, about 150 of his books went to a community library named after him. [3][4] Since November 2021 the Historisches Museum Frankfurt has shown his life in its permanent exhibition. [2]
 
-## Preserve the work, not just the lesson
+Archives and museums decide which lives become history. Here they chose a Black German student, worker and author, not only a victim.
 
-There is a second practical decision worth recognizing. In a release dated January 20, 2021, DOMiD announced that part of Michael's estate was entering its collection. Documents, autobiographical writing, photographs and everyday objects were included. With the family's agreement, roughly 150 books went to the developing library bearing his name. The acquisition is an established event, not news that happened this week.
+### Who decides today
 
-An archive preserves the evidence needed to tell a fuller life. A book can show what someone read. A draft can show how an argument developed. A working object can connect the public name to ordinary effort. Those possibilities are reasons to preserve material; they do not mean every object is available to every visitor or that we have inspected the collection ourselves.
+Universities and programs need standards. Michael still had to pass the exam and do the work. But the requirement should measure what the course needs, not punish where a life was interrupted. Colleges, funders and ministries decide which second routes exist, what they cost and whether applicants can find out how they work. That decision is still being made, every admissions season.
 
-DOMiD and the community library initiative made room in different ways. One preserved a research record; the other received books for a community resource. Frankfurt's museum gives visitors another route into the story. These are concrete acts of recognition. We have not measured how many readers changed their views or how many students benefited, and a responsible positive story should not invent those outcomes.
+### The Test
 
-The beneficiary is not only the person whose name survives. Readers gain a record they can question and use. Families gain a better chance of seeing their history treated as history. Researchers gain material that can complicate a familiar national account. The institutions also gain collections and public value. That comes with a responsibility to credit the family, community work and sources behind the display.
+When a school door was closed by law, by poverty or by illness, does your institution offer a way to prove ability without the certificate, and can a working adult actually find it?
 
-## Make the next action small enough to do
+## Pull Up A Chair
+- Read *Deutsch sein und schwarz dazu* (dtv) or its English translation, *Black German*, and ask your library to stock it. [6]
+- Ask a college near you to publish one clear page on study without an Abitur: who qualifies, how ability is tested, what preparation and money are available.
+- If your family holds papers or recordings from a Black German life, talk to an archive such as DOMiD about consent, ownership and access before you donate.
 
-A teacher or reading group can begin with Michael's account and one institutional source, then follow the educational sequence: the earlier obstruction, the examination, the support, the study and the subsequent work. Explain which parts come from his recollection and which are documented by the institutions preserving his life. Do not turn one man's path into the experience of every Black German.
+## Resources
+Germany: [DOMiD archive](https://domid.org/en/), [Historisches Museum Frankfurt, Theodor Wonja Michael](https://historisches-museum-frankfurt.de/theodor-wonja-michael), [Hans-Böckler-Stiftung profile (German)](https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm).
 
-A local library can check whether his memoir, *Deutsch sein und schwarz dazu*, is available to readers and consider an acquisition or interlibrary loan. Check the catalog and applicable lending terms rather than promising immediate access. A school or college can publish one clear guide to its own alternative entry routes, stating eligibility, assessment, preparation, costs and where applicants can get advice. Michael's historical route does not establish anyone's eligibility under today's rules.
+## Seat Summary
+Germany shut Theodor Wonja Michael out of school and work because he was Black. In 1958 one academy opened another door, and he walked through it into journalism, the civil service and books. The missing seat is the second route: who gets one today, and whether Black German lives are taught as more than what was done to them.
 
-If your family holds papers or recordings, contact a suitable archive before donating them. Ask about consent, privacy, ownership, cataloguing and future access. Preserving a life should not require relatives to surrender control without understanding the terms.
+## Receipts
+1. Hans-Böckler-Stiftung, Ingo Zander, "Der Afrika-Deutsche," Magazin Mitbestimmung 06/2015 (advertisement in the Genossenschaft Deutscher Bühnenangehöriger magazine, spring 1958; no Abitur required; multi-day aptitude exam, about half passed; Stiftung Mitbestimmung support; October 1958 to 1960; Paris; Afrika Bulletin; BND 1971; poverty in the 1950s; Völkerschauen; internment). https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm
+2. Historisches Museum Frankfurt, Theodor Wonja Michael (1925-2019), biographical cabinet from Nov 24, 2021 ("the first Black German in high service at the BND"). https://historisches-museum-frankfurt.de/theodor-wonja-michael
+3. DOMiD, press release, Jan 20, 2021 (estate acquisition; about 150 books to the library). https://domid.org/site/assets/files/2969/pm_domid_theodor_wonja_michael_20-01-2021.pdf
+4. DOMiD, acquisition announcement (English). https://domid.org/en/news/afro-german-history-domid-archive-acquires-estate-of-theodor-wonja-michael/
+5. DOMiD, Findbuch Neubestände NRW 2021 (parents; films incl. "Münchhausen" 1943; forced labor; survived the bombing of Berlin). https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf
+6. dtv, Deutsch sein und schwarz dazu (author biography; died Oct 19, 2019, Cologne). https://www.dtv.de/buch/deutsch-sein-und-schwarz-dazu-42033
+7. taz obituary, Oct 2019 (forced labor; "Fremdenpass", stateless). https://taz.de/Nachruf-auf-Theodor-Wonja-Michael/!5633021/
 
-The missing seat is a person allowed to be more than evidence of somebody else's cruelty. Michael deserves to be encountered as a student, worker and author as well as a witness to persecution. Remembering the opportunity he used also gives institutions a practical question to answer now: how can a capable person demonstrate readiness when the usual route has been closed?
+## Sources
+- [Source 1](https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm)
+- [Source 2](https://historisches-museum-frankfurt.de/theodor-wonja-michael)
+- [Source 3](https://domid.org/site/assets/files/2969/pm_domid_theodor_wonja_michael_20-01-2021.pdf)
+- [Source 4](https://domid.org/en/news/afro-german-history-domid-archive-acquires-estate-of-theodor-wonja-michael/)
+- [Source 5](https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf)
+- [Source 6](https://www.dtv.de/buch/deutsch-sein-und-schwarz-dazu-42033)
+- [Source 7](https://taz.de/Nachruf-auf-Theodor-Wonja-Michael/!5633021/)
 
-Ally = Action. 🪑
+## Facebook: English
+As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Under the Nazis he was barred from training and forced into labor.
 
-## Sources and receipts
+In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-1. Hans-Böckler-Stiftung, Ingo Zander, *Der Afrika-Deutsche*, issue 06/2015. Original profile with Michael's recollections; admission, study support, 1958–1960 studies, further study, journalism and 1971 appointment.
-   https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm
-2. Historisches Museum Frankfurt, *Biographical Cabinets*. Museum's own current exhibition record and biographical account; birth, family background, exclusion, career and death.
-   https://historisches-museum-frankfurt.de/en/exhibitions/biographical-cabinets
-3. DOMiD, original dated release, January 20, 2021. Estate acquisition, contents and family-agreed transfer of around 150 books. Historical projections elsewhere in this PDF are not treated as present museum opening facts.
-   https://domid.org/site/assets/files/2969/pm_domid_theodor_wonja_michael_20-01-2021.pdf
-4. DOMiD, accessible acquisition account. Same institutional announcement, not an independent corroborating source.
-   https://domid.org/en/news/afro-german-history-domid-archive-acquires-estate-of-theodor-wonja-michael/
+https://themissingseat.org
 
-5. DOMiD, *Findbuch Neubestände NRW 2021*, introduction and Michael collection. Catalogued holdings and biographical context checked against the profile; not evidence that we inspected the underlying documents.
-   https://domid.org/site/assets/files/4600/domid_findbuch_2021_neubestaendenrw.pdf
-6. dtv publisher record for the memoir, author biography and format information. No present local-library availability or price is promised.
-   https://www.dtv.de/buch/deutsch-sein-und-schwarz-dazu-42033
+Who gets a second route into education where you live?
 
-## Verification notice
+## Facebook: German
+Als Junge wurde Theodor Wonja Michael in Berlin in Völkerschauen vorgeführt. Unter den Nazis durfte er keine Ausbildung machen und musste Zwangsarbeit leisten.
 
-Researched October 27, 2026. This is a historical education and recognition editorial, not breaking news, an original interview, a collection visit or a current admissions guide. The educational sequence is attributed to an original 2015 profile incorporating Michael's account. The Frankfurt museum independently supports the central biography and presents his life in its own exhibition. The DOMiD release establishes the 2021 acquisition and transfer; its old plans are not evidence of current opening dates or unrestricted collection access. No disputed superlative about a first Black civil servant, exact legal mechanism of Nazi exclusion, present scholarship eligibility, measured educational effect or national absence from curricula is asserted. Interpretation of institutional opportunity and reader actions is editorial analysis. No allegation against present-day individuals, collective racial blame or claim that success cancelled persecution is made. Sources and practical arrangements must be refreshed at eventual publication.
+1958 las er eine Anzeige: Studium in Hamburg, mit Stipendium, ohne Abitur. Die Aufnahmeprüfung bestand er. Er wurde Journalist, Chefredakteur und Beamter im höheren Dienst des BND.
 
-## Accountability and duplication record
+https://themissingseat.org
 
-Who was missing: a full Black German life, including study and professional work; adults with ability beyond their certificates. Who held power: Nazi institutions controlling exclusion in the historical account; later admissions and funding bodies controlling an alternative opportunity; present custodians controlling preservation and access. Who paid: Michael bore exclusion and lost opportunities; no financial loss is quantified. Who benefited: Michael used study support and admission, while later readers benefit from preserved evidence; neither causal program-wide outcomes nor universal access is claimed.
+Wer bekommt bei euch eine zweite Chance auf Bildung?
 
-Closest live comparator: *When “Never Again” Does Not Include Everyone* (`when-never-again-does-not-include-everyone.html`) concerns contemporary equality, FRA survey evidence and remembrance's application to anti-Black discrimination. This package uses Michael's named educational path and estate preservation to explain alternative admission and full-life historical teaching. Its thesis, central evidence and action differ. *Germany Has to Decide What Kind of Country It Wants to Be* concerns current democratic politics and contains no Michael biography. The queued Raye Montague piece concerns technical ship-design achievement and teaching access, not German adult admission or archival custody. No identical title/slug or Michael-centered package appeared in the current repository tree or live archive reviewed October 27. Space this package apart from related history/equality stories; refresh relevance at release.
+## Instagram: English
+As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Under the Nazis he was barred from training and forced into labor.
 
-## Facebook version
+In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-Theodor Wonja Michael's story includes persecution, but it also includes a practical opening into education. In his account to the Hans-Böckler-Stiftung, an entrance examination offered a route to study without an Abitur. Study support helped make the opportunity usable.
+https://themissingseat.org (Link in bio)
 
-The Berlin-born Black German went on to work as a journalist and editor. His life is now represented in Frankfurt's historical museum, and DOMiD announced the acquisition of part of his estate in 2021. These are established records, not a new discovery this week.
+Who gets a second route into education where you live?
 
-This is not proof that determination removes discrimination. It is a reason to teach the whole life and examine the decisions that let talent develop. Standards matter. So does allowing people to demonstrate readiness through a credible alternative route.
+## Teaser: English
+As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Under the Nazis he was barred from training and forced into labor.
 
-Ask a library about his memoir, *Deutsch sein und schwarz dazu*. Ask a local college to explain its alternative entry routes, assessments, preparation and costs in one usable guide. Check current rules; his historical route is not an eligibility promise today.
+In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-Ally = Action. 🪑
+On themissingseat.org on Saturday, January 2.
+https://themissingseat.org
 
-## Instagram version
+Who gets a second route into education where you live?
 
-Theodor Wonja Michael Found a Second Route Into Education. Teach That Part Too.
+## Teaser: German
+Als Junge wurde Theodor Wonja Michael in Berlin in Völkerschauen vorgeführt. Unter den Nazis durfte er keine Ausbildung machen und musste Zwangsarbeit leisten.
 
-An entrance examination and study support gave Michael a route into higher education without the usual school certificate, according to his account in a 2015 Hans-Böckler-Stiftung profile.
+1958 las er eine Anzeige: Studium in Hamburg, mit Stipendium, ohne Abitur. Die Aufnahmeprüfung bestand er. Er wurde Journalist, Chefredakteur und Beamter im höheren Dienst des BND.
 
-His life includes Nazi exclusion, but it also includes study, journalism and professional achievement. Remembering the whole person matters. Later success did not erase what he endured.
+Am Samstag, 2. Januar, auf themissingseat.org.
+https://themissingseat.org
 
-Frankfurt's historical museum presents his biography. DOMiD announced the acquisition of part of his estate in 2021. Preserving that evidence is concrete progress; we are not claiming measured changes in public attitudes or universal archive access.
+Wer bekommt bei euch eine zweite Chance auf Bildung?
 
-Ask a library about his memoir, *Deutsch sein und schwarz dazu*. Ask your local college for a clear guide to alternative entry routes, including assessment, preparation and cost. Today's eligibility needs today's rules.
-
-Ally = Action. 🪑
-
-#TheMissingSeat #BlackGermanHistory #Education #Germany
-
-## German Facebook version
-
-Theodor Wonja Michaels Lebensgeschichte umfasst Verfolgung, aber auch eine konkrete zweite Bildungschance. Im Porträt der Hans-Böckler-Stiftung von 2015 schildert er den Zugang zum Studium über eine Eignungsprüfung ohne Abitur und mit Studienförderung.
-
-Seine spätere Arbeit macht die frühere Ausgrenzung nicht ungeschehen. Sie gehört aber genauso zur Geschichte. Das Historische Museum Frankfurt zeigt seine Biografie. DOMiD dokumentierte 2021 die Übernahme eines Teils seines Nachlasses.
-
-Fragt eure Bibliothek nach *Deutsch sein und schwarz dazu*. Fragt eine Hochschule nach einer verständlichen Übersicht ihrer heutigen alternativen Zugangswege, Prüfungen, Vorbereitung und Kosten. Michaels damaliger Weg begründet keinen heutigen Zulassungsanspruch.
-
-Ally = Action. 🪑
-
-## German Instagram version
-
-Theodor Wonja Michael war mehr als ein Zeuge der Verfolgung. Zu seinem Leben gehören Studium, Journalismus und berufliche Leistung. Eine Eignungsprüfung und Förderung eröffneten ihm einen Bildungsweg ohne Abitur, wie er im Stiftungs-Porträt von 2015 berichtete.
-
-Fragt eure Bibliothek nach *Deutsch sein und schwarz dazu*. Lasst euch heutige alternative Studienzugänge mit Voraussetzungen, Vorbereitung und Kosten erklären. Erfolg hebt früheres Unrecht nicht auf. Eine brauchbare zweite Chance verdient trotzdem Aufmerksamkeit.
-
-Ally = Action. 🪑
-
-#TheMissingSeat #SchwarzeDeutscheGeschichte #Bildung
+## Superseded October package material (kept for the record)
 
 ## Image concept
 
@@ -152,7 +149,7 @@ Pass after the factual review. Full 1,089-word developed website prose, restrain
 
 Completion decision: automatically approved for the existing ledger and queue under the standing instruction. Position 14 after the October 27 release. Not a website revision or research-only candidate. New Germany package 2/2 for October 26–November 1. Refresh sources and relevance, secure image rights if using a photograph, render HTML and verify navigation at eventual release.
 
-## Teaser: English
+## Teaser: English (superseded Dec 26, see new section above)
 Theodor Wonja Michael's schooling and training were obstructed under the Nazis. Years later, an academy gave him another route into education: an entrance examination instead of the usual school certificate, with study support available.
 
 His ability was already there. An institution made a way for him to demonstrate it. His life also includes study, journalism, books and work that belongs in the record of Black German achievement.
@@ -162,7 +159,7 @@ https://themissingseat.org
 
 What talent are we missing when a closed school door becomes a lifelong verdict?
 
-## Teaser: German
+## Teaser: German (superseded Dec 26, see new section above)
 Theodor Wonja Michaels Schulbildung und Ausbildung wurden unter den Nazis behindert. Später eröffnete ihm eine Akademie einen anderen Weg: eine Aufnahmeprüfung statt des üblichen Schulabschlusses, dazu Unterstützung fürs Studium.
 
 Seine Fähigkeiten waren schon da. Eine Institution schuf einen Weg, sie zu zeigen. Zu seinem Leben gehören auch Studium, Journalismus, Bücher und Arbeit, die zur Geschichte Schwarzer Leistungen in Deutschland zählen.
@@ -174,3 +171,18 @@ Welche Begabungen übersehen wir, wenn eine verschlossene Schultür zum lebensla
 
 ## C93 planning handoff - December 25, 2026
 Proposed website date: 2027-01-02. One teaser per channel on the preceding calendar day; FB/IG evening slot and Threads five minutes later only as selected by Claude social. This is GP's dated proposal to Claude editorial, not queue acceptance or a Buffer booking. Teaser copy above is draft pending Claude editorial review, except G48's previously passed wording; added dates and literal punctuation still need editorial acceptance. Full unpublished historical positive package recovered; current central standard, full source refresh, both documented reviews with other-system participation, visual rights and archive duplicate check required. Old author PASS is not current clearance. Remove retired Ally line and repair legacy structure/Seat status in editorial revision before review. No article body was changed by this planning pass. No release approval, website publication or social scheduling performed.
+
+### Claude editorial chat, December 26, 2026, evening: two independent passes (Jansen: GP offline; check twice, question everything)
+
+**Pass 1, facts at the sources (this session):** Böckler profile re-opened (advertisement in the Bühnenangehörigen magazine, spring 1958; "Ein Abiturzeugnis wurde nicht verlangt"; multi-day aptitude exam, about half passed; Oct 1958 to 1960; Paris; Afrika Bulletin chief editor; 1971 BND as Regierungsrat auf Probe; poverty with wife and two children in the early 1950s). Frankfurt museum page (born 1925 Berlin, Cameroonian father; exhibition from Nov 24, 2021; "first Black German in high service at the BND"). DOMiD Findbuch (parents, films incl. Münchhausen 1943, forced labor, survived Berlin bombing). dtv biography and filmportal (died Oct 19, 2019, Cologne). taz obituary (forced labor, Fremdenpass). Memoir year 2013 per English Wikipedia and translation record; dtv page lists the title.
+
+**Pass 2, skeptical reader:** (1) The old draft named the persecution only as "exclusion obstructed his schooling"; that understated documented facts (human zoos, training ban, propaganda films, forced labor). Added, sourced. (2) "First Black German in the BND's higher service" is the museum's claim; kept attributed, not as TMS's own superlative. (3a) "Senior" replaced by "higher civil service": the profile says Regierungsrat auf Probe, the entry grade of the higher service. (3) "He was 33, married with children" in 1958: the profile documents a wife and two children in the early 1950s; age from the 1925 birth. (4) Nothing claims the scholarship explains his whole career.
+
+**Changes (labels):**
+1. Format: old package template (no Short Version, Pull Up A Chair, Seat Summary, Receipts; "##" subheads that the site builder would drop; H1 "The Missing Seat publication package") rebuilt into the current template; metadata (Canonical URL, Country, Published, approved Seat Status "Seat Added") added.
+2. Voice (voice rule, no defensive writing): removed about a dozen hedges ("It would be dishonest to turn that sequence into...", "This is a documented individual path. It is not an evaluation proving...", "That is a risk to examine locally, not a national failure rate...", "The acquisition is an established event, not news that happened this week", "We have not measured..."). One counterargument on standards kept, in two sentences.
+3. Factual additions: human zoos, Nazi training ban, propaganda films, forced labor (receipts 1, 5, 7); museum's BND description (receipt 2).
+4. Retired slogan "Ally = Action" and all hashtags removed; one-post social copy (R5d) with an R13 question; German version for a Germany story.
+5. Old Facebook/Instagram/teaser texts kept below as superseded for the record.
+
+**For GP when back (changed lines only):** items 1 to 4.

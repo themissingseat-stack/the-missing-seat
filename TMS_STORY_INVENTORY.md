@@ -65,6 +65,13 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - Who Gets a Name? Who Gets a File Number? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_GETS_A_NAME_2026-12-24.md`)
 - The Sheriff Sold Him for $12 a Month. Who Collected the Labor? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_PROFITED_CONVICT_LEASING_2026-12-24.md`)
 
+### Added Dec 26: Daily Exposé drafts (ledger, GP Gate 1 under G53)
+
+- Who Wrote the Exemption? (Dec 24)
+- The Sewage Stayed. The Agreement Did Not. (Dec 25)
+- The Overtime Rule Won in Court. The Government Stopped Enforcing It. (Dec 26)
+- New entries arrive daily from the exposé task; each goes through the same two reviews.
+
 ## 4. Stalled drafts
 
 - You Won the Majority. When Does Life Get Easier? — COMPLETE NARRATIVE DRAFT / RESEARCH AND INDEPENDENT REVIEW H (`TMS_DEMOCRATS_HOUSEHOLD_PROMISES_2026-11-23.md`)

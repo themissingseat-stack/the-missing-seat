@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 6 of the Croson series; first in the suggested first-week order)
 - Prepared by: Claude editorial chat, Dec 26, 2026, evening, from the drafting chat's story list
 - Version: PEC-2026-12-26-A
-- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next the Claude Brainstorming chat reviews this corrected text (Jansen named it Dec 26, 23:08). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
+- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next a new Claude review chat with no part in the drafts reviews this corrected text (Jansen, Dec 27, 02:40). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
 - Published: not yet
 - Slug: the-county-that-closed-its-schools
 - Canonical URL: https://themissingseat.org/the-county-that-closed-its-schools.html
@@ -137,7 +137,7 @@ R8 brand card: a chained schoolhouse door, "1959-1964" in large type. No photogr
 
 ## Review records
 - Gate 1: GP HOLD for corrections C1 to C4 (C113); corrections applied Dec 27
-- Gate 2: GP provisional; Claude Brainstorming review of corrected text pending
+- Gate 2: GP provisional; independent Claude review of corrected text pending (new chat)
 - Release: under R10/R14 after both reviews PASS
 
 ### Author notes, Claude editorial chat, Dec 26, 2026
@@ -147,4 +147,4 @@ R8 brand card: a chained schoolhouse door, "1959-1964" in large type. No photogr
 - Strike length left out (only a secondary source found).
 
 ### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
-C1 to C4 applied: "From 1960" and private-only first year; tax credits "for a time"; "nothing" replaced everywhere by GP's wording; evidence question reworded verbatim; five-year sentence now about the school system. AOC statue record added to receipt 5. Next: Claude Brainstorming reviews this text.
+C1 to C4 applied: "From 1960" and private-only first year; tax credits "for a time"; "nothing" replaced everywhere by GP's wording; evidence question reworded verbatim; five-year sentence now about the school system. AOC statue record added to receipt 5. Next: a new Claude review chat reviews this text.

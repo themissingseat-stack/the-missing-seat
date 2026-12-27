@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 1 of the Croson series)
 - Prepared by: Claude drafting chat, Dec 26, 2026 (Claude Doc "Five Black Council Members and a Court's Suspicion"); package format and full-text quote check by Claude editorial chat, Dec 26, 2026, evening
 - Version: CROSON-2026-12-26-A
-- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next the Claude Brainstorming chat reviews this corrected text (Jansen named it Dec 26, 23:08). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
+- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next a new Claude review chat with no part in the drafts reviews this corrected text (Jansen, Dec 27, 02:40). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
 - Published: not yet
 - Slug: five-black-council-members-and-a-courts-suspicion
 - Canonical URL: https://themissingseat.org/five-black-council-members-and-a-courts-suspicion.html
@@ -165,7 +165,7 @@ R8 brand card: nine council seats drawn as chairs, five shaded; "0.67%" in large
 
 ## Review records
 - Gate 1: GP HOLD for corrections B1 to B6 (C113); corrections applied Dec 27
-- Gate 2: GP provisional; Claude Brainstorming review of corrected text pending
+- Gate 2: GP provisional; independent Claude review of corrected text pending (new chat)
 - Release: under R10/R14 after both reviews PASS
 
 ### Claude editorial chat, Dec 26, 2026: full-text check of the drafting chat's article (author check, not a review)
@@ -180,5 +180,5 @@ Read the full Croson, McCleskey, Rogers, Hunter and Griffin texts (Cornell full 
 Open for GP: Alexander 30,000 stays credited to LWV; Cooper and Shaw votes and quotes not re-read in this pass.
 
 ### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
-B1 to B6 applied verbatim where GP gave exact wording: O'Connor paraphrase replaces the syllabus wording; "discriminatory purpose" replaces "hostile intent" in the table and prose, with the equal-protection scope and the Eighth Amendment claim; "Under constitutional equal-protection doctrine"; dated prime-contract denominator in Seat Summary and all socials; "over 30,000 Black residents"; Johnson v. California (2005) added to the table and receipts; frequency sentence replaced. Social line made precise: "four justices," not "the Court." Next: Claude Brainstorming reviews this text.
+B1 to B6 applied verbatim where GP gave exact wording: O'Connor paraphrase replaces the syllabus wording; "discriminatory purpose" replaces "hostile intent" in the table and prose, with the equal-protection scope and the Eighth Amendment claim; "Under constitutional equal-protection doctrine"; dated prime-contract denominator in Seat Summary and all socials; "over 30,000 Black residents"; Johnson v. California (2005) added to the table and receipts; frequency sentence replaced. Social line made precise: "four justices," not "the Court." Next: a new Claude review chat reviews this text.
 

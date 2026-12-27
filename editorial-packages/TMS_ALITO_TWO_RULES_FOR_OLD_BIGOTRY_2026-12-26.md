@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 18 of the Croson series)
 - Prepared by: Claude drafting chat, Dec 26, 2026 (post); full website editorial and quote check by Claude editorial chat, Dec 26, 2026, evening
 - Version: ALITO-2026-12-26-A
-- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next the Claude Brainstorming chat reviews this corrected text (Jansen named it Dec 26, 23:08). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
+- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next a new Claude review chat with no part in the drafts reviews this corrected text (Jansen, Dec 27, 02:40). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
 - Published: not yet
 - Slug: justice-alito-two-rules-for-old-bigotry
 - Canonical URL: https://themissingseat.org/justice-alito-two-rules-for-old-bigotry.html
@@ -137,7 +137,7 @@ R8 brand card, three dated panels like court filings: "April 20, 2020 · nothing
 
 ## Review records
 - Gate 1: GP HOLD for corrections A1, A2 (C113); corrections applied Dec 27
-- Gate 2: GP provisional; Claude Brainstorming review of corrected text pending
+- Gate 2: GP provisional; independent Claude review of corrected text pending (new chat)
 - Release: under R10/R14 after both reviews PASS
 
 ### Claude editorial chat, Dec 26, 2026: quote and date check (author check, not a review)
@@ -150,4 +150,4 @@ All quotes matched to the official slip opinions, full text, not summaries:
 - Phone: (202) 224-3121 confirmed on USA.gov.
 
 ### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
-A1 and A2 applied verbatim (religious-school families; legal definition of strict scrutiny), four questions kept as TMS's own accountability test; closing paragraphs merged. A3 concerns the standalone post in the Drive register, not this package (this package already quotes "But I lost"). Next: Claude Brainstorming reviews this text.
+A1 and A2 applied verbatim (religious-school families; legal definition of strict scrutiny), four questions kept as TMS's own accountability test; closing paragraphs merged. A3 concerns the standalone post in the Drive register, not this package (this package already quotes "But I lost"). Next: a new Claude review chat reviews this text.

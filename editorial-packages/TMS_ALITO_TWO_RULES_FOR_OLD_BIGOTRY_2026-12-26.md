@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 18 of the Croson series)
 - Prepared by: Claude drafting chat, Dec 26, 2026 (post); full website editorial and quote check by Claude editorial chat, Dec 26, 2026, evening
 - Version: ALITO-2026-12-26-A
-- Status: DRAFT FOR JANSEN'S APPROVAL. Every quote below was matched to the official slip opinions (supremecourt.gov PDFs, full text). Claude wrote this, so Claude cannot review it: GP Gate 1/Gate 2 and an independent review are still needed before release. Not scheduled.
+- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next the Claude Brainstorming chat reviews this corrected text (Jansen named it Dec 26, 23:08). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
 - Published: not yet
 - Slug: justice-alito-two-rules-for-old-bigotry
 - Canonical URL: https://themissingseat.org/justice-alito-two-rules-for-old-bigotry.html
@@ -48,7 +48,7 @@ The Court ruled for the families who wanted to use a tax-credit scholarship at a
 
 And the newer version of the rule? In Louisiana, the 1974 readoption was his answer. In Montana, he wrote: "Under Ramos, it emphatically does not matter whether Montana readopted the no-aid provision for benign reasons." [2]
 
-A precedent built on the history of Black Louisianans, used ten weeks later for Catholic school families.
+A precedent built on the history of Black Louisianans, used ten weeks later for religious-school families.
 
 ### Back to Louisiana
 
@@ -60,22 +60,20 @@ About a third of Louisiana is Black. The ruling threw out the state's second maj
 
 Justice Kagan, in dissent, wrote: "Today's decision returns Section 2 to what it was under Bolden," the 1980 case that required voters to prove intent until Congress overruled it in 1982. [3]
 
-So history from the 1870s counted for Catholic school families in 2020. When Black voters bring their history to court, it now gets much less weight.
+So anti-Catholic history from the 1870s counted for religious-school families in 2020. When Black voters bring their history to court, it now gets much less weight.
 
 ### The test he applies to everyone else
 
-When a law uses race, the Court demands strict scrutiny: a compelling reason, specific proof, and the least harmful path. In *Callais*, Alito repeated that the only accepted reasons include "remediating specific, identified instances of past discrimination." [3]
+When a law uses race, the Court demands strict scrutiny: a compelling governmental interest and a measure narrowly tailored to it. In *Callais*, Alito repeated that the only accepted reasons include "remediating specific, identified instances of past discrimination." [3]
 
-So we ask the same of him.
+So we put the same kind of questions to him: the reason, the evidence, the less harmful path, and whether the rule holds for everyone.
 
 1. **What compelling reason did he give** for letting old bigotry decide one case and barely count in another? Precedent. But Ramos was precedent in 2026 too.
 2. **What specific evidence** shows that the discrimination Black Louisianans lived through is old news, when the state's own history of discrimination was part of the record? [3]
 3. **Was there a path with less harm** to Black voters? Congress drew one in 1982, when it rewrote the Voting Rights Act to cover results, not only intent. [3]
 4. **Does the same rule apply when someone else is hurt?** In June 2020, it did not.
 
-Our conclusion: the history counted when it helped one group and was marked down when Black voters needed it. TMS founder Jansen Bowden calls it "the strict scrutiny rule that they use against some things, but not against themselves."
-
-We did not write these opinions. He did. We are reading them back.
+Our conclusion: the history counted when it helped one group and was marked down when Black voters needed it. TMS founder Jansen Bowden calls it "the strict scrutiny rule that they use against some things, but not against themselves." We did not write these opinions. He did. We are reading them back.
 
 ### The Test
 
@@ -138,9 +136,9 @@ Why should history count for one group and not for Black voters?
 R8 brand card, three dated panels like court filings: "April 20, 2020 · nothing", "June 30, 2020 · certainly matters", "April 29, 2026 · much less weight". No photographs of the justice.
 
 ## Review records
-- Gate 1: PENDING (GP)
-- Gate 2: PENDING (GP plus an independent reviewer; Claude is author)
-- Gate 3: PENDING (Jansen)
+- Gate 1: GP HOLD for corrections A1, A2 (C113); corrections applied Dec 27
+- Gate 2: GP provisional; Claude Brainstorming review of corrected text pending
+- Release: under R10/R14 after both reviews PASS
 
 ### Claude editorial chat, Dec 26, 2026: quote and date check (author check, not a review)
 All quotes matched to the official slip opinions, full text, not summaries:
@@ -150,3 +148,6 @@ All quotes matched to the official slip opinions, full text, not summaries:
 - Correction to the drafting chat's post: "Its roots went back to anti-Catholic prejudice in the 1870s" kept, with Montana's 1889 and 1972 dates added. The post's "He pointed out that Louisiana had adopted a newer version in 1974" is accurate.
 - Added the strongest fact the post lacked: Alito's own sentence "But I lost, and Ramos is now precedent." It answers the obvious defense (he was following precedent) with his own words and turns it into the question in point 1.
 - Phone: (202) 224-3121 confirmed on USA.gov.
+
+### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
+A1 and A2 applied verbatim (religious-school families; legal definition of strict scrutiny), four questions kept as TMS's own accountability test; closing paragraphs merged. A3 concerns the standalone post in the Drive register, not this package (this package already quotes "But I lost"). Next: Claude Brainstorming reviews this text.

@@ -4,7 +4,7 @@
 - Author: The Missing Seat
 - Prepared by: GP, October 27, 2026; restructured and revised by Claude editorial chat, December 26, 2026
 - Version: TWM-2026-12-26-B
-- Status: CLAUDE DOUBLE REVIEW DONE Dec 26, 2026, evening (GP offline until Dec 27); restructured into the current template, voice repairs, two factual additions. Jansen decides whether it runs Sat Jan 2 before GP has checked the changed lines. NOT approved yet.
+- Status: APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude double review Dec 26 + GP changed-lines Gate 1/Gate 2 PASS, C112). Article Sat Jan 2, 2027; one post Fri Jan 1 (C117).
 - Published: not yet
 - Slug: theodor-wonja-michael-found-a-second-route-into-education
 - Canonical URL: https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
@@ -186,3 +186,7 @@ Proposed website date: 2027-01-02. One teaser per channel on the preceding calen
 5. Old Facebook/Instagram/teaser texts kept below as superseded for the record.
 
 **For GP when back (changed lines only):** items 1 to 4.
+
+### Claude editorial, Dec 27, 2026, 02:40 Berlin: APPROVED under R10
+GP C112 (b1bdd65): changed lines Gate 1/Gate 2 PASS; persecution and higher-service wording supported; museum page and 2013 publication date confirmed. Release Sat Jan 2, post Fri Jan 1.
+

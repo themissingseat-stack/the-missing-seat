@@ -4,7 +4,7 @@
 - Author: The Missing Seat · P. Jansen Bowden
 - Prepared by: Claude and GP joint draft, Dec 23, 2026 (source: editorial-packages/claude-drafts-for-comparison/CLAUDE_WHO_WAS_IN_THE_ROOM_2026-12-23.md); release package and two Claude passes Dec 26, 2026
 - Version: WWR-2026-12-26-A
-- Status: CLAUDE DOUBLE REVIEW DONE Dec 26, 2026, evening (GP offline until Dec 27). Jansen decides whether it runs Mon Jan 4 before GP checks the changed lines. NOT approved yet. Release-day check: confirm Scott Colom and Juliana Stratton were sworn in on Jan 3, 2027.
+- Status: APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude double review Dec 26 + GP changed-lines review C112 with W1 applied verbatim). Article Mon Jan 4, 2027; one post Sun Jan 3 (C117). RELEASE-DAY CONDITION: confirm Colom and Stratton took the oath on Jan 3; if not, switch to senator-elect and future tense before release.
 - Published: not yet
 - Slug: who-was-in-the-room
 - Canonical URL: https://themissingseat.org/who-was-in-the-room.html
@@ -81,7 +81,7 @@ The one Black delegate, Isaiah T. Montgomery, voted for it. He hoped the new tes
 
 After Blanche K. Bruce of Mississippi left the Senate in 1881, no Black American served there again until 1967. [14]
 
-This week, Mississippi sends a Black senator to Washington for the first time since Bruce. Scott Colom, elected in November, is the first Black Mississippian chosen for the Senate by voters. Revels and Bruce were picked by the state legislature. [15][16] With Colom and Juliana Stratton of Illinois, the Senate has had 16 Black members in its entire history. [14][16]
+Scott Colom is Mississippi's first Black senator since Blanche K. Bruce left in 1881 and its first chosen by popular vote. Revels and Bruce were picked by the state legislature. [15][16] With Colom and Juliana Stratton of Illinois, the Senate has had 16 Black members in its entire history. [14][16]
 
 The Supreme Court has had 116 justices. Six have been women. Three have been Black: Thurgood Marshall, Clarence Thomas and Ketanji Brown Jackson. [3]
 
@@ -160,7 +160,7 @@ In 1787, 55 men decided who "the people" were, and slavery shaped how the presid
 
 That is what the president of Mississippi's 1890 constitutional convention is quoted as saying. The state was majority Black. Of 134 delegates, one was Black. The new rules were never put to the voters.
 
-This week, Mississippi sends a Black senator to Washington for the first time since 1881, and the first ever chosen by its voters.
+Scott Colom is Mississippi's first Black senator since 1881 and its first chosen by popular vote.
 
 https://themissingseat.org
 
@@ -171,7 +171,7 @@ What decision about your life is being made this month, and who is in that room?
 
 That is what the president of Mississippi's 1890 constitutional convention is quoted as saying. The state was majority Black. Of 134 delegates, one was Black. The new rules were never put to the voters.
 
-This week, Mississippi sends a Black senator to Washington for the first time since 1881, and the first ever chosen by its voters.
+Scott Colom is Mississippi's first Black senator since 1881 and its first chosen by popular vote.
 
 https://themissingseat.org (Link in bio)
 
@@ -182,7 +182,7 @@ What decision about your life is being made this month, and who is in that room?
 
 That is what the president of Mississippi's 1890 constitutional convention is quoted as saying. The state was majority Black. Of 134 delegates, one was Black. The new rules were never put to the voters.
 
-This week, Mississippi sends a Black senator to Washington for the first time since 1881, and the first ever chosen by its voters. Who Was in the Room? goes from 1787 to now.
+Scott Colom is Mississippi's first Black senator since 1881 and its first chosen by popular vote. Who Was in the Room? goes from 1787 to now.
 
 On themissingseat.org on Monday, January 4.
 https://themissingseat.org
@@ -193,9 +193,9 @@ What decision about your life is being made this month, and who is in that room?
 R8 brand card in an archival-document look: an empty wooden chair at the end of a long convention table, ledger paper behind it. No real photographs of identifiable people. Headline on card: "Who Was in the Room?"
 
 ## Review records
-- Gate 1: PENDING (GP sources for the joint draft, GP1 to GP8 in the comparison draft; changed lines below need GP)
-- Gate 2: PENDING
-- Gate 3: PENDING (Jansen decision; release-day check of Jan 3 swearing-in)
+- Gate 1: PASS (GP GP1 to GP8 on the joint draft; GP changed lines C112)
+- Gate 2: PASS (Claude double review Dec 26; GP C112 with W1 applied)
+- Gate 3: PASS under R10, conditional on the Jan 3 oath check
 
 ### Claude editorial chat, December 26, 2026, evening: two passes (Jansen: GP offline; check twice, question everything)
 
@@ -216,3 +216,7 @@ R8 brand card in an archival-document look: an empty wooden chair at the end of 
 **Format:** built into the current release template (### subheads under Website editorial, Receipts, metadata, R5d one post, R13 question). Old Instagram copy and GP notes remain in the comparison draft.
 
 **For GP when back (changed lines only):** items 1 to 8 and the voice cuts.
+
+### Claude editorial, Dec 27, 2026, 02:40 Berlin: GP W1 applied, APPROVED under R10
+GP C112 W1 (calendar): "This week" removed from the article and all three social strings; GP's date-stable sentence used verbatim in the body; socials use the same sentence with "since 1881". All other changed lines PASS (C112). Approved for Mon Jan 4, post Sun Jan 3, with the oath check as a release condition.
+

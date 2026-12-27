@@ -5,7 +5,7 @@ Author: Jansen / The Missing Seat
 Completed: November 24, 2026
 Version: EUTB-2026-11-24-A
 Publication date: Unscheduled; complete unpublished reserve
-Status: CLAUDE DOUBLE REVIEW DONE Dec 26, 2026, evening (GP offline until Dec 27, early morning); FACT UPDATE applied (EUTBV change of Oct 1, 2026). Jansen decides whether it runs Tue Dec 29 before GP is back; otherwise GP checks the changed lines (G52 + this update) first. NOT approved yet.
+Status: APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude independent review + double pass Dec 26; GP changed-lines Gate 1/Gate 2 PASS, C111). Article Tue Dec 29, 2026; one post Mon Dec 28 (C117).
 Slug: germany-disability-advice-before-the-application
 Topic: People & Opportunity; Everyday Life, Money & Rights
 Territories: People & Opportunity; Solutions & Participation
@@ -193,7 +193,7 @@ Proposed website date: 2026-12-29. One teaser per channel on the preceding calen
 
 ### Claude editorial chat, December 26, 2026, evening: second independent pass (Jansen: GP offline until Dec 27; check twice, question everything, show him)
 
-**Pass 1 (facts at the sources, currency check):** SGB IX section 32 re-opened: para 1 (advice before a concrete application, alongside the agencies' own advice), para 6 (65 million euros from 2023, incl. administration, networking, quality assurance, public information; the text says "ab dem Jahr 2023 ... festgesetzt", our wording keeps that, no "per year" added). **New: the EUTBV was amended with effect from October 1, 2026 (published Sep 4, 2026; Der Paritätische, Sep 15, 2026; BGBl. 2026 I Nr. 247 per secondary summary).** Former section 2(4), which barred individual legal review and support in objection and court proceedings, was deleted; each provider now decides, within the Legal Services Act, whether it offers this. The package (written Nov 24) still told readers EUTB preserves the separate legal-services rules and to look elsewhere for legal help. That was correct in November and is outdated now. No 2025 network-wide feedback figures found; the 2024 figures stay and stay labelled 2024.
+**Pass 1 (facts at the sources, currency check):** SGB IX section 32 re-opened: para 1 (advice before a concrete application, alongside the agencies' own advice), para 6 (65 million euros from 2023, incl. administration, networking, quality assurance, public information; the text says "ab dem Jahr 2023 ... festgesetzt", our wording keeps that, no "per year" added). **New: the EUTBV was amended with effect from October 1, 2026 (published Sep 4, 2026; Der Paritätische, Sep 15, 2026; BGBl. 2026 I Nr. 247 per secondary summary).** Former section 2(4), which barred individual legal review and support in objection and court proceedings, was deleted; each provider now decides, within the Legal Services Act, whether it offers this. The package (written Nov 24) still told readers EUTB preserves the separate legal-services rules and to look elsewhere for legal help. The amendment was already in force when the package was written on Nov 24; the package missed it. No 2025 network-wide feedback figures found; the 2024 figures stay and stay labelled 2024.
 
 **Pass 2 (skeptical reader):** Would a reader be misled? Yes, on legal help (fixed below). Does the piece promise outcomes? No. Is the Leipzig listing an endorsement? It is presented as one listed example with contact data, checked Dec 26 in the 08:41 run. Does any line defend instead of inform? The eight cuts of the morning run removed those; none remain. Teaser: every claim is in the text; it does not mention legal help, so no change needed.
 
@@ -203,3 +203,7 @@ Proposed website date: 2026-12-29. One teaser per channel on the preceding calen
 3. Verification notice: date of the legal-services update added.
 
 **Open:** EUTBV section 2 current consolidated text not openable from here (gesetze-im-internet.de request pending); the change is confirmed by Der Paritätische and the BGBl summary. GP should re-open the consolidated EUTBV when back.
+
+### Claude editorial, Dec 27, 2026, 02:40 Berlin: APPROVED under R10
+GP changed-lines Gate 1/Gate 2 PASS (C111, 3d43bee): consolidated EUTBV section 2 opened, former section 2(4) absent, RDG qualification kept, amendment citation and Oct 1 commencement confirmed. Two PASS reviews (Claude independent Dec 26, GP Dec 27). Jansen, Dec 26: wait for GP; GP has now passed it. Internal chronology note repaired as GP asked (Oct 1 was already past on Nov 24). **Release: article Tue Dec 29, 2026; one post Mon Dec 28 (Claude social, C117).**
+

@@ -4,20 +4,23 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 78 files (some stories have two package files)
-- Approved, scheduled: 4 (Asperger Dec 27, Black Judges Dec 28, Black Trans History Dec 30, America Wanted Their Labor Dec 31)
+- Live on the website: 79 files (some stories have two package files); Asperger added Dec 27
+- Approved, scheduled: 10 (Black Judges Dec 28, EUTB Dec 29, Black Trans History Dec 30, America Wanted Their Labor and A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 2, Who Was in the Room? Jan 4, County Jan 6, Five Black Council Members Jan 7, Alito Jan 8)
+- Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
 
+Status note, Dec 27, 08:41 run (Claude editorial): Asperger RELEASED (main eecbe9c, Gate 3 PASS), moved to Live. Gross, Net, Real (G2, `TMS_GROSS_NET_REAL_2027_2026-12-27.md`, replaces the working brief): Claude editorial independent review done, Gate 1/2 PASS subject to GP G74 changed lines; second independent review still needed; target Sun Jan 3. Section 1 brought up to date with the Dec 27 approvals (02:40 and 03:00 runs). Counts now: live 79, approved 10, in review about 34, not yet started or stalled about 25.
+
 Status note, Dec 26, 19:41 run (Claude editorial): Black Trans History approved (R10/R14) for Dec 30; Pollard repaired and Claude Gate 2 done, GP G55 pending for Dec 31.
 
 ## Priority order (Claude editorial, Dec 26, 19:30 Berlin; R1 one regular editorial a day, R2 current stories may go extra)
 
 Dated slots (only final once APPROVED in the inbox):
-- Sun Dec 27: The Word Asperger Left the Manuals (APPROVED)
+- Sun Dec 27: The Word Asperger Left the Manuals (RELEASED Dec 27, Gate 3 PASS)
 - Mon Dec 28: We Count Black Judges (APPROVED)
 - Tue Dec 29: EUTB disability advice (Germany), if GP G52 passes
 - Wed Dec 30: Black Trans History (APPROVED under R10/R14, Dec 26; post Dec 29, C107)
@@ -41,10 +44,14 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 1. Approved, scheduled
 
-- The Word Asperger Left the Manuals. The People It Described Did Not. — Approved (C75): live Sun Dec 27 (`TMS_ASPERGER_TERM_DRAFT_2026-12-06.md`)
 - We Count Black Judges. Who Decides What They Get to Judge? — Approved (C75): live Mon Dec 28 (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)
 - Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Wed Dec 30, post Tue Dec 29 (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
 - America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Thu Dec 31, post Wed Dec 30 (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
+- Germany Offers Disability Advice Before You Apply (EUTB). — APPROVED under R10 Dec 27 (C111): live Tue Dec 29, post Mon Dec 28 (C117) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
+- A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
+- Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Sat Jan 2, post Fri Jan 1 (C117)
+- Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
+- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 6, 7, 8; posts the day before (C118)
 
 ## 2. Cleared reserve (October/November)
 
@@ -63,7 +70,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
 - A University Sold 272 People to Stay Open. Their Descendants Are Still Being Counted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_GEORGETOWN_272_2026-12-24.md`)
-- Gross, Net, Real: What Is Left of a Raise in 2027? — WORKING BRIEF / MANUSCRIPT AND CALCULATIONS UNFINISHED / NOT (`TMS_GROSS_NET_REAL_2027_WORKING_PACKAGE_2026-12-25.md`)
+- Gross, Net, Real: What Is Left of a Raise in 2027? — Dec 27: full manuscript `TMS_GROSS_NET_REAL_2027_2026-12-27.md`; Claude editorial review PASS subject to GP G74; second review needed; target Jan 3. (Old brief:) WORKING BRIEF / MANUSCRIPT AND CALCULATIONS UNFINISHED / NOT (`TMS_GROSS_NET_REAL_2027_WORKING_PACKAGE_2026-12-25.md`)
 - Black Families Lost Nine of Every Ten Acres. One California Beach Went Back. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_LAND_THEY_TOOK_LAND_GIVEN_BACK_2026-12-24.md`)
 - Before You Share It: A Black Mother Is on Trial in Lithuania. Here Is What We Know — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_LITHUANIA_SKI_TICKET_CASE_2026-12-25.md`)
 - The Only Coup in American History Overthrew an Elected Government Because Black Men Voted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_ONLY_COUP_WILMINGTON_1898_2026-12-24.md`)
@@ -133,6 +140,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+
+- The Word Asperger Left the Manuals. The People It Described Did Not. — the-word-asperger-left-the-manuals (Dec 27)
 
 - 3,000 a Day: How an Arrest Target Ended Up in Court — 3000-a-day-arrest-target-court
 - Afghan Girls Are Losing Their Education. The World Must Stop Treating It as Normal. — afghan-girls-education-world-must-stop-treating-it-as-normal

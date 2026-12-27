@@ -15,7 +15,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 - **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): post Tue Dec 29, article Wed Dec 30 (C107).
 - **Asperger term editorial** — RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
-- **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
+- **Gross/net/real** — tied to the January 1, 2027 minimum-wage change. Dec 27: GP full manuscript (C116); Claude editorial review PASS subject to GP G74 changed lines; second independent review needed. Target Sun Jan 3 (open slot) once both pass.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.

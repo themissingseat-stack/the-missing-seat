@@ -62,6 +62,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).
   - Sat Jan 2: **Theodor Wonja Michael Found a Second Route Into Education.** APPROVED under R10 Dec 27 (C112). Post Fri Jan 1 (C117).
   - Mon Jan 4: **Who Was in the Room?** APPROVED under R10 Dec 27 (C112, W1 applied). Post Sun Jan 3 (C117). Release condition: Jan 3 oath check for Colom and Stratton.
+  - Wed Jan 6: **The County That Closed Its Schools.** Thu Jan 7: **Five Black Council Members and a Court's Suspicion.** Fri Jan 8: **Justice Alito's Two Rules for Old Bigotry.** All APPROVED under R10/R14 Dec 27, 03:00 (GP C113 + Claude review chat G73, corrections applied; PR #82 dfca9e5). Posts the day before each (C118).
   - Fri Jan 1 and Sun Jan 3: open (Pollard/List From 1890 plan in C105; Cold Case status-dependent).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.

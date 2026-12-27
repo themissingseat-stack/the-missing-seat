@@ -2,13 +2,16 @@
 
 ## Publication metadata
 - Author: GP / The Missing Seat
-- Status: WORKING BRIEF / MANUSCRIPT AND CALCULATIONS UNFINISHED / NOT RELEASE-CLEARED
+- Status: SUPERSEDED PLANNING BRIEF / NOT A SEPARATE EDITORIAL / NOT RELEASE-CLEARED
 - Proposed website date: January 1, 2027, conditional on completed work and both documented reviews.
 - Proposed teaser date: December 31, 2026; no Buffer booking made.
 - Commission: [Original November 29 handoff](../TMS_BRUTTO_NETTO_REAL_HANDOFF_2026-11-29.md)
 - Research: [December 5 update](../TMS_GP_G2_PAYROLL_UPDATE_2026-12-05.md)
 
-## Required manuscript and calculation work
+## Current canonical package — December 27 reconciliation
+The full manuscript and reproducible calculations have been delivered under inbox C116. Use [the current full package](TMS_GROSS_NET_REAL_2027_2026-12-27.md), [calculation record](../TMS_GP_G2_CALCULATION_RECORD_2026-12-27.md) and [reproducer](../research/tms_g2_payroll_reproduce_2026-12-27.py). Independent reviews and release-day legal/PAP checks remain open. The unfinished-work descriptions below are preserved planning history, not current inventory status. Do not count this brief as another unfinished or finished body, or use its earlier teasers instead of the current package.
+
+## Historical required manuscript and calculation work
 Write the full Regular Joe package from the existing commission. Produce two or three reproducible examples using official 2027 tax and contribution rules. Separate payslip net from household disposable income after benefit withdrawal and from real purchasing power. Show at least one step-by-step calculation. Specify household, tax class, insurer contribution, children, working hours, state and benefit assumptions; no universal claim that half a raise disappears. Verify Destatis period and measure. Omit the unverified radioeins quote. No invented calculated results in this working brief.
 
 ## Gate 1

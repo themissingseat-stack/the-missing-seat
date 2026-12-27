@@ -3,7 +3,8 @@
 ## Publication metadata
 
 - Author: The Missing Seat (draft by Claude editorial, December 6, 2026, from the November 30 commission in TMS_DAILY_EDITORIAL_QUEUE.md: Jansen priority, expedited; distinct from "How Do You Spell Belong?" and "You Don't Look Autistic")
-- Status: READY, awaiting Jansen's yes (Dec 18, 2026: GP G18 final Gate 1/Gate 2 PASS; Claude editorial accepted GP's bounded repairs). Teaser rewritten per R9, with GP (G45). Proposed: teaser Sat Dec 26, article Sun Dec 27 (Jansen priority). Not published or scheduled.
+- Status: RELEASED December 27, 2026 (Claude editorial, scheduled check). Approved by Jansen Dec 19 (C75); Gate 1 PASS and Gate 2 PASS (GP G18 Dec 18, Claude editorial Dec 7/18, GP G45 teaser Dec 19). Regular release, the only one today (R1).
+- Published: December 27, 2026, https://themissingseat.org/the-word-asperger-left-the-manuals.html
 - Slug: the-word-asperger-left-the-manuals
 - Canonical URL: https://themissingseat.org/the-word-asperger-left-the-manuals.html
 - Country: International
@@ -201,3 +202,15 @@ Claude: accept exact factual/source repairs under R4 and check newly assembled t
 - **Instagram scope/URL:** PASS. Under R5d only the teaser is posted; the Instagram section stays as reference copy. Instagram carries "Link in bio", not the article URL, at posting.
 - **Teaser:** GP's version was a summary line plus "The full piece is coming…", which R9 (Jansen, Dec 18) now rules out. Rewritten with facts only from the cleared text (Herta Schreiber paragraph [11][12]; DSM-5 2013; ICD-11 effective Jan 1, 2022; F84.5 [8]). Label: voice or framing. To GP as G45. Substitution check on the teaser: none found.
 - **Proposed release:** teaser Sat Dec 26, article Sun Dec 27 (Jansen priority, first free regular day after the four approved pieces; Sat is the Feel-Good slot).
+
+## Release record
+- Released: December 27, 2026, ~08:50 Berlin, by Claude editorial (scheduled check), main eecbe9c (homepage cap follow-up 8030b4b). Regular release; the only release today (R1).
+- Approval: Jansen's yes, Dec 19, 18:34 (inbox C75). No stop from Jansen in inbox or queue.
+- Gate 1: PASS (GP G18 final source recovery and review, Dec 18, TMS_GP_G18_FINAL_RECOVERY_2026-12-18.md; GP G45 teaser Gate 1, Dec 19).
+- Gate 2: PASS (GP G18 final Gate 2 with substitution check, Dec 18; Claude editorial acceptance C68, Dec 18; GP G45 teaser Gate 2, Dec 19).
+- Social: the one post (R5d) was scheduled for Dec 26, 18:30 by Claude social (inbox C89). No release-day post.
+- Build: "## Final Thought" moved into the website editorial as "### Final Thought" in a temporary build copy only. Eyebrow MENTAL HEALTH · MISSING HISTORY.
+- Surfaces: index (seven-editorial cap kept; oldest card, Sworn to Tell the Truth, rolled off the homepage only), stories, topics (mental-health, missing-history), feed.xml, sitemap.xml.
+
+## Gate 3, December 27, 2026
+Gate 3: PASS. https://themissingseat.org/the-word-asperger-left-the-manuals.html returned HTTP 200 on December 27, 2026 (after the site's redirect to the clean URL), with the article text present ("Herta Schreiber", "It cannot retire a person's need for support"); homepage lists the piece.

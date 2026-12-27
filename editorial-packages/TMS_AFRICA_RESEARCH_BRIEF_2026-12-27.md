@@ -55,3 +55,24 @@ The strongest documented version of "Africa is not poor, others take the wealth"
 
 ## Sources
 Taxjustice.net, OCCRP, CADTM and Health Poverty Action (Honest Accounts 2017); UNCTAD press release and UN News (Sept 2020); African Business (July 2026, cocoa and China); Guardian Nigeria (cocoa share); Harvard Salata Institute cocoa paper; Fairtrade risk map; IISD and mining-technology and CSIS via Intellinews (cobalt); Semafor and Geopolitical Monitor (cobalt quotas); Christian Aid, OECD press release (Nov 2026), ONE Campaign, Brookings, BU Global Development Policy Center, World Bank via Nairametrics (debt); AXA IM, BNP Paribas, IMF, LSE Africa blog (CFA franc); SWP Berlin, eNCA, Anadolu (Sahel mining); Transparency International (CPI 2025 and 2024); FAO, UNICEF and UN News (SOFI 2025 and 2026); CONCORD via Devex, CGD (tied aid); African Business, Springer, CGIAR, GhanaWeb, Project Syndicate (food imports); Yahoo/AP, Reuters, CBS, University of Navarra, Carleton (DRC minerals).
+
+---
+# ADDENDUM v0.2 (Dec 27, 12:30 Madrid): three new angles and the closed gaps
+Jansen said yes to adding the three new angles and to writing four packages.
+
+## New angle A: The other Africa (written up: TMS_THE_OTHER_AFRICA_2026-12-27)
+Poverty is real (World Bank: 71% of the world's extreme poor are in sub-Saharan Africa, mostly fragile states, above all Nigeria and DRC) and so is growth (AfDB: 12 of the 20 fastest-growing economies in 2025; Ethiopia 9.8%, Rwanda 7.5%). Richest by income per person (PPP, IMF Oct 2026): Seychelles, Mauritius, Gabon, Egypt, Botswana. Poorest: South Sudan; 14 economies below $1,000 per person.
+## New angle B: Self-determination (folded into The Other Africa)
+Mali's 2023 mining code, Niger and Orano, Côte d'Ivoire as top cocoa grinder since 2015, the Living Income Differential, AfCFTA (1.3 billion people). Caution: Sahel moves are by military governments; investors warn of risk. State both in one sentence each.
+## New angle C: The honest middle (the frame of The Other Africa)
+Neither "poor, needs rescue" nor "not poor". Domestic revenue is about 93% of government revenue (2022), tax-to-GDP only 16.5%; remittances (about $90B in 2023) exceed aid.
+
+## Gaps now closed (all [V-snippet], GP to confirm in originals)
+- Diamonds: Botswana owns 50% of Debswana and 15% of De Beers; De Beers says the state's share of profit is about 80-81%; diamonds about a third of government revenue; 2025 deal gives Botswana 30% then 40% of Debswana sales, licences to 2054; a revenue-service report found De Beers avoided about P4 billion in tax 2014-2020 (De Beers response not seen). Debswana sales fell by more than half in the first nine months of 2024.
+- Sudan gold: Swissaid says the UAE imported 29 t directly from Sudan in 2024 (17 t in 2023), plus 27 t via Egypt, 18 t via Chad, 9 t via Libya; Sudan reported 64 t output and $1.57B legal exports; UAE rejects the allegations. Swissaid's 591 t / $74B "illicit gold" for the UAE in 2024 is an NGO estimate.
+- Corruption cases: Abacha estimated $3-5B stolen; Switzerland returned $723M (2006); US and Jersey $311.7M (2020); Swiss added World Bank monitoring to a later return because earlier returns went unaccounted for. Still missing: Mobutu, Angola/Isabel dos Santos, Equatorial Guinea.
+- Poultry: EU about 368,000 t frozen poultry to West Africa in 2017 (about 72% of the region's poultry imports); Ghana imports about 65% of poultry meat; Ghana tariff 35%; Senegal ban since 2006; Cameroon imports up 2,100% 1996-2002 (campaigners' claim to the EU Parliament). A German study (Thünen) found a ban would cut overall welfare in Ghana. "Dumping" as a legal term NOT verified; do not use it.
+
+## Packages written from this brief (new files, PR #82)
+TMS_WHO_KEEPS_THE_VALUE, TMS_THE_LEDGER, TMS_FEED_THE_CHILDREN_AND_THE_CHICKEN, TMS_THE_OTHER_AFRICA (all 2026-12-27, v0.1, not reviewed).
+Still open: Mobutu/dos Santos cases; Equatorial Guinea; EU/UK slave-owner compensation and Belgium/Congo colonial extraction figures; a defensible figure for Europe's historical gain (none found).

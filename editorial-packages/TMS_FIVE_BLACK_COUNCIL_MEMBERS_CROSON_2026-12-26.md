@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 1 of the Croson series)
 - Prepared by: Claude drafting chat, Dec 26, 2026 (Claude Doc "Five Black Council Members and a Court's Suspicion"); package format and full-text quote check by Claude editorial chat, Dec 26, 2026, evening
 - Version: CROSON-2026-12-26-A
-- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next a new Claude review chat with no part in the drafts reviews this corrected text (Jansen, Dec 27, 02:40). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
+- Status: APPROVED under R10/R14, Dec 27, 2026, 03:00 Berlin. Two independent reviews: GP (C113, corrections applied) and a new Claude review chat (G73, corrections B7 to B12 applied verbatim; PASS on application, no further round). Article Thu Jan 7, 2027; one post Wed Jan 6 (Claude social, C118).
 - Published: not yet
 - Slug: five-black-council-members-and-a-courts-suspicion
 - Canonical URL: https://themissingseat.org/five-black-council-members-and-a-courts-suspicion.html
@@ -48,17 +48,15 @@ Justice Sandra Day O'Connor, writing for four justices in that part of the opini
 
 Justice Antonin Scalia, writing separately, said the plan was "clearly and directly beneficial to the dominant political group, which happens also to be the dominant racial group." [1]
 
-Neither opinion named a single act by Richmond's Black officials against white residents, other than the contract plan itself. The concern was about what they might do.
+Neither opinion named a single act by Richmond's Black officials against white residents, other than the contract plan itself. O'Connor's concern was what a political majority might do. Scalia's complaint was the plan itself.
 
 Justice Thurgood Marshall answered with what the record did show. Of the four white council members, one voted for the plan and another abstained. Croson, he wrote, had "at no point come forward with any direct evidence that the city council's motives were anything other than sincere." [1]
 
-The documented history pointed the other way. Marshall wrote that the council members had spent long years witnessing "the deliberate diminution of black residents' voting rights, resistance to school desegregation, and publicly sanctioned housing discrimination." The Court itself had once found a Richmond annexation infected by the purpose of keeping Black residents out of office. [1]
+The documented history pointed the other way. Marshall wrote that the council members had spent long years witnessing "the deliberate diminution of black residents' voting rights, resistance to school desegregation, and publicly sanctioned housing discrimination." In 1975, Marshall noted, the Court itself had denounced a Richmond annexation as "infected by the impermissible purpose" of keeping Black residents out of office. [1]
 
-### The Court's case
+### One door left open
 
-The justices who struck down the plan said the Constitution protects individuals, so the same test must apply whichever race is burdened. Calling a plan "remedial" does not prove that it is.
-
-They also faulted the city's proof. Comparing contracts with total population, they said, reveals little without knowing how many minority firms were qualified to bid. The plan covered groups, including Aleuts, for whom Richmond had shown no history of local discrimination. And the city had not seriously considered options that did not use race. [1]
+The justices who struck down the plan said the Constitution protects individuals, so the same test applies whichever race is burdened, and that Richmond had not proved discrimination in its own construction market. [1]
 
 The ruling did not ban every remedy. A city may still act if it identifies discrimination in its own market. [1]
 
@@ -89,7 +87,7 @@ TMS founder Jansen Bowden calls it "the strict scrutiny rule that they use again
 
 ### We looked for the exceptions
 
-Has strict scrutiny ever forced a government to fix a racial harm that its law did not spell out? We checked the leading Supreme Court cases, not every ruling. Black plaintiffs have beaten laws that never mentioned race. In this set of cases, strict scrutiny was not always the route to a remedy.
+Has strict scrutiny ever forced a government to fix a racial harm that its law did not spell out? We checked the leading Supreme Court cases, not every ruling. Black plaintiffs have beaten laws that never mentioned race. In this set of cases, strict scrutiny was not always the route to a remedy. [4][6]
 
 | Case | What was hidden behind neutral words | What the Court did |
 | --- | --- | --- |
@@ -100,7 +98,7 @@ Has strict scrutiny ever forced a government to fix a racial harm that its law d
 | Johnson v. California, 2005 | California's prison system racially segregated new inmates in their cells under an unwritten policy | Required strict scrutiny of the policy and sent the case back, without deciding it was invalid |
 | Cooper v. Harris, 2017 | North Carolina packed more Black voters into a district where they were already electing their preferred candidates | Upheld a ruling that the district failed strict scrutiny |
 
-Cooper is the clearest yes we found. Its path runs through a doctrine that began with a different complaint. In *Shaw v. Reno* in 1993, white voters challenged a majority-Black district in North Carolina. The Court let them proceed without claiming that their own votes had been weakened, and it cited Croson. [4]
+Cooper is the clearest yes we found. Its path runs through a doctrine that began with a different complaint. In *Shaw v. Reno* in 1993, five North Carolina residents challenged a plan with two majority-Black districts. They did not claim that white votes had been weakened. The Court noted that they "did not even claim to be white." It let them proceed anyway, and it cited Croson. [4]
 
 The door has since narrowed for Black voters. In 2024, in *Alexander v. South Carolina NAACP*, the Court ruled against a challenge to a map that, according to the League of Women Voters, moved over 30,000 Black residents out of one congressional district. Courts, it said, must begin by presuming that lawmakers acted in good faith. [5] In April 2026, in *Louisiana v. Callais*, it used strict scrutiny to strike down Louisiana's second majority-Black congressional district. [7]
 
@@ -133,11 +131,22 @@ Before Richmond adopted its 1983 plan, minority-owned prime contractors had rece
 ## Facebook: English
 Before Richmond, Virginia, adopted its 1983 plan, minority-owned prime contractors had received 0.67 percent of the city's construction-contract dollars over five years. In 1989, the Supreme Court struck the plan down.
 
-Four justices pointed to the city's five Black council members as a reason for closer scrutiny. It named nothing they had done to white residents except the plan itself.
+Four justices pointed to the city's five Black council members as a reason for closer scrutiny. They named nothing those members had done to white residents except the plan itself.
 
 Two years earlier, a Black man on death row brought a study documenting a racial pattern. The Court assumed its validity but required proof of discriminatory purpose in his own case.
 
 https://themissingseat.org
+
+Who has to prove what when the harm never says the word race?
+
+## Instagram: English
+Before Richmond, Virginia, adopted its 1983 plan, minority-owned prime contractors had received 0.67 percent of the city's construction-contract dollars over five years. In 1989, the Supreme Court struck the plan down.
+
+Four justices pointed to the city's five Black council members as a reason for closer scrutiny. They named nothing those members had done to white residents except the plan itself.
+
+Two years earlier, a Black man on death row brought a study documenting a racial pattern. The Court assumed its validity but required proof of discriminatory purpose in his own case.
+
+https://themissingseat.org (Link in bio)
 
 Who has to prove what when the harm never says the word race?
 
@@ -153,9 +162,9 @@ Who has to prove what when the harm never says race?
 ## Teaser: English
 Before Richmond, Virginia, adopted its 1983 plan, minority-owned prime contractors had received 0.67 percent of the city's construction-contract dollars over five years. In 1989, the Supreme Court struck the plan down.
 
-Four justices pointed to the city's five Black council members as a reason for closer scrutiny. It named nothing they had done to white residents except the plan itself.
+Four justices pointed to the city's five Black council members as a reason for closer scrutiny. They named nothing those members had done to white residents except the plan itself.
 
-Full story on themissingseat.org. [Day and date set at scheduling.]
+Full story on themissingseat.org. On Thu Jan 7.
 https://themissingseat.org
 
 Who has to prove what when the harm never says the word race?
@@ -163,10 +172,15 @@ Who has to prove what when the harm never says the word race?
 ## Image concept
 R8 brand card: nine council seats drawn as chairs, five shaded; "0.67%" in large type.
 
+## Prospective visual metadata
+- Selected: original TMS R8 brand card, identified as an illustration (no photograph, no invented historical image).
+- Photo candidates reviewed by GP (C113): Richmond Old City Hall (HABS, 1981) rejected by GP: wrong building and room for the 1983 vote.
+- Alt text: TMS brand card with the headline and the key line from the post.
+
 ## Review records
-- Gate 1: GP HOLD for corrections B1 to B6 (C113); corrections applied Dec 27
-- Gate 2: GP provisional; independent Claude review of corrected text pending (new chat)
-- Release: under R10/R14 after both reviews PASS
+- Gate 1: PASS (GP C113 and Claude review chat G73, corrections applied)
+- Gate 2: PASS (GP C113 and Claude review chat G73, corrections applied; substitution check: none found)
+- Gate 3: PASS under R10/R14; release-day: page live check
 
 ### Claude editorial chat, Dec 26, 2026: full-text check of the drafting chat's article (author check, not a review)
 Read the full Croson, McCleskey, Rogers, Hunter and Griffin texts (Cornell full text, not a summary tool).
@@ -181,4 +195,7 @@ Open for GP: Alexander 30,000 stays credited to LWV; Cooper and Shaw votes and q
 
 ### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
 B1 to B6 applied verbatim where GP gave exact wording: O'Connor paraphrase replaces the syllabus wording; "discriminatory purpose" replaces "hostile intent" in the table and prose, with the equal-protection scope and the Eighth Amendment claim; "Under constitutional equal-protection doctrine"; dated prime-contract denominator in Seat Summary and all socials; "over 30,000 Black residents"; Johnson v. California (2005) added to the table and receipts; frequency sentence replaced. Social line made precise: "four justices," not "the Court." Next: a new Claude review chat reviews this text.
+
+### Claude editorial, Dec 27, 2026, 03:00 Berlin: second review applied, APPROVED under R10/R14
+Independent second review (new Claude review chat, inbox G73, on 6bd33d9): B7 to B12 applied verbatim; I agree with all of them, including the voice point B10 where it applies. Package completion: Instagram copy added, visual metadata recorded, teaser date filled. Two PASS reviews, Jansen's own argument (R14), no brand risk found. Release by R15 (pieces about Black people, after the approved Jan 2 and Jan 4 pieces): County Jan 6, Croson Jan 7, Alito Jan 8.
 

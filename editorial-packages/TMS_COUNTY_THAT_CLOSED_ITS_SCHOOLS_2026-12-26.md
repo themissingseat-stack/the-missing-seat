@@ -5,7 +5,7 @@
 - Series: Strict Scrutiny for the People Who Brought It Up (story 6 of the Croson series; first in the suggested first-week order)
 - Prepared by: Claude editorial chat, Dec 26, 2026, evening, from the drafting chat's story list
 - Version: PEC-2026-12-26-A
-- Status: GP G73 corrections applied Dec 27, 2026, 02:50 Berlin (C113). Route under R10/R14: GP review done with corrections (Gate 1 HOLD / Gate 2 provisional until applied); next a new Claude review chat with no part in the drafts reviews this corrected text (Jansen, Dec 27, 02:40). Claude editorial is author and does not review. Jansen approved sending to review; not scheduled.
+- Status: APPROVED under R10/R14, Dec 27, 2026, 03:00 Berlin. Two independent reviews: GP (C113, corrections applied) and a new Claude review chat (G73, corrections C5 to C11 applied verbatim; PASS on application, no further round). Article Wed Jan 6, 2027; one post Tue Jan 5 (Claude social, C118).
 - Published: not yet
 - Slug: the-county-that-closed-its-schools
 - Canonical URL: https://themissingseat.org/the-county-that-closed-its-schools.html
@@ -18,7 +18,7 @@
 - photo_fallback_reason: no licensed archival photograph selected; R8 brand card (locked schoolhouse door)
 
 ## The Short Version
-**What happened:** In 1959, Prince Edward County, Virginia, closed all its public schools rather than integrate them. White children went to new private schools supported by public tuition grants and tax credits. Most Black children had no formal schooling until 1963. The Supreme Court ordered the county to act in 1964.
+**What happened:** In 1959, Prince Edward County, Virginia, closed all its public schools rather than integrate them. White children went to new private schools, soon supported by public tuition grants and tax credits. Most Black children had no formal schooling until 1963. The Supreme Court ordered the county to act in 1964.
 
 **Who it affects:** A generation of Black children in one county, and every family that depends on a public school staying open to everyone.
 
@@ -44,9 +44,9 @@ The public schools did not open that fall. Every other county in Virginia kept i
 
 White children did. A private group, the Prince Edward School Foundation, built its own schools for them, at first with private money alone. [3]
 
-From 1960, the state paid tuition grants of $125 to $150 a child for private schools. The county added $100 of its own. A child at the foundation's schools received $225 in grade school and $250 in high school. For a time, the county also gave property tax credits of up to 25 percent for donations to private schools. [3]
+From 1960, the state paid tuition grants of $125 or $150 a child for private schools. The county added $100 of its own. A child at the foundation's schools received $225 in grade school and $250 in high school. For a time, the county also gave property tax credits of up to 25 percent for donations to private schools. [3]
 
-Black families were offered private schools of their own and turned them down. They kept fighting for the public schools they were owed. [3] For their children, the Supreme Court later wrote, there was no formal education "from 1959 to 1963." [3] Some were sent away to relatives. Others learned in church basements and homes, often from volunteers. [4]
+Black families were offered private schools of their own and turned them down. They kept fighting for the public schools they were owed. [3] For their children, the Supreme Court later wrote, there was no formal education "from 1959 to 1963." [3] Some were sent away to live with relatives. [7] Others learned in churches and homes, often from unpaid teachers. [4]
 
 A federal judge looked at everything the supervisors had done and found that "the end result of every action taken by that body ... was designed to preserve separation of the races in the schools of Prince Edward County." [3]
 
@@ -54,9 +54,9 @@ A federal judge looked at everything the supervisors had done and found that "th
 
 On May 25, 1964, the Supreme Court ruled for the Black students in *Griffin v. County School Board of Prince Edward County*. Justice Hugo Black wrote for the Court.
 
-"Closing Prince Edward's schools bears more heavily on Negro children," he wrote, because white children had accredited private schools and Black children had none. [3]
+"Closing Prince Edward's schools bears more heavily on Negro children," he wrote, because white children had accredited private schools and Black children, until very recently, had none. [3]
 
-"The time for mere 'deliberate speed' has run out," he wrote, "and that phrase can no longer justify denying these Prince Edward County school children their constitutional rights." [3]
+"The time for mere 'deliberate speed' has run out," he wrote, "and that phrase can no longer justify denying these Prince Edward County school children their constitutional rights to an education equal to that afforded by the public schools in the other parts of Virginia." [3]
 
 The Court said a federal judge could, if needed, order the supervisors to levy the taxes to reopen the schools. [3] They reopened that fall. [2] The county's public school system had been closed for five years.
 
@@ -66,7 +66,7 @@ Today the Supreme Court uses strict scrutiny on laws that use race. We ask the s
 
 1. **What compelling reason did they give?** Their own: no schools "wherein white and colored children are taught together."
 2. **What specific evidence shows the purpose?** Their resolutions and funding decisions supplied it. They wrote the purpose down.
-3. **Could they have done it with less harm?** Every other county in Virginia kept its schools open.
+3. **Could they have done it with less harm?** From 1959 on, every other county in Virginia kept its schools open.
 4. **Did they follow the same rule for everyone?** White children got schools, with public money behind them. Black children were denied public schools.
 
 The Court did not need strict scrutiny to see it. The county had said it out loud.
@@ -90,7 +90,7 @@ When the people in charge would rather close something than share it, who do the
 United States: [Robert Russa Moton Museum](https://motonmuseum.org/), [Griffin v. County School Board (full text)](https://www.law.cornell.edu/supremecourt/text/377/218), [National Park Service, Moton High School](https://www.nps.gov/places/virginia-robert-russa-moton-high-school.htm).
 
 ## Seat Summary
-Barbara Rose Johns led a student strike in 1951 that became part of Brown v. Board of Education. Prince Edward County answered by closing every public school from 1959 to 1964 and helping fund private schools for white children. Black children went without. The county wrote its reason down. The missing seat is a desk in a public school that was locked for five years.
+Barbara Rose Johns led a student strike in 1951 that became part of Brown v. Board of Education. Prince Edward County answered by closing every public school from 1959 to 1964 and helping fund private schools for white children. Most Black children were left without formal schooling until 1963. The county wrote its reason down. The missing seat is a desk in a public school that was locked for five years.
 
 ## Receipts
 1. National Park Service, Robert Russa Moton High School (April 1951; Barbara Johns, 16). https://www.nps.gov/places/virginia-robert-russa-moton-high-school.htm ; NPS, Davis v. County School Board (suit filed May 23, 1951; part of Brown). https://www.nps.gov/brvb/learn/historyculture/virginia.htm
@@ -99,6 +99,7 @@ Barbara Rose Johns led a student strike in 1951 that became part of Brown v. Boa
 4. Robert Russa Moton Museum, Prince Edward County School Closings (tuition grants for white private schools; churches and Quakers set up schools; Free School 1963-64). https://motonmuseum.org/learn/prince-edward-county-school-closings/ ; HMdb marker (training schools in churches and homes, unpaid teachers). https://www.hmdb.org/m.asp?m=31321
 5. Architect of the Capitol, Barbara Rose Johns statue. https://www.aoc.gov/explore-capitol-campus/art/barbara-rose-johns-statue ; NPR, Dec 16, 2025, Her 1951 walkout helped end school segregation. Now her statue is in the U.S. Capitol. https://www.npr.org/2025/12/16/nx-s1-5645727/barbara-rose-johns-capitol-statue
 6. University of Virginia, Civil Rights Television News glossary, Prince Edward County (strike to get a long-promised new Black high school). https://www2.vcdh.virginia.edu/civilrightstv/glossary/places-020.html
+7. National Endowment for the Humanities, Humanities magazine, Massive Resistance in a Small Town, Sept/Oct 2013 (children sent to relatives). https://www.neh.gov/humanities/2013/septemberoctober/feature/massive-resistance-in-small-town
 
 ## Facebook: English
 In 1959, a Virginia county closed every public school rather than let Black and white children learn together.
@@ -108,6 +109,17 @@ White children got new private schools, soon paid in part with public tuition gr
 The county wrote down why: no schools "wherein white and colored children are taught together."
 
 https://themissingseat.org
+
+What would your town do with a school it refused to share?
+
+## Instagram: English
+In 1959, a Virginia county closed every public school rather than let Black and white children learn together.
+
+White children got new private schools, soon paid in part with public tuition grants and tax credits. Most Black children were left without formal schooling until 1963.
+
+The county wrote down why: no schools "wherein white and colored children are taught together."
+
+https://themissingseat.org (Link in bio)
 
 What would your town do with a school it refused to share?
 
@@ -127,7 +139,7 @@ White children got new private schools, soon paid in part with public tuition gr
 
 The county wrote down why: no schools "wherein white and colored children are taught together."
 
-Full story on themissingseat.org. [Day and date set at scheduling.]
+Full story on themissingseat.org. On Wed Jan 6.
 https://themissingseat.org
 
 What would your town do with a school it refused to share?
@@ -135,16 +147,24 @@ What would your town do with a school it refused to share?
 ## Image concept
 R8 brand card: a chained schoolhouse door, "1959-1964" in large type. No photographs of identifiable children.
 
+## Prospective visual metadata
+- Selected: original TMS R8 brand card, identified as an illustration (no photograph, no invented historical image).
+- Photo candidates reviewed by GP (C113): Moton High School exterior (W. T. Ziglar Jr., 2014, CC BY-SA 3.0) is a candidate only and not a 1959 image; not used.
+- Alt text: TMS brand card with the headline and the key line from the post.
+
 ## Review records
-- Gate 1: GP HOLD for corrections C1 to C4 (C113); corrections applied Dec 27
-- Gate 2: GP provisional; independent Claude review of corrected text pending (new chat)
-- Release: under R10/R14 after both reviews PASS
+- Gate 1: PASS (GP C113 and Claude review chat G73, corrections applied)
+- Gate 2: PASS (GP C113 and Claude review chat G73, corrections applied; substitution check: none found)
+- Gate 3: PASS under R10/R14; release-day: page live check
 
 ### Author notes, Claude editorial chat, Dec 26, 2026
 - Every Griffin quote taken from the full opinion text.
 - Counts of children affected differ across sources (about 1,500 to 2,500); none used.
-- "Nothing for four years" in socials matches Griffin's "without formal education from 1959 to 1963"; the five-year figure refers to public schools closed 1959 to 1964.
 - Strike length left out (only a secondary source found).
 
 ### Claude editorial chat, Dec 27, 2026, 02:50 Berlin: GP C113 corrections applied (author, not a review)
 C1 to C4 applied: "From 1960" and private-only first year; tax credits "for a time"; "nothing" replaced everywhere by GP's wording; evidence question reworded verbatim; five-year sentence now about the school system. AOC statue record added to receipt 5. Next: a new Claude review chat reviews this text.
+
+### Claude editorial, Dec 27, 2026, 03:00 Berlin: second review applied, APPROVED under R10/R14
+Independent second review (new Claude review chat, inbox G73, on 6bd33d9): C5 to C11 applied verbatim; I agree with all of them, including the voice point B10 where it applies. Package completion: Instagram copy added, visual metadata recorded, teaser date filled. Two PASS reviews, Jansen's own argument (R14), no brand risk found. Release by R15 (pieces about Black people, after the approved Jan 2 and Jan 4 pieces): County Jan 6, Croson Jan 7, Alito Jan 8.
+

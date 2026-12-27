@@ -57,10 +57,12 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals**; Mon Dec 28: **We Count Black Judges** (C75).
   - Wed Dec 30: **Black Trans History** (APPROVED, C107). Thu Dec 31: **America Wanted Their Labor** (APPROVED, C98) + **A Woman Holds the Seat. For Two Months.** (APPROVED; R2 extra, R3: her UN term starts Jan 1).
-  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**, proposed; Claude review done Dec 26, waiting on GP G52. NOT approved yet.
+  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**. APPROVED under R10 Dec 27, 02:40 (Claude review + GP C111 PASS). Post Mon Dec 28 (C117).
   - Wed Dec 30: **Black Trans History Did Not Begin With a White Celebrity.** APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run; GP G54 PASS 1193237, accepted 5b52cfe). Post Tue Dec 29 ~18:30 (C107).
   - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).
-  - Dec 30 and Jan 1 to Jan 4: open until pieces pass (plan status in inbox C98).
+  - Sat Jan 2: **Theodor Wonja Michael Found a Second Route Into Education.** APPROVED under R10 Dec 27 (C112). Post Fri Jan 1 (C117).
+  - Mon Jan 4: **Who Was in the Room?** APPROVED under R10 Dec 27 (C112, W1 applied). Post Sun Jan 3 (C117). Release condition: Jan 3 oath check for Colom and Stratton.
+  - Fri Jan 1 and Sun Jan 3: open (Pollard/List From 1890 plan in C105; Cold Case status-dependent).
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

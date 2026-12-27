@@ -36,7 +36,7 @@ The Black students of Prince Edward County won in 1954. The county answered by c
 
 The county's supervisors did not hide their reason. As early as 1956, they resolved that they would not operate public schools "wherein white and colored children are taught together." [3]
 
-In 1959, after a federal appeals court ordered the schools desegregated, the supervisors refused to levy school taxes. They explained that they were "confronted with a court decree which requires the admission of white and colored children to all the schools of the county without regard to race or color." [3]
+In 1959, after a federal appeals court ordered the schools desegregated, the supervisors refused to levy school taxes. County officials explained that the county was "confronted with a court decree which requires the admission of white and colored children to all the schools of the county without regard to race or color." [3]
 
 The public schools did not open that fall. Every other county in Virginia kept its schools running. [3]
 
@@ -46,7 +46,7 @@ White children did. A private group, the Prince Edward School Foundation, built 
 
 From 1960, the state paid tuition grants of $125 or $150 a child for private schools. The county added $100 of its own. A child at the foundation's schools received $225 in grade school and $250 in high school. For a time, the county also gave property tax credits of up to 25 percent for donations to private schools. [3]
 
-Black families were offered private schools of their own and turned them down. They kept fighting for the public schools they were owed. [3] For their children, the Supreme Court later wrote, there was no formal education "from 1959 to 1963." [3] Some were sent away to live with relatives. [7] Others learned in churches and homes, often from unpaid teachers. [4]
+Black families were offered private schools of their own and turned them down. They kept fighting for the public schools they were owed. [3] For their children, the Supreme Court later wrote, they "were without formal education from 1959 to 1963." [3] Some were sent away to live with relatives. [7] Others learned in churches and homes, often from unpaid teachers. [4]
 
 A federal judge looked at everything the supervisors had done and found that "the end result of every action taken by that body ... was designed to preserve separation of the races in the schools of Prince Edward County." [3]
 
@@ -73,7 +73,7 @@ The Court did not need strict scrutiny to see it. The county had said it out lou
 
 ### Who stands in the Capitol now
 
-On December 16, 2025, a bronze statue of Barbara Rose Johns was unveiled at the U.S. Capitol. It replaced Virginia's statue of Robert E. Lee. [5]
+On December 16, 2025, a statue of Barbara Rose Johns was unveiled at the U.S. Capitol. It replaced Virginia's statue of Robert E. Lee. [5]
 
 The county closed its schools to keep Black children out. The girl who walked out of Moton is in the Capitol.
 
@@ -168,3 +168,5 @@ C1 to C4 applied: "From 1960" and private-only first year; tax credits "for a ti
 ### Claude editorial, Dec 27, 2026, 03:00 Berlin: second review applied, APPROVED under R10/R14
 Independent second review (new Claude review chat, inbox G73, on 6bd33d9): C5 to C11 applied verbatim; I agree with all of them, including the voice point B10 where it applies. Package completion: Instagram copy added, visual metadata recorded, teaser date filled. Two PASS reviews, Jansen's own argument (R14), no brand risk found. Release by R15 (pieces about Black people, after the approved Jan 2 and Jan 4 pieces): County Jan 6, Croson Jan 7, Alito Jan 8.
 
+### Claude editorial, Dec 27, 2026, 05:05 Berlin: Brainstorming chat review (TMS_SECOND_REVIEW_G73_2026-12-27.md, on 7259e64) checked against the current text
+C1 (county officials; 'the county was'), C2 ('bronze' removed), C3 (Court's exact words) applied; the church-basement wording it proposed is not used, because the other review found it unsourced (G73 C7). Approval and dates unchanged.

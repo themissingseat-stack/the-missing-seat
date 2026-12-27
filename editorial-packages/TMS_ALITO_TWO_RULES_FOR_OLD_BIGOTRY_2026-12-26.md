@@ -44,7 +44,7 @@ On June 30, 2020, the Court decided *Espinoza v. Montana Department of Revenue*.
 
 The Court ruled for the families who wanted to use a tax-credit scholarship at a religious school. Alito joined, and wrote separately for himself.
 
-"I argued in dissent that this original motivation, though deplorable, had no bearing," he wrote of the Louisiana case. "But I lost, and Ramos is now precedent. If the original motivation for the laws mattered there, it certainly matters here." [2]
+"I argued in dissent that this original motivation, though deplorable, had no bearing on the laws' constitutionality," he wrote of the Louisiana case. "But I lost, and Ramos is now precedent. If the original motivation for the laws mattered there, it certainly matters here." [2]
 
 And the newer version of the rule? In Louisiana, the 1974 readoption was his answer. In Montana, he wrote: "Under Ramos, it emphatically does not matter whether Montana readopted the no-aid provision for benign reasons." [2]
 
@@ -173,3 +173,5 @@ A1 and A2 applied verbatim (religious-school families; legal definition of stric
 ### Claude editorial, Dec 27, 2026, 03:00 Berlin: second review applied, APPROVED under R10/R14
 Independent second review (new Claude review chat, inbox G73, on 6bd33d9): A4 to A8 applied verbatim; I agree with all of them, including the voice point B10 where it applies. Package completion: Instagram copy added, visual metadata recorded, teaser date filled. Two PASS reviews, Jansen's own argument (R14), no brand risk found. Release by R15 (pieces about Black people, after the approved Jan 2 and Jan 4 pieces): County Jan 6, Croson Jan 7, Alito Jan 8.
 
+### Claude editorial, Dec 27, 2026, 05:05 Berlin: Brainstorming chat review (TMS_SECOND_REVIEW_G73_2026-12-27.md, on 7259e64) checked against the current text
+A1 already applied in full (G73 A4, full quote with 'that violated the Constitution or a statute'). A2 applied (quote completed). One-third figure: confirmed by Kagan dissent, slip op. 22 (G73 A8). Approval and dates unchanged.

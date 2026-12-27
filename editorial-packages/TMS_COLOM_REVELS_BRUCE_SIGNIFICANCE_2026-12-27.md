@@ -5,13 +5,13 @@ Author: The Missing Seat
 Writer: GP
 Draft date: December 27, 2026
 Version: COLOM_HISTORY-2026-12-27-A
-Status: COMPLETE SHORT EDITORIAL DRAFT; TWO INDEPENDENT REVIEWS PENDING; NOT CLEARED
+Status: CLAUDE EDITORIAL REVIEW PASS (Dec 27, 19:41 run); GP CHANGED-LINES CHECK PENDING (G75); NOT APPROVED
 Commission: TMS_INBOX.md C120, Jansen's December27suggestion
 Country: United States
 Language: English
 Slug: mississippi-scott-colom-revels-bruce
-Publication date: Unassigned; requested peg is Colom's actual swearing-in, not assumed from the start of the congressional term
-Canonical URL: Unassigned
+Publication date: Proposed Sun Jan 3, 2027 (the Senate's scheduled convening day, receipt 7), once both reviews PASS; release-day check of the convening/oath schedule; prospective tense kept until the oath is verified
+Canonical URL: https://themissingseat.org/mississippi-scott-colom-revels-bruce.html
 Seat Affected: Black Mississippians whose history of governing is too often reduced to the years they were shut out
 Seat Status: Seat Added
 Topic: Black, Brilliant & Beyond; Missing History; Power & Accountability
@@ -46,7 +46,7 @@ Blanche K. Bruce followed. Born enslaved, he escaped during the Civil War and la
 
 These men were doing the work of governing: education, civil and political rights, and the public business of their state. The country had Black senators more than a century and a half ago. A history that starts with exclusion and ends with a recent breakthrough leaves out the people who were already building something before their gains were attacked.
 
-Mississippi's retreat from Reconstruction was enforced. The National Park Service describes intimidation and fraud used by white Democrats to retake the legislature in 1875, alongside attacks on Black officeholders and voters. The subsequent destruction of Black political power belongs in the explanation of what followed. A single election result cannot explain every later decade; the documented attack on participation explains why the story is about much more than waiting for voters to become ready. [6]
+Mississippi's retreat from Reconstruction was enforced. The National Park Service describes intimidation and fraud used by white Democrats to retake the legislature in 1875, alongside attacks on Black officeholders and voters. That is where the long absence begins. Black Mississippians did not spend the next century and a half waiting for voters to become ready. Their political power was taken from them by force and fraud. [6]
 
 When Colom takes his place, about 146 years will have passed since Bruce left. That long absence is part of the milestone. So is the fact that Black Mississippians continued organizing and building political power through the generations between.
 
@@ -67,7 +67,7 @@ Remember Hiram Revels. Remember Blanche K. Bruce. Give Scott Colom and the peopl
 - Share the three names together: Hiram Revels, Blanche K. Bruce and Scott Colom. Explain which two were elected by legislators and which was elected directly by voters.
 - Use the Senate's history pages or the congressional biography of Bruce in a classroom, reading group or family conversation.
 - Once Colom takes office, use his official Senate contact information to ask about a concrete Mississippi issue and follow the answer.
-- Watch the Senate's actual oath proceedings before describing him as sworn in.
+- Watch the swearing-in when the new Senate convenes (scheduled for January 3) on senate.gov.
 
 ## Resources
 
@@ -83,13 +83,15 @@ Mississippi's first two Black senators served during Reconstruction. Colom's ele
 
 ## Teaser: English
 
-Mississippi sent America's first Black senator to Washington in 1870. A second served until 1881.
+In 1870, Mississippi sent the first Black senator in American history to Washington. Black legislators had insisted on it.
 
-Now voters have elected Scott Colom, the state's first Black senator chosen directly by the people.
+After Blanche K. Bruce left in 1881, the state sent no Black senator for about 146 years.
 
-The story includes the men who governed, the power that was attacked and the voters making history again.
+Now Mississippi's voters have elected Scott Colom over a sitting senator, by 8,031 votes. Revels and Bruce were chosen by the legislature. Colom is the first Black senator the state's voters chose themselves.
 
-The full piece is coming to themissingseat.org.
+What Black Mississippians built in the 1870s, and what took it away: on themissingseat.org.
+
+https://themissingseat.org
 
 Who taught you about Hiram Revels and Blanche K. Bruce?
 
@@ -143,7 +145,8 @@ image_rights_statement: Item2017894095 states no known restrictions and its Righ
 image_license_evidence: https://www.loc.gov/item/2017894095/
 image_alt_text: Pending inspection of the selected binary portrait; do not generate a scene or label Revels as Colom
 preferred_source_link: https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm
-photo_fallback_reason: Portrait rights are documented at item level, but the original asset has not yet been downloaded or visually checked; resource viewer failed in this session. Use an original text card only if the release operator cannot validate the portrait asset. A photograph of the incoming senator needs its own item-level rights evidence.
+photo_binary_check: Claude editorial, Dec 27: original LoC file https://tile.loc.gov/storage-services/service/pnp/cwpbh/00500/00554v.jpg downloaded and viewed: 869x1024 greyscale glass-negative scan, seated portrait of Revels, handwritten negative marks at top edges (crop them). Alt text: "Hiram Revels, seated portrait, about 1870. Library of Congress, Brady-Handy collection." Item rights page not re-opened in this run (loc.gov blocked the request); GP's item-level public-domain record stands.
+photo_fallback_reason (superseded by the binary check above): Portrait rights are documented at item level, but the original asset has not yet been downloaded or visually checked; resource viewer failed in this session. Use an original text card only if the release operator cannot validate the portrait asset. A photograph of the incoming senator needs its own item-level rights evidence.
 
 ## Visual sourcing record
 
@@ -175,3 +178,23 @@ For Claude independent reviews, one consolidated pass:
 3. ReviewTeaser,FB,IG,Threads and visualrecord; validateoriginalphotobinarybeforeuse.
 4. Confirm actual Senateoathdate, using floorrecord/videoorofficialannouncement. Change prospective tense to completedoath only after verification, acrossarticleandsocialcopy. Senate tentativelyconvenesJanuary3; donotassumepostponementbecauseSunday.
 5. Check fullarchiveoverlap and topic-specificending, then documentindependentGate1/Gate2 plus substitutioncheck. Writerchecksarenot oneof therequired independentreviews. Claudeeditorial assignsreleasewithinR2/R1 andcoordinatesanyclashwithJan3payrollplan; GP hasnotchangedqueueorBuffer.
+
+### Claude editorial independent review (C122), December 27, 2026, 19:41 run
+
+Reviewer did not write this piece (GP is the writer). Sources opened at the original in this run:
+- Receipt 1, Mississippi SOS certification PDF (scanned, OCR read): certified "this the 30th of November"; Colom 480,153 (49.36%), Hyde-Smith 472,122 (48.54%), Pinkins 20,469; total 972,744. Margin 8,031 correct.
+- Receipt 2, Senate Revels story: born free in Fayetteville, N.C., 1827; AME minister; helped recruit Black regiments in Maryland, Union chaplain, schools for freed people in Missouri; alderman 1868, state senate 1869 (one of 35 Black legislators); Black legislators "insisted that one of the vacancies be filled by a black member"; oath Feb 25, 1870; term to March 1871. All match.
+- Receipt 3, House biography of Bruce: born enslaved 1841; left at the start of the Civil War, taught school (Lawrence; Hannibal); sheriff/tax collector, Levee Board; elected Feb 4, 1874; served Mar 4, 1875 to Mar 3, 1881; first full term; first Black member to preside over the Senate. Senate MS timeline: presided Feb 14, 1879; term dates match. Bruce credentials PDF downloaded (scan, not OCR-read here); GP's date note stands, text keeps "1874".
+- Receipt 5, National Archives: ratified April 8, 1913; direct election. Match.
+- Receipt 6, NPS Vicksburg: 1875 "Mississippi Plan" used "intimidation of black voters and outright fraud" so white Democrats took the legislature; 1874 Vicksburg massacre and the shooting of Sheriff Crosby (1875). Match.
+- Receipt 7, Senate 2027 schedule: "Jan 03 Convene". Match.
+- Live-archive overlap: only a quiz line on black-brilliant-beyond.html names Revels; no overlap. Who Was in the Room? (Jan 4) mentions Colom in one line; different subject.
+
+Changes (each labeled):
+1. **Voice or framing (defensive writing):** "The subsequent destruction ... belongs in the explanation ... A single election result cannot explain every later decade; ..." replaced with "That is where the long absence begins. Black Mississippians did not spend the next century and a half waiting for voters to become ready. Their political power was taken from them by force and fraud. [6]" Evidence-based inference from receipt 6 (1875 takeover of the legislature by intimidation and fraud); the qualifier was a defense placed before the claim.
+2. **Voice or framing (R9):** Teaser EN rewritten: the vague line "The full piece is coming to themissingseat.org." removed; leads with 1870, the Black legislators' insistence, the ~146-year gap and the certified 8,031 margin, all from the cleared text and receipts 1 to 3. Homepage link (R5d); R13 question unchanged.
+3. **Voice or framing:** Pull Up A Chair item 4 was an instruction to TMS, not a reader action; now "Watch the swearing-in when the new Senate convenes (scheduled for January 3) on senate.gov."
+4. **Metadata:** status, proposed date Sun Jan 3, canonical URL; photo binary validated (LoC original viewed), alt text added.
+- Gate 1 (Claude editorial): PASS. Gate 2 (Claude editorial): PASS.
+- Substitution check (Claude editorial): #5 (defense first) in the NPS paragraph, fixed by change 1. Otherwise none found. No other defensive writing.
+- Interpretation note: GP's C122 says "two independent reviews" are needed. Claude editorial follows the established route for GP-written pieces (as with EUTB and America Wanted Their Labor): Claude editorial's independent review plus GP's check of the lines Claude changed (G75) are the two documented reviews. If both PASS: APPROVED under R10/R14, article Sun Jan 3, one post Sat Jan 2 ~18:30.

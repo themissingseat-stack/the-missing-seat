@@ -20,7 +20,7 @@
 
 ## The Short Version
 
-**What happened:** Germany is changing contribution ceilings and the care-insurance surcharge for childless adults as 2027 begins. The Finance Ministry has instructed employers to use the 2026 wage-tax calculation temporarily, because the 2027 income-tax reform was not passed in time; withholding is generally corrected later. The number in a pay-rise announcement therefore tells you less than the number on the payslip.
+**What happened:** Germany is changing contribution ceilings and the care-insurance surcharge for childless adults as 2027 begins. The Finance Ministry has instructed employers to use the 2026 wage-tax calculation temporarily while the 2027 income-tax reform is still in the legislative process; withholding is generally corrected later. The number in a pay-rise announcement therefore tells you less than the number on the payslip.
 
 **Who it affects:** Employees, especially households whose raises must also cover higher bills, and families whose benefits or fee reductions change when income rises.
 
@@ -32,7 +32,7 @@ An employer offers you another 200 euros a month. That should be good news. You 
 
 People are entitled to ask where the difference went. They are also entitled to ask a harder question: if working for more money still leaves so little room to live, what exactly are politicians counting when they tell us that incomes are rising?
 
-Germany enters 2027 with several moving parts. The amount of earnings subject to social-insurance contributions is increasing. Childless adults over 23 face a higher care-insurance surcharge. The final wage-tax machinery is also in transition: in a December 4 instruction, the Federal Ministry of Finance told employers to keep using its 2026 calculation plans temporarily and generally correct the withholding after the transition ends. The reason is the 2027 income-tax reform. It was meant to start on January 1, with a higher basic tax-free allowance (planned: 12,564 euros) and a higher employee lump sum (planned: 1,430 euros), but it was not passed before the year ended. [1–5,13]
+Germany enters 2027 with several moving parts. The amount of earnings subject to social-insurance contributions is increasing. Childless adults over 23 face a higher care-insurance surcharge. The final wage-tax machinery is also in transition: in a December 4 instruction, the Federal Ministry of Finance told employers to keep using its 2026 calculation plans temporarily and generally correct the withholding after the transition ends. The ministry issued that instruction while the 2027 income-tax reform was still in parliament. The draft envisages a January 1 start, with a higher basic tax-free allowance of 12,564 euros and a higher employee lump sum of 1,430 euros. On December 18, the government's own explanation still said parliamentary approval was pending. [1–5,13]
 
 That means a useful answer needs three numbers. Gross pay is what you earn before deductions. Net pay is what remains after wage tax and employee social contributions. Purchasing power is what that money buys. A larger first number does not tell you how much the other two have improved.
 
@@ -79,7 +79,7 @@ In our deliberately high-income example, a person earning 9,000 euros in Decembe
 
 The explanation is visible in the deductions. Employee social contributions rise by 124.25 euros, wage tax by 84 euros, and the solidarity surcharge by 9.99 euros. Together that is 218.24 euros against a 200-euro raise. At the same January salary without the raise, the worker would receive still less.
 
-The contribution increase is real and lasting. Much of the tax side is not. The 2026 calculation plan that employers must use in January still counts the 2026 ceilings and the old childless surcharge when it works out how much of the contributions stays tax-free. TMS ran the official 2026 plan again with only the 2027 contribution figures put in. January wage tax and solidarity surcharge then fall by 55.21 euros, and the 18.24-euro loss becomes a gain of about 36.97 euros, before any tax-rate reform. [7,14] If the final 2027 plan counts the 2027 contributions, as the annual plans normally do, the January payslip takes more tax than the year's rules will, and the worker waits for the correction. That wait is the result of a decision in Berlin: the tax reform meant to start with the new contributions was not passed in time.
+The higher social contributions remain part of the January model. The tax effect depends on the payroll calculation. The official 2026 plan still uses the 2026 contribution ceilings and old childless surcharge when calculating its allowance for insurance deductions. TMS ran a separate sensitivity calculation, changing only those three contribution constants while keeping the tax tariff unchanged. In that illustration, January wage tax and solidarity surcharge fall by 55.21 euros, and the 18.24-euro loss becomes a gain of 36.97 euros. [7,14] The final official 2027 plan and any payroll correction can produce a different figure. The comparison shows how much the initial result depends on the transition rules. While Berlin's final rules are pending, employees carry the cash-flow consequences and must wait for payroll corrections.
 
 The contribution ceiling itself is not a sudden penalty for earning one euro more: contributions are charged only up to the ceiling. What changed here is the ceiling between years. The distinction matters when someone says a raise is pointless. It also matters when a government celebrates higher wages without showing what its other decisions do to the payslip.
 
@@ -130,7 +130,7 @@ The people doing the work need to see what reaches their account and what it buy
 
 Two hundred euros more a month. How much actually reaches your account?
 
-TMS worked through three salaries using Germany's official wage-tax algorithm and January's social-contribution rules. In these models, 200 euros more gross leaves about 106 to 114 euros more net. For a high earner, December 9,000 euros against January 9,200 euros, the first payslip of the new year shows 18.24 euros less. Part of that is new contributions. Part of it is a tax reform Berlin did not pass in time, so payroll keeps taxing with last year's plan until a correction comes.
+TMS worked through three salaries using Germany's official wage-tax algorithm and January's social-contribution rules. In these models, 200 euros more gross leaves about 106 to 114 euros more net. For a high earner, 9,000 euros in December against 9,200 euros in January, the transition model shows 18.24 euros less. Higher contributions and the continued use of last year's tax plan both shape that result. Berlin's unfinished payroll rules leave workers waiting for corrections.
 
 The numbers, every deduction and what to ask payroll: themissingseat.org
 
@@ -142,7 +142,7 @@ What did your last raise actually leave you?
 
 200 Euro mehr im Monat. Wie viel kommt wirklich auf deinem Konto an?
 
-TMS hat drei Gehälter mit dem offiziellen Lohnsteuerprogramm und den Sozialbeiträgen für Januar durchgerechnet. In diesen Modellen bleiben von 200 Euro mehr brutto etwa 106 bis 114 Euro mehr netto. Bei einem hohen Gehalt, 9.000 Euro im Dezember gegen 9.200 Euro im Januar, zeigt die erste Abrechnung des neuen Jahres 18,24 Euro weniger. Ein Teil davon sind neue Beiträge. Ein Teil ist eine Steuerreform, die Berlin nicht rechtzeitig beschlossen hat. Die Lohnsteuer wird deshalb vorerst nach dem Plan des Vorjahres berechnet, bis eine Korrektur kommt.
+TMS hat drei Gehälter mit dem offiziellen Lohnsteuerprogramm und den Sozialbeiträgen für Januar durchgerechnet. In diesen Modellen bleiben von 200 Euro mehr brutto etwa 106 bis 114 Euro mehr netto. Bei einem hohen Gehalt, 9.000 Euro im Dezember gegen 9.200 Euro im Januar, zeigt das Übergangsmodell 18,24 Euro weniger. Höhere Beiträge und die vorläufige Weiterverwendung des alten Lohnsteuerplans wirken dabei zusammen. Weil Berlins endgültige Abrechnungsregeln noch ausstehen, müssen Beschäftigte auf Korrekturen warten.
 
 Die Zahlen, jeder Abzug und was du die Lohnbuchhaltung fragen kannst: themissingseat.org
 
@@ -156,7 +156,7 @@ A 200-euro raise is not 200 euros more to spend.
 
 In three TMS models using Germany's January contribution rules and the Finance Ministry's temporary wage-tax method, it leaves about 106 to 114 euros more net.
 
-Comparing December with January is another matter. Higher contribution ceilings and the larger childless care surcharge can absorb a raise in the initial payslip, until payroll corrects the wage tax for 2027. Benefits and childcare fees can change the household result again.
+Comparing December with January is another matter. Higher contribution ceilings and the larger childless care surcharge can absorb a raise in the initial payslip. Later wage-tax corrections can change how much is left. Benefits and childcare fees can change the household result again.
 
 We show the deductions, the assumptions and the difference between more pay and more purchasing power.
 
@@ -170,7 +170,7 @@ What did your last raise actually leave you?
 
 In drei TMS-Modellen mit den Sozialbeiträgen für Januar und dem vorläufigen Lohnsteuerverfahren bleiben davon etwa 106 bis 114 Euro mehr netto.
 
-Dezember mit Januar zu vergleichen, ist eine andere Rechnung. Höhere Beitragsgrenzen und der größere Pflegezuschlag für Kinderlose können eine Erhöhung auf der ersten Abrechnung aufzehren, bis die Lohnsteuer für 2027 korrigiert wird. Sozialleistungen und Kita-Beiträge können das Ergebnis für den Haushalt zusätzlich verändern.
+Dezember mit Januar zu vergleichen, ist eine andere Rechnung. Höhere Beitragsgrenzen und der größere Pflegezuschlag für Kinderlose können eine Erhöhung auf der ersten Abrechnung aufzehren. Spätere Lohnsteuerkorrekturen können verändern, wie viel übrig bleibt. Sozialleistungen und Kita-Beiträge können das Ergebnis für den Haushalt zusätzlich verändern.
 
 Wir zeigen Abzüge, Annahmen und den Unterschied zwischen mehr Gehalt und mehr Kaufkraft.
 
@@ -238,7 +238,7 @@ December 27, GP. Searched official government's contribution-ceiling page and Wi
 11. DestatisNovember26,2026,Q32026 earnings: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html . Real1.3,nominal4.3,CPI2.9year-on-year; methodological gross-pay/special-payment scope read.
 12. Destatis finalNovember2026CPI: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html . Search open failed but official fullHTML downloaded and relevant paragraphs read: overall2.6; net rents1.8; energy9.6; electricity−3.9year-on-year. November is not a forecast for2027.
 
-13. BMF letter of December 4, 2026 (IV C 5 - S 2361/00025/017/034), full text as reproduced by DATEV: transition because the legislative procedure for the Einkommensteuerreformgesetz 2027 is still running (government draft: in force January 1, 2027); correction under section 41c(1) sentence 1 no. 2 EStG after the transition: https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/steuern/Berechnung-beziehungsweise-Ermittlung-der-Lohnsteuer-ab-Januar-2027 . Haufe, December 22, 2026: no Bundestag vote before the year end; draft values Grundfreibetrag 12,348 to 12,564 euros; Bundesrat-Drucksache 507/26; retroactive application expected: https://www.haufe.de/oeffentlicher-dienst/entgelt/einkommensteuerreformgesetz-2027_150_706260.html . Arbeitnehmer-Pauschbetrag draft 1,430 euros (from 1,230): https://www.taxmaro.com/post/lohnsteuer-januar-2027-uebergangsregelung . Release day: check whether the law has passed and whether PAP 2027 has been published.
+13. Government bill BT-Drs 21/8235, September 28, 2026, printed p. 7, Article 1 numbers 2 and 4: proposed 1,430 employee allowance and 12,564 basic allowance: https://dserver.bundestag.de/btd/21/082/2108235.pdf . Federal government explanation dated December 18, 2026 expressly says parliamentary approval pending: https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192 . BMF December 4 transition instruction at receipt 1 supplies the direct reason. These are draft/status sources, not proof of the final year-end outcome. Refresh legislation and PAP status before publication.
 14. Claude editorial sensitivity run, December 27, 2026: the same official PAP2026 XML (SHA256 63d89816..., receipt 7) with only three 2026 constants replaced by 2027 values: BBGRVALV 101400 to 106200, BBGKVPV 69750 to 76500, childless PV surcharge 0.006 to 0.009 (XML lines 564, 567, 580). Results (monthly, class I, KVZ 2.9): 9,200 gross wage tax 2,247.41 and solidarity 65.63 (transition: 2,296.75 and 71.50), difference 55.21; January net 5,218.92 against December 5,181.95 = +36.97. Tariff unchanged (2026); no assumption about the reform's tariff. Script: TMS_CLAUDE_G2_REVIEW_2026-12-27.md.
 
 ## Calculation record
@@ -271,3 +271,12 @@ Full record: TMS_CLAUDE_G2_REVIEW_2026-12-27.md (PR #82). Reviewer did not write
 - Sources checked at the original: ceilings (Bundesregierung), PNOG 0.9 (TK; Bundestag Dec 11, Bundesrat Dec 18; BGBl not yet found), Destatis Q3 and November figures, SGB VIII 90. Minijob page 503 (633 confirmed by statutory formula).
 - Substitution check (Claude editorial): #1 to #6 none found. No defensive writing.
 - **Gate 1: PASS. Gate 2: PASS** (Claude editorial), subject to GP checking only the changed lines (G74). A second independent review is still required (GP is the writer). Not approved, not scheduled. Target once both pass: Sun Jan 3.
+
+### Claude editorial, December 27, 2026, 19:41 run: GP G74 changed-lines corrections (C123) accepted
+
+GP's review: TMS_GP_G74_CHANGED_LINES_REVIEW_2026-12-27.md (PR #82 c2507a5/1f2c391). Checked line by line against GP's F1 to F7; all applied verbatim under R4.
+- F1 Short Version, F2 paragraph 3, F7 receipt 13 (label factual error, time scope): "was not passed in time / before the year ended" was stated as past on Dec 27; replaced by the dated status (government explanation of Dec 18: approval pending; BT-Drs 21/8235 p. 7 for 12,564 / 1,430). Accepted: on Dec 27 the year-end outcome is not yet a fact.
+- F3 sensitivity paragraph (label factual scope): now explicitly an illustration on the modified 2026 XML, not an official 2027 result. The accountability line stays ("While Berlin's final rules are pending, employees carry the cash-flow consequences..."). Claude's stronger "a decision in Berlin" sentence dropped with it; Claude editorial does not dispute this, because it rested on the same past-tense claim. Release day: if the law has demonstrably not passed by Dec 31, a dated past-tense sentence may return (receipt-backed).
+- F4/F5 teaser EN/DE, F6 Facebook EN/DE (label factual scope): applied verbatim; headline, pointer and closing question unchanged.
+- Substitution check on the changed lines (Claude editorial): none found; the founder's household-accountability argument is intact.
+- **Status:** Claude editorial review PASS (08:41 run) + GP changed-lines check complete. As both GP and Claude editorial recorded, GP is the writer, so a **second independent review** (a Claude review chat with no part in the piece) is still required before approval. Not approved, not scheduled.

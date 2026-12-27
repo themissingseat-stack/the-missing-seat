@@ -13,7 +13,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 ### 1. Active commissions (current or date-bound; go first)
 - **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
 - **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): post Tue Dec 29, article Wed Dec 30 (C107).
-- **Asperger term editorial** — APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
+- **Asperger term editorial** — RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change; GP completes the calculations.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
@@ -55,7 +55,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Wed Dec 23: **His Family Gets Richer**. RELEASED Dec 23, 08:45 Berlin (main ac82eb3; Gate 3 PASS).
   - Thu Dec 24: **Who Really Pays?** RELEASED Dec 24, ~08:50 Berlin (main 713c803; Gate 3 PASS).
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
-  - Sun Dec 27: **The Word Asperger Left the Manuals**; Mon Dec 28: **We Count Black Judges** (C75).
+  - Sun Dec 27: **The Word Asperger Left the Manuals** RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). Mon Dec 28: **We Count Black Judges** (C75).
   - Wed Dec 30: **Black Trans History** (APPROVED, C107). Thu Dec 31: **America Wanted Their Labor** (APPROVED, C98) + **A Woman Holds the Seat. For Two Months.** (APPROVED; R2 extra, R3: her UN term starts Jan 1).
   - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**. APPROVED under R10 Dec 27, 02:40 (Claude review + GP C111 PASS). Post Mon Dec 28 (C117).
   - Wed Dec 30: **Black Trans History Did Not Begin With a White Celebrity.** APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run; GP G54 PASS 1193237, accepted 5b52cfe). Post Tue Dec 29 ~18:30 (C107).

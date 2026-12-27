@@ -13,6 +13,8 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
 
+Status note, Dec 27, 19:41 run (Claude editorial): Gross, Net, Real: GP G74 corrections F1-F7 applied (C123, PR #82 aa8650c); second independent review still needed; target Sun Jan 10 (Jan 1 if in by Dec 30). New: Colom standalone "Mississippi Sent the First Black Senator. Its Voters Have Chosen Another." (GP, C122; `TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`) added to section 3: Claude editorial review PASS, GP changed lines G75; proposed Sun Jan 3 (oath day). Reserve (lot, R15): Kathmandu checked: not schedulable as is (October reviews have no substitution check; defensive writing; Ally = Action; no teaser); to GP for refresh and voice rewrite (G76). The same applies to every October/November reserve piece: each needs a voice-rule Gate 2 with substitution check before R10 approval. Counts now: live 79, approved 10, in review about 35, not yet started or stalled about 25.
+
 Status note, Dec 27, 08:41 run (Claude editorial): Asperger RELEASED (main eecbe9c, Gate 3 PASS), moved to Live. Gross, Net, Real (G2, `TMS_GROSS_NET_REAL_2027_2026-12-27.md`, replaces the working brief): Claude editorial independent review done, Gate 1/2 PASS subject to GP G74 changed lines; second independent review still needed; target Sun Jan 3. Section 1 brought up to date with the Dec 27 approvals (02:40 and 03:00 runs). Counts now: live 79, approved 10, in review about 34, not yet started or stalled about 25.
 
 Status note, Dec 26, 19:41 run (Claude editorial): Black Trans History approved (R10/R14) for Dec 30; Pollard repaired and Claude Gate 2 done, GP G55 pending for Dec 31.
@@ -57,13 +59,15 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 - Germany Gives Workers a Complaint Route. The Compensation Clock Still Runs. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_DISCRIMINATION_COMPLAINT_CLAIM_CLOCK_PUBLICATION_PACKAGE_2026-10-20.md`)
 - Wheelmap Helps People Plan. Now Track Which Barriers Come Down. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_WHEELMAP_INFORMATION_TO_REPAIR_PUBLICATION_PACKAGE_2026-10-26.md`)
-- Kathmandu Put Care on the Map. Can Families Find Their Way In? — status: Full finished; two reviews passed; automatically approved fo (`TMS_KATHMANDU_CARE_MAP_ACCESS_PUBLICATION_PACKAGE_2026-10-30.md`)
+- Kathmandu Put Care on the Map. Can Families Find Their Way In? — status: Full finished; two reviews passed; automatically approved fo (`TMS_KATHMANDU_CARE_MAP_ACCESS_PUBLICATION_PACKAGE_2026-10-30.md`) **Dec 27, 19:41: checked; UPDATE needed (voice rule, teaser, source refresh), to GP as G76; not schedulable as is.**
 - The Loan Rule Changed. Were the Instructions Ready? — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_LOAN_RULE_CHANGED_INSTRUCTIONS_NOT_READY_PUBLICATION_PACKAGE_2026-10-16.md`)
 - The Building Failed. The Children Lost the School Day. — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_SCHOOL_BUILDING_FAILED_CHILDREN_LOST_DAY_PUBLICATION_PACKAGE_2026-10-16.md`)
 - The House Was Full. The Homelessness Definition Still Had an Empty Seat. — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_TRIBAL_HOMELESSNESS_DEFINITION_EMPTY_SEAT_PUBLICATION_PACKAGE_2026-10-17.md`)
 - Social Security Wants the Money Back. First, Check the Decision. — status: Gate 1 and Gate 2 PASS November 15, 2026 (confirming review  (`TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md`)
 
 ## 3. December drafts in review
+
+- Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — Claude editorial review PASS Dec 27, 19:41 (PR #82 aa8650c); GP changed lines G75; proposed Sun Jan 3, post Sat Jan 2 (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
 - Congress Passed the Cold Case Board Extension. What Happens Next? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)

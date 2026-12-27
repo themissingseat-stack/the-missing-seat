@@ -15,7 +15,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 - **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): post Tue Dec 29, article Wed Dec 30 (C107).
 - **Asperger term editorial** — RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
-- **Gross/net/real** — tied to the January 1, 2027 minimum-wage change. Dec 27: GP full manuscript (C116); Claude editorial review PASS subject to GP G74 changed lines; second independent review needed. Target Sun Jan 3 (open slot) once both pass.
+- **Gross/net/real** — tied to the January 1, 2027 minimum-wage change. Dec 27: GP full manuscript (C116); Claude editorial review PASS subject to GP G74 changed lines; second independent review needed. Dec 27 evening: GP G74 corrections F1-F7 applied (C123, PR #82 aa8650c); still needs the second independent review. Target Sun Jan 10 (Fri Jan 1 if the review is in by Dec 30); Jan 3 goes to Colom.
 - **Child-abuse series, Parts 1 to 3 and 5** — Part 4 live December 4. Parts 1 to 3: writing thread hands them to PR #82; GP applies its two open fixes (survivor line in Editorial One; label Editorial Three's figures as federal sentencing data). Part 5: GP drafts (Texas cases, RAINN, German law, store illustration).
 - **Nolan Wells** — GP recovers the package and updates court and hearing status, then review.
 - **Spain** — GP, after official results; cut to about 1,800 words.
@@ -63,7 +63,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Sat Jan 2: **Theodor Wonja Michael Found a Second Route Into Education.** APPROVED under R10 Dec 27 (C112). Post Fri Jan 1 (C117).
   - Mon Jan 4: **Who Was in the Room?** APPROVED under R10 Dec 27 (C112, W1 applied). Post Sun Jan 3 (C117). Release condition: Jan 3 oath check for Colom and Stratton.
   - Wed Jan 6: **The County That Closed Its Schools.** Thu Jan 7: **Five Black Council Members and a Court's Suspicion.** Fri Jan 8: **Justice Alito's Two Rules for Old Bigotry.** All APPROVED under R10/R14 Dec 27, 03:00 (GP C113 + Claude review chat G73, corrections applied; PR #82 dfca9e5). Posts the day before each (C118).
-  - Fri Jan 1 and Sun Jan 3: open (Pollard/List From 1890 plan in C105; Cold Case status-dependent).
+  - Fri Jan 1: open. Sun Jan 3 (proposed, not approved): **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** (Colom, Jansen's suggestion C120; Claude editorial review PASS Dec 27, GP changed lines G75 pending; post Sat Jan 2). Tue Jan 5: open (Feel-Good). From Sat Jan 9: open.
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

@@ -38,11 +38,19 @@ The Court calls itself supreme. For Black Americans, the record is mixed at best
 
 **Brown was real.** In 1954 a unanimous Court held that separate public schools are inherently unequal, rejecting Plessy’s separate-but-equal doctrine in public education. [6] It took 58 years after Plessy to get there.
 
-**The turn that matters most for living people started in 1987.** In McCleskey v. Kemp, a study estimated that after controlling for numerous other variables, Georgia defendants charged with killing white victims were 4.3 times as likely to receive a death sentence as those charged with killing Black victims. The Court ruled 5–4 that the pattern did not prove a constitutional violation in his case. [7] It required McCleskey to show discriminatory purpose in his own case.
+### What changed in 1965
+
+In 1898, the Court let Mississippi’s voting rules stand in *Williams v. Mississippi*. The justices found no racial distinction in the language of the challenged rules and no sufficient showing in that case that officials had administered them to discriminate. By 1965, Congress had seen what it cost to fight that way. A lawsuit could take years. A jurisdiction that lost could move on to another device and make voters start again. The Voting Rights Act suspended literacy tests and similar devices in covered jurisdictions and required those jurisdictions to get federal approval before putting new voting rules into effect. [17, 18, 19]
+
+South Carolina challenged that system. In *South Carolina v. Katzenbach* in 1966, the Court upheld the challenged provisions as an exercise of Congress’s power to enforce the Fifteenth Amendment. The Court took seriously what delay had done: an election could be over before the people shut out of it won their case. In *Allen v. State Board of Elections* in 1969, the Court read the advance-review requirement broadly. It reached changes such as switching a county office from elected to appointed, as well as changes to the rules for casting a ballot. The Court also allowed private citizens to go to federal court to enforce that requirement. A voter could ask a court to stop a covered change from taking effect without approval. [19, 20]
+
+That is the comparison I want us to make when we get to *Shelby County*. The early Court let Congress put a duty on the officials changing the rules, before the next election. When the Court struck down the coverage formula in 2013, the jurisdictions covered by that formula lost that automatic duty. Voters and the Justice Department could still challenge discriminatory rules under other provisions, but the routine advance check was gone. Who has to act first, and how much can happen while they wait, are part of what decides whether a right can be used. [21]
+
+**The Court was also setting the rules for proving discrimination in criminal cases.** In McCleskey v. Kemp, a study estimated that after controlling for numerous other variables, Georgia defendants charged with killing white victims were 4.3 times as likely to receive a death sentence as those charged with killing Black victims. The Court ruled 5–4 that the pattern did not prove a constitutional violation in his case. [7] It required McCleskey to show discriminatory purpose in his own case.
 
 **Then came the voting cases.**
 
-- 2013, Shelby County v. Holder: The Court struck down the formula that told states with a history of discrimination to get federal approval before changing election rules. [8]
+- 2013, Shelby County v. Holder: The Court struck down Section 4(b)’s coverage formula. Section 5 stayed on the books, but the jurisdictions identified by that formula no longer had to submit voting changes for advance approval on that basis. [21]
 - 2021, Brnovich v. DNC: It made it harder to challenge voting rules as discriminatory. [8]
 - 2023, Students for Fair Admissions: It ended race-conscious college admissions. Brookings reports Black enrollment at Harvard fell from 18% in 2023 to 11.5% in 2025, at Princeton from 9% to 5% and at Amherst from 11% to 6%. [9]
 - 2023, Allen v. Milligan: In a rare turn, the Court upheld Section 2 of the Voting Rights Act and ordered Alabama to draw a second district where Black voters could elect their choice. [10]
@@ -53,7 +61,7 @@ States moved within days. Louisiana's governor postponed the congressional prima
 
 **The birthright decision matters too.** On June 30, 2026, Chief Justice John Roberts wrote the 6–3 opinion in Trump v. Barbara, upholding birthright citizenship. He wrote that freed Black Americans did not receive citizenship as a reward but because the 14th Amendment recognized their claim by virtue of being born here. [16] That is the Court using the Reconstruction amendments for what they were written for. It deserves credit.
 
-What the record shows is a pattern, not a verdict on every justice or every case. The Court has done its strongest work for Black Americans when the question was whether a right exists. It has been far less willing to ensure the right can be used: who can sue, what proof counts, how much intent must be shown, and what happens after a state is caught.
+What the record shows is a pattern, not a verdict on every justice or every case. In 1966 and 1969 the Court helped make a right usable. Later decisions changed who had to bring the case, what proof would count and when anyone could intervene. Those choices can determine whether a remedy arrives before or after an election.
 
 A promise a person cannot enforce is a seat on paper. The 14th Amendment says equal protection. Through the Court's own rules, enforcing it has become harder with each decade's major voting and sentencing cases. "Supreme" describes rank. It does not describe whether the Constitution's promise is kept.
 
@@ -96,6 +104,12 @@ Status key: OPENED = page read directly this run. SNIPPET = from search results,
 14. Atlanta Black Star, Nov 4, 2026 (Louisiana May 29 map eliminated one of two majority-Black districts; Tennessee Memphis district): https://atlantablackstar.com/2026/11/04/six-months-after-supreme-court-gutted-the-voting-rights-act/ (OPENED via fetch summary); JURIST (Landry suspended the primary) (SNIPPET)
 15. NPR/OPB, June 3, 2026; Bloomberg Law June 3 (unsigned order; panel found map "tainted by intentional race-based discrimination"; Sotomayor "debases the democratic process"): https://www.opb.org/article/2026/06/03/supreme-court-reinstates-republican-favored-alabama-congressional-districts/ (SNIPPET)
 16. NPR/TPR, June 30, 2026 (Trump v. Barbara, 6–3, Roberts); Inquirer/AP July 2, 2026: https://www.tpr.org/news/2026-06-09/here-are-the-major-supreme-court-decisions-decided-this-term (SNIPPET)
+
+17. *Williams v. Mississippi*, 170 U.S. 213, 222–25 (1898), U.S. Reports. https://www.govinfo.gov/content/pkg/USREPORTS-170/pdf/USREPORTS-170-213.pdf
+18. Voting Rights Act of 1965, Pub. L. 89-110, §§4–5, National Archives transcript and original. https://www.archives.gov/milestone-documents/voting-rights-act
+19. *South Carolina v. Katzenbach*, 383 U.S. 301, 327–35 (1966), U.S. Reports. https://www.govinfo.gov/content/pkg/USREPORTS-383/pdf/USREPORTS-383-301.pdf
+20. *Allen v. State Board of Elections*, 393 U.S. 544, 554–57, 566–71 (1969), U.S. Reports. https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-544.pdf
+21. *Shelby County v. Holder*, 570 U.S. 529, 556–57 (2013), U.S. Reports. https://www.govinfo.gov/content/pkg/USREPORTS-570/pdf/USREPORTS-570-529.pdf
 
 ## Social copy (Facebook and Instagram, draft)
 
@@ -158,3 +172,7 @@ Open for Gate 2 / editorial:
 ### GP December 25, 2026 — legal-scope repairs
 
 Brown and McCleskey scope repairs applied. [Consolidated review](../TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-12-25.md) gives remaining statutory, map and enrollment checks. Official texts for the checked lines: [Brown, 347 U.S. 483](https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483), [McCleskey, 481 U.S. 279](https://www.govinfo.gov/app/details/USREPORTS-481/USREPORTS-481-279), [S. 2523](https://www.govinfo.gov/content/pkg/BILLS-119s2523is/xhtml/BILLS-119s2523is.html).
+
+### GP December 27, 2026 — 1965 manuscript expansion requested by Jansen
+
+Added the approved 1965 turning point in the existing manuscript. Opened the original Act and the U.S. Reports opinions for the before-and-after comparison. Williams is scoped to the findings on the record. Katzenbach concerns the original enforcement machinery. Allen concerns Section 5 and does not resolve private enforcement of Section 2. Shelby County is scoped to Section 4(b) and the loss of ordinary formula-based advance review. The new section avoids an all-era arc and distinguishes early voting enforcement from McCleskey’s constitutional criminal-case context. This is a GP writing change for independent Claude editorial review under R12. Existing open review points and release status still apply.

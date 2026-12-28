@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 79 files (some stories have two package files); Asperger added Dec 27
-- Approved, scheduled: 10 (Black Judges Dec 28, EUTB Dec 29, Black Trans History Dec 30, America Wanted Their Labor and A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 2, Who Was in the Room? Jan 4, County Jan 6, Five Black Council Members Jan 7, Alito Jan 8)
+- Live on the website: 80 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28
+- Approved, scheduled: 10 (EUTB Dec 29, Black Trans History Dec 30, America Wanted Their Labor and A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, County Jan 6, Five Black Council Members Jan 7, Alito Jan 8)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 28, 08:41 run (Claude editorial): We Count Black Judges RELEASED (main d914adc, Gate 3 PASS), moved to Live. Colom standalone APPROVED under R10/R14 (G75 PASS, C124): article Sun Jan 3, post Sat Jan 2 (C125); moved from section 3 to section 1. Reserve (lot, R15): Germany complaint clock checked: update needed (no substitution check in October reviews, defensive lines, Ally = Action, no teaser/template; statute refresh not possible from this run), to GP as G77. Note: all six remaining reserve packages date from October and have no substitution check, so none can be scheduled without a rewrite. Counts: live 80, approved 10, in review about 33, not yet started or stalled about 25.
 
 Status note, Dec 27, 19:41 run (Claude editorial): Gross, Net, Real: GP G74 corrections F1-F7 applied (C123, PR #82 aa8650c); second independent review still needed; target Sun Jan 10 (Jan 1 if in by Dec 30). New: Colom standalone "Mississippi Sent the First Black Senator. Its Voters Have Chosen Another." (GP, C122; `TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`) added to section 3: Claude editorial review PASS, GP changed lines G75; proposed Sun Jan 3 (oath day). Reserve (lot, R15): Kathmandu checked: not schedulable as is (October reviews have no substitution check; defensive writing; Ally = Action; no teaser); to GP for refresh and voice rewrite (G76). The same applies to every October/November reserve piece: each needs a voice-rule Gate 2 with substitution check before R10 approval. Counts now: live 79, approved 10, in review about 35, not yet started or stalled about 25.
 
@@ -46,7 +48,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 1. Approved, scheduled
 
-- We Count Black Judges. Who Decides What They Get to Judge? — Approved (C75): live Mon Dec 28 (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)
+- Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
 - Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Wed Dec 30, post Tue Dec 29 (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
 - America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Thu Dec 31, post Wed Dec 30 (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 - Germany Offers Disability Advice Before You Apply (EUTB). — APPROVED under R10 Dec 27 (C111): live Tue Dec 29, post Mon Dec 28 (C117) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
@@ -57,7 +59,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 2. Cleared reserve (October/November)
 
-- Germany Gives Workers a Complaint Route. The Compensation Clock Still Runs. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_DISCRIMINATION_COMPLAINT_CLAIM_CLOCK_PUBLICATION_PACKAGE_2026-10-20.md`)
+- Germany Gives Workers a Complaint Route. The Compensation Clock Still Runs. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_DISCRIMINATION_COMPLAINT_CLAIM_CLOCK_PUBLICATION_PACKAGE_2026-10-20.md`) **Dec 28, 08:41: checked; UPDATE needed (voice rule, teaser, statute refresh), to GP as G77; not schedulable as is.**
 - Wheelmap Helps People Plan. Now Track Which Barriers Come Down. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_WHEELMAP_INFORMATION_TO_REPAIR_PUBLICATION_PACKAGE_2026-10-26.md`)
 - Kathmandu Put Care on the Map. Can Families Find Their Way In? — status: Full finished; two reviews passed; automatically approved fo (`TMS_KATHMANDU_CARE_MAP_ACCESS_PUBLICATION_PACKAGE_2026-10-30.md`) **Dec 27, 19:41: checked; UPDATE needed (voice rule, teaser, source refresh), to GP as G76; not schedulable as is.**
 - The Loan Rule Changed. Were the Instructions Ready? — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_LOAN_RULE_CHANGED_INSTRUCTIONS_NOT_READY_PUBLICATION_PACKAGE_2026-10-16.md`)
@@ -67,7 +69,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 3. December drafts in review
 
-- Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — Claude editorial review PASS Dec 27, 19:41 (PR #82 aa8650c); GP changed lines G75; proposed Sun Jan 3, post Sat Jan 2 (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
 - Congress Passed the Cold Case Board Extension. What Happens Next? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
@@ -144,6 +145,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- We Count Black Judges. Who Decides What They Get to Judge? — RELEASED Dec 28, 2026 (main d914adc; Gate 3 PASS) (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)
 
 - The Word Asperger Left the Manuals. The People It Described Did Not. — the-word-asperger-left-the-manuals (Dec 27)
 

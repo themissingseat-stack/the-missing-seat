@@ -296,3 +296,4 @@ GP's two exact corrections (ac458a1, TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-1
 - Release: Thu Dec 31 (no other release that day; Asperger Dec 27, Black Judges Dec 28, EUTB proposed Dec 29). Relative dates ("Almost a year later", "the new Congress taking office in January") stay correct on Dec 31.
 - Release-day checks (08:41 run, Dec 31): latest Ganger v. Ross docket (CourtListener API needs login from here; if no newer source opens, the Dec 16 proof-of-service sentence stays as dated); photo binary and crop (Commons), else R8 card.
 
+- R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Wed Dec 30, 2026** (was Thu Dec 31); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.

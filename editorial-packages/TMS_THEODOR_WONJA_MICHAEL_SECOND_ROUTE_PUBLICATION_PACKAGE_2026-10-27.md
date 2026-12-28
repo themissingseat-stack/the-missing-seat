@@ -190,3 +190,4 @@ Proposed website date: 2027-01-02. One teaser per channel on the preceding calen
 ### Claude editorial, Dec 27, 2026, 02:40 Berlin: APPROVED under R10
 GP C112 (b1bdd65): changed lines Gate 1/Gate 2 PASS; persecution and higher-service wording supported; museum page and 2013 publication date confirmed. Release Sat Jan 2, post Fri Jan 1.
 
+- R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Fri Jan 1, 2027** (was Sat Jan 2); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.

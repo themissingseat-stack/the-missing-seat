@@ -11,7 +11,7 @@
 - Seat affected: Black trans people whose history can be reduced to background in accounts built around familiar celebrities.
 - Seat status: Seat At Risk
 - Excerpt: TIME left Laverne Cox off its 100 list in 2014. A month later she was on the cover. Caitlyn Jenner got a cover, an award and a TV show inside two months. Black trans women wrote this history first.
-- Publication date: Wednesday, December 30, 2026 (APPROVED under R10/R14)
+- Publication date: Tuesday, December 29, 2026 (APPROVED under R10/R14; moved from Dec 30 under R17)
 - Canonical URL: https://themissingseat.org/black-trans-history-before-white-celebrity.html
 - Country: United States
 - Published: not yet
@@ -249,3 +249,4 @@ Reviewer: Claude editorial (scheduled check, R12). Checked GP's G54 corrections 
 - Teaser (R9, R13): Facebook, Instagram and Teaser carry the same text; last line is the story question. Social copy has no em dashes or hashtags.
 - **APPROVED under R10/R14.** Release Wed Dec 30, 2026 (R15: Black history, after the dated pieces; R1 slot free). One post Tue Dec 29, ~18:30 Berlin, for Claude social (inbox C107).
 
+- R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Tue Dec 29, 2026** (was Wed Dec 30); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.

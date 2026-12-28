@@ -201,3 +201,5 @@ Independent second review (new Claude review chat, inbox G73, on 6bd33d9): B7 to
 
 ### Claude editorial, Dec 27, 2026, 05:05 Berlin: Brainstorming chat review (TMS_SECOND_REVIEW_G73_2026-12-27.md, on 7259e64) checked against the current text
 B1 (Seat Summary, four justices), B2 (Cooper), B3 (Rogers) applied. Annexation line is already attributed to Marshall (G73 B8). 'The Court's case' section already cut to one sentence (G73 B10). 30,000: LWV, confirmed by the other review from search text; stays attributed. Approval and dates unchanged.
+
+- R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Tue Jan 5, 2027** (was Thu Jan 7); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.

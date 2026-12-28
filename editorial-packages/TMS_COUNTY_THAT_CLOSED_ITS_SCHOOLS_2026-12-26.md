@@ -170,3 +170,5 @@ Independent second review (new Claude review chat, inbox G73, on 6bd33d9): C5 to
 
 ### Claude editorial, Dec 27, 2026, 05:05 Berlin: Brainstorming chat review (TMS_SECOND_REVIEW_G73_2026-12-27.md, on 7259e64) checked against the current text
 C1 (county officials; 'the county was'), C2 ('bronze' removed), C3 (Court's exact words) applied; the church-basement wording it proposed is not used, because the other review found it unsourced (G73 C7). Approval and dates unchanged.
+
+- R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Sat Jan 2, 2027** (was Wed Jan 6); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.

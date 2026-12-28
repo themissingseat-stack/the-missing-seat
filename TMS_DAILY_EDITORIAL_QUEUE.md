@@ -12,7 +12,8 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 
 ### 1. Active commissions (current or date-bound; go first)
 - **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
-- **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): post Tue Dec 29, article Wed Dec 30 (C107).
+- **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): article Tue Dec 29, post same day 18:30 (R16/R17; was Dec 30).
+- **They Never Stopped Talking. Now He Wants to Stop the Money.** (current, Jansen ASAP, C126) — Claude editorial Gate 1/2 done with changes T1-T11 Dec 28 (PR #82 444dacd); GP changed lines G79; then R2 release.
 - **Asperger term editorial** — RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — RELEASED Dec 28, ~08:45 Berlin (main d914adc; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
 - **Gross/net/real** — tied to the January 1, 2027 minimum-wage change. Dec 27: GP full manuscript (C116); Claude editorial review PASS subject to GP G74 changed lines; second independent review needed. Dec 27 evening: GP G74 corrections F1-F7 applied (C123, PR #82 aa8650c); still needs the second independent review. Target Sun Jan 10 (Fri Jan 1 if the review is in by Dec 30); Jan 3 goes to Colom.
@@ -43,6 +44,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 ### Exceptions to the daily limit (inbox R3)
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 - Dec 19 (planned): Sworn to Tell the Truth, current story (AP investigation Dec 15), alongside the Saturday Feel-Good slot.
+- Dec 29 (planned): EUTB and Black Trans History on the same day, by Jansen's R17 instruction (Dec 28, 17:40: fill the gaps; EUTB's post already went out Dec 28).
 
 ### Cleared, waiting (one website editorial per day, inbox R1)
 - **Release plan, approved Dec 17 (Jansen left the choice to Claude editorial, 15:48; inbox C55 to C57):**
@@ -56,14 +58,19 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Thu Dec 24: **Who Really Pays?** RELEASED Dec 24, ~08:50 Berlin (main 713c803; Gate 3 PASS).
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals** RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). Mon Dec 28: **We Count Black Judges** RELEASED Dec 28, ~08:45 Berlin (main d914adc; Gate 3 PASS).
-  - Wed Dec 30: **Black Trans History** (APPROVED, C107). Thu Dec 31: **America Wanted Their Labor** (APPROVED, C98) + **A Woman Holds the Seat. For Two Months.** (APPROVED; R2 extra, R3: her UN term starts Jan 1).
-  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)**. APPROVED under R10 Dec 27, 02:40 (Claude review + GP C111 PASS). Post Mon Dec 28 (C117).
-  - Wed Dec 30: **Black Trans History Did Not Begin With a White Celebrity.** APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run; GP G54 PASS 1193237, accepted 5b52cfe). Post Tue Dec 29 ~18:30 (C107).
-  - Thu Dec 31: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** APPROVED under R10 (Claude editorial, Dec 26; inbox C98). Post Wed Dec 30 ~18:30 (C99).
-  - Sat Jan 2: **Theodor Wonja Michael Found a Second Route Into Education.** APPROVED under R10 Dec 27 (C112). Post Fri Jan 1 (C117).
-  - Mon Jan 4: **Who Was in the Room?** APPROVED under R10 Dec 27 (C112, W1 applied). Post Sun Jan 3 (C117). Release condition: Jan 3 oath check for Colom and Stratton.
-  - Wed Jan 6: **The County That Closed Its Schools.** Thu Jan 7: **Five Black Council Members and a Court's Suspicion.** Fri Jan 8: **Justice Alito's Two Rules for Old Bigotry.** All APPROVED under R10/R14 Dec 27, 03:00 (GP C113 + Claude review chat G73, corrections applied; PR #82 dfca9e5). Posts the day before each (C118).
-  - Fri Jan 1: open. Sun Jan 3: **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** APPROVED under R10/R14 Dec 28, 08:41 (Claude review C122 + GP G75 PASS, C124). Post Sat Jan 2 (C125). Release-day check: Senate convening/oath. Tue Jan 5: open (Feel-Good). From Sat Jan 9: open.
+  - **R17 plan (Jansen, Dec 28, 17:40: "fill those days and let the spots on the furthest date empty"; R16: one post the SAME day 18:30 Berlin with direct link; article live by 17:00). Set by Claude editorial, Dec 28, 19:41 run:**
+  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)** (APPROVED R10, C111; its post went out Dec 28, the last day-before teaser) + **Black Trans History Did Not Begin With a White Celebrity.** (APPROVED R10/R14; moved from Dec 30; post Dec 29 18:30). Two regular pieces on one day by Jansen's R17 instruction: logged under Exceptions (R3).
+  - Wed Dec 30: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** (APPROVED R10, C98; moved from Dec 31).
+  - Thu Dec 31: **A Woman Holds the Seat. For Two Months.** (APPROVED R10/R14, R2; post 10:00, unchanged).
+  - Fri Jan 1: **Theodor Wonja Michael Found a Second Route Into Education.** (APPROVED R10, C112; moved from Jan 2).
+  - Sat Jan 2: **The County That Closed Its Schools.** (APPROVED R10/R14; moved from Jan 6).
+  - Sun Jan 3: **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** (APPROVED R10/R14, C124; unchanged). Release-day check: Senate convening/oath.
+  - Mon Jan 4: **Who Was in the Room?** (APPROVED R10, C112; unchanged). Release condition: Jan 3 oath check for Colom and Stratton.
+  - Tue Jan 5: **Five Black Council Members and a Court's Suspicion.** (APPROVED R10/R14; moved from Jan 7).
+  - Wed Jan 6: **Justice Alito's Two Rules for Old Bigotry.** (APPROVED R10/R14; moved from Jan 8).
+  - From Thu Jan 7: open. R6 note: Feel-Good slots Sat Jan 2 and Tue Jan 5 carry regular pieces under R17 (no approved Feel-Good piece waiting).
+  - Current, in review (R2 extra once GP passes): **They Never Stopped Talking. Now He Wants to Stop the Money.** (C126; Claude Gate 1/2 done with changes Dec 28, PR #82 444dacd; GP changed lines G79).
+  - Superseded plan lines (Dec 26 to 28): Black Trans Dec 30, AWTL Dec 31, Theodor Jan 2, County Jan 6, Croson Jan 7, Alito Jan 8.
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).
 - One Year Later (Trey Reed): GP G21 HOLD answered by Claude round 2 Dec 8 (PR #82 ef069ea); title now "One Year Later: No Hearing, No Independent Autopsy Report, No Verdict. Just the Next Case." GP G22 legal-scope finding applied Dec 9 (PR #82 aa59b51, verified at official bill text); GP checks those seven lines (G24) and finishes the open G22 checks. Not cleared yet.
 

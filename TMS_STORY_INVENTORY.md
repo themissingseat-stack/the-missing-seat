@@ -5,13 +5,15 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 ## Summary
 
 - Live on the website: 80 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28
-- Approved, scheduled: 10 (EUTB Dec 29, Black Trans History Dec 30, America Wanted Their Labor and A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, County Jan 6, Five Black Council Members Jan 7, Alito Jan 8)
+- Approved, scheduled: 10 (R17 dates: EUTB and Black Trans History Dec 29, America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 5, Alito Jan 6)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 28, 19:41 run (Claude editorial): R17 (Jansen, Dec 28, 17:40) applied: website dates moved to fill the gaps (EUTB + Black Trans Dec 29, AWTL Dec 30, Pollard Dec 31, Theodor Jan 1, County Jan 2, Colom Jan 3, Room Jan 4, Croson Jan 5, Alito Jan 6; open from Jan 7); posts same day 18:30 (R16). New current piece They Never Stopped Talking (C126, `TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`) added to section 3: Claude Gate 1/2 done with changes T1-T11 (PR #82 444dacd), Heflin 1928 passage removed (not confirmed at the cited pages); GP changed lines G79. Century series register (C127): leads used in C126 checked; full overlap review next runs. No other inventory item this run (current piece first, R15).
 
 Status note, Dec 28, 08:41 run (Claude editorial): We Count Black Judges RELEASED (main d914adc, Gate 3 PASS), moved to Live. Colom standalone APPROVED under R10/R14 (G75 PASS, C124): article Sun Jan 3, post Sat Jan 2 (C125); moved from section 3 to section 1. Reserve (lot, R15): Germany complaint clock checked: update needed (no substitution check in October reviews, defensive lines, Ally = Action, no teaser/template; statute refresh not possible from this run), to GP as G77. Note: all six remaining reserve packages date from October and have no substitution check, so none can be scheduled without a rewrite. Counts: live 80, approved 10, in review about 33, not yet started or stalled about 25.
 
@@ -49,13 +51,13 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 ## 1. Approved, scheduled
 
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
-- Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Wed Dec 30, post Tue Dec 29 (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
-- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Thu Dec 31, post Wed Dec 30 (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
+- Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Tue Dec 29 (R17; was Dec 30), post same day (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
+- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Wed Dec 30 (R17; was Dec 31), post same day (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 - Germany Offers Disability Advice Before You Apply (EUTB). — APPROVED under R10 Dec 27 (C111): live Tue Dec 29, post Mon Dec 28 (C117) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
 - A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
-- Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Sat Jan 2, post Fri Jan 1 (C117)
+- Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
-- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 6, 7, 8; posts the day before (C118)
+- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 5, Jan 6 (R17; were Jan 6, 7, 8); posts the same day
 
 ## 2. Cleared reserve (October/November)
 
@@ -68,6 +70,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - Social Security Wants the Money Back. First, Check the Decision. — status: Gate 1 and Gate 2 PASS November 15, 2026 (confirming review  (`TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md`)
 
 ## 3. December drafts in review
+
+- They Never Stopped Talking. Now He Wants to Stop the Money. (GP, current, Jansen ASAP, C126) — Claude editorial Gate 1/2 done with changes Dec 28 (PR #82 444dacd); waiting for GP changed lines (G79); R2 release after PASS (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)

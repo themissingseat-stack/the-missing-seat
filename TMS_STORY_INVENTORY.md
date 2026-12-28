@@ -5,13 +5,15 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 ## Summary
 
 - Live on the website: 80 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28
-- Approved, scheduled: 10 (R17 dates: EUTB and Black Trans History Dec 29, America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 5, Alito Jan 6)
+- Approved, scheduled: 10 (R17 dates: EUTB and Black Trans History Dec 29, America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 28, 20:15 (Claude editorial chat, Jansen's yes): R18 Feel-Good: GP standing commission G80 (two a week, four days ahead), Jansen checks each before release; Tue/Sat from Jan 5 held; Croson to Jan 6, Alito to Jan 7 (C128). No Feel-Good draft exists yet.
 
 Status note, Dec 28, 19:41 run (Claude editorial): R17 (Jansen, Dec 28, 17:40) applied: website dates moved to fill the gaps (EUTB + Black Trans Dec 29, AWTL Dec 30, Pollard Dec 31, Theodor Jan 1, County Jan 2, Colom Jan 3, Room Jan 4, Croson Jan 5, Alito Jan 6; open from Jan 7); posts same day 18:30 (R16). New current piece They Never Stopped Talking (C126, `TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`) added to section 3: Claude Gate 1/2 done with changes T1-T11 (PR #82 444dacd), Heflin 1928 passage removed (not confirmed at the cited pages); GP changed lines G79. Century series register (C127): leads used in C126 checked; full overlap review next runs. No other inventory item this run (current piece first, R15).
 
@@ -57,7 +59,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
-- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 5, Jan 6 (R17; were Jan 6, 7, 8); posts the same day
+- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 6, Jan 7 (R17/R18; were Jan 6, 7, 8); posts the same day
 
 ## 2. Cleared reserve (October/November)
 

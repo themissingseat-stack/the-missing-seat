@@ -66,9 +66,11 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Sat Jan 2: **The County That Closed Its Schools.** (APPROVED R10/R14; moved from Jan 6).
   - Sun Jan 3: **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** (APPROVED R10/R14, C124; unchanged). Release-day check: Senate convening/oath.
   - Mon Jan 4: **Who Was in the Room?** (APPROVED R10, C112; unchanged). Release condition: Jan 3 oath check for Colom and Stratton.
-  - Tue Jan 5: **Five Black Council Members and a Court's Suspicion.** (APPROVED R10/R14; moved from Jan 7).
-  - Wed Jan 6: **Justice Alito's Two Rules for Old Bigotry.** (APPROVED R10/R14; moved from Jan 8).
-  - From Thu Jan 7: open. R6 note: Feel-Good slots Sat Jan 2 and Tue Jan 5 carry regular pieces under R17 (no approved Feel-Good piece waiting).
+  - Tue Jan 5: **HELD for Feel-Good (R18, Jansen Dec 28).** GP package due Fri Jan 1 (G80); Claude review, then Jansen's yes. Empty if not approved by Jan 4 evening.
+  - Wed Jan 6: **Five Black Council Members and a Court's Suspicion.** (APPROVED R10/R14; moved from Jan 5 under R18, C128).
+  - Thu Jan 7: **Justice Alito's Two Rules for Old Bigotry.** (APPROVED R10/R14; moved from Jan 6 under R18, C128).
+  - Sat Jan 9, Tue Jan 12 and every Tue/Sat after: HELD for Feel-Good (R18, G80). Fri Jan 8, Sun Jan 10, Mon Jan 11: open.
+  - Sat Jan 2 stays County (already scheduled before R18; Jansen's R18 applies from Jan 5).
   - Current, in review (R2 extra once GP passes): **They Never Stopped Talking. Now He Wants to Stop the Money.** (C126; Claude Gate 1/2 done with changes Dec 28, PR #82 444dacd; GP changed lines G79).
   - Superseded plan lines (Dec 26 to 28): Black Trans Dec 30, AWTL Dec 31, Theodor Jan 2, County Jan 6, Croson Jan 7, Alito Jan 8.
 - Ten Years of Fighting: APPROVED by Jansen Dec 14; Thu Dec 17, page by 13:50, EN posts 14:00 (inbox C41).

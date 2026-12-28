@@ -82,6 +82,7 @@ Perform a **separate, substantive second pass** after Gate 1. Record **PASS / HO
 ### Gate 3: publication and live verification
 - Publication requires **both review records explicitly PASS** and all release gates met. Missing records, unanswered material objections or incomplete sections mean **HOLD**. Never convert HOLD to PASS merely because publication is urgent or requested.
 - For a revision of an already live article, preserve the canonical URL where practical, check the article against the live version, update archive/homepage/sitemap only as necessary, and respect the daily publication cap for *new* articles.
+- Before committing a website release, stage the final article HTML and run `python3 scripts/check-article-footers.py`. Each article must link to Impressum and Datenschutz in its HTML footer. Re-run the check after any changes to the staged HTML. The GitHub workflow also checks the article files changed by a pull request or push.
 - A GitHub commit is not a verified live deployment. Confirm public HTTP success, article text, current metadata and links on the production domain before claiming the article is live. If verification is unavailable, report **COMMITTED / LIVE UNVERIFIED** and the blocker.
 - Keep an auditable release record: article/slug, source and link checks, Gate 1 and Gate 2 findings, final content version, publication action, public URL and live verification result. Never claim an unperformed test.
 

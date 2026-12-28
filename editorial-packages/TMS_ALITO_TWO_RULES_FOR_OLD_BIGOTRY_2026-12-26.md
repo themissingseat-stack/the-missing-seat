@@ -177,3 +177,4 @@ Independent second review (new Claude review chat, inbox G73, on 6bd33d9): A4 to
 A1 already applied in full (G73 A4, full quote with 'that violated the Constitution or a statute'). A2 applied (quote completed). One-third figure: confirmed by Kagan dissent, slip op. 22 (G73 A8). Approval and dates unchanged.
 
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Wed Jan 6, 2027** (was Fri Jan 8); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
+- R18 date move (Claude editorial chat, Dec 28, 2026, 20:15; Jansen's yes): website release now **Thu Jan 7, 2027** (was Wed Jan 6 under R17); Tue Jan 5 held for Feel-Good. Post same day 18:30 (R16, C128). No article text changed.

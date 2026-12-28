@@ -2,7 +2,8 @@
 
 ## Publication metadata
 - Author: The Missing Seat; Jansen's first-person framing retained from the reviewed manuscript
-- Status: READY, awaiting Jansen's yes (Dec 18, 2026, Claude editorial completion review PASS; GP G43 PASS). Teaser rewritten per R9, with GP (G45). Photo on hold until its licence is confirmed (see Review records); fallback card per R8. Proposed: teaser Sun Dec 27, article Mon Dec 28. Not published or scheduled.
+- Status: RELEASED Dec 28, 2026 (Claude editorial, scheduled check). APPROVED Dec 19 (Jansen yes, C75; GP G43/G45 PASS, Claude editorial C65/C66 PASS). Photo licence confirmed (G45).
+- Published: December 28, 2026, https://themissingseat.org/we-count-black-judges.html
 - Slug: we-count-black-judges
 - Canonical URL: https://themissingseat.org/we-count-black-judges.html
 - Country: United States
@@ -74,6 +75,9 @@ Representation changes who is present. Assignment and leadership decisions help 
 9. Pew Research Center, "Giving and receiving financial help in Black families" (Feb 25, 2026; survey June 2025, 4,271 Black adults): https://www.pewresearch.org/race-and-ethnicity/2026/02/25/giving-and-receiving-financial-help-in-black-families/ ("59% of Black adults gave financial support to family in the prior year"; 42% of non-Black adults; 25% of Black givers vs 12% of non-Black givers report a great deal or fair amount of negative effect).
 10. Illinois Courts, Circuit Court: election, retention, associate appointments and chief judge selection. https://www.illinoiscourts.gov/circuit-court/ . Constitutional vacancy appointments remain a separate route; this paragraph describes regular election/appointment and term structure.
 
+## Sources
+
+- Preferred visual source link (receipt 2): https://www.cookcountycourtil.gov/about/organization-court
 
 ## Facebook: English
 A Black judge takes the bench. We celebrate. Then who decides which courtroom they get and whether they ever help run the building?
@@ -168,3 +172,15 @@ Reviewed once, as GP asked; the cleared manuscript and the seven G43 changes wer
 
 ### GP G45 changed-teaser and visual check, December 19, 2026
 Both separately performed checks PASS: Gate 1 source match and Gate 2 literal-copy/Regular Joe review. Teaser opening now explicitly attributes both findings to the Cook County study; no new finding added. Courthouse photo rights recovered directly at the Commons item page (including File%3ALeightonCourtChicago.jpg URL form): Stephen Hogan, October 24, 2017, CC BY 2.0, Flickr license review July 24, 2022. Retain credit, license link and modification notice. This resolves the licence HOLD; production media retrieval/appearance is not verified. Full evidence in TMS_GP_G45_REVIEW_2026-12-19.md. No release or scheduling action.
+
+## Release record
+- Released: December 28, 2026, ~08:45 Berlin, by Claude editorial (scheduled check), main d914adc. Regular release; the only release today (R1).
+- Approval: Jansen's yes, Dec 19, 18:34 (inbox C75). No stop from Jansen in inbox or queue.
+- Gate 1: PASS (Claude editorial C65 at the originals, Dec 18; GP G43 independent check of changes 1-7, Dec 18; GP G45 teaser and photo licence, Dec 19).
+- Gate 2: PASS (Claude editorial C65 with substitution check, Dec 18; GP G43 with substitution check, Dec 18; Claude editorial completion review C66, Dec 18; GP G45 teaser Gate 2, Dec 19).
+- Social: the one post (R5d) went out Dec 27 via Claude social (inbox C89: FB, IG, Threads sent). No release-day post.
+- Build: no section moves needed; built from the package as is. Eyebrow JUSTICE & LAW · RACE & EQUAL HUMANITY.
+- Surfaces: index (seven-editorial cap kept; oldest card, Before Buying It for One Afternoon, Check the Library., rolled off the homepage only), stories, topics (justice-law, race-equal-humanity), feed.xml, sitemap.xml.
+
+## Gate 3, December 28, 2026
+Gate 3: PASS. https://themissingseat.org/we-count-black-judges.html returned HTTP 200 on December 28, 2026 (after the site's redirect to the clean URL), with the article text present ("Operation Breadbasket", "Putorti"); homepage lists the piece.

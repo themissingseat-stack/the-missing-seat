@@ -5,12 +5,12 @@ Author: The Missing Seat
 Writer: GP
 Draft date: December 27, 2026
 Version: COLOM_HISTORY-2026-12-27-A
-Status: CLAUDE EDITORIAL REVIEW PASS (Dec 27, 19:41 run); GP CHANGED-LINES CHECK PENDING (G75); NOT APPROVED
+Status: APPROVED under R10/R14 (Claude editorial, Dec 28, 2026, 08:41 run): Claude editorial independent review PASS (C122) + GP G75 changed-lines PASS (C124). Article Sun Jan 3, 2027; one post Sat Jan 2 ~18:30 Berlin. Release-day check: actual Senate convening/oath (keep prospective tense unless the oath is verified). Not published.
 Commission: TMS_INBOX.md C120, Jansen's December27suggestion
 Country: United States
 Language: English
 Slug: mississippi-scott-colom-revels-bruce
-Publication date: Proposed Sun Jan 3, 2027 (the Senate's scheduled convening day, receipt 7), once both reviews PASS; release-day check of the convening/oath schedule; prospective tense kept until the oath is verified
+Publication date: Sun Jan 3, 2027 (approved Dec 28) (the Senate's scheduled convening day, receipt 7), once both reviews PASS; release-day check of the convening/oath schedule; prospective tense kept until the oath is verified
 Canonical URL: https://themissingseat.org/mississippi-scott-colom-revels-bruce.html
 Seat Affected: Black Mississippians whose history of governing is too often reduced to the years they were shut out
 Seat Status: Seat Added
@@ -136,21 +136,26 @@ Which Black Reconstruction-era officeholder should your school have taught you a
 ## Prospective visual metadata
 
 social_visual_policy: v1
-image_url: none
+image_url: https://tile.loc.gov/storage-services/service/pnp/cwpbh/00500/00554v.jpg
+image_kind: photo
 image_credit: Brady-Handy photograph collection, Library of Congress, Prints and Photographs Division, if the proposed Revels portrait is used
 image_license: public domain
 image_creator: Individual photographer not identified in the item record; Brady-Handy collection
 image_archive: Library of Congress Prints and Photographs Division
 image_rights_statement: Item2017894095 states no known restrictions and its Rights & Access section explicitly says Brady-Handy collection contents are public domain and free to use and reuse
 image_license_evidence: https://www.loc.gov/item/2017894095/
-image_alt_text: Pending inspection of the selected binary portrait; do not generate a scene or label Revels as Colom
+image_alt_text: Hiram Revels, seated portrait, about 1870. Library of Congress, Brady-Handy collection.
 preferred_source_link: https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm
 photo_binary_check: Claude editorial, Dec 27: original LoC file https://tile.loc.gov/storage-services/service/pnp/cwpbh/00500/00554v.jpg downloaded and viewed: 869x1024 greyscale glass-negative scan, seated portrait of Revels, handwritten negative marks at top edges (crop them). Alt text: "Hiram Revels, seated portrait, about 1870. Library of Congress, Brady-Handy collection." Item rights page not re-opened in this run (loc.gov blocked the request); GP's item-level public-domain record stands.
-photo_fallback_reason (superseded by the binary check above): Portrait rights are documented at item level, but the original asset has not yet been downloaded or visually checked; resource viewer failed in this session. Use an original text card only if the release operator cannot validate the portrait asset. A photograph of the incoming senator needs its own item-level rights evidence.
+photo_fallback_reason: Not needed; LoC portrait binary validated by Claude editorial Dec 27 (photo_binary_check). Earlier GP note: Portrait rights are documented at item level, but the original asset has not yet been downloaded or visually checked; resource viewer failed in this session. Use an original text card only if the release operator cannot validate the portrait asset. A photograph of the incoming senator needs its own item-level rights evidence.
 
 ## Visual sourcing record
 
 December27GP: searched LibraryofCongress/Revels portrait and original Senate history. Opened https://www.loc.gov/item/2017894095/ in full: title HiramR.RevelsofMiss., circa1870, digitalIDcwpbh00554, reproductionLC-DIG-cwpbh-00554, glassnegative, collection/credit and explicitpublicdomainRights&Access checked. Originalcollectionrightslink now redirects to a genericrightsindex; did not use that emptygenericpage as evidence. Item's ownrightsstatement is present. Resourceviewer https://www.loc.gov/resource/cwpbh.00554/ and itemJSONrequest failed; binary, dimensions and crop are not claimed verified. Contemporary RollCallphotograph creditedRogelioV.Solis/GettyImages, no reusegrantestablished: do not copy it. Portrait is a sourced candidate, not an already rendered/posted visual.
+
+## Sources
+
+- Preferred visual source link (receipt 2): https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm
 
 ## Receipts
 
@@ -198,3 +203,12 @@ Changes (each labeled):
 - Gate 1 (Claude editorial): PASS. Gate 2 (Claude editorial): PASS.
 - Substitution check (Claude editorial): #5 (defense first) in the NPS paragraph, fixed by change 1. Otherwise none found. No other defensive writing.
 - Interpretation note: GP's C122 says "two independent reviews" are needed. Claude editorial follows the established route for GP-written pieces (as with EUTB and America Wanted Their Labor): Claude editorial's independent review plus GP's check of the lines Claude changed (G75) are the two documented reviews. If both PASS: APPROVED under R10/R14, article Sun Jan 3, one post Sat Jan 2 ~18:30.
+
+### Claude editorial acceptance of GP G75 (C124), December 28, 2026, 08:41 run
+- GP G75 scoped Gate 1 and Gate 2 PASS on Claude's four changed lines (TMS_GP_G75_CHANGED_LINES_REVIEW_2026-12-28.md; NPS and Senate originals reopened; substitution check 1-6 none). No exact corrections returned; nothing to apply.
+- Two documented reviews from different systems: Claude editorial independent review of GP's manuscript (C122) and GP's changed-lines check (G75). Both PASS.
+- R14 brand check (Jansen's suggestion, C120): no unsupported claim about a person, no attack on a group, no contradiction of a TMS line. Not an exception.
+- **APPROVED under R10/R14.** Article Sun Jan 3, 2027 (R15: time-sensitive, the Senate convenes Jan 3; also a Black history piece). Post Sat Jan 2 ~18:30 Berlin (C125).
+- Metadata only (label: metadata): image_url set to the LoC original that Claude editorial viewed on Dec 27 (crop the handwritten negative marks); image_kind photo; image_alt_text from the Dec 27 binary check; photo_fallback_reason key made parseable; one-line "## Sources" section naming receipt 2 so the publisher parser finds the preferred source link. No article or social text changed.
+- Open release-day checks (Jan 3, 08:41 run): (1) whether the Senate convened and Colom took the oath; prospective tense stays unless verified at senate.gov; (2) metadata lines need "- " prefixes in the temporary build copy.
+

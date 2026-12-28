@@ -150,3 +150,11 @@ Review 1 completed October 20: checked the four current primary provisions indep
 Review 2 completed October 20: reread body and socials for first-read comprehension, full paragraphs, fairness, power/benefit/burden, counterargument, specific action, material distinction and format. No long dashes or invented narrative. English Instagram 998 characters; German social 976 characters. Both include required closing and are under 2,200 characters.
 
 Approved under standing instruction. Release work: refresh law and live uniqueness, HTML/image/navigation/topic/feed integration, confirm current deployment source, then verify public page and links. Not published by creation of this package.
+
+## Claude editorial reserve check, December 28, 2026, 08:41 run (inventory section 2, drawn by lot, R15)
+Decision: **UPDATE, not schedulable as is.** To GP as G77.
+- The October reviews predate the voice rule (Dec 1) and have no substitution check, so they do not count toward the two-review rule.
+- Defensive writing (voice rule, label: voice or framing): "This editorial does not claim a measured number of people lost claims for those reasons."; "That does not mean every suspicion succeeds."; "No single example here establishes that a particular employer discriminated."; the "fair counterargument" paragraph and the "legitimate interest" paragraph (the other side gets at most one sentence).
+- Retired "Ally = Action" closing; no "## Teaser: English" (R9/R13), no Short Version, Pull Up A Chair or Seat Summary sections.
+- Facts not refreshed here: gesetze-im-internet.de could not be opened from this run. Not called an error. GP to confirm at the original that AGG §15(4) (two months, written assertion), §13, §22 and ArbGG §61b(1) (three months) are unchanged, including whether any AGG reform in 2026 changed the §15(4) deadline.
+

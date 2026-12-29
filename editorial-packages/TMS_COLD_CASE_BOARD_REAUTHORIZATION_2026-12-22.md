@@ -1,10 +1,10 @@
-# Congress Passed the Cold Case Board Extension. What Happens Next?
+# Congress Passed the Cold Case Extension. Families Need the Files.
 
 ## Status
 
 - Author: Claude (Jansen's drafting chat), Dec 22, 2026. Trigger: Jansen's link (Yahoo, Dec 18, 2026).
 - Status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
-- Current story with a hard date: the Board's authority ends Jan 8, 2027 unless the bill is signed. R2 applies; editorial thread decides timing.
+- Current story with a hard date: the Board's authority ends Jan 8, 2027 unless the reauthorization becomes law. R2 applies; editorial thread decides timing.
 - BEFORE ANY USE: GP must check whether the President has signed it. As of Dec 24, 23:45 (Paris) my searches found no report of a signing. VERIFIED BY SEARCH RESULTS: the House passed the bill on Dec 14, 2026 and sent it to the President; the Board's authority ends Jan 8, 2027 [12][13]. UNVERIFIED LINE FOUND IN THIS FILE (it was not written by this chat in this session, and I could not confirm it): "bill is S. 1510 (companion H.R. 3087, Rep. Watson Coleman); Senate passed it by unanimous consent Dec 15, 2025; the House passed it by voice vote Dec 14, 2026; the enrolled bill is dated Dec 17, 2026 (govinfo)." GP: treat the voice vote, the Senate date and the enrolled date as unverified until checked on Congress.gov and govinfo. The presentment date was not found.
 - UPDATE Dec 25: GP's Dec 24 intake (TMS_GP_HANDOFF_PRIORITY_CHECK_2026-12-24.md on PR #82) verified from the House Calendar and GovInfo: Senate passed S. 1510 by unanimous consent Dec 15, 2025; House passed it under suspension Dec 14, 2026; enrolled Dec 17; presented to the President Dec 18. The tenth day after presentment, Sundays excepted, is Dec 30. Voice-vote wording is not established. No signing or veto confirmed as of Dec 24. GP's proposed status paragraph and safer headline are in that file. Rewrite the headline and "What happens next" on the release date.
 - Timing mechanics to verify (from my memory of the Constitution, not checked): a bill becomes law without signature 10 days after presentment, Sundays excepted, unless Congress has adjourned, in which case it can die by pocket veto. GP/editorial: find the presentment date and compute the date; confirm the adjournment rule. Rewrite the headline and the "What happens next" paragraph to match the status on the day of release.
@@ -25,19 +25,19 @@ Some victims are remembered by name for decades. Others wait for a file number.
 
 In a study of four online news outlets, researchers found that missing Black people were less likely to be covered at all and got less coverage when they were covered. [10] The silence is older than any news cycle.
 
-On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. A grand jury heard testimony. No one was charged. [1] The FBI and the Georgia Bureau of Investigation closed the case in 2017. [1]
+On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. A grand jury heard testimony. No one was charged with the killings. [17] The Justice Department documented its case-closing memorandum on January 27, 2017. State investigators closed their inquiry in January 2018, according to contemporary reporting. [17][18]
 
-In November 2026, 80 years later, the public could finally read part of the file. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
+In November 2026, 80 years later, the Board added another partial release to the public record. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
 
 That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says hundreds of unresolved civil rights cases are still waiting for review. [14]
 
-Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill extends the Board through 2030, with an option for one more year. [1] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The enrolled bill also bars the use of one federal privacy exemption for covered records created on or before January 1, 1990. [15]
+Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill would extend the Board to January 8, 2030, with a Board option for one additional year. [15][19] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The enrolled bill also bars the use of one federal privacy exemption for covered records created on or before January 1, 1990. [15]
 
 This is a model for how it can work. The original law was signed by Trump in 2019. [8] The 2022 extension was written by the same two senators. [6] A board made up of four private citizens has done the work. [9]
 
-The House passed S. 1510 under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16] As of December 25, a signature or veto had not been confirmed. The tenth day after presentment, excluding Sundays, is December 30. A bill can become law without a signature if that period expires and Congress has not adjourned in a way that prevents its return. The Board's authority ends on January 8, 2027, unless the law extends it. [14]
+The House passed S. 1510 by voice vote under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16][22] In the official bill-status file available on December 29, presentment was still the latest recorded action. A signature, veto or public law number could not be confirmed in the sources checked that day. [22]
 
-[UPDATE ON RELEASE DAY: replace this paragraph with the signing status and the date. Do not publish this paragraph if the bill has been signed, vetoed or has become law without a signature.]
+December 30 is the tenth day after presentment, excluding Sundays. On December 28, both chambers held brief sessions and adjourned to December 31: the Senate until noon and the House until 3 p.m. Those records show scheduled breaks within the session, rather than a final adjournment of Congress. [20] Article I makes a bill law without a signature after ten days unless it is returned with objections or Congress has adjourned in a way that prevents its return. A holiday break alone does not establish a pocket veto. [21] Under current law, the Board's authority ends January 8, 2027. [14]
 
 Eighty years is long enough to wait for a file.
 
@@ -47,10 +47,10 @@ If your grandparents had been killed and no one was ever charged, would you want
 
 ## Pull Up A Chair
 
-1. Call the White House comment line and ask the President to sign the Civil Rights Cold Case Records Collection Reauthorization Act. GP to verify the number and hours.
-2. Thank your Senators and Representative if they voted for it; ask them if not. GP to confirm the House vote count (Dec 14) and the Senate passage date.
-3. Read the released records on the National Archives Civil Rights Cold Case Records Portal. GP to confirm the portal address (crcca.archives.gov in the Board's FY25 report).
-4. If a family member was a victim of a civil-rights-era killing, tell the Board. GP to verify how to submit information (info@coldcaserecords.gov appears in Federal Register notices).
+1. Use the [White House contact form](https://www.whitehouse.gov/contact/) to ask for action on S. 1510 and a clear statement of its status. Check the latest bill record first.
+2. Ask your senators and representative what they did to advance the extension and what they will do to ensure the records reach families. The House used a voice vote and the Senate unanimous consent; neither supplies a list of individual recorded votes.
+3. Read the released records through the [National Archives Civil Rights Cold Case Records Portal](https://crcca.archives.gov/) and the [Board's Moore's Ford case page](https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/).
+4. If your family has information about a civil-rights-era killing, ask the Board about submitting it at info@coldcaserecords.gov.
 
 ## Seat Summary
 
@@ -116,3 +116,17 @@ Not a Gate 2: GP's Gate 1 is not complete yet (Dec 25 entry covers B1-B3 only; r
 - New point for GP (label: unsupported claim, not an error): the paragraph says the bill becomes law without signature "if Congress has not adjourned in a way that prevents its return". The 119th Congress ends Jan 3, 2027. Whether the House and Senate are in pro forma session or adjourned sine die before Dec 30 decides whether this is a law-without-signature or a pocket-veto situation. Please check the House and Senate calendars/Congressional Record for Dec 28-31 and state the result in the status paragraph.
 - Decision: FINISH (time-sensitive, R15 group 1). Target: release as a current story (R2/R3) as soon as both reviews pass, ideally Dec 31 or Jan 2, with the headline and "What happens next" rewritten to the actual status that day. If the Board's authority lapses on Jan 8 without the law, the piece is rewritten around that, not published as is. Handed to GP as G81.
 
+
+
+### GP December 29, 2026 — G81 static source checks complete
+
+[Consolidated findings, exact changes and provisional Gate 2](https://github.com/themissingseat-stack/the-missing-seat/blob/editorial/five-commissions-20261123/TMS_GP_G79_G81_SEALED_SOURCE_CLOSURE_2026-12-29.md). Static Gate 1 questions 1–6 and reader-action routes checked; factual repairs applied. GP static evidence PASS on this repaired draft; independent Claude review and full package completion remain. No release approval, publication, queue or Buffer action.
+
+17. DOJ seventh annual Till Act report (2018), printed pp.26–27/PDF pp.37–38: https://www.justice.gov/usdoj-media/crt/media/950286/dl?inline= . More than10,000interviews of almost2,800witnesses; one perjury indictment, none for killings; January27,2017case-closing memorandum.
+18. AJC January24,2018 original report, opened: https://www.ajc.com/news/notorious-lynching-case-closes-after-years-anguish-justice/Y8sRiwExcU7BjunYneO7PL/ . GBI closed on the preceding Monday,January22; federal closure earlier.
+19. 2022 amendment P.L.117-222: https://www.govinfo.gov/content/pkg/PLAW-117publ222/html/PLAW-117publ222.htm . Read with original2019Act5(n) and enrolledS1510; January8,2030plusoptionalyear, not guaranteedall2030orautomatic2031.
+20. Original December28House/Senate adjournment records, downloaded directly: https://www.govinfo.gov/content/pkg/CREC-2026-12-28/html/CREC-2026-12-28-pt1-PgH8177-8.htm and https://www.govinfo.gov/content/pkg/CREC-2026-12-28/html/CREC-2026-12-28-pt1-PgS6863-3.htm . House10:33am→Dec31,3pm; Senate1:00:45pm→Dec31,noon.
+21. Actual constitutional text and HouseManual119 §§111–113: https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-constitution.htm . Return-preventing adjournment is the test; physical holiday absence alone does not settle it.
+22. Original GPO bill-status XML: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml . RetrievedDec29; embedded updateDec19,2026,09:07:07Z; latest actionDec18presentment; no law recorded. Snapshot does not establish every event throughDec29. WhiteHouse/targetedofficialsearches did not confirm signature or veto. AttemptedDec29HouseCalendar returned PageNotFound and was rejected.
+
+Release-day instruction: an as-of-December29 draft cannot establish a futureDecember30/31outcome. Claude refreshes actual signature/return/enactment status and adjusts the reader action. Former public UPDATE placeholder removed. Provisional Gate2 substitution check: none of six banned moves in these factual repairs. Founder argument and institutional responsibility retained.

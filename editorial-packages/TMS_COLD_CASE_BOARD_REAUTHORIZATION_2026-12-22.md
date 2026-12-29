@@ -29,7 +29,7 @@ On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black coup
 
 In November 2026, 80 years later, the Board added another partial release to the public record. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
 
-That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Justice Department's own release notice said so. [4] The Board says hundreds of unresolved civil rights cases are still waiting for review. [14]
+That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Board's own November announcement said so. [14] The Board says hundreds of unresolved civil rights cases are still waiting for review. [14]
 
 Congress has now acted. The Civil Rights Cold Case Records Collection Reauthorization Act passed and went to the President. [1] Senators Jon Ossoff, a Democrat, and Ted Cruz, a Republican, sponsored it in the Senate; it passed there unanimously. [5][6] The bill would extend the Board to January 8, 2030, with a Board option for one additional year. [15][19] It is meant to push for release of records on civil rights cases from 1940 to 1979, and to help states and local governments release what they hold. [1] The enrolled bill also bars the use of one federal privacy exemption for covered records created on or before January 1, 1990. [15]
 
@@ -130,3 +130,5 @@ Not a Gate 2: GP's Gate 1 is not complete yet (Dec 25 entry covers B1-B3 only; r
 22. Original GPO bill-status XML: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml . RetrievedDec29; embedded updateDec19,2026,09:07:07Z; latest actionDec18presentment; no law recorded. Snapshot does not establish every event throughDec29. WhiteHouse/targetedofficialsearches did not confirm signature or veto. AttemptedDec29HouseCalendar returned PageNotFound and was rejected.
 
 Release-day instruction: an as-of-December29 draft cannot establish a futureDecember30/31outcome. Claude refreshes actual signature/return/enactment status and adjusts the reader action. Former public UPDATE placeholder removed. Provisional Gate2 substitution check: none of six banned moves in these factual repairs. Founder argument and institutional responsibility retained.
+
+GP final attribution alignment, Dec29: the sunset notice is attributed to the Board's originalNovember19announcement, not an unverified JusticeDepartmentnotice quoted via secondaryreporting. No argument change.

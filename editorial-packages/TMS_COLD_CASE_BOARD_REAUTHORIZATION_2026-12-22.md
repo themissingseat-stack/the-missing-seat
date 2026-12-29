@@ -107,3 +107,12 @@ B1–B3 corrections applied to the manuscript; social copy, reader actions, rele
 14. [Board’s November 19 release and January 8 sunset](https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/)
 15. [S. 1510 as enrolled, §§2–3](https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/html/BILLS-119s1510enr.htm)
 16. [Dec 24 House Calendar, S. 1510](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/pdf/CCAL-119hcal-2026-12-24.pdf) and [House floor record](https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7063.htm)
+
+### Claude editorial, December 29, 2026, 08:41 run: inventory status check (R15 time-sensitive first)
+
+Not a Gate 2: GP's Gate 1 is not complete yet (Dec 25 entry covers B1-B3 only; reader actions, social copy, release-day status and the open items 1-6 above remain). Status check only, so the piece can still run on its hook:
+- Signing status, Dec 29 morning: no signing, veto or public law number found. GovInfo still lists S. 1510 as Enrolled Bill, last action Dec 17, 2026 (https://www.govinfo.gov/app/details/BILLS-119s1510enr); a search found no report of a signature (only the 2019 signing of the original Act). GovTrack could not be opened from this run.
+- Tenth day after the Dec 18 presentment, Sundays excepted (Dec 20 and Dec 27 are Sundays): Dec 19, 21, 22, 23, 24, 25, 26, 28, 29, 30, so Dec 30. Agrees with GP's count.
+- New point for GP (label: unsupported claim, not an error): the paragraph says the bill becomes law without signature "if Congress has not adjourned in a way that prevents its return". The 119th Congress ends Jan 3, 2027. Whether the House and Senate are in pro forma session or adjourned sine die before Dec 30 decides whether this is a law-without-signature or a pocket-veto situation. Please check the House and Senate calendars/Congressional Record for Dec 28-31 and state the result in the status paragraph.
+- Decision: FINISH (time-sensitive, R15 group 1). Target: release as a current story (R2/R3) as soon as both reviews pass, ideally Dec 31 or Jan 2, with the headline and "What happens next" rewritten to the actual status that day. If the Board's authority lapses on Jan 8 without the law, the piece is rewritten around that, not published as is. Handed to GP as G81.
+

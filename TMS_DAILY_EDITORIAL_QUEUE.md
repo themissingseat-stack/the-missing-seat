@@ -12,7 +12,7 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 
 ### 1. Active commissions (current or date-bound; go first)
 - **My Family Is Not a Religious Test** — RELEASED Dec 18, 14:34 Berlin (main e7fe2df, by Claude social on Jansen's instruction); live page checked by Claude editorial Dec 18, 16:00.
-- **Black trans history (with sports tie-in)** — APPROVED under R10/R14 Dec 26 (both reviews PASS): article Tue Dec 29, post same day 18:30 (R16/R17; was Dec 30).
+- **Black trans history (with sports tie-in)** — RELEASED Tue Dec 29, 2026 (main f28efec, Gate 3 PASS): https://themissingseat.org/black-trans-history-before-white-celebrity.html ; post today 18:30 (Claude social, C107).
 - **They Never Stopped Talking. Now He Wants to Stop the Money.** (current, Jansen ASAP, C126) — Claude editorial Gate 1/2 done with changes T1-T11 Dec 28 (PR #82 444dacd); GP changed lines G79; then R2 release.
 - **Asperger term editorial** — RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sat Dec 26, article Sun Dec 27. Was: READY, awaiting Jansen's yes (Dec 18; GP G18 PASS, Claude acceptance C68). Proposed teaser Sat Dec 26, article Sun Dec 27. Jansen priority.
 - **We Count Black Judges** — RELEASED Dec 28, ~08:45 Berlin (main d914adc; Gate 3 PASS). APPROVED Dec 19 (Jansen yes, C75): post Sun Dec 27, article Mon Dec 28. Was: READY, awaiting Jansen's yes (Dec 18; C65/G43/C66). Proposed teaser Sun Dec 27, article Mon Dec 28. Photo on hold (G45).
@@ -38,10 +38,11 @@ Dec 15 cleanup (Claude editorial, answering GP C42): removed the stale Germany 1
 ### 3. Reserve (cleared, held for gaps)
 Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; each still needs its release-day checks before use (named by GP, December 4).
 - **Before Buying It for One Afternoon, Check the Library.** editorial-packages/TMS_BERLIN_LIBRARY_OF_THINGS_2026-11-23.md — Gate 1/2 PASS November 23 (historical queue #14).
-- **Germany Offers Disability Advice Before You Apply. Here Is Where to Start.** editorial-packages/TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md — Gate 1/2 PASS November 24 (#15).
+- **Germany Offers Disability Advice Before You Apply. Here Is Where to Start.** editorial-packages/TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md — RELEASED Dec 29, 2026 (main f28efec, Gate 3 PASS): https://themissingseat.org/germany-disability-advice-before-the-application.html
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
 ### Exceptions to the daily limit (inbox R3)
+- Dec 29, 2026: EUTB and Black Trans History both released (main f28efec). Reason: Jansen's R17 instruction (Dec 28, 17:40, fill the gaps).
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
 - Dec 19 (planned): Sworn to Tell the Truth, current story (AP investigation Dec 15), alongside the Saturday Feel-Good slot.
 - Dec 29 (planned): EUTB and Black Trans History on the same day, by Jansen's R17 instruction (Dec 28, 17:40: fill the gaps; EUTB's post already went out Dec 28).
@@ -59,7 +60,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Fri Dec 25: **The Inheritance** RELEASED Dec 25, ~08:43 Berlin (main c436a4c; Gate 3 PASS).
   - Sun Dec 27: **The Word Asperger Left the Manuals** RELEASED Dec 27, ~08:50 Berlin (main eecbe9c; Gate 3 PASS). Mon Dec 28: **We Count Black Judges** RELEASED Dec 28, ~08:45 Berlin (main d914adc; Gate 3 PASS).
   - **R17 plan (Jansen, Dec 28, 17:40: "fill those days and let the spots on the furthest date empty"; R16: one post the SAME day 18:30 Berlin with direct link; article live by 17:00). Set by Claude editorial, Dec 28, 19:41 run:**
-  - Tue Dec 29: **Germany Offers Disability Advice Before You Apply (EUTB)** (APPROVED R10, C111; its post went out Dec 28, the last day-before teaser) + **Black Trans History Did Not Begin With a White Celebrity.** (APPROVED R10/R14; moved from Dec 30; post Dec 29 18:30). Two regular pieces on one day by Jansen's R17 instruction: logged under Exceptions (R3).
+  - Tue Dec 29 (RELEASED both, 08:41 run, main f28efec, Gate 3 PASS): **Germany Offers Disability Advice Before You Apply (EUTB)** (APPROVED R10, C111; its post went out Dec 28, the last day-before teaser) + **Black Trans History Did Not Begin With a White Celebrity.** (APPROVED R10/R14; moved from Dec 30; post Dec 29 18:30). Two regular pieces on one day by Jansen's R17 instruction: logged under Exceptions (R3).
   - Wed Dec 30: **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** (APPROVED R10, C98; moved from Dec 31).
   - Thu Dec 31: **A Woman Holds the Seat. For Two Months.** (APPROVED R10/R14, R2; post 10:00, unchanged).
   - Fri Jan 1: **Theodor Wonja Michael Found a Second Route Into Education.** (APPROVED R10, C112; moved from Jan 2).

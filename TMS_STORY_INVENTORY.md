@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 80 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28
-- Approved, scheduled: 10 (R17 dates: EUTB and Black Trans History Dec 29, America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 82 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29
+- Approved, scheduled: 8 (R17 dates: America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 29, 08:41 run (Claude editorial): EUTB and Black Trans History RELEASED (main f28efec, Gate 3 PASS, parser live), moved to Live. G79 T6 PASS accepted (C129); rest of G79 still with GP. Inventory (R15, time-sensitive first): Cold Case Board extension checked: still unsigned Dec 29, day 10 = Dec 30; decision FINISH as a current story; Gate 1 completion plus adjournment/pocket-veto check to GP as G81. Counts: live 82, approved 8, in review about 34, left about 25.
 
 Status note, Dec 28, 20:15 (Claude editorial chat, Jansen's yes): R18 Feel-Good: GP standing commission G80 (two a week, four days ahead), Jansen checks each before release; Tue/Sat from Jan 5 held; Croson to Jan 6, Alito to Jan 7 (C128). No Feel-Good draft exists yet.
 
@@ -53,9 +55,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 ## 1. Approved, scheduled
 
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
-- Black Trans History Did Not Begin With a White Celebrity. — APPROVED under R10/R14 (Dec 26, 19:41 run): live Tue Dec 29 (R17; was Dec 30), post same day (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
 - America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Wed Dec 30 (R17; was Dec 31), post same day (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
-- Germany Offers Disability Advice Before You Apply (EUTB). — APPROVED under R10 Dec 27 (C111): live Tue Dec 29, post Mon Dec 28 (C117) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
 - A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
@@ -77,7 +77,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
-- Congress Passed the Cold Case Board Extension. What Happens Next? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
+- Congress Passed the Cold Case Board Extension. What Happens Next? — **Dec 29: status check (unsigned, day 10 = Dec 30); FINISH; Gate 1 completion and adjournment check to GP (G81); then Claude Gate 2, R2 release.** COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
 - A University Sold 272 People to Stay Open. Their Descendants Are Still Being Counted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_GEORGETOWN_272_2026-12-24.md`)
@@ -151,6 +151,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- Black Trans History Did Not Begin With a White Celebrity. — RELEASED Dec 29, 2026 (main f28efec; Gate 3 PASS) (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
+- Germany Offers Disability Advice Before You Apply. Here Is Where to Start. — RELEASED Dec 29, 2026 (main f28efec; Gate 3 PASS) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
 - We Count Black Judges. Who Decides What They Get to Judge? — RELEASED Dec 28, 2026 (main d914adc; Gate 3 PASS) (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)
 
 - The Word Asperger Left the Manuals. The People It Described Did Not. — the-word-asperger-left-the-manuals (Dec 27)

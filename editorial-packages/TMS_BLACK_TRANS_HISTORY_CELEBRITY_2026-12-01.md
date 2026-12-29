@@ -4,7 +4,7 @@
 - Author: The Missing Seat
 - Prepared by: GP, December 1, 2026
 - Version: TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01-A
-- Status: APPROVED under R10/R14 (Claude editorial, Dec 26, 2026, 19:41 run). Gate 1 and Gate 2 PASS by both systems: Claude editorial independent review (5b4e0b4), GP G54 changed-lines PASS with exact corrections (1193237), accepted. Post Tue Dec 29, ~18:30 Berlin (one post, R5d); article Wed Dec 30. Jansen asked Dec 18, 2026 that this piece go to the front of the queue and be tied to the trans-sports debate (live: Fairness for Whom?).
+- Status: RELEASED Dec 29, 2026 (Claude editorial, 08:41 run; APPROVED under R10/R14 Dec 26). Gate 1 and Gate 2 PASS by both systems; Gate 3 PASS Dec 29.
 - Format: Full TMS editorial package
 - Territory: United States / international readers
 - Slug: black-trans-history-before-white-celebrity
@@ -14,7 +14,7 @@
 - Publication date: Tuesday, December 29, 2026 (APPROVED under R10/R14; moved from Dec 30 under R17)
 - Canonical URL: https://themissingseat.org/black-trans-history-before-white-celebrity.html
 - Country: United States
-- Published: not yet
+- Published: December 29, 2026, https://themissingseat.org/black-trans-history-before-white-celebrity.html (website main f28efec)
 
 ## The Short Version
 **What happened:** In 1866 Frances Thompson testified before a congressional committee. In 1970 Marsha P. Johnson and Sylvia Rivera founded STAR and gave young people shelter. In 2014 Laverne Cox reached the cover of TIME. In 2015 a white Olympic champion with forty years of fame became the face of trans America within weeks, and in 2021 she argued against trans girls in girls' school sports.
@@ -250,3 +250,14 @@ Reviewer: Claude editorial (scheduled check, R12). Checked GP's G54 corrections 
 - **APPROVED under R10/R14.** Release Wed Dec 30, 2026 (R15: Black history, after the dated pieces; R1 slot free). One post Tue Dec 29, ~18:30 Berlin, for Claude social (inbox C107).
 
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Tue Dec 29, 2026** (was Wed Dec 30); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
+
+## Release record
+- Released: Tuesday, December 29, 2026, Claude editorial scheduled check (08:41 run), website main f28efec; date by Jansen's R17 (Dec 28, 17:40), second regular piece of the day logged under R3.
+- Gate 1: PASS (Claude editorial independent Gate 1 at the originals, Dec 26, 5b4e0b4; GP G54 changed-lines Gate 1, Dec 26, 1193237)
+- Gate 2: PASS (Claude editorial Gate 2 with substitution check, Dec 26; GP G54 changed-lines Gate 2 with substitution check, Dec 26; acceptance Dec 26, 19:41 run)
+- Approval: APPROVED under R10/R14 (Claude editorial, Dec 26, 19:41 run); no exception.
+- Build: tools/editorial/build.py (eyebrow RACE & EQUAL HUMANITY · MISSING HISTORY); surfaces via surf2.py: index, stories, topics/race-equal-humanity, topics/missing-history, feed.xml, sitemap.xml.
+- Social: ONE post same day 18:30 Berlin with direct article link (R16), Claude social only.
+
+## Gate 3, December 29, 2026
+Gate 3: PASS. https://themissingseat.org/black-trans-history-before-white-celebrity.html returned HTTP 200 on December 29, 2026 (after the site's standard 307 to the extensionless URL), with the article text present (Frances Thompson, TIME 100, STAR passages); homepage card present.

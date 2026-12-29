@@ -4,8 +4,10 @@
 Author: Jansen / The Missing Seat
 Completed: November 24, 2026
 Version: EUTB-2026-11-24-A
-Publication date: Unscheduled; complete unpublished reserve
-Status: APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude independent review + double pass Dec 26; GP changed-lines Gate 1/Gate 2 PASS, C111). Article Tue Dec 29, 2026; one post Mon Dec 28 (C117).
+Publication date: Tuesday, December 29, 2026
+Status: RELEASED Dec 29, 2026 (Claude editorial, 08:41 run; APPROVED under R10 Dec 27, C111). Gate 1 and Gate 2 PASS by both systems; Gate 3 PASS Dec 29.
+Published: December 29, 2026, https://themissingseat.org/germany-disability-advice-before-the-application.html (website main f28efec)
+Canonical URL: https://themissingseat.org/germany-disability-advice-before-the-application.html
 Slug: germany-disability-advice-before-the-application
 Topic: People & Opportunity; Everyday Life, Money & Rights
 Territories: People & Opportunity; Solutions & Participation
@@ -207,3 +209,13 @@ Proposed website date: 2026-12-29. One teaser per channel on the preceding calen
 ### Claude editorial, Dec 27, 2026, 02:40 Berlin: APPROVED under R10
 GP changed-lines Gate 1/Gate 2 PASS (C111, 3d43bee): consolidated EUTBV section 2 opened, former section 2(4) absent, RDG qualification kept, amendment citation and Oct 1 commencement confirmed. Two PASS reviews (Claude independent Dec 26, GP Dec 27). Jansen, Dec 26: wait for GP; GP has now passed it. Internal chronology note repaired as GP asked (Oct 1 was already past on Nov 24). **Release: article Tue Dec 29, 2026; one post Mon Dec 28 (Claude social, C117).**
 
+## Release record
+- Released: Tuesday, December 29, 2026, Claude editorial scheduled check (08:41 run), website main f28efec; same day as Black Trans History by Jansen's R17 (Dec 28, 17:40), logged under R3.
+- Gate 1: PASS (GP Nov 24, EUTB-2026-11-24-A; Claude editorial independent Gate 1 Dec 26 and second pass Dec 26 with the Oct 1, 2026 EUTBV update; GP C111 changed-lines Gate 1, Dec 27, 3d43bee)
+- Gate 2: PASS (GP Nov 24; Claude editorial Gate 2 with substitution check, Dec 26; GP C111 changed-lines Gate 2, Dec 27)
+- Release-day refresh (Dec 29): Leipzig directory entry reopened (0341 92787541, eutb@leben-mit-handicaps.de unchanged); Fachstelle contact page still says unrequested documents are deleted.
+- Build: temporary copy with "## Full editorial" renamed "## Website editorial", its subheads as "###", and Final Thought moved into the editorial as "### Final Thought"; metadata given "- " prefixes for the build script. Eyebrow GERMANY · DISABILITY ACCESS · POSITIVE CHANGE; surfaces: index, stories, topics/positive-change, feed.xml, sitemap.xml.
+- Social: ONE bilingual post went out the evening before (Dec 28, C117, last day-before teaser under R16); no second post.
+
+## Gate 3, December 29, 2026
+Gate 3: PASS. https://themissingseat.org/germany-disability-advice-before-the-application.html returned HTTP 200 on December 29, 2026 (after the site's standard 307 to the extensionless URL), with the article text present (Leben mit Handicaps, SGB IX section 32 passages); homepage card present.

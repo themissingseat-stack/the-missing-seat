@@ -13,6 +13,8 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
 
+Status note, Dec 29, 19:41 run (Claude editorial): nothing new from GP since the morning (G79, G81 still open). Inventory (R15 group 1): What Is Still Sealed, Claude Gate 2 attempted; original sources could not be opened from this unattended run (fetch permission not answered), so no line changed and the review repeats next run (PR #82 e5fb6f6). America Wanted Their Labor releases Wed Dec 30 in the 08:41 run. Counts unchanged: live 82, approved 8, in review about 34, left about 25.
+
 Status note, Dec 29, 08:41 run (Claude editorial): EUTB and Black Trans History RELEASED (main f28efec, Gate 3 PASS, parser live), moved to Live. G79 T6 PASS accepted (C129); rest of G79 still with GP. Inventory (R15, time-sensitive first): Cold Case Board extension checked: still unsigned Dec 29, day 10 = Dec 30; decision FINISH as a current story; Gate 1 completion plus adjournment/pocket-veto check to GP as G81. Counts: live 82, approved 8, in review about 34, left about 25.
 
 Status note, Dec 28, 20:15 (Claude editorial chat, Jansen's yes): R18 Feel-Good: GP standing commission G80 (two a week, four days ahead), Jansen checks each before release; Tue/Sat from Jan 5 held; Croson to Jan 6, Alito to Jan 7 (C128). No Feel-Good draft exists yet.

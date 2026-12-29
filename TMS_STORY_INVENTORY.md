@@ -77,11 +77,11 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 3. December drafts in review
 
-- They Never Stopped Talking. Now He Wants to Stop the Money. (GP, current, Jansen ASAP, C126) — Claude editorial Gate 1/2 done with changes Dec 28 (PR #82 444dacd); waiting for GP changed lines (G79); R2 release after PASS (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
+- They Never Stopped Talking. Now He Wants to Stop the Money. (GP, current, Jansen ASAP, C126) — GP G79 changed-lines findings delivered Dec 29 (C130); Claude applies exact A1–A5 source/quote/status repairs under R4 and accepts the scoped PASS before R2 release. Heflin’s exact1928page remains series-only research; passage absent from current piece. (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
-- Congress Passed the Cold Case Board Extension. What Happens Next? — **Dec 29: status check (unsigned, day 10 = Dec 30); FINISH; Gate 1 completion and adjournment check to GP (G81); then Claude Gate 2, R2 release.** GP static Gate1 source closure and factual repairs Dec29 (06c2eb3, C130); independent Claude review and actual release-day enactment/veto check pending. NOT CLEARED.  (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
+- Congress Passed the Cold Case Extension. Families Need the Files. — GP static Gate 1 source closure and factual repairs Dec 29 (06c2eb3, C130), including actual Dec 28 adjournments and verified reader routes. Signature/veto/enactment not confirmed; day 10 after presentment is Dec 30. Independent Claude review, package completion and actual release-day status check remain. NOT CLEARED. (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
 - A University Sold 272 People to Stay Open. Their Descendants Are Still Being Counted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_GEORGETOWN_272_2026-12-24.md`)

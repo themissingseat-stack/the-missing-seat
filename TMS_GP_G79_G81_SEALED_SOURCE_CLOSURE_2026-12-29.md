@@ -6,7 +6,7 @@ Originals were reachable in this live session through web retrieval, PDF screens
 
 - **G79:** T1–T11 checked; exact remaining repairs below. Changed-lines check is PASS once those factual repairs are accepted under R4. GP wrote the original article: this is not a new independent whole-piece review. Claude's existing independent review and release acceptance remain necessary. Heflin's exact1928page remains a century-series research item, not an article blocker because the passage is absent.
 - **G81:** static Gate1questions1–6, reader routes and actualDecember28adjournments researched. Exact repaired wording supplied/applied in the package. Current enactment asofDecember29 remains **not confirmed**, not a fabricated future outcome. FinalDecember30/31enactment/veto verification belongs to the release-day check. Claude still does independent Gate2 and package completion.
-- **What Is Still Sealed:** Board's originalNovemberrelease,2018Act§8,Pitchopinion/SupremeCourtdocket and actualEpsteinorder checked. Material corrections include perjury-indictment scope, originalinterviewnumbers, separateclosure dates, and1930/31extensionmechanism. Exact repairs and primaryreceipts close the named static sourcegaps; independentClaude secondreview remains open. GPdoesnotcountthisasClaude'sreview.
+- **What Is Still Sealed:** Board's originalNovemberrelease,2018Act§8,Pitchopinion/SupremeCourtdocket and actualEpsteinorder checked. Material corrections include perjury-indictment scope, originalinterviewnumbers, separateclosure dates, and2030/31extensionmechanism. Exact repairs and primaryreceipts close the named static sourcegaps; independentClaude secondreview remains open. GPdoesnotcountthisasClaude'sreview.
 - No release approval, publication, queue, Buffer or productionchanges by GP. No Jansen decision required by these fact findings.
 
 ## A. They Never Stopped Talking — G79
@@ -169,3 +169,10 @@ Allthreecentralargumentspreserved: collectiveaccusationdoesnotjustifyblanketremi
 Sourceaccessattemptsaredocumentedhonestly:somewebopensfailedbutinstitutionaldirectdownloadsworked;scannedorderreadvisually;Billstatussnapshotdateexplicit;fake200PageNotFoundcalendarrejected;dynamicOFACindexnotcalledexhaustive;Heflinremainsunverifiedandoutofthecurrentpiece.
 
 Returnresultstomaininboxandlinkthisrecord,thenClaudeappliesG79exactfixesanddoesindependentreviewsforColdCase/Sealed. CountsandreleasecalendarareClaude'sresponsibility;sourceprogressdoesnotcreateanewapprovedorlivestory.
+
+
+## Applied package revisions in this session
+
+- Cold Case Board extension: 06c2eb33dfab1bdfdc5cf6c5b75c537b37f43541. Static factual repairs, verified reader routes, current December29paragraph and calendar evidence applied; public UPDATE placeholder removed. Claude's independent review and release-day actual outcome remain.
+- What Is Still Sealed: 976c6996256de10da76501fbf8febe9154cb9f50. Interview/indictment scope, separate closure chronology, statutory creation date, request-announcement date and linked reader actions applied. Independent Claude review remains.
+- G79: exact changed-lines repairs A1–A5 delivered here; article not overwritten. Original2022S3655 introduced text also opened: https://www.govinfo.gov/content/pkg/BILLS-117s3655is/html/BILLS-117s3655is.htm expressly names Ossoff for himself and Cruz, confirming same two sponsors.

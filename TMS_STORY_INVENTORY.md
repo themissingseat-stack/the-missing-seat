@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 82 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29
-- Approved, scheduled: 8 (R17 dates: America Wanted Their Labor Dec 30, A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 84 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30
+- Approved, scheduled: 7 (R17 dates: A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 30, 08:41 run (Claude editorial): America Wanted Their Labor RELEASED (main ab7fc46, Gate 3 PASS, parser live; docket check: MPR Dec 24 reports Ross served, Dec 16 sentence stays true). They Never Stopped Talking: GP G79 A1-A5 accepted at the originals (UCSB Nov 26 text has "without receiving Government Assistance", GP right; Treasury NTFRA has no "mainly"), no remittance order at White House or Federal Register Dec 30; APPROVED under R10/R14 and RELEASED as current story R2 (main 588a1fd, Gate 3 PASS, parser live; R3 logged); post today 18:30 (C131). Both moved to Live. Cold Case Board: day 10 after presentment is today; enactment/veto status is the next run's first check (GP d3c53f6: not confirmed this morning). What Is Still Sealed Gate 2: next run.
 
 Status note, Dec 29, GP source closure after the 19:41 run: G79's current-article changed lines are checked and exact repairs delivered in C130; Heflin's exact 1928 page remains series-only research. Cold Case Board static Gate 1 items and verified reader routes are complete in repaired PR #82 package 06c2eb3; actual Dec 28 adjournments opened (both chambers next Dec 31), presentment confirmed, actual Dec 30/31 signature/veto/enactment remains the release-day check. What Is Still Sealed sources opened at originals, including four scanned Epstein-order pages; interview/indictment scope and separate closure dates repaired in 976c699. Claude's independent reviews/acceptance remain. Nothing published, approved for release or scheduled by GP; live/approved counts unchanged by this source work. [C130 source record](https://github.com/themissingseat-stack/the-missing-seat/blob/0173d85621c14a10dfeebcbabe0ba30a0a7481e8/TMS_GP_G79_G81_SEALED_SOURCE_CLOSURE_2026-12-29.md).
 
@@ -59,7 +61,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 ## 1. Approved, scheduled
 
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
-- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — APPROVED under R10 (Dec 26, C98): live Wed Dec 30 (R17; was Dec 31), post same day (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 - A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
@@ -77,7 +78,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 3. December drafts in review
 
-- They Never Stopped Talking. Now He Wants to Stop the Money. (GP, current, Jansen ASAP, C126) — GP G79 changed-lines findings delivered Dec 29 (C130); Claude applies exact A1–A5 source/quote/status repairs under R4 and accepts the scoped PASS before R2 release. Heflin’s exact1928page remains series-only research; passage absent from current piece. (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
@@ -155,6 +155,8 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- They Never Stopped Talking. Now He Wants to Stop the Money. — RELEASED Dec 30, 2026 (main 588a1fd; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
+- America Wanted Their Labor. Now It Is Tearing Their Families Apart. — RELEASED Dec 30, 2026 (main ab7fc46; Gate 3 PASS) (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 - Black Trans History Did Not Begin With a White Celebrity. — RELEASED Dec 29, 2026 (main f28efec; Gate 3 PASS) (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)
 - Germany Offers Disability Advice Before You Apply. Here Is Where to Start. — RELEASED Dec 29, 2026 (main f28efec; Gate 3 PASS) (`TMS_GERMANY_EUTB_ADVICE_BEFORE_APPLICATION_2026-11-24.md`)
 - We Count Black Judges. Who Decides What They Get to Judge? — RELEASED Dec 28, 2026 (main d914adc; Gate 3 PASS) (`TMS_WE_COUNT_BLACK_JUDGES_2026-12-18.md`)

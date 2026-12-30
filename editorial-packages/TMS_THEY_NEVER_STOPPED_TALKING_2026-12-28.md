@@ -202,3 +202,15 @@ GP's G79 changed-lines review (C130, TMS_GP_G79_G81_SEALED_SOURCE_CLOSURE_2026-1
 - Review status: Gate 1 PASS (Claude independent, Dec 28, with T1-T11; GP changed-lines check Dec 29, C130, with A1-A5 accepted today). Gate 2 PASS (Claude independent with substitution check, Dec 28; GP changed-lines check with substitution check, C130). No open disagreement: the two points where GP corrected Claude (T2, T5 wording) are settled at the originals in GP's favour.
 - R10/R14 exceptions: (a) none; (b) brand check repeated: every statement about the president is his own published words with receipts, fraud prosecutions kept in view, no attack on a group; (c) the series is Jansen's own (G78) and he asked for this piece ASAP (C126). **APPROVED under R10/R14.**
 - Release: current story (R2), Wed Dec 30, 2026, alongside AWTL; logged under Exceptions (R3). ONE post same day 18:30 Berlin (R16), Claude social (C131).
+
+## Release record
+- Released: Wednesday, December 30, 2026, Claude editorial scheduled check (08:41 run), website main 588a1fd; current story (R2), second piece of the day after AWTL, logged under R3.
+- Gate 1: PASS (Claude editorial independent Gate 1 at the originals, Dec 28, 444dacd, T1-T11; GP G79 changed-lines Gate 1, Dec 29, C130, 0173d85; A1-A5 accepted at the originals Dec 30)
+- Gate 2: PASS (Claude editorial Gate 2 with substitution check, Dec 28; GP G79 changed-lines Gate 2 with substitution check, C130; Claude substitution check on A1-A5, Dec 30)
+- Approval: APPROVED under R10/R14 (Claude editorial, Dec 30, 08:41 run); no exception.
+- Build: tools/editorial/build.py (temporary copy: "### Pull Up A Chair" raised to "## Pull Up A Chair", removed receipt 12 skipped; eyebrow RACE & EQUAL HUMANITY · DEMOCRACY & GOVERNMENT); surfaces via surf2.py: index, stories, topics/race-equal-humanity, topics/democracy-government, feed.xml, sitemap.xml.
+- Social: ONE post same day 18:30 Berlin with direct article link (R16), Claude social only (C131).
+- Living Story: recheck White House, Federal Register and OFAC for a signed remittance order at each run; update the Short Version and the "promise of an order" lines once one exists.
+
+## Gate 3, December 30, 2026
+Gate 3: PASS. https://themissingseat.org/they-never-stopped-talking-somali-remittances.html returned HTTP 200 on December 30, 2026 (after the site's standard redirect to the extensionless URL), with the article text present (Feeding Our Future, "without receiving Government Assistance", Reagan/Nixon passages); homepage card present.

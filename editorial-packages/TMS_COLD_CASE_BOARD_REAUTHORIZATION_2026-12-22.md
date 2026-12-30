@@ -27,7 +27,7 @@ In a study of four online news outlets, researchers found that missing Black peo
 
 On July 25, 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. [1] President Truman ordered the FBI to help. A grand jury heard testimony. No one was charged with the killings. [17] The Justice Department documented its case-closing memorandum on January 27, 2017. State investigators closed their inquiry in January 2018, according to contemporary reporting. [17][18]
 
-In November 2026, 80 years later, the Board added another partial release to the public record. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. Across all ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. [14]
+In November 2026, 80 years later, the Board added another partial release to the public record. The Civil Rights Cold Case Records Review Board announced its largest batch of disclosure decisions: 23,780 pages across ten cases, including 9,907 pages concerning Moore's Ford. In eight of the ten cases, 3,748 pages were withheld in full because they contain federal grand jury information. The Board has asked the Attorney General to petition the courts to unseal grand jury materials in seven of the cases, Moore's Ford among them. [14]
 
 That release came with a deadline. The Board was scheduled to shut down in January 2027. [3] The Board's own November announcement said so. [14] The Board says hundreds of unresolved civil rights cases are still waiting for review. [14]
 
@@ -132,3 +132,33 @@ Not a Gate 2: GP's Gate 1 is not complete yet (Dec 25 entry covers B1-B3 only; r
 Release-day instruction: an as-of-December29 draft cannot establish a futureDecember30/31outcome. Claude refreshes actual signature/return/enactment status and adjusts the reader action. Former public UPDATE placeholder removed. Provisional Gate2 substitution check: none of six banned moves in these factual repairs. Founder argument and institutional responsibility retained.
 
 GP final attribution alignment, Dec29: the sunset notice is attributed to the Board's originalNovember19announcement, not an unverified JusticeDepartmentnotice quoted via secondaryreporting. No argument change.
+
+### Claude editorial, December 30, 2026, 19:41 run: independent Claude Gate 2 (second review)
+
+Reviewer: Claude editorial (R12). Writer: Claude drafting chat; Gate 1 and provisional Gate 2: GP (C130, other system). Checked at the originals this run: enrolled S. 1510 (govinfo, sections 2(d) and 3: "7 years" to "11 years"), the Board's November 19 announcement (coldcaserecords.gov), GPO bill-status XML (retrieved Dec 30, embedded update Dec 19, latest action Dec 18 "Presented to President", no law recorded) and the White House briefings and presidential-actions indexes (Dec 30, about 13:40 ET: newest bill notices are H.R. 8481/9237 signed Dec 28 and H.R. 185 vetoed Dec 16; nothing on S. 1510).
+
+Changes made (each labeled):
+- E1, factual error (fixed): "Across all ten cases, 3,748 pages were withheld" becomes "In eight of the ten cases, 3,748 pages were withheld". The Board's original: "3,748 pages—in eight of the ten cases—are being withheld in full because they contain federal grand jury information."
+- E2, voice or framing (added, sourced): one sentence after it: the Board has asked the Attorney General to petition the courts to unseal grand jury materials in seven cases, Moore's Ford among them [14]. Board original: "The Board has written U.S. Attorney General Todd Blanche, requesting that he petition the relevant court to unseal grand jury materials in seven of those cases, including Moore's Ford Bridge." This turns "Families need the files" from a slogan into the named next step and names who holds it (no barrier-instead-of-answer).
+
+Checked, no change: victims' names, July 25, 1946, 23,780 pages, ten cases, 9,907 pages, Jan 8, 2027 sunset (all match the Board original); "bars one federal privacy exemption" (section 2(d), 552(b)(6), records on or before Jan 1, 1990); extension mechanics (section 3, 11-year tenure; GP's Jan 8, 2030 plus optional year from P.L. 117-222 accepted); presentment Dec 18 and day 10 = Dec 30 (recounted). Closer "Eighty years is long enough to wait for a file" and the Test: kept (editorial question in the drafting record answered: yes).
+
+Substitution check (Claude editorial): none found. The opening ties missing-persons coverage to the silence around old cases as TMS inference, which is allowed (layer 2); the closer states the judgment plainly; no defensive lines; the constitutional paragraph is status, not a barrier in place of the answer, and is replaced on release day by the actual outcome (below).
+
+Status on Dec 30, 19:41 Berlin: tenth day, not yet ended. No signature, veto or law number found. Outcome cannot be known before the day ends, so this review is a PASS on the static text with release-day status wording still open.
+
+Release-day wording (Claude editorial, NEW lines, for GP changed-lines review G82). The release run picks the variant that matches the evidence it finds at the originals and records that evidence:
+
+Variant A, no veto returned by the end of Dec 30 (became law without signature):
+- Status paragraph (replaces the two paragraphs starting "The House passed S. 1510" and "December 30 is the tenth day"): "The House passed S. 1510 by voice vote under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16][22] He had ten days, Sundays excepted, to sign it or send it back with his objections. Those ten days ended on December 30. He did neither, and Congress was only on a short break, so a veto could still have been returned. [20][21] Under Article I, the bill became law without his signature. The Board can now keep working to January 8, 2030, with an option for one more year. [15][19]"
+- Short Version, What happened: "Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act, and it became law without the president's signature when his ten days ran out on December 30. The Board that releases federal records on civil rights cases can now keep working to 2030."
+- Short Version, What you can do: "Ask the Attorney General to go to court for the sealed grand jury records, and read the records the Board has already released."
+- Pull Up A Chair item 1: "Write to the Justice Department (https://www.justice.gov/contact-us) and ask the Attorney General to petition the courts, as the Board requested in November, to unseal the grand jury materials in Moore's Ford and the six other cases."
+- Item 2: drop "to advance the extension and"; keep "what they will do to ensure the records reach families" plus the voting note.
+Variant B, signed: as Variant A with "President Trump signed it on [date]" in place of the ten-day sentences, citing the signing notice; Short Version "and President Trump signed it on [date]".
+Variant C, vetoed (or any return with objections): do not release. The piece goes back for a rewrite around the veto and the Jan 8 sunset.
+
+Conditions before release: GP PASS on these new lines (G82); actual status checked at the originals on release day (bill-status XML or Congress.gov, White House index, Senate record for any returned message); "Canonical URL" and "Country: United States" added to metadata at build; R16 post the same day 18:30 using "## Teaser: English" with the date line replaced. Spacing: "What Is Still Sealed" (Moore's Ford grand jury) is the same case; it runs at least a week later and links to this piece.
+
+Gate 2 (Claude editorial, independent second review): PASS on the static text with E1 and E2. Release-day status lines pending G82.
+

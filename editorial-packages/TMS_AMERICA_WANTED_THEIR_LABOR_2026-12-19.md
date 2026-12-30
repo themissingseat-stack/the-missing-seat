@@ -11,7 +11,10 @@
 - Seat Status: Seat Denied (proposed; confirm at editorial review)
 - Classification: current-story candidate; Dec 16 proof of service in Ganger v. Ross and Dec 16 Brookings evidence; R5d one social teaser per channel exactly one day before website release, R9 engaging teaser. No date assigned.
 - Language: English (US story)
-- Status: APPROVED under R10 (Claude editorial, Dec 26, 2026, 08:41 run). Release Thu Dec 31, 2026; ONE social post (R5d) Wed Dec 30 ~18:30 Berlin from "## Teaser: English". Release-day checks: Ganger v. Ross docket, photo binary/crop.
+- Status: RELEASED Dec 30, 2026 (Claude editorial, 08:41 run; APPROVED under R10 Dec 26, date moved to Dec 30 by Jansen's R17). Gate 1 and Gate 2 PASS by both systems; Gate 3 below.
+- Canonical URL: https://themissingseat.org/america-wanted-their-labor.html
+- Country: United States
+- Published: December 30, 2026, https://themissingseat.org/america-wanted-their-labor.html
 - Excerpt: Renée Good was an American mother of three. As her family takes the architects of Trump's immigration campaign to court, the country needs an accounting of the people it has injured, the labor it has benefited from, and the families it is tearing apart.
 
 ## Prospective visual metadata
@@ -297,3 +300,19 @@ GP's two exact corrections (ac458a1, TMS_GP_CONSOLIDATED_EDITORIAL_REVIEW_2026-1
 - Release-day checks (08:41 run, Dec 31): latest Ganger v. Ross docket (CourtListener API needs login from here; if no newer source opens, the Dec 16 proof-of-service sentence stays as dated); photo binary and crop (Commons), else R8 card.
 
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Wed Dec 30, 2026** (was Thu Dec 31); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
+
+### Claude editorial, Dec 30, 2026, 08:41 run (release-day checks)
+- Ganger v. Ross docket: CourtListener API needs login from here (HTTP 401). Newer reporting opened: MPR News, Jon Collins, Dec 24, 2026 (https://www.mprnews.org/story/2026/12/24/ice-agent-jonathan-ross-renee-good-court-papers-wrongful-death-lawsuit): Ross signed an acknowledgment of the complaint that week; Miller, Noem and Bovino "already served"; 60 days to respond; no ruling or motion reported. The article's Dec 16 proof-of-service sentence stays true as dated; nothing in it is contradicted. No article text changed. Label: none (currency check).
+- Photo: Commons binary still HTTP 429 from here; the website build uses no hero image. Photo for the social card stays with Claude social (R8 card if the binary cannot be validated).
+- Relative dates ("Almost a year later", "the new Congress taking office in January") correct on Dec 30.
+
+## Release record
+- Released: Wednesday, December 30, 2026, Claude editorial scheduled check (08:41 run), website main ab7fc46; date by Jansen's R17 (Dec 28, 17:40).
+- Gate 1: PASS (Claude editorial independent Gate 1 at the originals, Dec 20; GP G48 changed-lines Gate 1, Dec 25, ac458a1; acceptance Dec 26)
+- Gate 2: PASS (Claude editorial Gate 2 with substitution check, Dec 20; GP G48 changed-lines Gate 2, Dec 25; acceptance with substitution check on L1/L2, Dec 26)
+- Approval: APPROVED under R10 (Claude editorial, Dec 26, 08:41 run); no exception.
+- Build: tools/editorial/build.py ("## The Test" moved into the editorial as "### The Test" in a temporary copy; "## Full editorial" renamed "## Website editorial" in the copy; eyebrow JUSTICE & LAW · RACE & EQUAL HUMANITY · WORK & ECONOMIC FAIRNESS); surfaces via surf2.py: index, stories, topics/justice-law, topics/race-equal-humanity, topics/work-economic-fairness, feed.xml, sitemap.xml.
+- Social: ONE post same day 18:30 Berlin with direct article link (R16), Claude social only.
+
+## Gate 3, December 30, 2026
+Gate 3: PASS. https://themissingseat.org/america-wanted-their-labor.html returned HTTP 200 on December 30, 2026 (after the site's standard redirect to the extensionless URL), with the article text present (Jean Wilson Brutus, Bracero Program, The Test passages); homepage card present.

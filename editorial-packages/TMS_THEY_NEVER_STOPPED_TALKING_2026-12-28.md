@@ -5,18 +5,18 @@
 - Series: They Told Us / They Never Stopped Talking (1926–2026 official-record series)
 - Prepared by: GP, December 28, 2026
 - Version: GP-2026-12-28-A
-- Status: CLAUDE EDITORIAL GATE 1/GATE 2 DONE WITH CHANGES (Dec 28, 2026, 19:41 run; changes T1 to T11 in Review records). Waiting for GP changed-lines check (inbox G79). Not approved, not scheduled. Current news (R2).
-- Published: no
+- Status: RELEASED Dec 30, 2026 (Claude editorial, 08:41 run; current story R2, logged R3; APPROVED under R10/R14 Dec 30). Gate 1 and Gate 2 PASS by both systems; Gate 3 below.
+- Published: December 30, 2026, https://themissingseat.org/they-never-stopped-talking-somali-remittances.html
 - Slug: they-never-stopped-talking-somali-remittances
-- Canonical URL (prospective, not live): https://themissingseat.org/they-never-stopped-talking-somali-remittances.html
-- Country: United States / Somalia
+- Canonical URL: https://themissingseat.org/they-never-stopped-talking-somali-remittances.html
+- Country: United States
 - Seat Status: Seat Denied
 - Seat affected: Somali Americans, other US residents and the households that depend on lawful family transfers to Somalia
 - Excerpt: On December 27 the president called hundreds of thousands of Somali people scammers and announced a ban on money transfers to Somalia. Fraud cases have defendants. They do not make an entire community guilty.
 - social_visual_policy: v1
 
 ## The Short Version
-**What happened:** On December 27 President Donald Trump posted a broad accusation against Somali people and announced that his administration would institute a ban on transfers from the US to Somalia. He said an executive order would follow. As of December 28, no signed order had been published. The ban is announced, not in force.
+**What happened:** On December 27 President Donald Trump posted a broad accusation against Somali people and announced that his administration would institute a ban on transfers from the US to Somalia. He said an executive order would follow. No implementing order was located in the official-source checks on December 30.
 
 **Who it affects:** People in the United States sending money to relatives, and Somali households receiving support. The proposed restriction's coverage, exemptions and actual effects are not known until the legal instrument is available.
 
@@ -36,7 +36,7 @@ There is a real fraud case in Minnesota. On December 11 the US Department of Jus
 
 That case has names, evidence, guilty pleas and sentences. The children whose meal money was stolen deserve to see it recovered and the people who took it punished. What it does not have is hundreds of thousands of Somali defendants. The post offered no evidence for that, and none for the claim that ordinary family transfers fund terrorism. [1,2]
 
-The Treasury's own 2026 terrorist financing assessment points somewhere else. It says al-Shabaab raises "over $100 million per year" mainly through extortion of citizens and businesses inside Somalia, and that US-based supporters have most often used registered money services or cash. Treasury answered that with sanctions on a named network of 16 entities and individuals in 2024. [3] The government already knows how to go after the people who finance terror. A ban on every family's transfer is not that tool. The administration owes the public an answer to one question: why punish the families instead of the financiers?
+The Treasury’s own 2026 terrorist financing assessment identifies over $100 million a year raised by al-Shabaab through extortion and contributions from affiliated businesspeople in Somalia. It also says US-based supporters have most often sent funds to AQ affiliates through registered money services or cash. [3] Treasury answered that with sanctions on a named network of 16 entities and individuals in 2024. [3] The government already knows how to go after the people who finance terror. A ban on every family's transfer is not that tool. The administration owes the public an answer to one question: why punish the families instead of the financiers?
 
 ### This did not begin on December 27
 
@@ -44,7 +44,7 @@ At a cabinet meeting on December 2, 2025, Trump said he did not want Somali immi
 
 The numbers say otherwise. Minnesota Compass, using pooled 2020 to 2024 American Community Survey estimates, puts employment among Somali Minnesotans of working age (18 to 64) at 69.6 percent, plus or minus 3.3 points. [6] Seven in ten at work, in the state the president keeps naming. Not two in a hundred.
 
-On Thanksgiving Day, November 26, 2026, he thanked "the 2% of our Somalian population that have a job, and are actually willing to work," and wrote that "the others should be thrown out, immediately." [7] A month later came the transfer ban. Four dates, one direction: from insult to removal to the money families live on.
+On Thanksgiving Day, November 26, 2026, he thanked “the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance,” and wrote that “The others should be thrown out, immediately.” [7] A month later came the proposed transfer ban. Four dates, one direction: from insult to removal to the money families live on.
 
 The people in the path of this ban include workers whose relatives have done nothing wrong. A World Bank analysis of a 2025 household survey run with the Somali National Bureau of Statistics found that households without jobs turn to remittances, aid and past earnings to get by. The World Bank's May 2026 update reports that falling aid, drought and rising food prices stalled poverty reduction in 2025. [8,9] Cutting off transfers from the United States lands on those households first.
 
@@ -81,10 +81,10 @@ If you send money, keep your receipts and provider notices, and check current Tr
 1. [December 27 original statement, archived copy](https://www.trumpstruth.org/statuses/44088), status ID 117859348987577600; [original account URL](https://truthsocial.com/@realDonaldTrump/117859348987577600). Archive records date and captured text; direct social page not independently opened. [Reuters, Dec 27](https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/) (blocked from Claude's run). Opened by Claude Dec 28: archived post text (date 2026-12-27 12:02 pm EST); [Axios, Dec 27](https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism) and [Washington Examiner, Dec 27](https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/): order announced, not signed.
 2. [US DOJ, December 11 2026 release](https://www.justice.gov/usao-mn/pr/four-defendants-sentenced-total-143-months-prison-and-102-million-restitution-roles), four defendants, case 24-cr-15, restitution orders (not actual collections).
 3. [Treasury, 2026 National Terrorist Financing Risk Assessment](https://home.treasury.gov/system/files/246/2026-NTFRA.pdf), March 2026: p. 6 (al-Shabaab "over $100 million per year through extortion of citizens, businesses, and individual contributions from affiliated businesspeople in Somalia"), p. 7 (2024 sanctions on 16 entities and individuals; "U.S.-based supporters have most often been observed sending funds to AQ affiliates, such as al-Shabaab, using registered MSBs or cash").
-4. [Official federal transcript, DCPD-202501155, Dec 2 2025](https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm), closing exchange, text around Ilhan Omar and Minnesota. Claude Dec 28: header date confirmed; the closing part of the page could not be read verbatim from this run. Contemporaneous AP coverage ("Trump ventures deeper into anti-immigrant language by calling people from Somalia 'garbage'", Dec 5, 2025) and [PBS/AP, Dec 2, 2025](https://www.pbs.org/newshour/politics/watch-trump-says-he-doesnt-want-somali-migrants-in-the-u-s-calls-people-garbage) support the paraphrase. GP to confirm the verbatim lines (G79).
+4. [Official federal transcript, DCPD-202501155, Dec 2 2025](https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm), closing exchange, text around Ilhan Omar and Minnesota. Closing exchange read verbatim by GP (C129/C130): "I don’t want them in our country"; "if we keep taking in garbage into our country"; "Ilhan Omar is garbage. She’s garbage. Her friends are garbage." Contemporaneous AP coverage ("Trump ventures deeper into anti-immigrant language by calling people from Somalia 'garbage'", Dec 5, 2025) and [PBS/AP, Dec 2, 2025](https://www.pbs.org/newshour/politics/watch-trump-says-he-doesnt-want-somali-migrants-in-the-u-s-calls-people-garbage) support the paraphrase.
 5. [Official federal transcript, DCPD-202600751, Oct 24 2026](https://www.govinfo.gov/content/pkg/DCPD-202600751/html/DCPD-202600751.htm), Somalia passage before comments about Norway, Sweden and Denmark. [Reuters video and transcript](https://www.reutersconnect.com/item/trump-downplays-fuel-price-concerns-says-were-making-a-frickin-fortune/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjk3NDI1MTAyMDI2UlAx).
 6. [Minnesota Compass, Somali population](https://www.mncompass.org/topics/demographics/cultural-communities/somali), Working adults (2020–2024), civilian age 18–64; employment estimate 69.6% ±3.3 pp, not benefit-free employment.
-7. [American Presidency Project, Nov 26 2026 Truth Social posts](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-26-2026), 7:45 AM PT post (UCSB lists status 117683312242798397; GP to reconcile with [this ID](https://truthsocial.com/@realDonaldTrump/117683512952489451)). Quoted: "the 2% of our Somalian population that have a job, and are actually willing to work"; "The others should be thrown out, immediately".
+7. [American Presidency Project, Nov 26 2026 Truth Social posts](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-26-2026), 7:45 AM PT / 10:45 AM ET post, status ID 117683512952489451 ([original account URL](https://truthsocial.com/@realDonaldTrump/117683512952489451)); 117683312242798397 is the preceding 6:53 AM PT NATO repost, not this statement. UCSB is the archived original text; the Truth Social page itself was not opened directly. Quoted: "the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance"; "The others should be thrown out, immediately".
 8. [World Bank/Somali National Bureau of Statistics household survey discussion](https://blogs.worldbank.org/en/africacan/what-somali-households-are-telling-us-about-jobs-aspirations-and-opportunity), March 12, 2026; two-wave 2025 phone survey of 3,000 households with the Somali National Bureau of Statistics; households without jobs turn to remittances, aid and past employment income.
 9. [World Bank, Somalia Economic Update press release, May 13 2026](https://www.worldbank.org/en/news/press-release/2026/05/13/somalia-growth-continues-but-shocks-and-aid-cuts-intensify-risks-to-jobs-and-livelihoods).
 10. [Nixon Presidential Library, White House tape 013-008](https://www.nixonlibrary.gov/white-house-tapes/013/conversation-013-008), October 26 1971; [edited archival transcript](https://prde.upress.virginia.edu/conversations/4002192) indexed quote; direct web open of full transcript failed.
@@ -97,7 +97,7 @@ Dec 28 search sampled Reuters and AP on the announced transfer restriction, Nove
 ## Teaser: English
 On December 27 President Trump wrote of "hundreds of thousands of Somali SCAMMERS" imported into the country and announced a ban on money transfers from the United States to Somalia.
 
-Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury's own report says al-Shabaab gets its money mainly from extortion inside Somalia. So why stop the families who send money home?
+Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury identifies extortion and contributions from affiliated businesspeople in Somalia as sources of over $100 million a year for al-Shabaab. So why stop the families who send money home?
 
 He promised an executive order. We will be looking for its text, its evidence and its protections for lawful transfers.
 
@@ -108,7 +108,7 @@ Who will be accountable for the harm if lawful family payments are blocked?
 ## Facebook: English (standalone editorial teaser, use only once per story)
 On December 27 President Trump wrote of "hundreds of thousands of Somali SCAMMERS" imported into the country and announced a ban on money transfers from the United States to Somalia.
 
-Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury's own report says al-Shabaab gets its money mainly from extortion inside Somalia. So why stop the families who send money home?
+Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury identifies extortion and contributions from affiliated businesspeople in Somalia as sources of over $100 million a year for al-Shabaab. So why stop the families who send money home?
 
 He promised an executive order. We will be looking for its text, its evidence and its protections for lawful transfers.
 
@@ -119,7 +119,7 @@ Who will be accountable for the harm if lawful family payments are blocked?
 ## Instagram: English
 On December 27 President Trump wrote of "hundreds of thousands of Somali SCAMMERS" imported into the country and announced a ban on money transfers from the United States to Somalia.
 
-Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury's own report says al-Shabaab gets its money mainly from extortion inside Somalia. So why stop the families who send money home?
+Specific people have been convicted of fraud in Minnesota. That evidence is against defendants, not against an entire community. Treasury identifies extortion and contributions from affiliated businesspeople in Somalia as sources of over $100 million a year for al-Shabaab. So why stop the families who send money home?
 
 He promised an executive order. We will be looking for its text, its evidence and its protections for lawful transfers.
 
@@ -130,7 +130,7 @@ Who will be accountable for the harm if lawful family payments are blocked?
 ## Threads: English
 December 27, 2026: President Trump called hundreds of thousands of Somali people "SCAMMERS" and announced a ban on money transfers to Somalia.
 
-Prosecute the people who committed fraud. Treasury says al-Shabaab's money comes mainly from extortion inside Somalia. So why punish families who committed no crime?
+Prosecute the people who committed fraud. Treasury identifies extortion and contributions from affiliated businesspeople in Somalia as sources of over $100 million a year for al-Shabaab. So why punish families who committed no crime?
 
 We will be watching for the order's text, its evidence and its protections for lawful transfers.
 
@@ -190,3 +190,15 @@ Overlap: no live TMS page on Somali remittances; Charlotte police item is distin
 Brand check (R14): every statement about the president is his own published words with receipts; the piece defends a community against a blanket accusation and keeps fraud prosecutions in view. No brand risk found; not an exception.
 
 Result: Gate 1 PASS and Gate 2 PASS on the revised text, subject to GP's changed-lines check (G79: T1 to T11, plus the verbatim Dec 2, 2025 lines and the Nov 26 status ID). Release: current story (R2, R3 log), first run after GP PASS; recheck the White House, Federal Register and OFAC for a signed order on release morning and update the Short Version and the "promise of an order" lines if one exists.
+
+### Claude editorial, Dec 30, 2026, 08:41 run (acceptance of GP G79/C130, approval, release-day checks)
+GP's G79 changed-lines review (C130, TMS_GP_G79_G81_SEALED_SOURCE_CLOSURE_2026-12-29.md, 0173d85) checked at the originals, opened by Claude today:
+- A1 (factual error, Claude's T2 was wrong; GP right): UCSB American Presidency Project, Nov 26, 2026 posts, read in full today: "I want to thank the 2% of our Somalian population that have a job, and are actually willing to work, without receiving Government Assistance. ... The others should be thrown out, immediately". Claude's Dec 28 T2 note said the draft had answered the wrong wording; the qualifier is in the original. A1 applied verbatim. The Minnesota Compass comparison stays scoped to the Oct 24 "98 percent ... don't work" claim and to working-age Minnesotans.
+- A2 (source locator): receipt 7 now gives status ID 117683512952489451, 10:45 AM ET; 117683312242798397 is the preceding NATO repost. Applied.
+- A3 and A4 (factual precision / unsupported claim): Treasury 2026 NTFRA, PDF pp. 8-9 (printed p. 6) read today: al-Shabaab "generating over $100 million per year through extortion of citizens, businesses, and individual contributions from affiliated businesspeople in Somalia". No "mainly"; Claude's Dec 28 wording overstated it. A3 applied in the body, A4 in Teaser, Facebook, Instagram and Threads (Threads now 475 characters).
+- A5 (factual, dated status): Short Version set to GP's bounded wording, with the date refreshed to today's check: White House presidential-actions index and Federal Register (published presidential documents and today's public inspection list) opened Dec 30, 2026: no order on remittances or Somalia. Body line "a direction and a promise of an order" stays true.
+- Receipt 4: GP's verbatim Dec 2, 2025 lines (C129/C130) added; the body paraphrase holds.
+- Substitution check on all changed lines (Claude editorial): none found; no defensive writing added (A3 states Treasury's finding directly and keeps the families-versus-financiers argument).
+- Review status: Gate 1 PASS (Claude independent, Dec 28, with T1-T11; GP changed-lines check Dec 29, C130, with A1-A5 accepted today). Gate 2 PASS (Claude independent with substitution check, Dec 28; GP changed-lines check with substitution check, C130). No open disagreement: the two points where GP corrected Claude (T2, T5 wording) are settled at the originals in GP's favour.
+- R10/R14 exceptions: (a) none; (b) brand check repeated: every statement about the president is his own published words with receipts, fraud prosecutions kept in view, no attack on a group; (c) the series is Jansen's own (G78) and he asked for this piece ASAP (C126). **APPROVED under R10/R14.**
+- Release: current story (R2), Wed Dec 30, 2026, alongside AWTL; logged under Exceptions (R3). ONE post same day 18:30 Berlin (R16), Claude social (C131).

@@ -26,15 +26,15 @@ What those witnesses said is still hidden. The transcripts sit with the National
 
 In 2014 historian Anthony Pitch petitioned a federal court for the transcripts. A district judge ordered disclosure. In March 2020 the full Eleventh Circuit reversed, holding that the federal court had no inherent authority to disclose this material outside Rule 6(e)'s exceptions. [6]
 
-Congress tried a second route. The Civil Rights Cold Case Records Collection Act of 2018, signed on January 8, 2019, created the Review Board to expedite disclosure of covered government records on civil rights cases from 1940 to 1979. [7][13] The Board has done real work. In November 2026 it announced disclosure decisions on 23,780 pages across ten cases, the largest batch in its history. It included 9,907 pages about Moore's Ford. [9]
+Congress tried a second route. The Civil Rights Cold Case Records Collection Act of 2018, signed on January 8, 2019, created the Review Board to expedite disclosure of covered government records on civil rights cases from 1940 to 1979. [7][13] The Board has done real work. In November 2026 it announced disclosure decisions on 23,780 pages across ten cases, the largest batch in its history. It included 9,907 pages about Moore's Ford. [18]
 
-But 3,748 pages, in eight of the ten cases, were withheld in full because they contain federal grand jury information. [9]
+But 3,748 pages, in eight of the ten cases, were withheld in full because they contain federal grand jury information. [18]
 
-The Board says it asked Attorney General Todd Blanche to petition for grand jury materials in seven cases, including Moore's Ford. [9] The law gives the Board a route through the Attorney General, who has 45 days to respond and must explain a decision to keep the grand jury information secret. [13] Whether the department filed a petition is still unconfirmed.
+The Board says it asked Attorney General Todd Blanche to petition for grand jury materials in seven cases, including Moore's Ford. [18] The law gives the Board a route through the Attorney General, who has 45 days to respond and must explain a decision to keep the grand jury information secret. [13] The same law says a Board request counts as the "particularized need" that the grand jury secrecy rule requires. [13] Congress has already answered the question the courts sent back to it. Whether the department filed a petition is still unconfirmed.
 
 In December 2025, a federal judge granted a Department of Justice request for Epstein grand jury materials under a separate law, the Epstein Files Transparency Act, with protections for victims' identities. [14] At Moore's Ford, the statute that matters is the 2018 Cold Case Records Collection Act.
 
-Moore's Ford has the Board's request. The public should be able to see the department's response. The Board's authority ends on January 8, 2027, unless the reauthorization becomes law. [9][12]
+Moore's Ford has the Board's request. The public should be able to see the department's response. The Board's authority ends on January 8, 2027, unless the reauthorization becomes law. [18][12]
 
 The Justice Department documented its case-closing memorandum on January 27, 2017. The Georgia Bureau of Investigation closed its inquiry in January 2018, according to contemporary reporting. [15][16] No one was prosecuted for the killings. The question left is what they told the grand jury, and whether the descendants are allowed to know.
 
@@ -128,3 +128,28 @@ M1–M3 changes applied in the editorial. Align short and social copy, recheck s
 Pitch clarification: March27,2020enbanc8–4judgment; December1946grandjury. Estatecaption meansAnthonyPitch'sdeathdoesnotconflictwitha2020decision. No exactdeathyear claimed. Section8(a) creates Board-toAGrequestand45dayresponsewithreasonsfornondisclosure; not automaticcourtunsealingor45dayjudgmentdeadline. EpsteinorderDecember10,2025expresslyreliedonseparateTransparencyActsupersedingRule6(e),withvictimprivacyprotection. Existing limited comparator stands.
 
 Voice/substitution check: none of six banned substitutions in factual repairs. Family accountability argument preserved. Older notes marked 'SNIPPET' and the failedDecember29unattended fetch are historical; this primary-source closure supersedes them for the named facts. Sealing/current enactment remain publication-day checks.
+
+### Claude editorial, December 30, 2026, 19:41 run: independent Claude Gate 2 (second review)
+
+Reviewer: Claude editorial (R12). Writer: Claude drafting chat; Gate 1 and provisional Gate 2: GP (C130, other system). Opened at the originals this run: the Board's Nov 19, 2026 announcement (coldcaserecords.gov), Pub. L. 115-426 section 8(a) (govinfo PDF), the Eleventh Circuit en banc opinion No. 17-15016 (caption: Marion E. Pitch, Personal Representative of the Estate of Anthony S. Pitch; dated March 27, 2020), Supreme Court docket 20-224 (Pitch estate petition), enrolled S. 1510 and its bill-status file (Dec 30: latest action Dec 18 presentment; no law, signature or veto found; tenth day ends tonight). GP's Dec 29 repairs (December 1946 grand jury, DOJ interview figures, separate 2017/2018 closures, Epstein comparator) checked against GP's record and accepted; not re-opened where GP read scans.
+
+Changes made (each labeled):
+- S1, unsupported claim (citation repair): the Board figures (23,780 / 9,907 / 3,748 in eight cases / seven-case request / Jan 8 sunset) were cited to [9], a WSB-TV summary. Now cited to [18], the Board's own announcement, which says exactly that. No wording change.
+- S2, voice or framing (added, sourced): after the 45-day sentence: "The same law says a Board request counts as the 'particularized need' that the grand jury secrecy rule requires. [13] Congress has already answered the question the courts sent back to it." Original, section 8(a)(2)(B): "A request for disclosure of civil rights cold case records under this Act shall be deemed to constitute a showing of particularized need under rule 6 of the Federal Rules of Criminal Procedure." This replaces the barrier (the Pitch ruling) with the answer Congress wrote and keeps the responsibility on the Justice Department (anti-substitution 4).
+
+Checked, no change: victims, date and place; Pitch en banc reversal (no inherent authority outside Rule 6(e)); 45 days and the duty to give reasons (8(a)(3)); "Whether the department filed a petition is still unconfirmed" stays (no filing found; GP: do not infer from the blog date). Closer and Test kept.
+
+Substitution check (Claude editorial): none found. No defensive lines; the opposing view (secrecy protects the living) gets two short sentences and is answered at once; the judgment ("The Justice Department should tell the families how it answered") stays with the institution.
+
+Release-day wording (NEW lines, for GP changed-lines review G82, same item as the Cold Case variants). The run picks the variant that matches the S. 1510 status at the originals:
+Variant A (became law without signature, ten days ended Dec 30) / B (signed on [date]):
+- Short Version, What you can do: "Ask the Attorney General whether he has asked a court to open the Moore's Ford grand jury records, and read what the Board has already released."
+- Editorial: "The Board's authority ends on January 8, 2027, unless the reauthorization becomes law. [18][12]" becomes "The extension is now law, so the Board can keep working to January 8, 2030, with an option for one more year. [12]"
+- Editorial, the IF SIGNED ending is replaced by: "The extension became law [A: on December 30 without the president's signature / B: when President Trump signed it on [date]]. That gives the Attorney General time to answer and to file. The petition still has to be filed. No family should have to wait for another anniversary." The italic IF SIGNED note is deleted.
+- Pull Up A Chair: item 1 deleted (items renumber 1-3).
+Variant C (vetoed): the current text with the Jan 8, 2027 sunset stays; item 1 becomes "Ask your senators and representative whether they will vote to override the veto." The piece runs before Jan 8 only after GP checks that line.
+
+Spacing: same case as the Cold Case Board piece; runs at least a week after it and links to it ("Congress Passed the Cold Case Extension. Families Need the Files."). Metadata (Canonical URL, Country: United States) added at build. R16 post the same day 18:30 from "## Teaser: English".
+
+Gate 2 (Claude editorial, independent second review): PASS on the static text with S1 and S2. Release-day status lines pending G82.
+

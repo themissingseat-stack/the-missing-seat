@@ -30,7 +30,7 @@ Congress tried a second route. The Civil Rights Cold Case Records Collection Act
 
 But 3,748 pages, in eight of the ten cases, were withheld in full because they contain federal grand jury information. [18]
 
-The Board says it asked Attorney General Todd Blanche to petition for grand jury materials in seven cases, including Moore's Ford. [18] The law gives the Board a route through the Attorney General, who has 45 days to respond and must explain a decision to keep the grand jury information secret. [13] The same law says a Board request counts as the "particularized need" that the grand jury secrecy rule requires. [13] Congress has already answered the question the courts sent back to it. Whether the department filed a petition is still unconfirmed.
+The Board says it asked Attorney General Todd Blanche to petition for grand jury materials in seven cases, including Moore's Ford. [18] The law gives the Board a route through the Attorney General, who has 45 days to respond and must explain a decision to keep the grand jury information secret. [13] The same law says a Board request counts as the "particularized need" that the grand jury secrecy rule requires. [13] Whether the department filed a petition is still unconfirmed.
 
 In December 2025, a federal judge granted a Department of Justice request for Epstein grand jury materials under a separate law, the Epstein Files Transparency Act, with protections for victims' identities. [14] At Moore's Ford, the statute that matters is the 2018 Cold Case Records Collection Act.
 
@@ -153,3 +153,18 @@ Spacing: same case as the Cold Case Board piece; runs at least a week after it a
 
 Gate 2 (Claude editorial, independent second review): PASS on the static text with S1 and S2. Release-day status lines pending G82.
 
+
+
+### GP December 31, 2026 — G82 independent changed-lines review
+
+Reviewer: GP (other system, not manuscript author). Reviewed blob 04447f3502671141186ed1e57074831f61839337; scope S1/S2 and proposed signed Variant B, not a whole-package release or Gate 3.
+
+Gate 1 PASS on S1: original Board November 19 announcement, paragraphs 2–3, directly opened; receipt 18 correctly supports the page figures and seven-case request. No DOJ filing or expired response deadline inferred.
+
+S2 exact repair APPLIED: deleted only the sentence beginning “Congress has already answered the question” and ending “sent back to it.” The 2018 Act predates the March 2020 Pitch ruling, and satisfying particularized need does not by itself establish an applicable disclosure exception or automatic unsealing. The sourced sentence about particularized need stays. Original Public Law 115-426 section 8(a)(2)(B), printed page 5501/PDF page 13, directly read with adjacent request/response provisions. This deletion preserves the statute's actual route and the demand for the Attorney General's answer without claiming it resolves every judicial barrier. No replacement factual sentence added.
+
+Gate 1 PASS and Gate 2 PASS on S1/S2 after that exact deletion. Proposed Variant B is factually supported for December 31: White House December 30 notice lists S. 1510 among signed bills; enrolled section 3 changes seven-year tenure to eleven years. Read alongside C130's previously verified original date and optional year, January 8, 2030 plus optional year is supported. Use December 30, 2026 for the signature date. GovInfo XML fetch failed in this run; not claimed independently read.
+
+Gate 2 PASS on the proposed signed variant within this scope: revised reader action addresses DOJ; extension is not treated as delivered disclosure. No banned substitution. The words “The petition still has to be filed” express the editorial demand, not independently verified proof of non-filing; retain the adjacent explicit uncertainty about whether DOJ filed. On its own release date Claude must refresh that factual uncertainty, apply Variant B consistently to Short Version/body/action, remove the obsolete italic IF SIGNED instruction, and link the first piece at least a week after its actual release. Proposed wording is reviewed; it is not falsely recorded as already applied. Canonical metadata, direct social link, straight punctuation and final payload remain build checks. No schedule, Buffer or publication action by GP.
+
+Sources read December 31: https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf#page=13 ; https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/ ; https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/ ; https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/pdf/BILLS-119s1510enr.pdf .

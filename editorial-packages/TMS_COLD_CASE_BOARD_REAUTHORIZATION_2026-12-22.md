@@ -3,7 +3,7 @@
 ## Status
 
 - Author: Claude (Jansen's drafting chat), Dec 22, 2026. Trigger: Jansen's link (Yahoo, Dec 18, 2026).
-- Status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
+- Status (Dec 31, Claude editorial): SIGNED Dec 30 (Variant B applied to the text). Gate 1 GP PASS (C130), Gate 2 Claude PASS on static text (Dec 30); Variant B lines await GP G82, then APPROVED under R10/R14 and released as a current story (R2). Earlier status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
 - Current story with a hard date: the Board's authority ends Jan 8, 2027 unless the reauthorization becomes law. R2 applies; editorial thread decides timing.
 - BEFORE ANY USE: GP must check whether the President has signed it. As of Dec 24, 23:45 (Paris) my searches found no report of a signing. VERIFIED BY SEARCH RESULTS: the House passed the bill on Dec 14, 2026 and sent it to the President; the Board's authority ends Jan 8, 2027 [12][13]. UNVERIFIED LINE FOUND IN THIS FILE (it was not written by this chat in this session, and I could not confirm it): "bill is S. 1510 (companion H.R. 3087, Rep. Watson Coleman); Senate passed it by unanimous consent Dec 15, 2025; the House passed it by voice vote Dec 14, 2026; the enrolled bill is dated Dec 17, 2026 (govinfo)." GP: treat the voice vote, the Senate date and the enrolled date as unverified until checked on Congress.gov and govinfo. The presentment date was not found.
 - UPDATE Dec 25: GP's Dec 24 intake (TMS_GP_HANDOFF_PRIORITY_CHECK_2026-12-24.md on PR #82) verified from the House Calendar and GovInfo: Senate passed S. 1510 by unanimous consent Dec 15, 2025; House passed it under suspension Dec 14, 2026; enrolled Dec 17; presented to the President Dec 18. The tenth day after presentment, Sundays excepted, is Dec 30. Voice-vote wording is not established. No signing or veto confirmed as of Dec 24. GP's proposed status paragraph and safer headline are in that file. Rewrite the headline and "What happens next" on the release date.
@@ -13,11 +13,11 @@
 
 ## The Short Version
 
-What happened: Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act and sent it to President Trump. It would extend the Board that releases federal records on civil rights cases.
+What happened: Congress passed the Civil Rights Cold Case Records Collection Reauthorization Act, and President Trump signed it on December 30. The Board that releases federal records on civil rights cases can now keep working to 2030.
 
 Why it matters: The Board's authority was set to end in January 2027. Its largest release came in November, on the 1946 Moore's Ford Bridge lynching, and hundreds of cases are still waiting.
 
-What you can do: Ask the White House to sign it, and read the records the Board has already released.
+What you can do: Ask the Attorney General to go to court for the sealed grand jury records, and read the records the Board has already released.
 
 ## Editorial
 
@@ -35,9 +35,7 @@ Congress has now acted. The Civil Rights Cold Case Records Collection Reauthoriz
 
 This is a model for how it can work. The original law was signed by Trump in 2019. [8] The 2022 extension was written by the same two senators. [6] A board made up of four private citizens has done the work. [9]
 
-The House passed S. 1510 by voice vote under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16][22] In the official bill-status file available on December 29, presentment was still the latest recorded action. A signature, veto or public law number could not be confirmed in the sources checked that day. [22]
-
-December 30 is the tenth day after presentment, excluding Sundays. On December 28, both chambers held brief sessions and adjourned to December 31: the Senate until noon and the House until 3 p.m. Those records show scheduled breaks within the session, rather than a final adjournment of Congress. [20] Article I makes a bill law without a signature after ten days unless it is returned with objections or Congress has adjourned in a way that prevents its return. A holiday break alone does not establish a pocket veto. [21] Under current law, the Board's authority ends January 8, 2027. [14]
+The House passed S. 1510 by voice vote under suspension of the rules on December 14, and Congress presented it to the president on December 18. [16][22] President Trump signed it on December 30, 2026. [22][23] The Board can now keep working to January 8, 2030, with an option for one more year. [15][19]
 
 Eighty years is long enough to wait for a file.
 
@@ -47,8 +45,8 @@ If your grandparents had been killed and no one was ever charged, would you want
 
 ## Pull Up A Chair
 
-1. Use the [White House contact form](https://www.whitehouse.gov/contact/) to ask for action on S. 1510 and a clear statement of its status. Check the latest bill record first.
-2. Ask your senators and representative what they did to advance the extension and what they will do to ensure the records reach families. The House used a voice vote and the Senate unanimous consent; neither supplies a list of individual recorded votes.
+1. Write to the Justice Department (https://www.justice.gov/contact-us) and ask the Attorney General to petition the courts, as the Board requested in November, to unseal the grand jury materials in Moore's Ford and the six other cases.
+2. Ask your senators and representative what they will do to ensure the records reach families. The House used a voice vote and the Senate unanimous consent; neither supplies a list of individual recorded votes.
 3. Read the released records through the [National Archives Civil Rights Cold Case Records Portal](https://crcca.archives.gov/) and the [Board's Moore's Ford case page](https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/).
 4. If your family has information about a civil-rights-era killing, ask the Board about submitting it at info@coldcaserecords.gov.
 
@@ -127,7 +125,8 @@ Not a Gate 2: GP's Gate 1 is not complete yet (Dec 25 entry covers B1-B3 only; r
 19. 2022 amendment P.L.117-222: https://www.govinfo.gov/content/pkg/PLAW-117publ222/html/PLAW-117publ222.htm . Read with original2019Act5(n) and enrolledS1510; January8,2030plusoptionalyear, not guaranteedall2030orautomatic2031.
 20. Original December28House/Senate adjournment records, downloaded directly: https://www.govinfo.gov/content/pkg/CREC-2026-12-28/html/CREC-2026-12-28-pt1-PgH8177-8.htm and https://www.govinfo.gov/content/pkg/CREC-2026-12-28/html/CREC-2026-12-28-pt1-PgS6863-3.htm . House10:33am→Dec31,3pm; Senate1:00:45pm→Dec31,noon.
 21. Actual constitutional text and HouseManual119 §§111–113: https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-constitution.htm . Return-preventing adjournment is the test; physical holiday absence alone does not settle it.
-22. Original GPO bill-status XML: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml . RetrievedDec29; embedded updateDec19,2026,09:07:07Z; latest actionDec18presentment; no law recorded. Snapshot does not establish every event throughDec29. WhiteHouse/targetedofficialsearches did not confirm signature or veto. AttemptedDec29HouseCalendar returned PageNotFound and was rejected.
+22. Original GPO bill-status XML (retrieved again Dec 31, update 2026-12-30T21:26:09Z: latest action Dec 30, "Signed by President."): https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml . RetrievedDec29; embedded updateDec19,2026,09:07:07Z; latest actionDec18presentment; no law recorded. Snapshot does not establish every event throughDec29. WhiteHouse/targetedofficialsearches did not confirm signature or veto. AttemptedDec29HouseCalendar returned PageNotFound and was rejected.
+23. White House, "President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes", December 30, 2026 (opened Dec 31): lists S. 1510, the "Civil Rights Cold Case Records Collection Reauthorization Act," "which extends the tenure of the Civil Rights Cold Case Records Review Board and makes clarifications to the Board's authorities." https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/
 
 Release-day instruction: an as-of-December29 draft cannot establish a futureDecember30/31outcome. Claude refreshes actual signature/return/enactment status and adjusts the reader action. Former public UPDATE placeholder removed. Provisional Gate2 substitution check: none of six banned moves in these factual repairs. Founder argument and institutional responsibility retained.
 
@@ -162,3 +161,9 @@ Conditions before release: GP PASS on these new lines (G82); actual status check
 
 Gate 2 (Claude editorial, independent second review): PASS on the static text with E1 and E2. Release-day status lines pending G82.
 
+
+### Claude editorial, December 31, 2026, 08:41 run: outcome checked, Variant B applied (for GP G82)
+- Outcome at the originals: GPO bill-status XML (update 2026-12-30T21:26:09Z) records "Signed by President." on December 30, 2026; the White House notice of December 30 ("President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes") lists S. 1510 by name (new receipt 23). No public law number in the XML yet. Variant A and C no longer apply.
+- Applied to the text (Variant B, labeled factual update, Claude editorial wording from the Dec 30 variants): the two status paragraphs ("The House passed S. 1510..." and "December 30 is the tenth day...") replaced by one paragraph: presentment sentence kept, "President Trump signed it on December 30, 2026. [22][23] The Board can now keep working to January 8, 2030, with an option for one more year. [15][19]"; Short Version "What happened" and "What you can do" per Variant B/A; Pull Up A Chair item 1 now the Justice Department ask (Board's November unseal request), item 2 without "to advance the extension and". Receipts 20 and 21 (adjournment, Article I) are no longer cited in the text; kept in the record.
+- Substitution check (Claude editorial, changed lines): none found. The signing is reported as fact without crediting it as a repair of the harm (no partial-reform rebuttal); the piece's demand moves to the sealed grand jury records, naming who holds them (the Attorney General).
+- Not released today: these lines are new Claude wording and need GP's changed-lines review (G82, other system). On GP PASS: APPROVED under R10/R14 and released as a current story (R2) at the next run, with Canonical URL, Country: United States and the teaser's link line set to the article URL (R16).

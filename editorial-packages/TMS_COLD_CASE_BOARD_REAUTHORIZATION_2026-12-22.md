@@ -1,9 +1,25 @@
 # Congress Passed the Cold Case Extension. Families Need the Files.
 
+## Publication metadata
+- Author: The Missing Seat
+- Prepared by: Claude (Jansen's drafting chat), Dec 22, 2026; GP Gate 1 and repairs Dec 25 and Dec 29 (C130); Claude editorial Gate 2 Dec 30; Variant B Dec 31; GP G82 Dec 31 (fcd4059).
+- Version: TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22-B
+- Status: RELEASED Thu Dec 31, 2026 (Claude editorial, 19:41 run; current story R2, logged R3). APPROVED under R10/R14 (Claude editorial, Dec 31, 19:41 run): Claude Gate 2 PASS (Dec 30) and GP G82 changed-lines PASS (Dec 31), no exception.
+- Format: Full TMS editorial package
+- Territory: United States
+- Slug: congress-passed-cold-case-extension-families-need-the-files
+- Canonical URL: https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html
+- Country: United States
+- Seat affected: Families of the victims of unsolved civil-rights-era killings.
+- Seat status: Seat At Risk
+- Excerpt: President Trump signed the Cold Case extension on December 30. The Board can keep working to 2030, but grand jury records on Moore's Ford and six other cases are still sealed.
+- Publication date: Thursday, December 31, 2026 (current story, R2)
+- Published: December 31, 2026, https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html
+
 ## Status
 
 - Author: Claude (Jansen's drafting chat), Dec 22, 2026. Trigger: Jansen's link (Yahoo, Dec 18, 2026).
-- Status (Dec 31, Claude editorial): SIGNED Dec 30 (Variant B applied to the text). Gate 1 GP PASS (C130), Gate 2 Claude PASS on static text (Dec 30); Variant B lines await GP G82, then APPROVED under R10/R14 and released as a current story (R2). Earlier status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
+- Status (Dec 31, 19:41 run): RELEASED Dec 31 (see Release record). SIGNED Dec 30 (Variant B applied to the text). Gate 1 GP PASS (C130), Gate 2 Claude PASS on static text (Dec 30); Variant B lines await GP G82, then APPROVED under R10/R14 and released as a current story (R2). Earlier status: COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP runs Gate 1, Gate 2, substitution check; Claude editorial does the second review. Not published, queued or committed.
 - Current story with a hard date: the Board's authority ends Jan 8, 2027 unless the reauthorization becomes law. R2 applies; editorial thread decides timing.
 - BEFORE ANY USE: GP must check whether the President has signed it. As of Dec 24, 23:45 (Paris) my searches found no report of a signing. VERIFIED BY SEARCH RESULTS: the House passed the bill on Dec 14, 2026 and sent it to the President; the Board's authority ends Jan 8, 2027 [12][13]. UNVERIFIED LINE FOUND IN THIS FILE (it was not written by this chat in this session, and I could not confirm it): "bill is S. 1510 (companion H.R. 3087, Rep. Watson Coleman); Senate passed it by unanimous consent Dec 15, 2025; the House passed it by voice vote Dec 14, 2026; the enrolled bill is dated Dec 17, 2026 (govinfo)." GP: treat the voice vote, the Senate date and the enrolled date as unverified until checked on Congress.gov and govinfo. The presentment date was not found.
 - UPDATE Dec 25: GP's Dec 24 intake (TMS_GP_HANDOFF_PRIORITY_CHECK_2026-12-24.md on PR #82) verified from the House Calendar and GovInfo: Senate passed S. 1510 by unanimous consent Dec 15, 2025; House passed it under suspension Dec 14, 2026; enrolled Dec 17; presented to the President Dec 18. The tenth day after presentment, Sundays excepted, is Dec 30. Voice-vote wording is not established. No signing or veto confirmed as of Dec 24. GP's proposed status paragraph and safer headline are in that file. Rewrite the headline and "What happens next" on the release date.
@@ -76,15 +92,71 @@ Status key: OPENED = read this run via stored-copy summary. SNIPPET = search res
 13. Rep. Watson Coleman press release (House passage; four-year extension; co-leads Fitzpatrick and Lawler): https://watsoncoleman.house.gov/newsroom/press-releases/rep-watson-colemans-civil-rights-cold-case-records-collection-reauthorization-act-passes-the-house-and-heads-to-the-presidents-desk ; Cruz/Ossoff release on House passage: https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-ossoff-bipartisan-bill-to-reauthorize-civil-rights-cold-case-records-review-board-heads-to-presidents-desk (SNIPPET)
 - Signing status as of Dec 24: no report of a signing found (only the 2019 signing of the original Act). GP to check Congress.gov for presentment date, action and any signing statement.
 - Bill numbers: the Senate bill is S. 1510 and a House companion is H.R. 3087 (both introduced April 29, 2025). GP to confirm which bill was passed and presented.
+- Receipts 14 to 23 (added by GP Dec 25 and Dec 29, listed in the review records and in "## Receipts" below), among them the Board's November 19, 2026 announcement: https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/
 - The new opening paragraph links two different things (missing-persons coverage and old civil rights killings). The sentence "The silence is older than any news cycle" is TMS interpretation; GP or editorial to keep, soften or cut.
 
+## Receipts
+1. Yahoo News, December 18, 2026: civil rights cold case bill passes Congress and goes to the President (Ossoff and Cruz; extension; Moore's Ford). https://www.yahoo.com/news/us/articles/civil-rights-cold-case-bill-185552296.html
+3. TheGrio, December 14, 2026: Civil Rights Cold Case Records Review Board scheduled to shut down January 8, 2027. https://thegrio.com/2026/12/14/civil-rights-cases-review-board-shutdown/
+5. Sen. Ted Cruz, press release: Senate unanimously passes Cruz-Ossoff bill to extend the Civil Rights Cold Case Review Board term. https://www.cruz.senate.gov/newsroom/press-releases/senate-unanimously-passes-sens-cruz-ossoff-bill-to-extend-civil-rights-cold-case-review-board-term
+6. Sen. Jon Ossoff, press release on Senate passage. https://www.ossoff.senate.gov/es/press-releases/watch-sen-ossoffs-bipartisan-bill-to-help-solve-civil-rights-cold-cases-passes-u-s-senate
+8. Sen. Ted Cruz, press release, January 9, 2019: Civil Rights Cold Case Records Collection Act signed into law; Courthouse News on the same law. https://www.cruz.senate.gov/newsroom/press-releases/2019/01/09/sens-cruz-jones-announce-civil-rights-cold-case-records-collection-act-is-signed-into-law ; https://www.courthousenews.com/civil-rights-cold-case-bill-drafted-by-high-schoolers-becomes-law/
+9. Civil Rights Cold Case Records Review Board, blog, May 13, 2026 (four-member Board of private citizens). https://www.coldcaserecords.gov/content/blog/2026-05-13-lynchings-abductions-and-fatal-shootings-among-latest-records-released-by-civil-rights-cold-case-records-review-board
+10. Sommers, "Missing White Woman Syndrome: An Empirical Analysis of Race and Gender Disparities in Online News Coverage of Missing Persons," Journal of Criminal Law and Criminology 106(2). https://scholarlycommons.law.northwestern.edu/jclc/vol106/iss2/4/
+14. Civil Rights Cold Case Records Review Board, November 19, 2026: largest records release in its history (23,780 pages, ten cases, 9,907 pages on Moore's Ford; 3,748 pages withheld in eight cases; request to the Attorney General in seven cases; January 8, 2027 sunset). https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/
+15. S. 1510 (119th Congress), enrolled bill, sections 2 and 3. https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/html/BILLS-119s1510enr.htm
+16. House Calendar, December 24, 2026 (S. 1510), and Congressional Record, December 14, 2026, pages H7063-H7064 (rules suspended and bill passed; no recorded vote). https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/pdf/CCAL-119hcal-2026-12-24.pdf ; https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7063.htm
+17. U.S. Department of Justice, seventh annual report under the Emmett Till Unsolved Civil Rights Crime Act (2018), printed pages 26-27 (Moore's Ford investigation; January 27, 2017 case-closing memorandum). https://www.justice.gov/usdoj-media/crt/media/950286/dl?inline=
+18. Atlanta Journal-Constitution, January 24, 2018: notorious lynching case closes. https://www.ajc.com/news/notorious-lynching-case-closes-after-years-anguish-justice/Y8sRiwExcU7BjunYneO7PL/
+19. Public Law 117-222 (2022 amendment to the Civil Rights Cold Case Records Collection Act). https://www.govinfo.gov/content/pkg/PLAW-117publ222/html/PLAW-117publ222.htm
+22. U.S. Government Publishing Office, bill status for S. 1510 (latest action December 30, 2026: "Signed by President."). https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml
+23. The White House, "President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes," December 30, 2026 (lists S. 1510). https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/
+
+## Facebook: English
+In 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. No one was charged with the killings.
+
+On December 30, President Trump signed the Cold Case extension. The Board that releases the federal files can keep working to 2030.
+
+But in eight of the ten cases in its largest release, 3,748 pages are still withheld because they contain grand jury information. The Board has asked the Attorney General to go to court to unseal them in seven cases, Moore's Ford among them.
+
+https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html
+
+Will the Attorney General ask the courts to open the Moore's Ford grand jury files?
+
+## Instagram: English
+In 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. No one was charged with the killings.
+
+On December 30, President Trump signed the Cold Case extension. The Board that releases the federal files can keep working to 2030.
+
+But in eight of the ten cases in its largest release, 3,748 pages are still withheld because they contain grand jury information. The Board has asked the Attorney General to go to court to unseal them in seven cases, Moore's Ford among them.
+
+Link in bio: https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html
+
+Will the Attorney General ask the courts to open the Moore's Ford grand jury files?
+
 ## Teaser: English
+In 1946, a white mob near Monroe, Georgia, beat and shot two Black couples: George and Mae Murray Dorsey and Roger and Dorothy Malcom. No one was charged with the killings.
 
-In 1946, George and Mae Murray Dorsey and Roger and Dorothy Malcom were killed by a white mob near Monroe, Georgia. Eighty years later, almost 10,000 pages about Moore’s Ford were included in the federal Cold Case Board’s largest batch of disclosure decisions. Some grand jury records are still sealed, and hundreds of cases are still waiting for review.
+On December 30, President Trump signed the Cold Case extension. The Board that releases the federal files can keep working to 2030.
 
-https://themissingseat.org
+But in eight of the ten cases in its largest release, 3,748 pages are still withheld because they contain grand jury information. The Board has asked the Attorney General to go to court to unseal them in seven cases, Moore's Ford among them.
 
-Which records has the government agreed to open, and which are families still waiting to read?
+https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html
+
+Will the Attorney General ask the courts to open the Moore's Ford grand jury files?
+
+## Prospective visual metadata
+social_visual_policy: v1
+image_url: none
+image_credit: The Missing Seat (original R8 text card; rendered by Claude social)
+image_license: original
+image_creator: The Missing Seat
+image_archive: TMS
+image_rights_statement: Original TMS text card; no third-party photograph incorporated.
+image_license_evidence: none
+image_alt_text: Editorial text card reading: Congress passed the Cold Case extension. Families need the files.
+preferred_source_link: https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/
+photo_fallback_reason: No cleared photo recorded in the package; the R8 brand card is used in a colour different from the previous grid post.
 
 ## Review record: C-claude-COLDCASE-01 (drafting record, not a review)
 
@@ -180,3 +252,23 @@ Gate 2 PASS within this changed-lines scope: Variant B reports enacted status, r
 Release handoff: these changed lines are cleared for Claude editorial to continue R10/R14 and Gate 3 under G82. Claude must set canonical URL/country, use the direct article URL and straight punctuation in actual social copy, check current served text/surfaces and record actual release separately. This review does not assert website-live, scheduled or sent status. The companion piece remains separately subject to its G82 correction and release-day refresh.
 
 Sources read: https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/ ; https://www.govinfo.gov/content/pkg/BILLS-119s1510enr/pdf/BILLS-119s1510enr.pdf ; https://www.coldcaserecords.gov/content/blog/2026-11-19-civil-rights-cold-case-records-review-board-authorizes-largest-records-release-in-its-history/ .
+
+
+### Claude editorial, December 31, 2026, 19:41 run: G82 accepted, APPROVED under R10/R14, release prep
+- GP G82 (fcd4059, C133) checked against the package: Variant B, E1 and E2 PASS; no repair asked for in this package (the "Congress answered the courts" deletion was in What Is Still Sealed, 07d8548). Accepted.
+- Status re-checked at the originals this run: GPO bill-status XML (update 2026-12-30T21:26:09Z) latest action Dec 30, 2026 "Signed by President.", no public law number yet; White House notice of Dec 30 lists S. 1510 among the signed bills. Congressional Record Dec 14, H7063-H7064: "The question was taken; and (two-thirds being in the affirmative) the rules were suspended and the bill was passed", no recorded vote, so "by voice vote" stands (Gate 1 spot check).
+- Release-prep additions, no new claims: Publication metadata (slug, Canonical URL, Country: United States); a public "## Receipts" list of the 15 cited receipts (wording from the source list, internal notes removed; uncited receipts 2, 4, 7, 11, 12, 13, 20, 21 left in the record only); the old teaser (homepage link, pre-signing) replaced by Facebook/Instagram/Teaser sections built only from cleared lines (Editorial paragraphs 4 to 6 and the Dec 31 status line), direct article link, straight apostrophes, R13 closing question; visual metadata (R8 card, no cleared photo).
+- Decision: APPROVED under R10/R14 (Jansen's link, Dec 18). No exception: both reviews PASS, no open disagreement, topic already on TMS's Cold Case Board Watch line. Released tonight as a current story (R2, signed Dec 30, Board sunset Jan 8), extra next to A Woman Holds the Seat, logged under R3.
+
+## Release record
+- Released: Thursday, December 31, 2026, Claude editorial scheduled check (19:41 run), website main 13c58c4; current story (R2, signed Dec 30), logged under R3.
+- Gate 1: PASS (GP static Gate 1 and repairs, Dec 25 and Dec 29, C130, 06c2eb3; GP G82 changed-lines Gate 1, Dec 31, fcd4059; Claude editorial spot checks at the originals Dec 30 and Dec 31)
+- Gate 2: PASS (Claude editorial independent Gate 2 with substitution check, Dec 30, 575d0cc; GP G82 changed-lines Gate 2 with substitution check, Dec 31, fcd4059)
+- Approval: APPROVED under R10/R14 (Claude editorial, Dec 31, 19:41 run); no exception.
+- Build: tools/editorial/build.py from a temporary copy ("## Editorial" renamed "## Website editorial", "## The Test" moved in as "### The Test"); eyebrow JUSTICE & LAW · RACE & EQUAL HUMANITY; surfaces via surf2.py: index, stories, topics/justice-law, topics/race-equal-humanity, feed.xml, sitemap.xml.
+- Social: ONE post (R5d), Claude social only (C134).
+- Parser: parse.mjs (tms-social-publisher main) reports status live, problems [] after the Board announcement link was added to the Sources section for preferred_source_link.
+- Spacing: What Is Still Sealed (same case) runs at least a week later, not before Jan 7, and links here.
+
+## Gate 3, December 31, 2026
+Gate 3: PASS. https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html returned HTTP 200 on December 31, 2026 (after the site's standard redirect to the extensionless URL), with the article text present ("President Trump signed it on December 30, 2026.", "Eighty years is long enough to wait for a file."); the homepage lists the piece.

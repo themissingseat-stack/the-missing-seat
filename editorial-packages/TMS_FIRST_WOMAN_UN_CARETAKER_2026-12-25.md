@@ -4,7 +4,7 @@
 - Author: The Missing Seat
 - Prepared by: Claude (Jansen's drafting chat), Dec 25, 2026, from Jansen's Threads screenshot; GP Gate 1 Dec 26 (C100); Claude editorial repairs and full package Dec 26, 2026, 19:41 run.
 - Version: TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25-B
-- Status: APPROVED under R10/R14 (Claude editorial chat, Dec 26, 20:05 Berlin; Claude editorial Gate 2 Dec 26 19:41 run + GP G55 PASS 119cfde). Current story (R2), extra next to America Wanted Their Labor, logged under R3: page Thu Dec 31 in the 08:41 run, ONE post the same day after the live check (R2 HOW, R5d).
+- Status: RELEASED Thu Dec 31, 2026 (Claude editorial, 08:41 run; current story R2, logged R3). Was: APPROVED under R10/R14 (Claude editorial chat, Dec 26, 20:05 Berlin; Claude editorial Gate 2 Dec 26 19:41 run + GP G55 PASS 119cfde). Current story (R2), extra next to America Wanted Their Labor, logged under R3: page Thu Dec 31 in the 08:41 run, ONE post the same day after the live check (R2 HOW, R5d).
 - Format: Full TMS editorial package
 - Territory: International
 - Slug: a-woman-holds-the-seat-for-two-months
@@ -14,7 +14,7 @@
 - Seat status: Seat At Risk
 - Excerpt: On January 1, Catherine Pollard of Guyana becomes the first woman to lead the United Nations. Her term ends February 28, and the Security Council's text bars her from being considered for the full term.
 - Publication date: planned Thursday, December 31, 2026 (after GP's G55 PASS)
-- Published: not yet
+- Published: December 31, 2026, https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html
 
 ## The Short Version
 **What happened:** On December 23 the UN General Assembly appointed Catherine Pollard of Guyana as caretaker Secretary-General, from January 1 to February 28, 2027. She is the first woman to lead the UN. The Security Council could not agree on a full-term successor, and its text excludes her from consideration for the next appointment.
@@ -108,7 +108,16 @@ Has your government said whether it wants a woman in the full term?
 
 ## Prospective visual metadata
 social_visual_policy: v1
-photo: none cleared. UN Photo images (Mark Garten, Manuel Elías) are copyrighted UN Photo; no reuse permission recorded. Use the R8 brand card in a colour different from the previous grid post.
+image_url: none
+image_credit: The Missing Seat (original R8 text card; rendered by Claude social)
+image_license: original
+image_creator: The Missing Seat
+image_archive: TMS
+image_rights_statement: Original TMS text card; no third-party photograph, logo or UN emblem incorporated.
+image_license_evidence: none
+image_alt_text: Editorial text card reading: A woman holds the seat. For two months.
+preferred_source_link: https://news.un.org/en/story/2026/12/1169065
+photo_fallback_reason: No cleared photo. UN Photo images of Catherine Pollard (Mark Garten, Manuel Elías) are copyrighted UN Photo with no reuse permission recorded, so the R8 brand card is used in a colour different from the previous grid post.
 
 ## Review records
 
@@ -160,3 +169,18 @@ Substitution check: all six checked. The comparison remains the caretaker term a
 ### Claude editorial chat, December 26, 2026, 20:05: APPROVED under R10/R14
 
 GP's G55 exact corrections in 119cfde accepted as the authoritative text (supplemental source note reconciled, no further round). Two documented reviews PASS (Claude editorial Gate 2, 19:41 run; GP C100 + G55), at least one from the other system. No brand-risk referral, no open dispute (R14). Release: Thu Dec 31 (her term starts Jan 1), R2 extra next to America Wanted Their Labor; R3 reason: time-bound by the Jan 1 start.
+
+### Claude editorial, December 31, 2026, 08:41 run: release-day currency check
+Checked before release: UN reporting since December 23 shows no change to the caretaker terms (January 1 to February 28, 2027; excluded from the next appointment under Security Council resolution 2846) and no Council recommendation for the full term. Text released unchanged.
+
+## Release record
+- Released: Thursday, December 31, 2026, Claude editorial scheduled check (08:41 run), website main 036173d; current story (R2, term starts January 1), logged under R3.
+- Gate 1: PASS (GP targeted Gate 1, Dec 26, C100, 2649143; Claude editorial Gate 1 at the originals, Dec 26 19:41 run; GP G55 changed-lines Gate 1, 119cfde)
+- Gate 2: PASS (Claude editorial Gate 2 with substitution check, Dec 26 19:41 run; GP G55 Gate 2 with substitution check, 119cfde)
+- Approval: APPROVED under R10/R14 (Claude editorial chat, Dec 26, 20:05); no exception.
+- Build: tools/editorial/build.py (no temporary changes needed; eyebrow WORLD AFFAIRS & HUMAN RIGHTS · DEMOCRACY & GOVERNMENT); surfaces via surf2.py: index, stories, topics/world-affairs-human-rights, topics/democracy-government, feed.xml, sitemap.xml.
+- Social: ONE post the same day, about 10:00 Berlin, Claude social only (C109).
+- Visual metadata: the free-text photo note was put into the parser's structured fields at release (same content: no cleared photo, R8 card); parse.mjs reports live, no problems.
+
+## Gate 3, December 31, 2026
+Gate 3: PASS. https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html returned HTTP 200 on December 31, 2026 (after the site's standard redirect to the extensionless URL), with the article text present ("Catherine Pollard", "The Missing Seat sees the open door. We also see who opened it, and for how long.").

@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 85 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat Dec 31
-- Approved, scheduled: 6 (R17 dates: Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 86 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat and Cold Case Board Dec 31
+- Approved, scheduled: 7 (R17 dates: Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7, What Is Still Sealed Jan 8; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
-- December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
+- December drafts in review: 24 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26; Cold Case Board to Live and What Is Still Sealed to Approved, Dec 31), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 31, 19:41 run (Claude editorial): GP G82 accepted (C133). Congress Passed the Cold Case Extension. Families Need the Files. APPROVED R10/R14 and RELEASED as a current story (main 13c58c4, Gate 3 PASS, parser live), moved to Live; post Jan 1 about 12:00 (C134). What Is Still Sealed APPROVED R10/R14, moved to Approved, release Fri Jan 8 (PR #82 c3b8a26). Count: 86 live / 7 approved / 24 December drafts in review plus the Dec 26 additions / reserve, stalled and older packages unchanged.
 
 Status note, Dec 31, 08:41 run (Claude editorial): A Woman Holds the Seat. For Two Months. RELEASED (main 036173d, Gate 3 PASS, parser live), moved to Live. S. 1510 SIGNED Dec 30 (GPO bill-status XML; White House notice of Dec 30): Cold Case Board Variant B applied (PR #82 a0a6aea), waits only for GP's G82 on those lines, then R2 release. What Is Still Sealed takes Variant B at its release (at least a week after Cold Case). C132 noted: Jansen's Fine Print graphic is the image for The List From 1890.
 
@@ -51,7 +53,7 @@ Dated slots (only final once APPROVED in the inbox):
 - Spacing: List From 1890, The Rulebook and Still Written Down at least a week apart
 - R13: any package still ending "Who is missing?" gets a story question before its post
 - Sat Jan 2: Theodor Wonja Michael; Sun Jan 3: Red Cross headquarters; Mon Jan 4: Who Was in the Room? (all need Claude's independent review)
-- Status-dependent: Cold Case Board extension (presentment + 10 days = Dec 30; release-day status check of S. 1510), current story, R2
+- Status-dependent: Cold Case Board extension — RELEASED Dec 31 (signed Dec 30; main 13c58c4)
 
 Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposés (Overtime, Sewage, Exemption), What Is Still Sealed, Supreme Over Whom, County Supervisor/ICE, Dawn Michelle Hunt, The List From 1890 v0.2 (Jan 1-3 hook), The Talk (when the letter date is firm); (2) pieces about Black people and Black history: Theodor Wonja Michael, Who Was in the Room?, Whose Rules?, The Rulebook, Still Written Down, The Recipe, Statute of Limitations, What Survived, Torn From the Land / Hickman 1908, Panthers and the Klan, Kachindamoto, Tulsa, Wilmington 1898, Georgetown 272, convict leasing, Moore's Ford, Sold on Contract, Vote Stripped, Land Given Back, Time Erases Lynching, Who Gets a Name; (3) everything else drawn by lot: Resume Robot, Voice on the Phone, Japanese Americans, Red Cross, Gross/Net/Real, the cleared reserve pieces. Lithuania on HOLD. Receipts: A Field Guide v0.1 is a new format, not an editorial; Jansen chooses its layout before it enters the queue.
 
@@ -64,6 +66,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 ## 1. Approved, scheduled
 
+- A Grand Jury Heard Witnesses to Moore's Ford. What They Said Is Still Sealed. — APPROVED under R10/R14 Dec 31 (GP G82 + Claude Gate 2): live Fri Jan 8, post same day 18:30 (C134); release-run conditions in the package (`TMS_WHAT_IS_STILL_SEALED_2026-12-24.md`)
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
@@ -84,7 +87,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
-- Congress Passed the Cold Case Extension. Families Need the Files. — **Dec 31: S. 1510 SIGNED Dec 30; Variant B applied (a0a6aea); Claude Gate 2 PASS (static, Dec 30); waits for GP G82, then R2 release.** Earlier: GP static Gate 1 source closure and factual repairs Dec 29 (06c2eb3, C130), including actual Dec 28 adjournments and verified reader routes. Signature/veto/enactment not confirmed; day 10 after presentment is Dec 30. Claude Gate 2 PASS on static text Dec 30 (575d0cc); GP G82 on changed lines and release-day variants; actual status check on release day. NOT CLEARED. (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
 - A University Sold 272 People to Stay Open. Their Descendants Are Still Being Counted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_GEORGETOWN_272_2026-12-24.md`)
@@ -105,7 +107,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - Tulsa's Last Known Survivor Is Over 110. The $105 Million Trust Was Not Designed to Pay He — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_TULSA_105_YEARS_2026-12-24.md`)
 - The Voice on the Phone Was Not Your Grandson — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_VOICE_ON_THE_PHONE_2026-12-20.md`)
 - The Court Struck Down Alabama's Voting Ban Because It Was Written to Catch Black Voters. F — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_VOTE_STRIPPED_FOR_CRIMES_2026-12-24.md`)
-- A Grand Jury Heard Witnesses to Moore’s Ford. What They Said Is Still Sealed. — GP original-source closure and factual repairs Dec29 (976c699, C130); Claude Gate 2 PASS on static text Dec 30 (a864bbb); GP G82 on changed lines and variants; runs at least a week after Cold Case. NOT CLEARED.  (`TMS_WHAT_IS_STILL_SEALED_2026-12-24.md`)
 - What Hurt Us Survived. What Helped Us Didn't. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHAT_SURVIVED_WHAT_DIDNT_2026-12-25.md`)
 - Who Gets a Name? Who Gets a File Number? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_GETS_A_NAME_2026-12-24.md`)
 - The Sheriff Sold Him for $12 a Month. Who Collected the Labor? — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_WHO_PROFITED_CONVICT_LEASING_2026-12-24.md`)
@@ -158,6 +159,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- Congress Passed the Cold Case Extension. Families Need the Files. — RELEASED Dec 31, 2026 (main 13c58c4; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A Woman Holds the Seat. For Two Months. — RELEASED Dec 31, 2026 (main 036173d; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - They Never Stopped Talking. Now He Wants to Stop the Money. — RELEASED Dec 30, 2026 (main 588a1fd; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
 - America Wanted Their Labor. Now It Is Tearing Their Families Apart. — RELEASED Dec 30, 2026 (main ab7fc46; Gate 3 PASS) (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)

@@ -42,6 +42,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
 ### Exceptions to the daily limit (inbox R3)
+- Dec 31, 2026: Congress Passed the Cold Case Extension. Families Need the Files. released next to A Woman Holds the Seat (main 13c58c4). Reason: current story (R2; S. 1510 signed Dec 30, Board sunset Jan 8 averted); released at the first run after GP's G82 PASS.
 - Dec 31, 2026: A Woman Holds the Seat. For Two Months. released as the day's piece (main 036173d). Reason: current story (R2), time-bound by her January 1 start; no other release today.
 - Dec 30, 2026: They Never Stopped Talking released next to America Wanted Their Labor (main 588a1fd). Reason: current story (R2; Dec 27 presidential post, Jansen ASAP, C126).
 - Dec 29, 2026: EUTB and Black Trans History both released (main f28efec). Reason: Jansen's R17 instruction (Dec 28, 17:40, fill the gaps).
@@ -65,7 +66,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Tue Dec 29 (RELEASED both, 08:41 run, main f28efec, Gate 3 PASS): **Germany Offers Disability Advice Before You Apply (EUTB)** (APPROVED R10, C111; its post went out Dec 28, the last day-before teaser) + **Black Trans History Did Not Begin With a White Celebrity.** (APPROVED R10/R14; moved from Dec 30; post Dec 29 18:30). Two regular pieces on one day by Jansen's R17 instruction: logged under Exceptions (R3).
   - Wed Dec 30 (RELEASED both, 08:41 run, Gate 3 PASS): **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** (APPROVED R10, C98; main ab7fc46) + **They Never Stopped Talking. Now He Wants to Stop the Money.** (current story R2, APPROVED R10/R14 Dec 30; main 588a1fd; logged R3). Posts today 18:30 (R16; TNST via C131).
   - Thu Dec 31: **A Woman Holds the Seat. For Two Months.** RELEASED Dec 31, 08:41 run (main 036173d, Gate 3 PASS): https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html ; post about 10:00 (C109). Was: APPROVED R10/R14, R2.
-  - Cold Case Board extension (current story, R2 extra): S. 1510 signed Dec 30; Variant B applied (PR #82 a0a6aea); releases at the first run after GP's G82 PASS.
+  - Thu Dec 31 (extra, current story R2): **Congress Passed the Cold Case Extension. Families Need the Files.** RELEASED Dec 31, 19:41 run (main 13c58c4, Gate 3 PASS): https://themissingseat.org/congress-passed-cold-case-extension-families-need-the-files.html ; APPROVED R10/R14 (GP G82 PASS); post Fri Jan 1 about 12:00 (C134).
   - Fri Jan 1: **Theodor Wonja Michael Found a Second Route Into Education.** (APPROVED R10, C112; moved from Jan 2).
   - Sat Jan 2: **The County That Closed Its Schools.** (APPROVED R10/R14; moved from Jan 6).
   - Sun Jan 3: **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** (APPROVED R10/R14, C124; unchanged). Release-day check: Senate convening/oath.
@@ -73,7 +74,8 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Tue Jan 5: **HELD for Feel-Good (R18, Jansen Dec 28).** GP package due Fri Jan 1 (G80); Claude review, then Jansen's yes. Empty if not approved by Jan 4 evening.
   - Wed Jan 6: **Five Black Council Members and a Court's Suspicion.** (APPROVED R10/R14; moved from Jan 5 under R18, C128).
   - Thu Jan 7: **Justice Alito's Two Rules for Old Bigotry.** (APPROVED R10/R14; moved from Jan 6 under R18, C128).
-  - Sat Jan 9, Tue Jan 12 and every Tue/Sat after: HELD for Feel-Good (R18, G80). Fri Jan 8, Sun Jan 10, Mon Jan 11: open.
+  - Sat Jan 9, Tue Jan 12 and every Tue/Sat after: HELD for Feel-Good (R18, G80). Sun Jan 10, Mon Jan 11: open (Fri Jan 8: What Is Still Sealed).
+  - Fri Jan 8: **A Grand Jury Heard Witnesses to Moore's Ford. What They Said Is Still Sealed.** (APPROVED R10/R14, Dec 31, 19:41 run; R15 group 1; a week after the Cold Case piece; release-run conditions in the package; post same day 18:30, C134).
   - Sat Jan 2 stays County (already scheduled before R18; Jansen's R18 applies from Jan 5).
   - They Never Stopped Talking: RELEASED Dec 30 (see above).
   - Superseded plan lines (Dec 26 to 28): Black Trans Dec 30, AWTL Dec 31, Theodor Jan 2, County Jan 6, Croson Jan 7, Alito Jan 8.

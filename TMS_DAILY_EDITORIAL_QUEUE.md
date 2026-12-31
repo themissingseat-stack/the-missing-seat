@@ -42,6 +42,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
 - **Social Security Wants the Money Back. First, Check the Decision.** editorial-packages/TMS_SOCIAL_SECURITY_REPAYMENT_CHECK_DECISION_PUBLICATION_PACKAGE_2026-10-28.md — Gate 1/2 PASS November 15; additional checks outstanding (#12).
 
 ### Exceptions to the daily limit (inbox R3)
+- Dec 31, 2026: A Woman Holds the Seat. For Two Months. released as the day's piece (main 036173d). Reason: current story (R2), time-bound by her January 1 start; no other release today.
 - Dec 30, 2026: They Never Stopped Talking released next to America Wanted Their Labor (main 588a1fd). Reason: current story (R2; Dec 27 presidential post, Jansen ASAP, C126).
 - Dec 29, 2026: EUTB and Black Trans History both released (main f28efec). Reason: Jansen's R17 instruction (Dec 28, 17:40, fill the gaps).
 - Dec 6: A Noose in 2026, current story. (Job Center and Strange Fruit the same day were not exceptions; logged as a breach of R1 before the rule was restated.)
@@ -63,7 +64,8 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - **R17 plan (Jansen, Dec 28, 17:40: "fill those days and let the spots on the furthest date empty"; R16: one post the SAME day 18:30 Berlin with direct link; article live by 17:00). Set by Claude editorial, Dec 28, 19:41 run:**
   - Tue Dec 29 (RELEASED both, 08:41 run, main f28efec, Gate 3 PASS): **Germany Offers Disability Advice Before You Apply (EUTB)** (APPROVED R10, C111; its post went out Dec 28, the last day-before teaser) + **Black Trans History Did Not Begin With a White Celebrity.** (APPROVED R10/R14; moved from Dec 30; post Dec 29 18:30). Two regular pieces on one day by Jansen's R17 instruction: logged under Exceptions (R3).
   - Wed Dec 30 (RELEASED both, 08:41 run, Gate 3 PASS): **America Wanted Their Labor. Now It Is Tearing Their Families Apart.** (APPROVED R10, C98; main ab7fc46) + **They Never Stopped Talking. Now He Wants to Stop the Money.** (current story R2, APPROVED R10/R14 Dec 30; main 588a1fd; logged R3). Posts today 18:30 (R16; TNST via C131).
-  - Thu Dec 31: **A Woman Holds the Seat. For Two Months.** (APPROVED R10/R14, R2; post 10:00, unchanged).
+  - Thu Dec 31: **A Woman Holds the Seat. For Two Months.** RELEASED Dec 31, 08:41 run (main 036173d, Gate 3 PASS): https://themissingseat.org/a-woman-holds-the-seat-for-two-months.html ; post about 10:00 (C109). Was: APPROVED R10/R14, R2.
+  - Cold Case Board extension (current story, R2 extra): S. 1510 signed Dec 30; Variant B applied (PR #82 a0a6aea); releases at the first run after GP's G82 PASS.
   - Fri Jan 1: **Theodor Wonja Michael Found a Second Route Into Education.** (APPROVED R10, C112; moved from Jan 2).
   - Sat Jan 2: **The County That Closed Its Schools.** (APPROVED R10/R14; moved from Jan 6).
   - Sun Jan 3: **Mississippi Sent the First Black Senator. Its Voters Have Chosen Another.** (APPROVED R10/R14, C124; unchanged). Release-day check: Senate convening/oath.

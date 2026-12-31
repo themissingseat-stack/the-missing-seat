@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 84 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30
-- Approved, scheduled: 7 (R17 dates: A Woman Holds the Seat Dec 31, Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 85 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat Dec 31
+- Approved, scheduled: 6 (R17 dates: Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 26 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Dec 31, 08:41 run (Claude editorial): A Woman Holds the Seat. For Two Months. RELEASED (main 036173d, Gate 3 PASS, parser live), moved to Live. S. 1510 SIGNED Dec 30 (GPO bill-status XML; White House notice of Dec 30): Cold Case Board Variant B applied (PR #82 a0a6aea), waits only for GP's G82 on those lines, then R2 release. What Is Still Sealed takes Variant B at its release (at least a week after Cold Case). C132 noted: Jansen's Fine Print graphic is the image for The List From 1890.
 
 Status note, Dec 30, 19:41 run (Claude editorial): GP C131 seen. S. 1510 status at the originals (about 13:40 ET): bill-status XML still ends at Dec 18 presentment, White House indexes show no signing or veto notice; day 10 ends tonight, outcome is the Dec 31 08:41 run's first check. Inventory (R15 group 1, time-sensitive): Cold Case Board, Claude Gate 2 PASS on static text (E1 eight-of-ten fix, E2 Board's unseal request; PR #82 575d0cc); What Is Still Sealed, Claude Gate 2 PASS on static text (S1 citations to the Board original, S2 particularized-need clause; a864bbb). Release-day variants A/B/C written into both; GP reviews only the changed lines as G82. Cold Case releases as current story R2 after G82 PASS (earliest Dec 31); Sealed at least a week later. Counts: live 84, approved 7, in review about 34, left about 25.
 
@@ -63,7 +65,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 ## 1. Approved, scheduled
 
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
-- A Woman Holds the Seat. For Two Months. — APPROVED under R10/R14 Dec 26 (C108): live Thu Dec 31, R2 extra (C109) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
 - The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 6, Jan 7 (R17/R18; were Jan 6, 7, 8); posts the same day
@@ -83,7 +84,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 
 - America, Now What? (letter to a newspaper) — SHORT DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. GP  (`TMS_AMERICA_NOW_WHAT_NEWSPAPER_LETTER_2026-12-25.md`)
-- Congress Passed the Cold Case Extension. Families Need the Files. — GP static Gate 1 source closure and factual repairs Dec 29 (06c2eb3, C130), including actual Dec 28 adjournments and verified reader routes. Signature/veto/enactment not confirmed; day 10 after presentment is Dec 30. Claude Gate 2 PASS on static text Dec 30 (575d0cc); GP G82 on changed lines and release-day variants; actual status check on release day. NOT CLEARED. (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
+- Congress Passed the Cold Case Extension. Families Need the Files. — **Dec 31: S. 1510 SIGNED Dec 30; Variant B applied (a0a6aea); Claude Gate 2 PASS (static, Dec 30); waits for GP G82, then R2 release.** Earlier: GP static Gate 1 source closure and factual repairs Dec 29 (06c2eb3, C130), including actual Dec 28 adjournments and verified reader routes. Signature/veto/enactment not confirmed; day 10 after presentment is Dec 30. Claude Gate 2 PASS on static text Dec 30 (575d0cc); GP G82 on changed lines and release-day variants; actual status check on release day. NOT CLEARED. (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A County Supervisor Stood in the Way. A U.S. Citizen Kept Going Home. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_COUNTY_SUPERVISOR_STOPPED_ICE_2026-12-20.md`)
 - Twelve Years After a Free Trip: Dawn Michelle Hunt Is Still in a Chinese Prison — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_DAWN_MICHELLE_HUNT_2026-12-21.md`)
 - A University Sold 272 People to Stay Open. Their Descendants Are Still Being Counted. — COMPLETE DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED.  (`TMS_GEORGETOWN_272_2026-12-24.md`)
@@ -157,6 +158,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- A Woman Holds the Seat. For Two Months. — RELEASED Dec 31, 2026 (main 036173d; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - They Never Stopped Talking. Now He Wants to Stop the Money. — RELEASED Dec 30, 2026 (main 588a1fd; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)
 - America Wanted Their Labor. Now It Is Tearing Their Families Apart. — RELEASED Dec 30, 2026 (main ab7fc46; Gate 3 PASS) (`TMS_AMERICA_WANTED_THEIR_LABOR_2026-12-19.md`)
 - Black Trans History Did Not Begin With a White Celebrity. — RELEASED Dec 29, 2026 (main f28efec; Gate 3 PASS) (`TMS_BLACK_TRANS_HISTORY_CELEBRITY_2026-12-01.md`)

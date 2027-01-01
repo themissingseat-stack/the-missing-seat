@@ -76,7 +76,7 @@ Library: RELEASED Dec 20 (main bda0db3); no longer reserve. All three on main; e
   - Tue Jan 5: **HELD for Feel-Good (R18, Jansen Dec 28).** GP package due Fri Jan 1 (G80); Claude review, then Jansen's yes. Empty if not approved by Jan 4 evening.
   - Wed Jan 6: **Five Black Council Members and a Court's Suspicion.** (APPROVED R10/R14; moved from Jan 5 under R18, C128).
   - Thu Jan 7: **Justice Alito's Two Rules for Old Bigotry.** (APPROVED R10/R14; moved from Jan 6 under R18, C128).
-  - Sat Jan 9, Tue Jan 12 and every Tue/Sat after: HELD for Feel-Good (R18, G80). Sun Jan 10, Mon Jan 11: open (Fri Jan 8: What Is Still Sealed).
+  - Sat Jan 9, Tue Jan 12 and every Tue/Sat after: HELD for Feel-Good (R18, G80). Sun Jan 10: **The Overtime Rule Won in Court. The Government Stopped Enforcing It.** (APPROVED R10/R14 Jan 1, 22:20; GP C100 + G83, Claude Gate 2; release-day refresh of Federal Register, eCFR 552.109, docket 26-620). Mon Jan 11: open (Fri Jan 8: What Is Still Sealed).
   - Fri Jan 8: **A Grand Jury Heard Witnesses to Moore's Ford. What They Said Is Still Sealed.** (APPROVED R10/R14, Dec 31, 19:41 run; R15 group 1; a week after the Cold Case piece; release-run conditions in the package; post same day 18:30, C134).
   - Sat Jan 2 stays County (already scheduled before R18; Jansen's R18 applies from Jan 5).
   - They Never Stopped Talking: RELEASED Dec 30 (see above).

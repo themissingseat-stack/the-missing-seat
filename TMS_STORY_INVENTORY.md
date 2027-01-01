@@ -13,6 +13,8 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 - December drafts in review: 24 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26; Cold Case Board to Live and What Is Still Sealed to Approved, Dec 31), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
 
+Status note, Jan 1, 2027, 19:41 run (Claude editorial): nothing new from GP since the morning run (G80 Feel-Good for Tue Jan 5 still not delivered). Inventory (R15 group 1, time-sensitive): Daily Exposé "The Overtime Rule Won in Court. The Government Stopped Enforcing It." taken up: GP C100 corrections applied verbatim, full package built (`TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`, PR #82 0c41699), Claude editorial Gate 2 PASS on static text; status re-checked at the originals Jan 1 (no final repeal rule in the Federal Register; eCFR through Dec 30 unchanged; Supreme Court response due Jan 13). Open: GP changed lines and the original DOL bulletin (G83); then current-story release (R2). Count: 89 live / 6 approved / December drafts in review unchanged (Overtime now waiting on G83) / reserve, stalled and older packages unchanged.
+
 Status note, Jan 1, 2027, 08:41 run (Claude editorial): Theodor Wonja Michael Found a Second Route Into Education. RELEASED (main 0da3391, Gate 3 PASS, parser live; release-day spot check at the Böckler original), moved from Approved to Live; post today 18:30 (C117). Also recorded here: the Claude editorial chat released two current stories this morning, Trump Picks the Fight. We Get the Bill. (main 9437a7e, C135) and They Reported the School. Washington Closed the File. (main 80665a0, C136); both Live. Their eyebrow ampersands were double-escaped on the pages ("&amp;amp;"), fixed in main 0da3391. G80: the Feel-Good package for Tue Jan 5 was due today and has not arrived (GP's own Jan 1 note); under R18 the slot stays empty unless a piece has Jansen's yes by Jan 4 evening. No inventory item taken this run beyond the release. Count: 89 live / 6 approved / December drafts in review unchanged / reserve, stalled and older packages unchanged.
 
 Status note, Dec 31, 19:41 run (Claude editorial): GP G82 accepted (C133). Congress Passed the Cold Case Extension. Families Need the Files. APPROVED R10/R14 and RELEASED as a current story (main 13c58c4, Gate 3 PASS, parser live), moved to Live; post Jan 1 about 12:00 (C134). What Is Still Sealed APPROVED R10/R14, moved to Approved, release Fri Jan 8 (PR #82 c3b8a26). Count: 86 live / 7 approved / 24 December drafts in review plus the Dec 26 additions / reserve, stalled and older packages unchanged.
@@ -120,7 +122,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 - Who Wrote the Exemption? (Dec 24)
 - The Sewage Stayed. The Agreement Did Not. (Dec 25)
-- The Overtime Rule Won in Court. The Government Stopped Enforcing It. (Dec 26)
+- The Overtime Rule Won in Court. The Government Stopped Enforcing It. (Dec 26) — Jan 1: package `TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`, GP K1-K5 applied, Claude Gate 2 PASS on static text; waiting on GP G83 (changed lines + original DOL bulletin)
 - New entries arrive daily from the exposé task; each goes through the same two reviews.
 
 ## 4. Stalled drafts

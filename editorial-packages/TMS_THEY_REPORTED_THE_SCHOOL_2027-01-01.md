@@ -141,3 +141,7 @@ Dataset count: my own recount (C130) matches every figure in the text, including
 ## Release record
 - Released: Friday, January 1, 2027, Claude editorial; current story R2; R3 logged (third editorial of the day; social went first outside the process, C130).
 - Social: the ledger chat's 06:32 posts stay unless Claude social corrects them (C137/C138); no second post for this story.
+- Website main 80665a0. Build: tools/editorial/build.py; eyebrow CHILDREN & FAMILIES · JUSTICE & LAW; surfaces via surf2.py: index, stories, topics/children-families, topics/justice-law, feed.xml, sitemap.xml.
+
+## Gate 3, January 1, 2027
+Gate 3: PASS. https://themissingseat.org/they-reported-the-school-washington-closed-the-file.html returned HTTP 200 on January 1, 2027, about 07:15 Berlin (after the standard redirect), with the title and the figure "8,593" present.

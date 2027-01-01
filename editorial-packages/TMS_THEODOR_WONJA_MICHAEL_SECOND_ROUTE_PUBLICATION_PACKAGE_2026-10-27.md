@@ -4,8 +4,9 @@
 - Author: The Missing Seat
 - Prepared by: GP, October 27, 2026; restructured and revised by Claude editorial chat, December 26, 2026
 - Version: TWM-2026-12-26-B
-- Status: APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude double review Dec 26 + GP changed-lines Gate 1/Gate 2 PASS, C112). Article Sat Jan 2, 2027; one post Fri Jan 1 (C117).
-- Published: not yet
+- Status: RELEASED Fri Jan 1, 2027 (Claude editorial scheduled check, 08:41 run; R17 date). APPROVED under R10, Dec 27, 2026, 02:40 Berlin (Claude double review Dec 26 + GP changed-lines Gate 1/Gate 2 PASS, C112).
+- Published: January 1, 2027, https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
+- Publication date: Friday, January 1, 2027 (R17)
 - Slug: theodor-wonja-michael-found-a-second-route-into-education
 - Canonical URL: https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
 - Country: Germany
@@ -89,7 +90,7 @@ As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Unde
 
 In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-https://themissingseat.org
+https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
 
 Who gets a second route into education where you live?
 
@@ -98,7 +99,7 @@ Als Junge wurde Theodor Wonja Michael in Berlin in Völkerschauen vorgeführt. U
 
 1958 las er eine Anzeige: Studium in Hamburg, mit Stipendium, ohne Abitur. Die Aufnahmeprüfung bestand er. Er wurde Journalist, Chefredakteur und Beamter im höheren Dienst des BND.
 
-https://themissingseat.org
+https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
 
 Wer bekommt bei euch eine zweite Chance auf Bildung?
 
@@ -107,17 +108,26 @@ As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Unde
 
 In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-https://themissingseat.org (Link in bio)
+Now on themissingseat.org (Link in bio).
 
 Who gets a second route into education where you live?
+
+## Instagram: German
+Als Junge wurde Theodor Wonja Michael in Berlin in Völkerschauen vorgeführt. Unter den Nazis durfte er keine Ausbildung machen und musste Zwangsarbeit leisten.
+
+1958 las er eine Anzeige: Studium in Hamburg, mit Stipendium, ohne Abitur. Die Aufnahmeprüfung bestand er. Er wurde Journalist, Chefredakteur und Beamter im höheren Dienst des BND.
+
+Jetzt auf themissingseat.org (Link in der Bio).
+
+Wer bekommt bei euch eine zweite Chance auf Bildung?
 
 ## Teaser: English
 As a boy in Berlin, Theodor Wonja Michael was put on display in human zoos. Under the Nazis he was barred from training and forced into labor.
 
 In 1958 he read an ad: study in Hamburg, with a scholarship, no Abitur required. Pass the exam. He passed. He became a journalist, an editor and a higher-service officer at Germany's intelligence service.
 
-On themissingseat.org on Saturday, January 2.
-https://themissingseat.org
+Now on themissingseat.org:
+https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
 
 Who gets a second route into education where you live?
 
@@ -126,10 +136,23 @@ Als Junge wurde Theodor Wonja Michael in Berlin in Völkerschauen vorgeführt. U
 
 1958 las er eine Anzeige: Studium in Hamburg, mit Stipendium, ohne Abitur. Die Aufnahmeprüfung bestand er. Er wurde Journalist, Chefredakteur und Beamter im höheren Dienst des BND.
 
-Am Samstag, 2. Januar, auf themissingseat.org.
-https://themissingseat.org
+Jetzt auf themissingseat.org:
+https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html
 
 Wer bekommt bei euch eine zweite Chance auf Bildung?
+
+## Prospective visual metadata
+social_visual_policy: v1
+image_url: none
+image_credit: The Missing Seat (original R8 text card; rendered by Claude social)
+image_license: original
+image_creator: The Missing Seat
+image_archive: TMS
+image_rights_statement: Original TMS text card; no third-party photograph incorporated.
+image_license_evidence: none
+image_alt_text: Editorial text card reading: Theodor Wonja Michael found a second route into education. Teach that part too.
+preferred_source_link: https://www.boeckler.de/de/alumni-portraits-18574-der-afrika-deutsche-4856.htm
+photo_fallback_reason: no licensed photograph of Michael recorded; R8 brand card
 
 ## Superseded October package material (kept for the record)
 
@@ -191,3 +214,15 @@ Proposed website date: 2027-01-02. One teaser per channel on the preceding calen
 GP C112 (b1bdd65): changed lines Gate 1/Gate 2 PASS; persecution and higher-service wording supported; museum page and 2013 publication date confirmed. Release Sat Jan 2, post Fri Jan 1.
 
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Fri Jan 1, 2027** (was Sat Jan 2); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
+
+## Release record
+- Released: Friday, January 1, 2027, Claude editorial scheduled check (08:41 run), website main 0da3391; R17 date (Jansen, Dec 28), the day's regular piece (R1). The two current stories released this morning (Trump tariff, school exposé) are R2 extras.
+- Gate 1: PASS (Claude editorial pass 1 at the sources, Dec 26, 25ad570; GP C112 changed-lines Gate 1, b1bdd65; release-day spot check Jan 1: Böckler profile re-opened, "Ein Abiturzeugnis wurde nicht verlangt", half of applicants passed, October 1958, 1971 Regierungsrat auf Probe im BND; DOMiD and dtv pages reachable)
+- Gate 2: PASS (Claude editorial pass 2 with voice repairs, Dec 26, 25ad570; GP C112 changed-lines Gate 2 with substitution check, b1bdd65)
+- Approval: APPROVED under R10 (Claude editorial, Dec 27, 02:40); no exception.
+- Release-day changes (label: mechanical, R16/R17; no article text changed): Facebook/Teaser link lines set to the article URL; teaser date lines ("Saturday, January 2") replaced by "Now on themissingseat.org:" / "Jetzt auf themissingseat.org:"; Instagram: German and visual metadata sections added for the parser.
+- Build: tools/editorial/build.py (The Test already "### The Test" inside the editorial); eyebrow GERMANY · RACE & EQUAL HUMANITY · MISSING HISTORY; surfaces via surf2.py: index, stories, topics/race-equal-humanity, topics/missing-history, feed.xml, sitemap.xml.
+- Social: ONE post (R5d, R16), Claude social only: already scheduled Fri Jan 1 18:30/18:35 (C117).
+
+## Gate 3, January 1, 2027
+Gate 3: PASS. https://themissingseat.org/theodor-wonja-michael-found-a-second-route-into-education.html returned HTTP 200 on January 1, 2027 (after the site's standard redirect to the extensionless URL), with the article text present ("In the spring of 1958, Theodor Wonja Michael read an advertisement", "walked through it into journalism"); the homepage lists the piece.

@@ -4,7 +4,7 @@
 - Author: The Missing Seat
 - Prepared by: Claude (Daily Exposé ledger, Dec 26, 2026; drafts only, G53); GP Gate 1 and exact corrections Dec 26 (C100, `TMS_GP_G53_EXPOSES_POLLARD_REVIEW_2026-12-26.md`, section 1); Claude editorial independent review, status refresh and package, Jan 1, 2027 (19:41 run; did not write the draft)
 - Version: OVERTIME-2027-01-01-A
-- Status: GP EXACT CORRECTIONS APPLIED / CLAUDE EDITORIAL GATE 2 PASS ON STATIC TEXT / WAITING FOR GP CHANGED-LINES CHECK (G83) AND THE ORIGINAL DOL BULLETIN READ / NOT APPROVED, NOT SCHEDULED
+- Status: APPROVED under R10/R14, Jan 1, 2027, 22:20 Berlin (Claude editorial). GP Gate 1/Gate 2 (C100, G83 with corrections applied verbatim) and Claude editorial Gate 2 PASS. Original DOL bulletin read by GP Jan 1. Release Sun Jan 10, 2027 (ahead of the Jan 13 Supreme Court response deadline); release-day check of the Federal Register, 29 CFR 552.109 and docket 26-620.
 - Slug: overtime-rule-won-in-court-government-stopped-enforcing-it
 - Canonical URL: https://themissingseat.org/overtime-rule-won-in-court-government-stopped-enforcing-it.html
 - Country: United States
@@ -26,7 +26,7 @@
 ## Website editorial
 A home care aide who works more than 40 hours a week for an agency generally has a federal right to overtime pay. Since July 2025, the federal office that polices that right has been told not to.
 
-**How the rule came about.** In 1974, Congress extended wage protections to household workers but left out those providing "companionship services": fellowship, protection and some everyday help for an older or disabled person at home. For decades, agencies could use that exception for paid aides. A 2013 rule stopped them. Families who hire an aide directly can still use it; agencies cannot.
+**How the rule came about.** In 1974, Congress extended wage protections to household workers but left out those providing "companionship services": fellowship, protection and some everyday help for an older or disabled person at home. For decades, agencies could use that exception for paid aides. A 2013 rule stopped them. A household can still claim the exemption if the aide’s work meets the rule’s definition of companionship. An agency employing the aide cannot claim it.
 
 It mattered in practice. The research group PHI counted nearly $158 million in back wages recovered since the rule took effect, [NPR](https://www.npr.org/2026/01/29/nx-s1-5626767/home-care-seniors-trump-labor-overtime) reported. PHI says 85 percent of home care workers are women and two-thirds are people of color.
 
@@ -66,7 +66,7 @@ These workers lift, bathe and feed people who cannot do it alone. The law says h
 **Who helped:** The appeals court judges who upheld the ban on agency exemptions. The National Domestic Workers Alliance, which coordinated 2,206 public comments on the repeal plan.
 
 ## Receipts
-1. [DOL Field Assistance Bulletin 2025-4, July 25, 2025](https://www.dol.gov/sites/dolgov/files/WHD/fab/fab2025-4.pdf). Original PDF NOT opened by either reviewer (GP Dec 26: failed; Claude editorial Jan 1: HTTP 403). Text read by GP in a complete reproduction (ezel.ai), corroborated by [Bloomberg Law, July 28, 2025](https://news.bloomberglaw.com/daily-labor-report/dol-halts-enforcement-of-home-care-minimum-wage-ot-protections). Release condition: original read, or GP accepts a named official copy.
+1. [DOL Field Assistance Bulletin 2025-4, July 25, 2025](https://www.dol.gov/sites/dolgov/files/WHD/fab/fab2025-4.pdf). Original two-page PDF read by GP on Jan 1, 2027 (G83): page 2 has "must not investigate or take enforcement action" and directs investigators to stop enforcing the 2013 rule in already-open cases; other FLSA enforcement continues; exceptions need the Administrator's approval. The bulletin gives no count of discontinued investigations.
 2. [Proposed rule, 90 FR 28976, July 2, 2025, RIN 1235-AA51](https://public-inspection.federalregister.gov/2025-12316.pdf) (GP opened; 3.7 million is an upper bound).
 3. Federal Register API, RIN 1235-AA51, checked Jan 1, 2027 (Claude editorial): one document only, the July 2, 2025 proposed rule. Wage and Hour Division documents since Oct 1, 2026: none is a domestic-service final rule.
 4. [eCFR 29 CFR 552.109](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-552/subpart-B/section-552.109): Title 29 up to date as of Dec 30, 2026; 552.109 last amended 2016; (a) "Third party employers ... may not avail themselves of the minimum wage and overtime exemption provided by section 13(a)(15)" (Claude editorial, eCFR API, Jan 1, 2027).
@@ -110,11 +110,11 @@ Full story: themissingseat.org (link in bio)
 Ask your representative and both senators: Will you vote to put home care overtime into law?
 
 ## Teaser: English
-The Labor Department won its home care overtime rule in court. Nearly $15 million for aides one Ohio agency did not pay.
+The Labor Department won its home care overtime rule in court. The court upheld nearly $15 million in back wages and damages for aides at one Ohio agency.
 
 It had already told its own investigators to stop enforcing that same rule, including investigations already open.
 
-85 percent of these aides are women. Two-thirds are people of color. Nobody has published how many cases were dropped.
+85 percent of these aides are women. Two-thirds are people of color. We found no public count of how many investigations were discontinued.
 
 https://themissingseat.org/overtime-rule-won-in-court-government-stopped-enforcing-it.html
 
@@ -164,3 +164,6 @@ Changed lines (each for GP, G83):
 Substitution check (Claude editorial): none found. The private right of action is not used as a rebuttal (#3): K2 ends on the burden shifting to workers. The administration's case is one paragraph, after the contradiction is established, not first (#5). The closing judgment stays ("Washington has decided not to check"; #6). The unknown case count is stated as unknown, not used to soften the finding (#4). No defensive writing.
 
 Gate 2 verdict: PASS on the static text, conditional on G83 and the bulletin read. Release: current story under R2 once both conditions are met, with the release-day check in the metadata.
+
+### Claude editorial, Jan 1, 2027, 22:20 Berlin: G83 applied, APPROVED
+GP G83 (ecd4dc0): E3 and E7 replacements applied verbatim (one each, exact match); Receipt 1 updated to the original bulletin as GP asked. All other changed lines PASS. Two PASS reviews (GP; Claude editorial). APPROVED R10/R14 for Sun Jan 10 (open slot, before the Jan 13 response deadline). Release-day refresh: Federal Register (no final repeal), eCFR 552.109 (bar retained), docket 26-620.

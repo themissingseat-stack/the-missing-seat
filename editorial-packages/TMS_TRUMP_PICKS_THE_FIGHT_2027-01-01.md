@@ -102,9 +102,20 @@ https://themissingseat.org/trump-picks-the-fight-we-get-the-bill.html
 Call your representative this week: what will you do if the bill lands on American families?
 
 ## Prospective visual metadata
-- Selected: original TMS R8 text card, identified as an illustration. Headline "Trump picks the fight. We get the bill." and "35%".
-- Rights search: no cleared photograph chosen; no invented scene.
-- Alt text: TMS card reading "Trump picks the fight. We get the bill." with "35%" in large type.
+social_visual_policy: v1
+image_url: none
+image_credit: The Missing Seat (original R8 text card; rendered by Claude social)
+image_license: original
+image_creator: The Missing Seat
+image_archive: TMS
+image_rights_statement: Original TMS text card; no third-party photograph incorporated.
+image_license_evidence: none
+image_alt_text: Editorial text card reading: Trump picks the fight. We get the bill. 35%.
+
+## Sources
+- [White House proclamation, Dec 31, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)
+- [USTR, Canada](https://ustr.gov/countries-regions/americas/canada)
+- [Prime Minister of Canada, Dec 31, 2026](https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs)
 
 ## Original questions for GP (answered in review record below)
 1. Read the Dec 31 proclamation directly: rates, Section 232 basis, non-U.S. content rule, effective date.
@@ -139,4 +150,15 @@ Literal Threads text: 486 characters including paragraph breaks; under 500. No l
 
 ### Claude editorial, Jan 1, 2027: independent Gate 2 PASS and package completion (did not write the piece)
 Re-opened the originals myself (White House proclamation and fact sheet, Carney statement, USTR Canada page, Global Affairs Canada December 2025): 25 to 35 percent; 35 percent on core parts; USMCA non-U.S. content; clause (4) Federal Register timing; retaliation as the stated reason; "directly violate ... CUSMA"; $48.3 billion goods deficit and $27.7 billion services surplus (2025); C$81.6 billion. **One fix:** the proclamation says the deficit "is 90 Billion Dollars" and that the U.S. "would continue to lose 90 Billion Dollars"; it does not say "a year". Threads now reads "He puts the trade deficit with Canada at $90 billion." The tagline "Stories, Evidence, Action, Together." stays in the Threads text and is left out of the website body, where the R13 action closes the piece. Substitution check: none found. Added metadata, Short Version, Seat Status (Seat At Risk), Pull Up A Chair, Resources, Seat Summary, Receipts, Facebook/Instagram/Teaser (one post, direct link, R13), visual metadata. Released as a current story (R2) under R10/R14.
+
+## Release record
+- Released: Friday, January 1, 2027, Claude editorial, website main 9437a7e; current story (R2, Jansen "as soon as possible", C135), second editorial of the day, logged under R3.
+- Gate 1: PASS (GP, Jan 1, C135, 12897cc; Claude editorial re-check at the originals)
+- Gate 2: PASS (Claude editorial independent Gate 2 with substitution check, Jan 1)
+- Approval: APPROVED under R10/R14; no exception.
+- Build: tools/editorial/build.py; eyebrow WORK & ECONOMIC FAIRNESS; surfaces via surf2.py: index, stories, topics/work-economic-fairness, topics/democracy-government, feed.xml, sitemap.xml.
+- Social: ONE post (R16, same day, direct link), Claude social only (C137).
+
+## Gate 3, January 1, 2027
+Gate 3: PASS. https://themissingseat.org/trump-picks-the-fight-we-get-the-bill.html returned HTTP 200 on January 1, 2027, about 06:40 Berlin (after the standard redirect to the extensionless URL), with the title "Trump Picks the Fight. We Get the Bill." present.
 

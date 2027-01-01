@@ -29,7 +29,7 @@ Stories, Evidence, Action, Together.
 ## Threads (under 500 characters)
 Trump picks the fight. We get the bill.
 
-On New Year's Eve he raised the tariff on Canadian cars from 25% to 35%, and set 35% on key auto parts. The importer pays at the border. Then companies absorb it, squeeze suppliers or pass it to buyers.
+On New Year's Eve he raised the tariff on Canadian cars from 25% to 35%, and set 35% on key auto parts. The importer pays at the border. Companies absorb it, squeeze suppliers or pass it on.
 
 He says the U.S. loses $90 billion a year to Canada. The U.S. Trade Representative counts a $48.3 billion goods deficit in 2025.
 

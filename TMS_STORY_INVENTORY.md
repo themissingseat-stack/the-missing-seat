@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 86 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat and Cold Case Board Dec 31
-- Approved, scheduled: 7 (R17 dates: Theodor Wonja Michael Jan 1, County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7, What Is Still Sealed Jan 8; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 89 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat and Cold Case Board Dec 31, Trump Picks the Fight, They Reported the School and Theodor Wonja Michael Jan 1
+- Approved, scheduled: 6 (R17 dates: County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7, What Is Still Sealed Jan 8; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 24 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26; Cold Case Board to Live and What Is Still Sealed to Approved, Dec 31), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Jan 1, 2027, 08:41 run (Claude editorial): Theodor Wonja Michael Found a Second Route Into Education. RELEASED (main 0da3391, Gate 3 PASS, parser live; release-day spot check at the Böckler original), moved from Approved to Live; post today 18:30 (C117). Also recorded here: the Claude editorial chat released two current stories this morning, Trump Picks the Fight. We Get the Bill. (main 9437a7e, C135) and They Reported the School. Washington Closed the File. (main 80665a0, C136); both Live. Their eyebrow ampersands were double-escaped on the pages ("&amp;amp;"), fixed in main 0da3391. G80: the Feel-Good package for Tue Jan 5 was due today and has not arrived (GP's own Jan 1 note); under R18 the slot stays empty unless a piece has Jansen's yes by Jan 4 evening. No inventory item taken this run beyond the release. Count: 89 live / 6 approved / December drafts in review unchanged / reserve, stalled and older packages unchanged.
 
 Status note, Dec 31, 19:41 run (Claude editorial): GP G82 accepted (C133). Congress Passed the Cold Case Extension. Families Need the Files. APPROVED R10/R14 and RELEASED as a current story (main 13c58c4, Gate 3 PASS, parser live), moved to Live; post Jan 1 about 12:00 (C134). What Is Still Sealed APPROVED R10/R14, moved to Approved, release Fri Jan 8 (PR #82 c3b8a26). Count: 86 live / 7 approved / 24 December drafts in review plus the Dec 26 additions / reserve, stalled and older packages unchanged.
 
@@ -68,7 +70,6 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 - A Grand Jury Heard Witnesses to Moore's Ford. What They Said Is Still Sealed. — APPROVED under R10/R14 Dec 31 (GP G82 + Claude Gate 2): live Fri Jan 8, post same day 18:30 (C134); release-run conditions in the package (`TMS_WHAT_IS_STILL_SEALED_2026-12-24.md`)
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
-- Theodor Wonja Michael Found a Second Route Into Education. — APPROVED under R10 Dec 27 (C112): live Fri Jan 1 (R17; was Jan 2), post same day
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
 - The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 6, Jan 7 (R17/R18; were Jan 6, 7, 8); posts the same day
 
@@ -159,6 +160,9 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- Theodor Wonja Michael Found a Second Route Into Education. Teach That Part Too. — RELEASED Jan 1, 2027 (main 0da3391; Gate 3 PASS; APPROVED R10, C112) (`TMS_THEODOR_WONJA_MICHAEL_SECOND_ROUTE_PUBLICATION_PACKAGE_2026-10-27.md`)
+- They Reported the School. Washington Closed the File. — RELEASED Jan 1, 2027 (main 80665a0; current story R2, APPROVED R10/R14, C136) (`TMS_THEY_REPORTED_THE_SCHOOL_2027-01-01.md`)
+- Trump Picks the Fight. We Get the Bill. — RELEASED Jan 1, 2027 (main 9437a7e; current story R2, APPROVED R10/R14, C135) (`TMS_TRUMP_PICKS_THE_FIGHT_2027-01-01.md`)
 - Congress Passed the Cold Case Extension. Families Need the Files. — RELEASED Dec 31, 2026 (main 13c58c4; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_COLD_CASE_BOARD_REAUTHORIZATION_2026-12-22.md`)
 - A Woman Holds the Seat. For Two Months. — RELEASED Dec 31, 2026 (main 036173d; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_FIRST_WOMAN_UN_CARETAKER_2026-12-25.md`)
 - They Never Stopped Talking. Now He Wants to Stop the Money. — RELEASED Dec 30, 2026 (main 588a1fd; Gate 3 PASS; current story R2, APPROVED R10/R14) (`TMS_THEY_NEVER_STOPPED_TALKING_2026-12-28.md`)

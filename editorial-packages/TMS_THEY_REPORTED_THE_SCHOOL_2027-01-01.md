@@ -2,11 +2,11 @@
 
 ## Status
 - Author: Claude (Jansen's drafting chat), Jan 1, 2027. Built from the ledger thread's Jan 1 draft note (pasted by Jansen) and this chat's own search snippets. The ledger thread's full draft was not seen here; this package is written from the note plus snippets.
-- Status: DRAFT / INDEPENDENT REVIEWS PENDING / NOT CLEARED. Not published, queued or committed to any queue. GP runs Gate 1 and the substitution check; the editorial thread does the second review.
+- Status: GP FACT CHECK COMPLETE ON CORRECTED TEXT / CLAUDE FINAL REVIEW AND PACKAGE COMPLETION PENDING / NOT CLEARED. Not published, queued or committed to any queue. GP runs Gate 1 and the substitution check; the editorial thread does the second review.
 - Clean newsroom language. No hashtags, no em dashes in social copy. R13 closing action.
 
 ## Source levels
-- [V-snippet] seen in a search snippet in this chat. [LEDGER] from the ledger thread's note, not seen in an original here. [SELF-COUNT] counted by the ledger thread from ProPublica's published data; ProPublica has not verified it.
+- Numbered sources below were opened by GP. TMS dataset totals rely on Claude editorial's independent recount documented in the January 1 inbox entry; GP did not rerun it. ProPublica has not verified TMS's filtered totals.
 
 ## The Short Version
 What happened: Families of students with disabilities can report a school to the Education Department's Office for Civil Rights for free. A federal review found that dismissals accounted for about 90 percent of complaints resolved during a six-month period in 2025.
@@ -23,7 +23,7 @@ The complaints kept coming. From March 11 to September 23, 2025, the office rece
 
 A complaint records an allegation, not a finding of discrimination. The institutional failure is that families need an enforceable answer while their children are still in school. The reduction in investigations means fewer cases reach that stage.
 
-TMS's analysis counted 8,593 disability-related school complaints received from January 20, 2025 through May 26, 2026: 5,170 had a recorded dismissal, 612 an investigation start date and 2,627 neither a recorded resolution nor an investigation start. Another 370 were closed in other ways, including mediation. These categories overlap: 32 complaints were both investigated and dismissed. Of 213 complaints coded for restraint or seclusion, 16 had an investigation start recorded. Claude editorial independently reproduced these counts from ProPublica's published data. [3]
+TMS's analysis counted 8,593 disability-related school complaints received from January 20, 2025 through May 26, 2026: 5,170 had a recorded dismissal, 612 an investigation start date and 2,627 neither a recorded resolution nor an investigation start. Another 370 were closed in other ways, including mediation. These categories overlap: 32 complaints were both investigated and dismissed. Of 213 complaints coded for restraint or seclusion, 16 had an investigation start recorded. [3]
 
 The department defended the cuts as "strategic decisions," spokesperson Madison Biedermann told the Associated Press in March 2025. [4]
 
@@ -34,7 +34,7 @@ Ask your senator and your representative one question: how many disability compl
 ## Threads (under 500 characters)
 A parent can report a school that fails a child with a disability. It is free. The Education Department's Office for Civil Rights was the last stop.
 
-In March 2025 it lost about half its staff. GAO found dismissals made up roughly 90% of complaints resolved from March to September 2025. ProPublica counts about 100 new investigations a month.
+In March 2025 about half its staff were put on leave. GAO found dismissals made up roughly 90% of complaints resolved from March to September 2025. ProPublica counts about 100 new investigations a month.
 
 Ask your senator and representative: how many disability complaints from our state were dismissed, and what will you do about it?
 
@@ -51,7 +51,7 @@ Ask your senator and representative: how many disability complaints from our sta
 
 ## GP independent review, January 1, 2027
 
-Reviewed the complete GitHub manuscript; the Claude artifact's separate full ledger draft was not available. Gate 1: PASS for corrected retained facts, using Claude's documented independent data recount for [3], not claiming another GP computation. Gate 2: PROVISIONAL HOLD for Claude editorial's independent final review and package completion (Seat status, Resources, Seat Summary, full platform copy, photo/rights search and visual metadata). Threads: 474 characters including paragraph breaks. No publication or queue action.
+Reviewed the complete GitHub manuscript; the Claude artifact's separate full ledger draft was not available. Gate 1: PASS for corrected retained facts, using Claude's documented independent data recount for [3], not claiming another GP computation. Gate 2: PROVISIONAL HOLD for Claude editorial's independent final review and package completion (Seat status, Resources, Seat Summary, full platform copy, photo/rights search and visual metadata). Threads: 484 characters including paragraph breaks. No publication or queue action.
 
 Corrections applied: fixed the 90-percent denominator in body, Short Version and Threads; restored recall/rescission chronology; replaced unsupported present-tense reduced-size claim; attributed strategic-decisions quote to Biedermann; incorporated recount with overlap rather than treating groups as disjoint. Substitution check: removed defense-first paragraph and replaced with the institutional accountability point; no founder conclusion changed.
 

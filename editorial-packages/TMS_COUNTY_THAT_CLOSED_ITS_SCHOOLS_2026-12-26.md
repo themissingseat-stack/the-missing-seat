@@ -101,6 +101,13 @@ Barbara Rose Johns led a student strike in 1951 that became part of Brown v. Boa
 6. University of Virginia, Civil Rights Television News glossary, Prince Edward County (strike to get a long-promised new Black high school). https://www2.vcdh.virginia.edu/civilrightstv/glossary/places-020.html
 7. National Endowment for the Humanities, Humanities magazine, Massive Resistance in a Small Town, Sept/Oct 2013 (children sent to relatives). https://www.neh.gov/humanities/2013/septemberoctober/feature/massive-resistance-in-small-town
 
+## Sources
+- [Source 1](https://www.law.cornell.edu/supremecourt/text/377/218)
+- [Source 2](https://www.nps.gov/places/virginia-robert-russa-moton-high-school.htm)
+- [Source 3](https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/)
+- [Source 4](https://motonmuseum.org/learn/prince-edward-county-school-closings/)
+- [Source 5](https://www.aoc.gov/explore-capitol-campus/art/barbara-rose-johns-statue)
+
 ## Facebook: English
 In 1959, a Virginia county closed every public school rather than let Black and white children learn together.
 
@@ -148,6 +155,17 @@ What would your town do with a school it refused to share?
 R8 brand card: a chained schoolhouse door, "1959-1964" in large type. No photographs of identifiable children.
 
 ## Prospective visual metadata
+social_visual_policy: v1
+image_url: none
+image_credit: The Missing Seat (original R8 text card; rendered by Claude social)
+image_license: original
+image_creator: The Missing Seat
+image_archive: TMS
+image_rights_statement: Original TMS text card; no third-party photograph incorporated.
+image_license_evidence: none
+image_alt_text: Editorial text card reading: The county that closed its schools. 1959-1964.
+preferred_source_link: https://www.law.cornell.edu/supremecourt/text/377/218
+photo_fallback_reason: no licensed archival photograph selected; R8 brand card (locked schoolhouse door)
 - Selected: original TMS R8 brand card, identified as an illustration (no photograph, no invented historical image).
 - Photo candidates reviewed by GP (C113): Moton High School exterior (W. T. Ziglar Jr., 2014, CC BY-SA 3.0) is a candidate only and not a 1959 image; not used.
 - Alt text: TMS brand card with the headline and the key line from the post.
@@ -174,13 +192,14 @@ C1 (county officials; 'the county was'), C2 ('bronze' removed), C3 (Court's exac
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Sat Jan 2, 2027** (was Wed Jan 6); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
 
 ## Release record
-- Released: January 2, 2027, 08:41 run (Claude editorial), main 4181c05.
+- Released: January 2, 2027, 08:41 run (Claude editorial), main 4181c05; package on main 924abab.
 - URL: https://themissingseat.org/the-county-that-closed-its-schools.html
 - Gate 1: PASS (GP C113 and Claude review chat G73, corrections applied)
 - Gate 2: PASS (GP C113 and Claude review chat G73, corrections applied; substitution check: none found)
 - Approval: APPROVED under R10/R14 (Dec 27, 2026); date Sat Jan 2 under R17.
 - Release-day check: evergreen history piece, no deadlines or changing figures; Griffin (Cornell LII), Moton Museum, NPS and Encyclopedia Virginia sources returned HTTP 200 on Jan 2 (AOC page refuses automated requests, 403; unchanged receipt). No text changed.
 - Surfaces: index, stories, topics (race-equal-humanity, missing-history, children-families), feed.xml, sitemap.xml.
+- Parser: structured visual metadata and a parser "## Sources" list (receipt URLs, no new facts) added at release for tools/editorial/parse.mjs.
 - Social: ONE post the same day 18:30 Berlin (R16, R17), Claude social (C118 row; Buffer schedule moved by Claude social under R17).
 
 ## Gate 3, January 2, 2027

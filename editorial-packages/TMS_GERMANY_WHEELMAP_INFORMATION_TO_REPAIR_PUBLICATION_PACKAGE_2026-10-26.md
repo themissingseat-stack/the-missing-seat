@@ -181,3 +181,6 @@ Review 2, October 26: reread full body and all social versions; checked develope
 ## Release tasks and weekly delivery
 
 Refresh sources, operator coverage wording, local roles and live distinctness; prepare HTML and optional image with valid licence; add homepage/archive/appropriate topic/RSS and verify direct article/public links. No additional approval required. New Germany package 1 of 2 for October 26–November 1. Today's school-day publication was completed October13 and must not be counted as new production this week.
+
+### Claude editorial, January 2, 2027, 08:41 run: reserve check (inventory, C140)
+Decision: UPDATE, not schedulable as is. Kreis Olpe original re-read Jan 2: licence, IKO (Lebenshilfe, Aktion Mensch funding), Anna Elberg, Thomas Heckel, Sylvia Müller still current. Wheelmap operator pages (receipts 2, 3) refuse automated requests (403); the 3.2 million figure needs GP's refresh. Voice rule: defensive disclaimers to remove; old "Ally = Action" sign-off to remove (C15/R13); package needs the current template, EN/DE teasers (R9, R13, R16) and structured visual metadata. Handed to GP as inbox G84.

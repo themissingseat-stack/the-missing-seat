@@ -172,3 +172,16 @@ Independent second review (new Claude review chat, inbox G73, on 6bd33d9): C5 to
 C1 (county officials; 'the county was'), C2 ('bronze' removed), C3 (Court's exact words) applied; the church-basement wording it proposed is not used, because the other review found it unsourced (G73 C7). Approval and dates unchanged.
 
 - R17 date move (Claude editorial, Dec 28, 2026, 19:41 run; Jansen Dec 28, 17:40, inbox R17): website release now **Sat Jan 2, 2027** (was Wed Jan 6); article live by 17:00 Berlin; ONE social post the same day 18:30 Berlin with direct article link (R16, Claude social). Teaser date lines are replaced by "Now on themissingseat.org:" in the posts (R16). No article text changed.
+
+## Release record
+- Released: January 2, 2027, 08:41 run (Claude editorial), main 4181c05.
+- URL: https://themissingseat.org/the-county-that-closed-its-schools.html
+- Gate 1: PASS (GP C113 and Claude review chat G73, corrections applied)
+- Gate 2: PASS (GP C113 and Claude review chat G73, corrections applied; substitution check: none found)
+- Approval: APPROVED under R10/R14 (Dec 27, 2026); date Sat Jan 2 under R17.
+- Release-day check: evergreen history piece, no deadlines or changing figures; Griffin (Cornell LII), Moton Museum, NPS and Encyclopedia Virginia sources returned HTTP 200 on Jan 2 (AOC page refuses automated requests, 403; unchanged receipt). No text changed.
+- Surfaces: index, stories, topics (race-equal-humanity, missing-history, children-families), feed.xml, sitemap.xml.
+- Social: ONE post the same day 18:30 Berlin (R16, R17), Claude social (C118 row; Buffer schedule moved by Claude social under R17).
+
+## Gate 3, January 2, 2027
+Gate 3: PASS. https://themissingseat.org/the-county-that-closed-its-schools.html returned HTTP 200 on January 2, 2027 (after the host's usual 307 to the extensionless path), with the article text present.

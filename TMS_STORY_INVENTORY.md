@@ -4,14 +4,16 @@ Made by Claude editorial (R12) on Jansen's request ("get them all finished and m
 
 ## Summary
 
-- Live on the website: 89 files (some stories have two package files); Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat and Cold Case Board Dec 31, Trump Picks the Fight, They Reported the School and Theodor Wonja Michael Jan 1
-- Approved, scheduled: 6 (R17 dates: County Jan 2, Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7, What Is Still Sealed Jan 8; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
+- Live on the website: 90 files (some stories have two package files); County That Closed Its Schools Jan 2; Asperger added Dec 27, Black Judges Dec 28, EUTB and Black Trans History Dec 29, America Wanted Their Labor and They Never Stopped Talking Dec 30, A Woman Holds the Seat and Cold Case Board Dec 31, Trump Picks the Fight, They Reported the School and Theodor Wonja Michael Jan 1
+- Approved, scheduled: 6 (Colom Jan 3, Who Was in the Room? Jan 4, Five Black Council Members Jan 6, Alito Jan 7, What Is Still Sealed Jan 8, Overtime exposé Jan 10; Tue Jan 5 and every Tue/Sat after held for Feel-Good, R18)
 - Older packages with no status line: 9 (EUTB and Theodor Wonja Michael moved to Approved, Dec 27)
 - Cleared in October/November, not live (check still current, then schedule under R10): 7
 - Older packages with no status line, not live (status unknown; review needed): 11
 - Stalled drafts from November/early December: 9
 - December drafts in review: 24 of the original 28 (Black Trans History and America Wanted Their Labor moved to Approved, Dec 26; Cold Case Board to Live and What Is Still Sealed to Approved, Dec 31), plus the Dec 26 additions in section 3
 - Not stories (idea lists, handoffs, audit, post sets, superseded copy): 7
+
+Status note, Jan 2, 2027, 08:41 run (Claude editorial): The County That Closed Its Schools RELEASED (main 4181c05, Gate 3 PASS, parser live; release-day source check, no text changed), moved from Approved to Live; post today 18:30 (C118). Overtime exposé (APPROVED Jan 1, 22:20, live Jan 10) moved from section 3 to Approved. Inventory (C140, Germany pieces): Wheelmap reserve checked; Olpe facts still current at the original, but UPDATE needed (voice rule, old sign-off, template, EN/DE teasers, operator figure refresh): to GP as G84; not schedulable as is. GP C139 draft (Germany school companion) seen; GP says gaps still open, Claude review on completion. Count: 90 live / 6 approved / December drafts in review 23 plus Dec 26 additions (Overtime moved out) / reserve 7 (Wheelmap now with GP), stalled and older packages unchanged.
 
 Status note, Jan 1, 2027, 19:41 run (Claude editorial): nothing new from GP since the morning run (G80 Feel-Good for Tue Jan 5 still not delivered). Inventory (R15 group 1, time-sensitive): Daily Exposé "The Overtime Rule Won in Court. The Government Stopped Enforcing It." taken up: GP C100 corrections applied verbatim, full package built (`TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`, PR #82 0c41699), Claude editorial Gate 2 PASS on static text; status re-checked at the originals Jan 1 (no final repeal rule in the Federal Register; eCFR through Dec 30 unchanged; Supreme Court response due Jan 13). Open: GP changed lines and the original DOL bulletin (G83); then current-story release (R2). Count: 89 live / 6 approved / December drafts in review unchanged (Overtime now waiting on G83) / reserve, stalled and older packages unchanged.
 
@@ -73,12 +75,13 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - A Grand Jury Heard Witnesses to Moore's Ford. What They Said Is Still Sealed. — APPROVED under R10/R14 Dec 31 (GP G82 + Claude Gate 2): live Fri Jan 8, post same day 18:30 (C134); release-run conditions in the package (`TMS_WHAT_IS_STILL_SEALED_2026-12-24.md`)
 - Mississippi Sent the First Black Senator. Its Voters Have Chosen Another. (Colom; GP, C122) — APPROVED under R10/R14 Dec 28 (C124): live Sun Jan 3, post Sat Jan 2 (C125); release-day oath check (`TMS_COLOM_REVELS_BRUCE_SIGNIFICANCE_2026-12-27.md`)
 - Who Was in the Room? — APPROVED under R10 Dec 27 (C112, W1 applied): live Mon Jan 4, post Sun Jan 3; release condition: Jan 3 oath check
-- The County That Closed Its Schools / Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 2, Jan 6, Jan 7 (R17/R18; were Jan 6, 7, 8); posts the same day
+- Five Black Council Members and a Court's Suspicion / Justice Alito's Two Rules for Old Bigotry — APPROVED under R10/R14 Dec 27 (C113 + G73): live Jan 6, Jan 7 (R17/R18; were Jan 7, 8); posts the same day (County, same approval, RELEASED Jan 2: see Live)
+- The Overtime Rule Won in Court. The Government Stopped Enforcing It. — APPROVED under R10/R14 Jan 1, 22:20 (GP C100 + G83/C143, Claude Gate 2): live Sun Jan 10, post same day; release-day refresh of Federal Register, eCFR 552.109, docket 26-620 (`TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`)
 
 ## 2. Cleared reserve (October/November)
 
 - Germany Gives Workers a Complaint Route. The Compensation Clock Still Runs. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_DISCRIMINATION_COMPLAINT_CLAIM_CLOCK_PUBLICATION_PACKAGE_2026-10-20.md`) **Dec 28, 08:41: checked; UPDATE needed (voice rule, teaser, statute refresh), to GP as G77; not schedulable as is.**
-- Wheelmap Helps People Plan. Now Track Which Barriers Come Down. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_WHEELMAP_INFORMATION_TO_REPAIR_PUBLICATION_PACKAGE_2026-10-26.md`)
+- Wheelmap Helps People Plan. Now Track Which Barriers Come Down. — status: FULL FINISHED / TWO REVIEWS PASSED / APPROVED / QUEUED / UNP (`TMS_GERMANY_WHEELMAP_INFORMATION_TO_REPAIR_PUBLICATION_PACKAGE_2026-10-26.md`) **Jan 2, 08:41: checked; Olpe facts current; UPDATE needed (voice rule, sign-off, template, EN/DE teasers, operator figure), to GP as G84; not schedulable as is.**
 - Kathmandu Put Care on the Map. Can Families Find Their Way In? — status: Full finished; two reviews passed; automatically approved fo (`TMS_KATHMANDU_CARE_MAP_ACCESS_PUBLICATION_PACKAGE_2026-10-30.md`) **Dec 27, 19:41: checked; UPDATE needed (voice rule, teaser, source refresh), to GP as G76; not schedulable as is.**
 - The Loan Rule Changed. Were the Instructions Ready? — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_LOAN_RULE_CHANGED_INSTRUCTIONS_NOT_READY_PUBLICATION_PACKAGE_2026-10-16.md`)
 - The Building Failed. The Children Lost the School Day. — status: FULL, FINISHED / TWICE REVIEWED / APPROVED / QUEUED / UNPUBL (`TMS_SCHOOL_BUILDING_FAILED_CHILDREN_LOST_DAY_PUBLICATION_PACKAGE_2026-10-16.md`)
@@ -122,7 +125,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 
 - Who Wrote the Exemption? (Dec 24)
 - The Sewage Stayed. The Agreement Did Not. (Dec 25)
-- The Overtime Rule Won in Court. The Government Stopped Enforcing It. (Dec 26) — Jan 1: package `TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`, GP K1-K5 applied, Claude Gate 2 PASS on static text; waiting on GP G83 (changed lines + original DOL bulletin)
+- The Overtime Rule Won in Court. The Government Stopped Enforcing It. (Dec 26) — Jan 1: package `TMS_OVERTIME_RULE_WON_IN_COURT_2026-12-26.md`, GP K1-K5 applied, Claude Gate 2 PASS on static text; waiting on GP G83 (changed lines + original DOL bulletin) **Jan 2: moved to section 1 (APPROVED Jan 1, 22:20, live Jan 10).**
 - New entries arrive daily from the exposé task; each goes through the same two reviews.
 
 ## 4. Stalled drafts
@@ -162,6 +165,7 @@ Then by R15 (Jansen, Dec 26): (1) time-sensitive first: Cold Case, Daily Exposé
 - `TMS_THE_LIST_FROM_1890_2026-12-25.md`
 
 ## 7. Live
+- The County That Closed Its Schools — RELEASED Jan 2, 2027 (main 4181c05; Gate 3 PASS; APPROVED R10/R14, C113 + G73) (`TMS_COUNTY_THAT_CLOSED_ITS_SCHOOLS_2026-12-26.md`)
 - Theodor Wonja Michael Found a Second Route Into Education. Teach That Part Too. — RELEASED Jan 1, 2027 (main 0da3391; Gate 3 PASS; APPROVED R10, C112) (`TMS_THEODOR_WONJA_MICHAEL_SECOND_ROUTE_PUBLICATION_PACKAGE_2026-10-27.md`)
 - They Reported the School. Washington Closed the File. — RELEASED Jan 1, 2027 (main 80665a0; current story R2, APPROVED R10/R14, C136) (`TMS_THEY_REPORTED_THE_SCHOOL_2027-01-01.md`)
 - Trump Picks the Fight. We Get the Bill. — RELEASED Jan 1, 2027 (main 9437a7e; current story R2, APPROVED R10/R14, C135) (`TMS_TRUMP_PICKS_THE_FIGHT_2027-01-01.md`)
